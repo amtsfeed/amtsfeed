@@ -1256,23 +1256,6 @@ URL:https://www.oberkraemer.de/veranstaltungen/2999605/2026/11/25/dialoga
  bend-gegen-gewalt-an-frauen
 END:VEVENT
 BEGIN:VEVENT
-UID:oberkraemer-event-2855745@amtsfeed.de
-DTSTAMP:20261121T111152Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Schach
-URL:https://www.oberkraemer.de/veranstaltungen/2855745/2026/11/27/schach
-END:VEVENT
-BEGIN:VEVENT
-UID:oberkraemer-event-2991606@amtsfeed.de
-DTSTAMP:20261121T111152Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:WIR.PUNKT
-URL:https://www.oberkraemer.de/veranstaltungen/2991606/2026/11/27/wir.pun
- kt
-END:VEVENT
-BEGIN:VEVENT
 UID:oberkraemer-event-2988863@amtsfeed.de
 DTSTAMP:20261028T094920Z
 DTSTART;VALUE=DATE:20261127
@@ -1550,6 +1533,23 @@ DTEND;VALUE=DATE:20261204
 SUMMARY:Weihnachtsschmaus
 URL:https://www.oberkraemer.de/veranstaltungen/2988865/2026/12/03/weihnac
  htsschmaus
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-2855745@amtsfeed.de
+DTSTAMP:20261128T115706Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Schach
+URL:https://www.oberkraemer.de/veranstaltungen/2855745/2026/12/04/schach
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-2991606@amtsfeed.de
+DTSTAMP:20261128T115706Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:WIR.PUNKT
+URL:https://www.oberkraemer.de/veranstaltungen/2991606/2026/12/04/wir.pun
+ kt
 END:VEVENT
 BEGIN:VEVENT
 UID:oberkraemer-event-2961772@amtsfeed.de

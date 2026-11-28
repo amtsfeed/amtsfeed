@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T12:32:15.453Z",
+  "updatedAt": "2026-11-28T11:59:04.434Z",
   "items": [
     {
       "id": "michendorf-event-2884831",
@@ -1530,14 +1530,6 @@
       "updatedAt": "2026-11-25T13:06:21.925Z"
     },
     {
-      "id": "michendorf-event-2959541",
-      "title": "Jugendclub \"MICHECK\" geöffnet",
-      "url": "https://www.michendorf.de/veranstaltungen/2959541/2026/11/27/jugendclub-micheck-geoeffnet",
-      "startDate": "2026-11-27T00:00:00.000Z",
-      "fetchedAt": "2026-09-11T10:00:11.775Z",
-      "updatedAt": "2026-11-21T11:13:30.035Z"
-    },
-    {
       "id": "michendorf-event-2937570",
       "title": "Lesung vom Kulturbund",
       "url": "https://www.michendorf.de/veranstaltungen/2937570/2026/11/27/lesung-vom-kulturbund",
@@ -1680,6 +1672,14 @@
       "startDate": "2026-12-03T00:00:00.000Z",
       "fetchedAt": "2026-11-17T12:02:45.257Z",
       "updatedAt": "2026-11-17T12:02:45.257Z"
+    },
+    {
+      "id": "michendorf-event-2959541",
+      "title": "Jugendclub \"MICHECK\" geöffnet",
+      "url": "https://www.michendorf.de/veranstaltungen/2959541/2026/12/04/jugendclub-micheck-geoeffnet",
+      "startDate": "2026-12-04T00:00:00.000Z",
+      "fetchedAt": "2026-09-11T10:00:11.775Z",
+      "updatedAt": "2026-11-28T11:59:04.424Z"
     },
     {
       "id": "michendorf-event-2987681",
@@ -2080,6 +2080,22 @@
       "startDate": "2027-11-25T00:00:00.000Z",
       "fetchedAt": "2026-11-25T13:06:21.925Z",
       "updatedAt": "2026-11-25T13:06:21.925Z"
+    },
+    {
+      "id": "michendorf-event-3002112",
+      "title": "Weihnachtsbaumanblasen",
+      "url": "https://www.michendorf.de/veranstaltungen/3002112/2027/11/28/weihnachtsbaumanblasen",
+      "startDate": "2027-11-28T00:00:00.000Z",
+      "fetchedAt": "2026-11-28T11:59:04.424Z",
+      "updatedAt": "2026-11-28T11:59:04.424Z"
+    },
+    {
+      "id": "michendorf-event-3003413",
+      "title": "Weihnachtsbaumanblasen",
+      "url": "https://www.michendorf.de/veranstaltungen/3003413/2027/11/28/weihnachtsbaumanblasen",
+      "startDate": "2027-11-28T00:00:00.000Z",
+      "fetchedAt": "2026-11-28T11:59:04.424Z",
+      "updatedAt": "2026-11-28T11:59:04.424Z"
     }
   ]
 }

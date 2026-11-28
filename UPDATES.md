@@ -1,5 +1,55 @@
 # Updates
 
+## 2026-11-28 11:59
+
+Insgesamt **415 neu**, **306 aktualisiert**, **3 entfernt** in 43 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Ahrensfelde | +1 / -1 | ~1 | — | — |
+| Altlandsberg | — | ~1 | — | — |
+| Amt Altdöbern | — | — | +1 | — |
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Lebus | — | ~2 | — | — |
+| Amt Niemegk | — | ~1 | — | — |
+| Amt Scharmützelsee | — | -1 | — | — |
+| Amt Scharmützelsee / Bad Saarow | — | +1 / ~4 | — | — |
+| Amt Ziesar | — | — | — | ~24 |
+| Beeskow | — | +6 | — | — |
+| Bernau bei Berlin | — | +13 / ~15 | — | — |
+| Calau | — | ~5 | — | — |
+| Doberlug-Kirchhain | — | +1 | — | — |
+| Eberswalde | — | +2 | — | — |
+| Eisenhüttenstadt | — | ~1 | — | — |
+| Elsterwerda | +1 | — | — | — |
+| Falkensee | +1 | — | — | — |
+| Fredersdorf-Vogelsdorf | +1 | +1 | — | — |
+| Fürstenberg-Havel | — | — | — | ~2 |
+| Glienicke-Nordbahn | — | +3 | — | — |
+| Groß Kreutz | — | ~24 | — | — |
+| Heideblick | +1 | — | — | — |
+| Hohen Neuendorf | +1 | +3 | — | — |
+| Kleinmachnow | — | +5 | — | — |
+| Landkreis Oberspreewald-Lausitz (LK-Ebene) | +2 | — | — | — |
+| Lauchhammer | — | ~1 | — | — |
+| Lübben (Spreewald) | +1 | — | — | — |
+| Lübbenau Spreewald | — | +334 / ~160 | — | — |
+| Michendorf | — | +2 / ~1 | — | — |
+| Mühlenbecker Land | — | +6 | — | — |
+| Neuenhagen bei Berlin | +1 / -1 | — | — | — |
+| Oberkrämer | — | ~2 | — | — |
+| Oranienburg | — | +1 | — | — |
+| Premnitz | — | +15 | — | — |
+| Rietz-Neuendorf | — | — | ~1 | — |
+| Schönefeld | ~3 | ~30 | — | — |
+| Schönwalde-Glien | +1 | — | — | — |
+| Seddiner See | +1 | — | — | — |
+| Senftenberg | — | +2 | — | — |
+| Strausberg | +2 | — | — | — |
+| Werder (Havel) | — | ~17 | — | — |
+| Werneuchen | — | +5 | — | — |
+| Wiesenburg-Mark | ~1 | ~4 | — | — |
+
 ## 2026-11-27 12:32
 
 Insgesamt **170 neu**, **881 aktualisiert**, **1 entfernt** in 68 Quellen.

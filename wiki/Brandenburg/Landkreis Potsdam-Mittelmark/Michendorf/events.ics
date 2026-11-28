@@ -1742,15 +1742,6 @@ URL:https://www.michendorf.de/veranstaltungen/3013751/2026/11/26/weihnach
  tsbaumanblasen-in-wilhelmshorst
 END:VEVENT
 BEGIN:VEVENT
-UID:michendorf-event-2959541@amtsfeed.de
-DTSTAMP:20261121T111330Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Jugendclub "MICHECK" geöffnet
-URL:https://www.michendorf.de/veranstaltungen/2959541/2026/11/27/jugendcl
- ub-micheck-geoeffnet
-END:VEVENT
-BEGIN:VEVENT
 UID:michendorf-event-2937570@amtsfeed.de
 DTSTAMP:20261028T095126Z
 DTSTART;VALUE=DATE:20261127
@@ -1911,6 +1902,15 @@ DTEND;VALUE=DATE:20261204
 SUMMARY:Adventsposaune
 URL:https://www.michendorf.de/veranstaltungen/3006922/2026/12/03/adventsp
  osaune
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-2959541@amtsfeed.de
+DTSTAMP:20261128T115904Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Jugendclub "MICHECK" geöffnet
+URL:https://www.michendorf.de/veranstaltungen/2959541/2026/12/04/jugendcl
+ ub-micheck-geoeffnet
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-2987681@amtsfeed.de
@@ -2361,5 +2361,23 @@ DTEND;VALUE=DATE:20271126
 SUMMARY:Weihnachtsleuchten in Michendorf auf dem Rathausplatz
 URL:https://www.michendorf.de/veranstaltungen/3001079/2027/11/25/weihnach
  tsleuchten-in-michendorf-auf-dem-rathausplatz
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-3002112@amtsfeed.de
+DTSTAMP:20261128T115904Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Weihnachtsbaumanblasen
+URL:https://www.michendorf.de/veranstaltungen/3002112/2027/11/28/weihnach
+ tsbaumanblasen
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-3003413@amtsfeed.de
+DTSTAMP:20261128T115904Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Weihnachtsbaumanblasen
+URL:https://www.michendorf.de/veranstaltungen/3003413/2027/11/28/weihnach
+ tsbaumanblasen
 END:VEVENT
 END:VCALENDAR

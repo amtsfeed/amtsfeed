@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T12:26:58.981Z",
+  "updatedAt": "2026-11-28T11:51:36.283Z",
   "items": [
     {
       "id": "werneuchen-event-900001442",
@@ -432,6 +432,56 @@
       "location": "Siedlerverein Rudolfshöhe e.V., Thälmannstr. 26a, 16356 Werneuchen",
       "fetchedAt": "2026-11-27T12:26:58.987Z",
       "updatedAt": "2026-11-27T12:26:58.987Z"
+    },
+    {
+      "id": "werneuchen-event-900001379",
+      "title": "Weihnachtsmarkt Löhme",
+      "url": "https://www.werneuchen-barnim.de/veranstaltungen/veranstaltungen/veranstaltung/900001379-30690.html",
+      "startDate": "2026-11-27T23:00:00Z",
+      "location": "Löhme Buswendeschleife",
+      "fetchedAt": "2026-11-28T11:51:36.291Z",
+      "updatedAt": "2026-11-28T11:51:36.291Z"
+    },
+    {
+      "id": "werneuchen-event-900001577",
+      "title": "Wintergrillen am Siedlerhaus Rudolfshöhe",
+      "url": "https://www.werneuchen-barnim.de/veranstaltungen/veranstaltungen/veranstaltung/900001577-30690.html",
+      "startDate": "2026-11-28T11:00:00Z",
+      "endDate": "2026-11-28T16:00:00Z",
+      "location": "Siedlerverein Rudolfshöhe e.V., Thälmannstr. 26a, 16356 Werneuchen",
+      "fetchedAt": "2026-11-28T11:51:36.291Z",
+      "updatedAt": "2026-11-28T11:51:36.291Z"
+    },
+    {
+      "id": "werneuchen-event-900001410",
+      "title": "Weihnachtsbasteln",
+      "url": "https://www.werneuchen-barnim.de/veranstaltungen/veranstaltungen/veranstaltung/900001410-30690.html",
+      "startDate": "2026-11-28T14:00:00Z",
+      "endDate": "2026-11-28T17:00:00Z",
+      "location": "Vereinsgelände Verein der Siedler Amselhain e.V., Lindenstraße 36,",
+      "fetchedAt": "2026-11-28T11:51:36.291Z",
+      "updatedAt": "2026-11-28T11:51:36.291Z"
+    },
+    {
+      "id": "werneuchen-event-900001569",
+      "title": "Adventsfeuer des Funkerclubs Werneuchen",
+      "url": "https://www.werneuchen-barnim.de/veranstaltungen/veranstaltungen/veranstaltung/900001569-30690.html",
+      "startDate": "2026-11-28T14:00:00Z",
+      "endDate": "2026-11-28T21:00:00Z",
+      "location": "Funkerclub Werneuchen, Poststraße 2, 16356 Werneuchen",
+      "description": "Neben den Fassbier und den üblichen Getränken bietet der Funkerclub auch Glühwein und leckeres vom Grill an.",
+      "fetchedAt": "2026-11-28T11:51:36.291Z",
+      "updatedAt": "2026-11-28T11:51:36.291Z"
+    },
+    {
+      "id": "werneuchen-event-900001583",
+      "title": "Weihnachtsmarkt Löhme",
+      "url": "https://www.werneuchen-barnim.de/veranstaltungen/veranstaltungen/veranstaltung/900001583-30690.html",
+      "startDate": "2026-11-28T15:00:00Z",
+      "endDate": "2026-11-28T19:00:00Z",
+      "location": "Löhme Buswendeschleife",
+      "fetchedAt": "2026-11-28T11:51:36.291Z",
+      "updatedAt": "2026-11-28T11:51:36.291Z"
     }
   ]
 }

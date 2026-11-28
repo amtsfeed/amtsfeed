@@ -1348,15 +1348,6 @@ SUMMARY:Linienfahrt Nachsaison (Sa. & So.)
 URL:https://www.scharmuetzelsee.de/event/linienfahrt-nachsaison-sa-so
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-ortsfuehrung-durch-den-kurort-bad-saarow@amtsfeed.de
-DTSTAMP:20261121T111232Z
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261123
-SUMMARY:Ortsführung durch den Kurort Bad Saarow
-URL:https://www.scharmuetzelsee.de/event/ortsfuehrung-durch-den-kurort-ba
- d-saarow
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-die-oderhaehne-besser-als-befuerchtet-satirischer-jah
  resrueckblick@amtsfeed.de
 DTSTAMP:20261122T113432Z
@@ -1387,15 +1378,6 @@ SUMMARY:Offener Meditationsabend
 URL:https://www.scharmuetzelsee.de/event/offener-meditationsabend
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
-DTSTAMP:20261127T123130Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
-URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
- ad-saarow
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-wendisch-rietzer-kneipp-kids@amtsfeed.de
 DTSTAMP:20261123T125653Z
 DTSTART;VALUE=DATE:20261127
@@ -1404,18 +1386,19 @@ SUMMARY:Wendisch Rietzer Kneipp-Kids
 URL:https://www.scharmuetzelsee.de/event/wendisch-rietzer-kneipp-kids
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-sternstunden-in-der-saarowtherme@amtsfeed.de
-DTSTAMP:20261031T094705Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20270131
-SUMMARY:Sternstunden in der SaarowTherme
-URL:https://www.scharmuetzelsee.de/event/sternstunden-in-der-saarowtherme
+UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
+DTSTAMP:20261128T115756Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
+URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
+ ad-saarow
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-adventsmarkt-im-forum@amtsfeed.de
-DTSTAMP:20261123T125653Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+DTSTAMP:20261128T115756Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
 SUMMARY:Adventsmarkt im Forum
 URL:https://www.scharmuetzelsee.de/event/adventsmarkt-im-forum
 END:VEVENT
@@ -1484,6 +1467,26 @@ DTEND;VALUE=DATE:20261129
 SUMMARY:Kuschelstunde mit Zwergschafen zur Adventszeit
 URL:https://www.scharmuetzelsee.de/event/kuschelstunde-mit-zwergschafen-z
  ur-adventszeit
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-the-oskar-strock-und-eddie-rosner-orchestra-in-kooper
+ ation-mit-der-juedischen-gemeinde-kw@amtsfeed.de
+DTSTAMP:20261128T115756Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:„The Oskar Strock und Eddie Rosner Orchestra“ in Kooperation 
+ mit der jüdischen Gemeinde KW
+URL:https://www.scharmuetzelsee.de/event/the-oskar-strock-und-eddie-rosne
+ r-orchestra-in-kooperation-mit-der-juedischen-gemeinde-kw
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-ortsfuehrung-durch-den-kurort-bad-saarow@amtsfeed.de
+DTSTAMP:20261128T115756Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Ortsführung durch den Kurort Bad Saarow
+URL:https://www.scharmuetzelsee.de/event/ortsfuehrung-durch-den-kurort-ba
+ d-saarow
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-melodien-unterm-tannenbaum-in-der-alten-schulscheune@
@@ -1574,6 +1577,14 @@ DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Storkower Weihnachtssingen
 URL:https://www.scharmuetzelsee.de/event/storkower-weihnachtssingen
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-sternstunden-in-der-saarowtherme@amtsfeed.de
+DTSTAMP:20261128T115756Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270131
+SUMMARY:Sternstunden in der SaarowTherme
+URL:https://www.scharmuetzelsee.de/event/sternstunden-in-der-saarowtherme
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-weihnachtsmarkt-auf-der-seeterrasse-am-hotel-resort-m

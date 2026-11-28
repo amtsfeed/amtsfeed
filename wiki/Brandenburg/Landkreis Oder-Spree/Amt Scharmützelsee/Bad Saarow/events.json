@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T12:31:30.597Z",
+  "updatedAt": "2026-11-28T11:57:56.806Z",
   "items": [
     {
       "id": "scharmuetzelsee-unruhestand-kultur-am-nachmittag-bebbo-kuester-mein-leben-ein-kessel-buntes",
@@ -1141,14 +1141,6 @@
       "updatedAt": "2026-11-22T11:34:32.857Z"
     },
     {
-      "id": "scharmuetzelsee-ortsfuehrung-durch-den-kurort-bad-saarow",
-      "title": "Ortsführung durch den Kurort Bad Saarow",
-      "url": "https://www.scharmuetzelsee.de/event/ortsfuehrung-durch-den-kurort-bad-saarow",
-      "startDate": "2026-11-22T00:00:00.000Z",
-      "fetchedAt": "2026-05-31T13:16:12.297Z",
-      "updatedAt": "2026-11-21T11:12:32.900Z"
-    },
-    {
       "id": "scharmuetzelsee-die-oderhaehne-besser-als-befuerchtet-satirischer-jahresrueckblick",
       "title": "Die Oderhähne \"Besser als befürchtet - Satirischer Jahresrückblick\"",
       "url": "https://www.scharmuetzelsee.de/event/die-oderhaehne-besser-als-befuerchtet-satirischer-jahresrueckblick",
@@ -1173,14 +1165,6 @@
       "updatedAt": "2026-11-22T11:34:32.857Z"
     },
     {
-      "id": "scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow",
-      "title": "Glühweinsegeln mit Skipper ab Bad Saarow",
-      "url": "https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-bad-saarow",
-      "startDate": "2026-11-27T00:00:00.000Z",
-      "fetchedAt": "2026-11-01T10:37:50.801Z",
-      "updatedAt": "2026-11-27T12:31:30.595Z"
-    },
-    {
       "id": "scharmuetzelsee-wendisch-rietzer-kneipp-kids",
       "title": "Wendisch Rietzer Kneipp-Kids",
       "url": "https://www.scharmuetzelsee.de/event/wendisch-rietzer-kneipp-kids",
@@ -1189,21 +1173,20 @@
       "updatedAt": "2026-11-23T12:56:53.777Z"
     },
     {
-      "id": "scharmuetzelsee-sternstunden-in-der-saarowtherme",
-      "title": "Sternstunden in der SaarowTherme",
-      "url": "https://www.scharmuetzelsee.de/event/sternstunden-in-der-saarowtherme",
-      "startDate": "2026-11-27T00:00:00.000Z",
-      "endDate": "2027-01-30T00:00:00.000Z",
-      "fetchedAt": "2026-10-01T10:20:46.149Z",
-      "updatedAt": "2026-10-31T09:47:05.532Z"
+      "id": "scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow",
+      "title": "Glühweinsegeln mit Skipper ab Bad Saarow",
+      "url": "https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-bad-saarow",
+      "startDate": "2026-11-28T00:00:00.000Z",
+      "fetchedAt": "2026-11-01T10:37:50.801Z",
+      "updatedAt": "2026-11-28T11:57:56.803Z"
     },
     {
       "id": "scharmuetzelsee-adventsmarkt-im-forum",
       "title": "Adventsmarkt im Forum",
       "url": "https://www.scharmuetzelsee.de/event/adventsmarkt-im-forum",
-      "startDate": "2026-11-27T00:00:00.000Z",
+      "startDate": "2026-11-28T00:00:00.000Z",
       "fetchedAt": "2026-11-23T12:56:53.777Z",
-      "updatedAt": "2026-11-23T12:56:53.777Z"
+      "updatedAt": "2026-11-28T11:57:56.803Z"
     },
     {
       "id": "scharmuetzelsee-fuehrungen-zur-geschichte-der-bunker-im-technischen-denkmal-bunkeranlage-fuchsbau",
@@ -1260,6 +1243,22 @@
       "startDate": "2026-11-28T00:00:00.000Z",
       "fetchedAt": "2026-11-26T12:45:42.131Z",
       "updatedAt": "2026-11-26T12:45:42.131Z"
+    },
+    {
+      "id": "scharmuetzelsee-the-oskar-strock-und-eddie-rosner-orchestra-in-kooperation-mit-der-juedischen-gemeinde-kw",
+      "title": "„The Oskar Strock und Eddie Rosner Orchestra“ in Kooperation mit der jüdischen Gemeinde KW",
+      "url": "https://www.scharmuetzelsee.de/event/the-oskar-strock-und-eddie-rosner-orchestra-in-kooperation-mit-der-juedischen-gemeinde-kw",
+      "startDate": "2026-11-28T00:00:00.000Z",
+      "fetchedAt": "2026-11-28T11:57:56.803Z",
+      "updatedAt": "2026-11-28T11:57:56.803Z"
+    },
+    {
+      "id": "scharmuetzelsee-ortsfuehrung-durch-den-kurort-bad-saarow",
+      "title": "Ortsführung durch den Kurort Bad Saarow",
+      "url": "https://www.scharmuetzelsee.de/event/ortsfuehrung-durch-den-kurort-bad-saarow",
+      "startDate": "2026-11-29T00:00:00.000Z",
+      "fetchedAt": "2026-05-31T13:16:12.297Z",
+      "updatedAt": "2026-11-28T11:57:56.803Z"
     },
     {
       "id": "scharmuetzelsee-melodien-unterm-tannenbaum-in-der-alten-schulscheune",
@@ -1342,6 +1341,15 @@
       "startDate": "2026-12-23T00:00:00.000Z",
       "fetchedAt": "2026-11-16T11:31:01.430Z",
       "updatedAt": "2026-11-16T11:31:01.430Z"
+    },
+    {
+      "id": "scharmuetzelsee-sternstunden-in-der-saarowtherme",
+      "title": "Sternstunden in der SaarowTherme",
+      "url": "https://www.scharmuetzelsee.de/event/sternstunden-in-der-saarowtherme",
+      "startDate": "2026-12-25T00:00:00.000Z",
+      "endDate": "2027-01-30T00:00:00.000Z",
+      "fetchedAt": "2026-10-01T10:20:46.149Z",
+      "updatedAt": "2026-11-28T11:57:56.803Z"
     },
     {
       "id": "scharmuetzelsee-weihnachtsmarkt-auf-der-seeterrasse-am-hotel-resort-maerkisches-meer",

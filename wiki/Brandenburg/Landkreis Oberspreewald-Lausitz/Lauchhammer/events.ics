@@ -532,15 +532,6 @@ URL:https://www.lauchhammer.de/veranstaltungen/3001763/2026/11/25/ausgebu
  -tag-gegen-gewalt-an-frauen
 END:VEVENT
 BEGIN:VEVENT
-UID:lauchhammer-event-2918359@amtsfeed.de
-DTSTAMP:20261031T094645Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Gruppentreffen Selbsthilfegruppe Multiple Sklerose
-URL:https://www.lauchhammer.de/veranstaltungen/2918359/2026/11/27/gruppen
- treffen-selbsthilfegruppe-multiple-sklerose
-END:VEVENT
-BEGIN:VEVENT
 UID:lauchhammer-event-2873284@amtsfeed.de
 DTSTAMP:20261028T094944Z
 DTSTART;VALUE=DATE:20261127
@@ -748,6 +739,15 @@ DTEND;VALUE=DATE:20261218
 SUMMARY:Gruppentreffen Selbsthilfegruppe Depressionen in Lauchhammer
 URL:https://www.lauchhammer.de/veranstaltungen/2918316/2026/12/17/gruppen
  treffen-selbsthilfegruppe-depressionen-in-lauchhammer
+END:VEVENT
+BEGIN:VEVENT
+UID:lauchhammer-event-2918359@amtsfeed.de
+DTSTAMP:20261128T115734Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Gruppentreffen Selbsthilfegruppe Multiple Sklerose
+URL:https://www.lauchhammer.de/veranstaltungen/2918359/2026/12/25/gruppen
+ treffen-selbsthilfegruppe-multiple-sklerose
 END:VEVENT
 BEGIN:VEVENT
 UID:lauchhammer-event-2989087@amtsfeed.de

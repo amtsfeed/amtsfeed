@@ -897,15 +897,13 @@ LOCATION:Kirche Neuendorf
 END:VEVENT
 BEGIN:VEVENT
 UID:amt-niemegk-event-2026-11-29-2026-11-29@amtsfeed.de
-DTSTAMP:20261125T130608Z
-DTSTART:20261129T120000Z
+DTSTAMP:20261129T120635Z
+DTSTART:20261129T160000Z
 DTEND:20261130T000000Z
-SUMMARY:weihnachtliche Burgführung
-URL:https://amt-niemegk.de/events/musikalische-neujahrsburgfuehrung-542-4
- 52-525-339-425-634-614-442-111-199-870-946-894-621-120-404-140-962-467-75
- 7-365-151-130-780-200-950-660-840-948-216/?occurrence=2026-11-29&#038\;ti
- me=1795953600
-LOCATION:Burg Rabenstein in Raben
+SUMMARY:Weihnachtshaus Niemegk am 1. Advent
+URL:https://amt-niemegk.de/events/weihnachtshaus-niemegk-am-1-advent/?occ
+ urrence=2026-11-29
+LOCATION:Weihnachtshaus Niemegk
 END:VEVENT
 BEGIN:VEVENT
 UID:amt-niemegk-event-2026-11-30-2026-11-30@amtsfeed.de
@@ -926,6 +924,27 @@ DTEND:20261201T170000Z
 SUMMARY:Cafe für pflegende Zu- und Angehörige
 URL:https://amt-niemegk.de/events/cafe-fuer-pflegende-zu-und-angehoerige/
  ?occurrence=2026-12-01&#038\;time=1796137200
+LOCATION:Familienzentrum Niemegk
+END:VEVENT
+BEGIN:VEVENT
+UID:amt-niemegk-event-2026-12-02-2026-12-02@amtsfeed.de
+DTSTAMP:20261129T120635Z
+DTSTART:20261202T093000Z
+DTEND:20261202T110000Z
+SUMMARY:Entdeckungsraum mit Anita
+URL:https://amt-niemegk.de/events/entdeckungsraum-mit-anita-und-daniela-2
+ -138-336-851-428-980-903-718-896-424-566-392/?occurrence=2026-12-02&#038\
+ ;time=1796203800
+LOCATION:Familienzentrum Niemegk
+END:VEVENT
+BEGIN:VEVENT
+UID:amt-niemegk-event-2026-12-03-2026-12-03@amtsfeed.de
+DTSTAMP:20261129T120635Z
+DTSTART:20261203T090000Z
+DTEND:20261203T103000Z
+SUMMARY:Bewegter Morgen
+URL:https://amt-niemegk.de/events/bewegter-morgen/?occurrence=2026-12-03&
+ #038\;time=1796288400
 LOCATION:Familienzentrum Niemegk
 END:VEVENT
 END:VCALENDAR

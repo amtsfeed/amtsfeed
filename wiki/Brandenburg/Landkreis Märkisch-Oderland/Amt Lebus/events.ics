@@ -1511,18 +1511,6 @@ LOCATION:Schule im Grünen Verlässliche Halbtagsgrundschule in Alt Zesch
  dorf
 END:VEVENT
 BEGIN:VEVENT
-UID:2464910@amtsfeed.de
-DTSTAMP:20261122T113244Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Bäckerwagen in Podelzig
-URL:https://www.amt-lebus.de/veranstaltungen/2464910/2026/11/28/baeckerwa
- gen-in-podelzig
-DESCRIPTION:Bäckerwagen\, im Unterdorf\, am Neubau\, Wuhdener Weg nur am
-  Dorfteich
-LOCATION:Podelzig
-END:VEVENT
-BEGIN:VEVENT
 UID:2928789@amtsfeed.de
 DTSTAMP:20261115T110151Z
 DTSTART;VALUE=DATE:20261128
@@ -1559,11 +1547,11 @@ LOCATION:Auf dem Parkplatz bei EDEDKA
 END:VEVENT
 BEGIN:VEVENT
 UID:3014584@amtsfeed.de
-DTSTAMP:20261126T124341Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261129T120342Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
 SUMMARY:"15. Hofadvent bei der Reitweiner Wiesenkeramik
-URL:https://www.amt-lebus.de/veranstaltungen/3014584/2026/11/28/15.-hofad
+URL:https://www.amt-lebus.de/veranstaltungen/3014584/2026/11/29/15.-hofad
  vent-bei-der-reitweiner-wiesenkeramik
 DESCRIPTION:Bezaubernde Windlichter\, Lichterbäumchen\, Schneemänner un
  d noch viel Schönes mehr... Genießen Sie die Vorweihnachtszeit in unser
@@ -1740,6 +1728,18 @@ URL:https://www.amt-lebus.de/veranstaltungen/2996286/2026/12/04/senorenwe
  ihnachtsfeier-in-reitwein
 DESCRIPTION:Anmeldung bei Frau Bäcker
 LOCATION:Dorfgemeinschaftshaus in Reitwein
+END:VEVENT
+BEGIN:VEVENT
+UID:2464910@amtsfeed.de
+DTSTAMP:20261129T120342Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Bäckerwagen in Podelzig
+URL:https://www.amt-lebus.de/veranstaltungen/2464910/2026/12/05/baeckerwa
+ gen-in-podelzig
+DESCRIPTION:Bäckerwagen\, im Unterdorf\, am Neubau\, Wuhdener Weg nur am
+  Dorfteich
+LOCATION:Podelzig
 END:VEVENT
 BEGIN:VEVENT
 UID:2989197@amtsfeed.de

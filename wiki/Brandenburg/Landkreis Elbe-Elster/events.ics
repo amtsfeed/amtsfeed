@@ -1139,6 +1139,16 @@ URL:https://www.lkee.de/Soziales-Kultur/Veranstaltungen/Mit-Musik-in-den-
  t=2112.71
 END:VEVENT
 BEGIN:VEVENT
+UID:lkee-event-4951@amtsfeed.de
+DTSTAMP:20261129T120127Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Weihnachtskonzert RegStelle Esterwerda
+URL:https://www.lkee.de/Soziales-Kultur/Veranstaltungen/Weihnachtskonzert
+ -RegStelle-Esterwerda.php?object=tx\,2112.2.1&ModID=11&FID=2112.4951.1&Na
+ vID=2112.265&kat=2112.71
+END:VEVENT
+BEGIN:VEVENT
 UID:lkee-event-4692@amtsfeed.de
 DTSTAMP:20261109T113830Z
 DTSTART;VALUE=DATE:20261206

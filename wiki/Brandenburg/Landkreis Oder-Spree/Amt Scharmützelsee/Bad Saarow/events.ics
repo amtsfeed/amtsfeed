@@ -1209,14 +1209,6 @@ URL:https://www.scharmuetzelsee.de/event/novemberbasar-kunstausstellung-m
  it-verkauf-in-der-alten-schulscheune
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-training-der-burgwache-storkow@amtsfeed.de
-DTSTAMP:20261114T103527Z
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261116
-SUMMARY:Training der Burgwache Storkow
-URL:https://www.scharmuetzelsee.de/event/training-der-burgwache-storkow
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-martinsgansessen-im-hotel-resort-maerkisches-meer@amt
  sfeed.de
 DTSTAMP:20261114T103527Z
@@ -1386,23 +1378,6 @@ SUMMARY:Wendisch Rietzer Kneipp-Kids
 URL:https://www.scharmuetzelsee.de/event/wendisch-rietzer-kneipp-kids
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
-DTSTAMP:20261128T115756Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
-URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
- ad-saarow
-END:VEVENT
-BEGIN:VEVENT
-UID:scharmuetzelsee-adventsmarkt-im-forum@amtsfeed.de
-DTSTAMP:20261128T115756Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Adventsmarkt im Forum
-URL:https://www.scharmuetzelsee.de/event/adventsmarkt-im-forum
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-fuehrungen-zur-geschichte-der-bunker-im-technischen-d
  enkmal-bunkeranlage-fuchsbau@amtsfeed.de
 DTSTAMP:20261123T125653Z
@@ -1480,6 +1455,31 @@ URL:https://www.scharmuetzelsee.de/event/the-oskar-strock-und-eddie-rosne
  r-orchestra-in-kooperation-mit-der-juedischen-gemeinde-kw
 END:VEVENT
 BEGIN:VEVENT
+UID:scharmuetzelsee-training-der-burgwache-storkow@amtsfeed.de
+DTSTAMP:20261129T120549Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Training der Burgwache Storkow
+URL:https://www.scharmuetzelsee.de/event/training-der-burgwache-storkow
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
+DTSTAMP:20261129T120549Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
+URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
+ ad-saarow
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-adventsmarkt-im-forum@amtsfeed.de
+DTSTAMP:20261129T120549Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Adventsmarkt im Forum
+URL:https://www.scharmuetzelsee.de/event/adventsmarkt-im-forum
+END:VEVENT
+BEGIN:VEVENT
 UID:scharmuetzelsee-ortsfuehrung-durch-den-kurort-bad-saarow@amtsfeed.de
 DTSTAMP:20261128T115756Z
 DTSTART;VALUE=DATE:20261129
@@ -1517,6 +1517,54 @@ DTEND;VALUE=DATE:20261130
 SUMMARY:Advents-Märchen-Lunch mit Film im Freilich am See
 URL:https://www.scharmuetzelsee.de/event/advents-maerchen-lunch-mit-film-
  im-freilich-am-see-1
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-alpakaspaziergang-zur-adventszeit@amtsfeed.de
+DTSTAMP:20261129T120549Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Alpakaspaziergang zur Adventszeit
+URL:https://www.scharmuetzelsee.de/event/alpakaspaziergang-zur-adventszei
+ t
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-treffe-den-weihnachtswichtel-zur-adventszeit@amtsfeed
+ .de
+DTSTAMP:20261129T120549Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Treffe den Weihnachtswichtel zur Adventszeit
+URL:https://www.scharmuetzelsee.de/event/treffe-den-weihnachtswichtel-zur
+ -adventszeit
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-die-weihnachtsgans-auguste-eine-turbulente-weihnachts
+ geschichte-frei-nach-friedrich-wolf-4@amtsfeed.de
+DTSTAMP:20261129T120549Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Die Weihnachtsgans Auguste - eine turbulente Weihnachtsgeschichte
+  frei nach Friedrich Wolf (4+)
+URL:https://www.scharmuetzelsee.de/event/die-weihnachtsgans-auguste-eine-
+ turbulente-weihnachtsgeschichte-frei-nach-friedrich-wolf-4
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-adventssingen-im-scharmuntzelland@amtsfeed.de
+DTSTAMP:20261129T120549Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Adventssingen im Scharmuntzelland
+URL:https://www.scharmuetzelsee.de/event/adventssingen-im-scharmuntzellan
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-schwarzblonde-weihnacht-im-theater-am-see@amtsfeed.de
+DTSTAMP:20261129T120549Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:"Schwarzblonde Weihnacht" im Theater am See
+URL:https://www.scharmuetzelsee.de/event/schwarzblonde-weihnacht-im-theat
+ er-am-see
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-weihnachtszauber-burg-storkow-weihnachtsmarkt@amtsfee

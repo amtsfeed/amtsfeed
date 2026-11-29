@@ -1597,4 +1597,15 @@ URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/16-Sit
  tx\,3631.4.1&amp\;ModID=11&amp\;FID=3631.1200.1&amp\;NavID=3631.15&amp\;s
  freg=1&amp\;sfort=1
 END:VEVENT
+BEGIN:VEVENT
+UID:velten-event-1199@amtsfeed.de
+DTSTAMP:20261129T120512Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:16. Sitzung des Ausschusses für Sicherheit und Ordnung
+URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/16-Sit
+ zung-des-Ausschusses-f%C3%BCr-Sicherheit-und-Ordnung.php?object=tx\,3631.
+ 4.1&amp\;ModID=11&amp\;FID=3631.1199.1&amp\;NavID=3631.15&amp\;sfreg=1&am
+ p\;sfort=1
+END:VEVENT
 END:VCALENDAR

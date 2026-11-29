@@ -1339,13 +1339,6 @@ URL:https://www.eberswalde.de/termine/galerie-fenster-44-und-45-ausstellu
  ng-fotografien-von-mario-schneider-und-leni-sinclair-3
 END:VEVENT
 BEGIN:VEVENT
-UID:seniorenbeirat@amtsfeed.de
-DTSTAMP:20261024T081036Z
-DTSTART:20261026T110000Z
-SUMMARY:Seniorenbeirat
-URL:https://www.eberswalde.de/termine/seniorenbeirat
-END:VEVENT
-BEGIN:VEVENT
 UID:faszination-holz-39@amtsfeed.de
 DTSTAMP:20261024T081036Z
 DTSTART:20261026T140000Z
@@ -1844,5 +1837,67 @@ DTSTART:20261129T110000Z
 SUMMARY:Offene Ateliers in Eberswalde – Kunst hautnah erleben
 URL:https://www.eberswalde.de/termine/offene-ateliers-in-eberswalde---kun
  st-hautnah-erleben
+END:VEVENT
+BEGIN:VEVENT
+UID:eberswalder-weihnachtsmarkt-2026-3@amtsfeed.de
+DTSTAMP:20261129T115948Z
+DTSTART:20261129T120000Z
+SUMMARY:Eberswalder Weihnachtsmarkt 2026
+URL:https://www.eberswalde.de/termine/eberswalder-weihnachtsmarkt-2026-3
+END:VEVENT
+BEGIN:VEVENT
+UID:aschenputtel-2@amtsfeed.de
+DTSTAMP:20261129T115948Z
+DTSTART:20261129T143000Z
+SUMMARY:Aschenputtel
+URL:https://www.eberswalde.de/termine/aschenputtel-2
+END:VEVENT
+BEGIN:VEVENT
+UID:vokalensemble-millennium@amtsfeed.de
+DTSTAMP:20261129T115948Z
+DTSTART:20261129T150000Z
+SUMMARY:Vokalensemble MILLENNIUM
+URL:https://www.eberswalde.de/termine/vokalensemble-millennium
+END:VEVENT
+BEGIN:VEVENT
+UID:lebendiger-adventskalender-vorm-kiezeck-gedichte-und-geschichten@amts
+ feed.de
+DTSTAMP:20261129T115948Z
+DTSTART:20261129T160000Z
+SUMMARY:Lebendiger Adventskalender vorm Kiezeck - Gedichte und Geschichte
+ n
+URL:https://www.eberswalde.de/termine/lebendiger-adventskalender-vorm-kie
+ zeck-gedichte-und-geschichten
+END:VEVENT
+BEGIN:VEVENT
+UID:seniorenbeirat@amtsfeed.de
+DTSTAMP:20261129T115948Z
+DTSTART:20261130T100000Z
+SUMMARY:Seniorenbeirat
+URL:https://www.eberswalde.de/termine/seniorenbeirat
+END:VEVENT
+BEGIN:VEVENT
+UID:eberswalder-weihnachtsmarkt-2026-4@amtsfeed.de
+DTSTAMP:20261129T115948Z
+DTSTART:20261130T120000Z
+SUMMARY:Eberswalder Weihnachtsmarkt 2026
+URL:https://www.eberswalde.de/termine/eberswalder-weihnachtsmarkt-2026-4
+END:VEVENT
+BEGIN:VEVENT
+UID:eberswalder-weihnachtsmarkt-2026-5@amtsfeed.de
+DTSTAMP:20261129T115948Z
+DTSTART:20261201T120000Z
+SUMMARY:Eberswalder Weihnachtsmarkt 2026
+URL:https://www.eberswalde.de/termine/eberswalder-weihnachtsmarkt-2026-5
+END:VEVENT
+BEGIN:VEVENT
+UID:biene-weg-regal-leer-welche-rolle-spielt-biodiversitaet-in-unserem-al
+ ltag-3@amtsfeed.de
+DTSTAMP:20261129T115948Z
+DTSTART:20261201T190000Z
+SUMMARY:„TerraX – was uns Moore beim Blick unter die Oberfläche verr
+ aten und was wir daraus lernen können"
+URL:https://www.eberswalde.de/termine/biene-weg-regal-leer-welche-rolle-s
+ pielt-biodiversitaet-in-unserem-alltag-3
 END:VEVENT
 END:VCALENDAR

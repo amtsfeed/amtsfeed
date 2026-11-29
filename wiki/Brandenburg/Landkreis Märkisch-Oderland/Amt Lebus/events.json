@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T11:55:34.938Z",
+  "updatedAt": "2026-11-29T12:03:42.353Z",
   "items": [
     {
       "id": "2846347",
@@ -1282,16 +1282,6 @@
       "updatedAt": "2026-11-11T11:06:38.948Z"
     },
     {
-      "id": "2464910",
-      "title": "Bäckerwagen in Podelzig",
-      "url": "https://www.amt-lebus.de/veranstaltungen/2464910/2026/11/28/baeckerwagen-in-podelzig",
-      "startDate": "2026-11-28T00:00:00.000Z",
-      "location": "Podelzig",
-      "description": "Bäckerwagen, im Unterdorf, am Neubau, Wuhdener Weg nur am Dorfteich",
-      "fetchedAt": "2026-05-05T14:58:26.635Z",
-      "updatedAt": "2026-11-22T11:32:44.881Z"
-    },
-    {
       "id": "2928789",
       "title": "YouthBase - Dein Treff.Deine Zeit.",
       "url": "https://www.amt-lebus.de/veranstaltungen/2928789/2026/11/28/youthbase-dein-treff.deine-zeit",
@@ -1323,12 +1313,12 @@
     {
       "id": "3014584",
       "title": "\"15. Hofadvent bei der Reitweiner Wiesenkeramik",
-      "url": "https://www.amt-lebus.de/veranstaltungen/3014584/2026/11/28/15.-hofadvent-bei-der-reitweiner-wiesenkeramik",
-      "startDate": "2026-11-28T00:00:00.000Z",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3014584/2026/11/29/15.-hofadvent-bei-der-reitweiner-wiesenkeramik",
+      "startDate": "2026-11-29T00:00:00.000Z",
       "location": "Wiesenkeramik - Reitwein",
       "description": "Bezaubernde Windlichter, Lichterbäumchen, Schneemänner und noch viel Schönes mehr... Genießen Sie die Vorweihnachtszeit in unserer gemütlichen Töpferwerkstatt, am 21./22.11. 26 sowie an allen darauffolgenden Adventwochenenden, immer von 11-17.00 ...",
       "fetchedAt": "2026-11-26T12:43:41.643Z",
-      "updatedAt": "2026-11-26T12:43:41.643Z"
+      "updatedAt": "2026-11-29T12:03:42.339Z"
     },
     {
       "id": "2846438",
@@ -1482,6 +1472,16 @@
       "description": "Anmeldung bei Frau Bäcker",
       "fetchedAt": "2026-11-03T10:59:45.483Z",
       "updatedAt": "2026-11-03T10:59:45.483Z"
+    },
+    {
+      "id": "2464910",
+      "title": "Bäckerwagen in Podelzig",
+      "url": "https://www.amt-lebus.de/veranstaltungen/2464910/2026/12/05/baeckerwagen-in-podelzig",
+      "startDate": "2026-12-05T00:00:00.000Z",
+      "location": "Podelzig",
+      "description": "Bäckerwagen, im Unterdorf, am Neubau, Wuhdener Weg nur am Dorfteich",
+      "fetchedAt": "2026-05-05T14:58:26.635Z",
+      "updatedAt": "2026-11-29T12:03:42.339Z"
     },
     {
       "id": "2989197",

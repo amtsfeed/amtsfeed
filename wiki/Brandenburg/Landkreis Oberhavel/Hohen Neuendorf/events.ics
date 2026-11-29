@@ -1217,4 +1217,41 @@ SUMMARY:Buchzeit   Märchenlesung am 1. Advent
 URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
  buchzeit-marchenlesung-am-1-advent-0
 END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-vortrag-mit-prof-manfred-zoller@amtsfeed.de
+DTSTAMP:20261129T120453Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Vortrag mit Prof. Manfred Zoller
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ vortrag-mit-prof-manfred-zoller
+END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-miteinander-reden-1@amtsfeed.de
+DTSTAMP:20261129T120453Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Miteinander reden
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ miteinander-reden-1
+END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-sprachcafe-7@amtsfeed.de
+DTSTAMP:20261129T120453Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Sprachcafé
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ sprachcafe-7
+END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-orange-days-lesung-aus-kriminalroman-der-gefahr
+ lichste-ort@amtsfeed.de
+DTSTAMP:20261129T120453Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Orange Days - Lesung aus Kriminalroman "Der gefährlichste Ort"
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ orange-days-lesung-aus-kriminalroman-der-gefahrlichste-ort
+END:VEVENT
 END:VCALENDAR

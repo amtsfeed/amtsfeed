@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T11:55:25.412Z",
+  "updatedAt": "2026-11-29T12:03:34.583Z",
   "items": [
     {
       "id": "19",
@@ -432,26 +432,6 @@
       "updatedAt": "2026-09-19T08:11:26.668Z"
     },
     {
-      "id": "2",
-      "title": "Weihnachtsoratorium",
-      "url": "https://www.altlandsberg.de/leben-wohnen/kultur-freizeit/veranstaltungen/weihnachtsoratorium-2/",
-      "startDate": "2026-11-28T00:00:00.000Z",
-      "location": "Schlosskirche Altlandsberg",
-      "description": "Am 28. November erwartet das Publikum ein besonderer Höhepunkt der Vorweihnachtszeit: Johann Sebastian Bachs berühmtes Weihnachtsoratorium aus dem Jahr 1734.Im Mittelpunkt des Abends stehen die Kantaten 1–3, die die Weihnachtsgeschichte von der Geburt Jesu bis zur Anbetung des Kindes in bewegender musikalischer...",
-      "fetchedAt": "2026-05-05T15:11:35.434Z",
-      "updatedAt": "2026-11-28T11:54:11.270Z"
-    },
-    {
-      "id": "1",
-      "title": "Handpan Schnupper-Workshop für Anfänger",
-      "url": "https://www.altlandsberg.de/leben-wohnen/kultur-freizeit/veranstaltungen/handpan-schnupper-workshop-fuer-anfaenger-1/",
-      "startDate": "2026-11-28T00:00:00.000Z",
-      "location": "Katja Baumheier",
-      "description": "Handpan entdecken – Klang erleben – selbst ausprobieren!Du hast die faszinierenden Klänge der Handpan gehört und möchtest das Instrument selbst einmal ausprobieren? Dann ist dieser Schnupperworkshop genau das Richtige für dich!In entspannter Atmosphäre bekommst du die Möglichkeit, die Handpan ganz unverbindlich...",
-      "fetchedAt": "2026-05-05T15:11:35.434Z",
-      "updatedAt": "2026-11-16T11:28:05.224Z"
-    },
-    {
       "id": "29",
       "title": "Altlandsberger Frischemarkt",
       "url": "https://www.altlandsberg.de/leben-wohnen/kultur-freizeit/veranstaltungen/altlandsberger-frischemarkt-29/",
@@ -510,6 +490,26 @@
       "description": "Parallel zum Altlandsberger Weihnachtsmarkt öffnet Ute Hein ihr Atelier für eine Weihnachtsausstellung. Besucherinnen und Besucher können Werke der Malerei, Bildhauerei und Keramik besichtigen.",
       "fetchedAt": "2026-10-28T09:47:02.621Z",
       "updatedAt": "2026-10-28T09:47:02.621Z"
+    },
+    {
+      "id": "2",
+      "title": "Märchenmusical \"Die Bremer Stadtmusikanten\"",
+      "url": "https://www.altlandsberg.de/leben-wohnen/kultur-freizeit/veranstaltungen/maerchenmusical-die-bremer-stadtmusikanten-2/",
+      "startDate": "2026-12-06T00:00:00.000Z",
+      "location": "Gutshaus Altlandsberg",
+      "description": "Ein tierisch starkes Märchenmusical mit Witz und Pfiff nach Motiven der Brüder GrimmNichts und niemand ist sicher! Kein Wanderer, keine Postkutsche, kein Geldtransport, kein Markthändler. Landein-landaus versetzen die fiesen Räuber Hau, Kau und Klau alle Leute in Angst und Schrecken. Besiegen vier alternde...",
+      "fetchedAt": "2026-05-05T15:11:35.434Z",
+      "updatedAt": "2026-11-29T12:02:58.519Z"
+    },
+    {
+      "id": "1",
+      "title": "Weihnachtsausstellung im Atelier Ute Hein",
+      "url": "https://www.altlandsberg.de/leben-wohnen/kultur-freizeit/veranstaltungen/weihnachtsausstellung-im-atelier-ute-hein-1/",
+      "startDate": "2026-12-06T00:00:00.000Z",
+      "location": "Atelier Ute Hein",
+      "description": "Parallel zum Altlandsberger Weihnachtsmarkt öffnet Ute Hein ihr Atelier für eine Weihnachtsausstellung. Besucherinnen und Besucher können Werke der Malerei, Bildhauerei und Keramik besichtigen.",
+      "fetchedAt": "2026-05-05T15:11:35.434Z",
+      "updatedAt": "2026-11-29T12:02:46.766Z"
     },
     {
       "id": "5",

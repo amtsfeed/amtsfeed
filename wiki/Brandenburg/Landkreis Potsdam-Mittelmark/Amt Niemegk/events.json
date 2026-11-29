@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T11:58:43.689Z",
+  "updatedAt": "2026-11-29T12:06:35.366Z",
   "items": [
     {
       "id": "amt-niemegk-event-2026-05-07-2026-05-07",
@@ -789,13 +789,13 @@
     },
     {
       "id": "amt-niemegk-event-2026-11-29-2026-11-29",
-      "title": "weihnachtliche Burgführung",
-      "url": "https://amt-niemegk.de/events/musikalische-neujahrsburgfuehrung-542-452-525-339-425-634-614-442-111-199-870-946-894-621-120-404-140-962-467-757-365-151-130-780-200-950-660-840-948-216/?occurrence=2026-11-29&#038;time=1795953600",
-      "startDate": "2026-11-29T12:00:00.000Z",
+      "title": "Weihnachtshaus Niemegk am 1. Advent",
+      "url": "https://amt-niemegk.de/events/weihnachtshaus-niemegk-am-1-advent/?occurrence=2026-11-29",
+      "startDate": "2026-11-29T16:00:00.000Z",
       "endDate": "2026-11-29T00:00:00.000Z",
-      "location": "Burg Rabenstein in Raben",
+      "location": "Weihnachtshaus Niemegk",
       "fetchedAt": "2026-11-25T13:06:04.532Z",
-      "updatedAt": "2026-11-25T13:06:08.994Z"
+      "updatedAt": "2026-11-29T12:06:35.361Z"
     },
     {
       "id": "amt-niemegk-event-2026-11-30-2026-11-30",
@@ -816,6 +816,26 @@
       "location": "Familienzentrum Niemegk",
       "fetchedAt": "2026-11-27T12:31:57.711Z",
       "updatedAt": "2026-11-27T12:32:03.319Z"
+    },
+    {
+      "id": "amt-niemegk-event-2026-12-02-2026-12-02",
+      "title": "Entdeckungsraum mit Anita",
+      "url": "https://amt-niemegk.de/events/entdeckungsraum-mit-anita-und-daniela-2-138-336-851-428-980-903-718-896-424-566-392/?occurrence=2026-12-02&#038;time=1796203800",
+      "startDate": "2026-12-02T09:30:00.000Z",
+      "endDate": "2026-12-02T11:00:00.000Z",
+      "location": "Familienzentrum Niemegk",
+      "fetchedAt": "2026-11-29T12:06:30.636Z",
+      "updatedAt": "2026-11-29T12:06:35.361Z"
+    },
+    {
+      "id": "amt-niemegk-event-2026-12-03-2026-12-03",
+      "title": "Bewegter Morgen",
+      "url": "https://amt-niemegk.de/events/bewegter-morgen/?occurrence=2026-12-03&#038;time=1796288400",
+      "startDate": "2026-12-03T09:00:00.000Z",
+      "endDate": "2026-12-03T10:30:00.000Z",
+      "location": "Familienzentrum Niemegk",
+      "fetchedAt": "2026-11-29T12:06:31.168Z",
+      "updatedAt": "2026-11-29T12:06:35.361Z"
     }
   ]
 }

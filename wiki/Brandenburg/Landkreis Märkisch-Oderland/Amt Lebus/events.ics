@@ -1817,6 +1817,16 @@ DESCRIPTION:Bezaubernde Windlichter\, Lichterbäumchen\, Schneemänner un
 LOCATION:Wiesenkeramik - Reitwein
 END:VEVENT
 BEGIN:VEVENT
+UID:3017831@amtsfeed.de
+DTSTAMP:20261130T135057Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Advents singen in Petershagen
+URL:https://www.amt-lebus.de/veranstaltungen/3017831/2026/12/06/advents-s
+ ingen-in-petershagen
+LOCATION:Petershagen
+END:VEVENT
+BEGIN:VEVENT
 UID:2904735@amtsfeed.de
 DTSTAMP:20261028T094801Z
 DTSTART;VALUE=DATE:20261208
@@ -2047,5 +2057,25 @@ SUMMARY:Rosenmontag der Weiber im Kulturhaus Lebus - die 58. Saison 2026/
 URL:https://www.amt-lebus.de/veranstaltungen/3003861/2027/02/08/rosenmont
  ag-der-weiber-im-kulturhaus-lebus-die-58.-saison-2026-2027
 LOCATION:Kulturhaus Lebus
+END:VEVENT
+BEGIN:VEVENT
+UID:3017823@amtsfeed.de
+DTSTAMP:20261130T135057Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Seniorennachmittag mit Pfm. Kreipe "Wenn einer eine Reise tut"
+URL:https://www.amt-lebus.de/veranstaltungen/3017823/2027/02/18/seniorenn
+ achmittag-mit-pfm.-kreipe-wenn-einer-eine-reise-tut
+LOCATION:Pfarrkirche Lebus
+END:VEVENT
+BEGIN:VEVENT
+UID:3017821@amtsfeed.de
+DTSTAMP:20261130T135057Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Theater Frankfurt spielt in der Lebuser Kirche "Kirschgarten Ost"
+URL:https://www.amt-lebus.de/veranstaltungen/3017821/2027/03/03/theater-f
+ rankfurt-spielt-in-der-lebuser-kirche-kirschgarten-ost
+LOCATION:Pfarrkirche Lebus
 END:VEVENT
 END:VCALENDAR

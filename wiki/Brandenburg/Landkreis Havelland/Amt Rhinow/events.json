@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-17T11:57:33.751Z",
+  "updatedAt": "2026-11-30T13:48:04.569Z",
   "items": [
     {
       "id": "amt-rhinow-event-2897599-20260510",
@@ -450,6 +450,22 @@
       "updatedAt": "2026-10-28T09:44:47.297Z"
     },
     {
+      "id": "amt-rhinow-event-3017500-20261206",
+      "title": "Gottesdienst in Parey",
+      "url": "https://www.rhinow.de/veranstaltungen/3017500/2026/12/06/gottesdienst-in-parey",
+      "startDate": "2026-12-06T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:48:04.579Z",
+      "updatedAt": "2026-11-30T13:48:04.579Z"
+    },
+    {
+      "id": "amt-rhinow-event-3017507-20261206",
+      "title": "Gottesdienst in Rhinow",
+      "url": "https://www.rhinow.de/veranstaltungen/3017507/2026/12/06/gottesdienst-in-rhinow",
+      "startDate": "2026-12-06T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:48:04.579Z",
+      "updatedAt": "2026-11-30T13:48:04.579Z"
+    },
+    {
       "id": "amt-rhinow-event-2862172-20261212",
       "title": "Weihnachtsmarkt in Hohennauen",
       "url": "https://www.rhinow.de/veranstaltungen/2862172/2026/12/12/weihnachtsmarkt-in-hohennauen",
@@ -464,6 +480,14 @@
       "startDate": "2026-12-13T00:00:00.000Z",
       "fetchedAt": "2026-05-31T13:41:15.981Z",
       "updatedAt": "2026-10-28T09:44:47.297Z"
+    },
+    {
+      "id": "amt-rhinow-event-3017514-20261213",
+      "title": "Chorkonzert mit Andacht in Hohennauen",
+      "url": "https://www.rhinow.de/veranstaltungen/3017514/2026/12/13/chorkonzert-mit-andacht-in-hohennauen",
+      "startDate": "2026-12-13T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:48:04.579Z",
+      "updatedAt": "2026-11-30T13:48:04.579Z"
     },
     {
       "id": "amt-rhinow-event-2862163-20261219",
@@ -482,12 +506,116 @@
       "updatedAt": "2026-11-17T11:57:33.758Z"
     },
     {
+      "id": "amt-rhinow-event-3017518-20261220",
+      "title": "Gottesdienst mit Krippenspiel in Rhinow",
+      "url": "https://www.rhinow.de/veranstaltungen/3017518/2026/12/20/gottesdienst-mit-krippenspiel-in-rhinow",
+      "startDate": "2026-12-20T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:48:04.579Z",
+      "updatedAt": "2026-11-30T13:48:04.579Z"
+    },
+    {
       "id": "amt-rhinow-event-2862178-20261224",
       "title": "Festgottesdienst in der Kirche Hohennauen",
       "url": "https://www.rhinow.de/veranstaltungen/2862178/2026/12/24/festgottesdienst-in-der-kirche-hohennauen",
       "startDate": "2026-12-24T00:00:00.000Z",
       "fetchedAt": "2026-05-31T13:41:15.981Z",
       "updatedAt": "2026-10-28T09:44:47.297Z"
+    },
+    {
+      "id": "amt-rhinow-event-3017543-20261224",
+      "title": "Gottesdienst in Rhinow",
+      "url": "https://www.rhinow.de/veranstaltungen/3017543/2026/12/24/gottesdienst-in-rhinow",
+      "startDate": "2026-12-24T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:48:04.579Z",
+      "updatedAt": "2026-11-30T13:48:04.579Z"
+    },
+    {
+      "id": "amt-rhinow-event-3017611-20261224",
+      "title": "Gottesdienst in Strodehne",
+      "url": "https://www.rhinow.de/veranstaltungen/3017611/2026/12/24/gottesdienst-in-strodehne",
+      "startDate": "2026-12-24T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:48:04.579Z",
+      "updatedAt": "2026-11-30T13:48:04.579Z"
+    },
+    {
+      "id": "amt-rhinow-event-3017606-20261224",
+      "title": "Gottesdienst in Spaatz",
+      "url": "https://www.rhinow.de/veranstaltungen/3017606/2026/12/24/gottesdienst-in-spaatz",
+      "startDate": "2026-12-24T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:48:04.579Z",
+      "updatedAt": "2026-11-30T13:48:04.579Z"
+    },
+    {
+      "id": "amt-rhinow-event-3017613-20261224",
+      "title": "Gottesdienst in Stölln",
+      "url": "https://www.rhinow.de/veranstaltungen/3017613/2026/12/24/gottesdienst-in-stoelln",
+      "startDate": "2026-12-24T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:48:04.579Z",
+      "updatedAt": "2026-11-30T13:48:04.579Z"
+    },
+    {
+      "id": "amt-rhinow-event-3017621-20261224",
+      "title": "Gottesdienst in Hohennauen",
+      "url": "https://www.rhinow.de/veranstaltungen/3017621/2026/12/24/gottesdienst-in-hohennauen",
+      "startDate": "2026-12-24T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:48:04.579Z",
+      "updatedAt": "2026-11-30T13:48:04.579Z"
+    },
+    {
+      "id": "amt-rhinow-event-3017617-20261224",
+      "title": "Gottesdienst in Rhinow",
+      "url": "https://www.rhinow.de/veranstaltungen/3017617/2026/12/24/gottesdienst-in-rhinow",
+      "startDate": "2026-12-24T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:48:04.579Z",
+      "updatedAt": "2026-11-30T13:48:04.579Z"
+    },
+    {
+      "id": "amt-rhinow-event-3017624-20261226",
+      "title": "Gottesdienst in Parey",
+      "url": "https://www.rhinow.de/veranstaltungen/3017624/2026/12/26/gottesdienst-in-parey",
+      "startDate": "2026-12-26T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:48:04.579Z",
+      "updatedAt": "2026-11-30T13:48:04.579Z"
+    },
+    {
+      "id": "amt-rhinow-event-3017641-20261226",
+      "title": "Gottesdienst in Stölln",
+      "url": "https://www.rhinow.de/veranstaltungen/3017641/2026/12/26/gottesdienst-in-stoelln",
+      "startDate": "2026-12-26T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:48:04.579Z",
+      "updatedAt": "2026-11-30T13:48:04.579Z"
+    },
+    {
+      "id": "amt-rhinow-event-3017642-20261231",
+      "title": "Gottesdienst mit Abendmahl in Strodehne",
+      "url": "https://www.rhinow.de/veranstaltungen/3017642/2026/12/31/gottesdienst-mit-abendmahl-in-strodehne",
+      "startDate": "2026-12-31T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:48:04.579Z",
+      "updatedAt": "2026-11-30T13:48:04.579Z"
+    },
+    {
+      "id": "amt-rhinow-event-3017645-20261231",
+      "title": "Gottesdienst mit Abendmahl in Rhinow",
+      "url": "https://www.rhinow.de/veranstaltungen/3017645/2026/12/31/gottesdienst-mit-abendmahl-in-rhinow",
+      "startDate": "2026-12-31T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:48:04.579Z",
+      "updatedAt": "2026-11-30T13:48:04.579Z"
+    },
+    {
+      "id": "amt-rhinow-event-3017649-20261231",
+      "title": "Gottesdienst mit Abendmahl in Hohennauen",
+      "url": "https://www.rhinow.de/veranstaltungen/3017649/2026/12/31/gottesdienst-mit-abendmahl-in-hohennauen",
+      "startDate": "2026-12-31T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:48:04.579Z",
+      "updatedAt": "2026-11-30T13:48:04.579Z"
+    },
+    {
+      "id": "amt-rhinow-event-3017650-20261231",
+      "title": "Gottesdienst mit Abendmahl in Stölln",
+      "url": "https://www.rhinow.de/veranstaltungen/3017650/2026/12/31/gottesdienst-mit-abendmahl-in-stoelln",
+      "startDate": "2026-12-31T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:48:04.579Z",
+      "updatedAt": "2026-11-30T13:48:04.579Z"
     }
   ]
 }

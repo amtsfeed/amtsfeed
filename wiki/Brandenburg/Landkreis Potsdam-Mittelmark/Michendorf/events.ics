@@ -610,15 +610,6 @@ URL:https://www.michendorf.de/veranstaltungen/2884691/2026/08/30/run-bike
  -michendorf.html
 END:VEVENT
 BEGIN:VEVENT
-UID:michendorf-event-2796859@amtsfeed.de
-DTSTAMP:20260506T123001Z
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20260902
-SUMMARY:Babybegrüßung durch die Bürgermeisterin
-URL:https://www.michendorf.de/veranstaltungen/2796859/2026/09/01/babybegr
- üßung-durch-die-bürgermeisterin.html
-END:VEVENT
-BEGIN:VEVENT
 UID:michendorf-event-2948283@amtsfeed.de
 DTSTAMP:20260911T111336Z
 DTSTART;VALUE=DATE:20260901
@@ -1814,15 +1805,6 @@ URL:https://www.michendorf.de/veranstaltungen/3009184/2026/11/28/und-es-g
  ibt-ihn-doch
 END:VEVENT
 BEGIN:VEVENT
-UID:michendorf-event-2646897@amtsfeed.de
-DTSTAMP:20261028T095126Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Sonntags-Frühstück
-URL:https://www.michendorf.de/veranstaltungen/2646897/2026/11/29/sonntags
- -fruehstueck
-END:VEVENT
-BEGIN:VEVENT
 UID:michendorf-event-2994211@amtsfeed.de
 DTSTAMP:20261031T094828Z
 DTSTART;VALUE=DATE:20261129
@@ -2012,15 +1994,6 @@ URL:https://www.michendorf.de/veranstaltungen/2798288/2026/12/08/trauerca
  fé
 END:VEVENT
 BEGIN:VEVENT
-UID:michendorf-event-2995887@amtsfeed.de
-DTSTAMP:20261103T110255Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Rathaus unterwegs in Stücken
-URL:https://www.michendorf.de/veranstaltungen/2995887/2026/12/08/rathaus-
- unterwegs-in-stuecken
-END:VEVENT
-BEGIN:VEVENT
 UID:michendorf-event-3001697@amtsfeed.de
 DTSTAMP:20261110T112405Z
 DTSTART;VALUE=DATE:20261210
@@ -2156,6 +2129,15 @@ URL:https://www.michendorf.de/veranstaltungen/3004541/2026/12/24/benefizk
  onzert-des-chorus-vicanorum-am-heiligen-abend
 END:VEVENT
 BEGIN:VEVENT
+UID:michendorf-event-2646897@amtsfeed.de
+DTSTAMP:20261130T135407Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Sonntags-Frühstück
+URL:https://www.michendorf.de/veranstaltungen/2646897/2026/12/27/sonntags
+ -fruehstueck
+END:VEVENT
+BEGIN:VEVENT
 UID:michendorf-event-3001993@amtsfeed.de
 DTSTAMP:20261111T111006Z
 DTSTART;VALUE=DATE:20261231
@@ -2163,6 +2145,15 @@ DTEND;VALUE=DATE:20270101
 SUMMARY:Silvestertanz
 URL:https://www.michendorf.de/veranstaltungen/3001993/2026/12/31/silveste
  rtanz
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-2995887@amtsfeed.de
+DTSTAMP:20261130T135407Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Rathaus unterwegs in Fresdorf
+URL:https://www.michendorf.de/veranstaltungen/2995887/2027/01/12/rathaus-
+ unterwegs-in-fresdorf
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-2996170@amtsfeed.de
@@ -2192,6 +2183,14 @@ URL:https://www.michendorf.de/veranstaltungen/3001669/2027/01/28/mit-dem-
  fahrrad-durch-die-welt
 END:VEVENT
 BEGIN:VEVENT
+UID:michendorf-event-3017785@amtsfeed.de
+DTSTAMP:20261130T135407Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Vortrag
+URL:https://www.michendorf.de/veranstaltungen/3017785/2027/01/28/vortrag
+END:VEVENT
+BEGIN:VEVENT
 UID:michendorf-event-3002085@amtsfeed.de
 DTSTAMP:20261111T111006Z
 DTSTART;VALUE=DATE:20270206
@@ -2217,6 +2216,15 @@ DTEND;VALUE=DATE:20270215
 SUMMARY:Jaheshauptversammlung des Heimatvereins Michendorf e.V
 URL:https://www.michendorf.de/veranstaltungen/3002105/2027/02/14/jaheshau
  ptversammlung-des-heimatvereins-michendorf-e.v
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-3017825@amtsfeed.de
+DTSTAMP:20261130T135407Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Babybegrüßung durch die Bürgermeisterin
+URL:https://www.michendorf.de/veranstaltungen/3017825/2027/02/16/babybegr
+ uessung-durch-die-buergermeisterin
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-2785341@amtsfeed.de
@@ -2256,12 +2264,21 @@ URL:https://www.michendorf.de/veranstaltungen/3006924/2027/03/14/erinneru
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-3002096@amtsfeed.de
-DTSTAMP:20261111T111006Z
+DTSTAMP:20261130T135407Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
-SUMMARY:Osterfeuer
+SUMMARY:Osterfeuer in Stücken
 URL:https://www.michendorf.de/veranstaltungen/3002096/2027/03/27/osterfeu
- er
+ er-in-stuecken
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-3017803@amtsfeed.de
+DTSTAMP:20261130T135407Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Osterfeuer in Michendorf
+URL:https://www.michendorf.de/veranstaltungen/3017803/2027/03/27/osterfeu
+ er-in-michendorf
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-3001043@amtsfeed.de
@@ -2282,6 +2299,15 @@ URL:https://www.michendorf.de/veranstaltungen/2979856/2027/04/24/tag-der-
  offenen-tueren-aller-vereine-und-initiativen
 END:VEVENT
 BEGIN:VEVENT
+UID:michendorf-event-3017486@amtsfeed.de
+DTSTAMP:20261130T135407Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Streuobstwiesenfest
+URL:https://www.michendorf.de/veranstaltungen/3017486/2027/05/01/streuobs
+ twiesenfest
+END:VEVENT
+BEGIN:VEVENT
 UID:michendorf-event-3001073@amtsfeed.de
 DTSTAMP:20261109T114515Z
 DTSTART;VALUE=DATE:20270505
@@ -2289,6 +2315,24 @@ DTEND;VALUE=DATE:20270506
 SUMMARY:STADTRADELN
 URL:https://www.michendorf.de/veranstaltungen/3001073/2027/05/05/stadtrad
  eln
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-3017806@amtsfeed.de
+DTSTAMP:20261130T135407Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Pfingstkonzert in Michendorf
+URL:https://www.michendorf.de/veranstaltungen/3017806/2027/05/17/pfingstk
+ onzert-in-michendorf
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-3017842@amtsfeed.de
+DTSTAMP:20261130T135407Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:offener Bürgerdialog
+URL:https://www.michendorf.de/veranstaltungen/3017842/2027/05/20/offener-
+ buergerdialog
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-3007430@amtsfeed.de
@@ -2307,6 +2351,33 @@ DTEND;VALUE=DATE:20270530
 SUMMARY:USCHI PARTY
 URL:https://www.michendorf.de/veranstaltungen/3002110/2027/05/29/uschi-pa
  rty
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-2796859@amtsfeed.de
+DTSTAMP:20261130T135407Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Babybegrüßung durch die Bürgermeisterin
+URL:https://www.michendorf.de/veranstaltungen/2796859/2027/06/08/babybegr
+ uessung-durch-die-buergermeisterin
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-3017871@amtsfeed.de
+DTSTAMP:20261130T135407Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Rathaus unterwegs in Stücken
+URL:https://www.michendorf.de/veranstaltungen/3017871/2027/06/08/rathaus-
+ unterwegs-in-stuecken
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-3017816@amtsfeed.de
+DTSTAMP:20261130T135407Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:2.Michendorfer Ausbildungsmesse
+URL:https://www.michendorf.de/veranstaltungen/3017816/2027/06/11/2.michen
+ dorfer-ausbildungsmesse
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-3002188@amtsfeed.de
@@ -2334,6 +2405,24 @@ DTEND;VALUE=DATE:20270821
 SUMMARY:100 Jahre Ortswehr Fresdorf
 URL:https://www.michendorf.de/veranstaltungen/3001093/2027/08/20/100-jahr
  e-ortswehr-fresdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-3017830@amtsfeed.de
+DTSTAMP:20261130T135407Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:Babybegrüßung durch die Bürgermeisterin
+URL:https://www.michendorf.de/veranstaltungen/3017830/2027/09/07/babybegr
+ uessung-durch-die-buergermeisterin
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-3017811@amtsfeed.de
+DTSTAMP:20261130T135407Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:Sommerfest in Michendorf
+URL:https://www.michendorf.de/veranstaltungen/3017811/2027/09/18/sommerfe
+ st-in-michendorf
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-3002115@amtsfeed.de
@@ -2379,5 +2468,14 @@ DTEND;VALUE=DATE:20271129
 SUMMARY:Weihnachtsbaumanblasen
 URL:https://www.michendorf.de/veranstaltungen/3003413/2027/11/28/weihnach
  tsbaumanblasen
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-3017833@amtsfeed.de
+DTSTAMP:20261130T135407Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Babybegrüßung durch die Bürgermeisterin
+URL:https://www.michendorf.de/veranstaltungen/3017833/2027/11/30/babybegr
+ uessung-durch-die-buergermeisterin
 END:VEVENT
 END:VCALENDAR

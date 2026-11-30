@@ -2,7 +2,7 @@
   {
     "domain": "velten.de",
     "baseUrl": "https://velten.de",
-    "updatedAt": "2026-11-29T12:05:11.181Z",
+    "updatedAt": "2026-11-30T13:52:20.973Z",
     "content": "User-agent: *\nDisallow: /cache/\nDisallow: /output/\nDisallow: /suche.phtml\nDisallow: /suchen.phtml\nDisallow: /redirect.phtml\n\nSitemap: https://velten.de/sitemap.xml"
   }
 ]

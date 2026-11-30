@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T11:59:04.434Z",
+  "updatedAt": "2026-11-30T13:54:07.642Z",
   "items": [
     {
       "id": "michendorf-event-2884831",
@@ -526,14 +526,6 @@
       "title": "Run & Bike Michendorf",
       "url": "https://www.michendorf.de/veranstaltungen/2884691/2026/08/30/run-bike-michendorf.html",
       "startDate": "2026-08-30T00:00:00.000Z",
-      "fetchedAt": "2026-05-06T12:30:01.632Z",
-      "updatedAt": "2026-05-06T12:30:01.632Z"
-    },
-    {
-      "id": "michendorf-event-2796859",
-      "title": "Babybegrüßung durch die Bürgermeisterin",
-      "url": "https://www.michendorf.de/veranstaltungen/2796859/2026/09/01/babybegrüßung-durch-die-bürgermeisterin.html",
-      "startDate": "2026-09-01T00:00:00.000Z",
       "fetchedAt": "2026-05-06T12:30:01.632Z",
       "updatedAt": "2026-05-06T12:30:01.632Z"
     },
@@ -1594,14 +1586,6 @@
       "updatedAt": "2026-11-19T11:50:38.125Z"
     },
     {
-      "id": "michendorf-event-2646897",
-      "title": "Sonntags-Frühstück",
-      "url": "https://www.michendorf.de/veranstaltungen/2646897/2026/11/29/sonntags-fruehstueck",
-      "startDate": "2026-11-29T00:00:00.000Z",
-      "fetchedAt": "2026-05-06T12:30:01.632Z",
-      "updatedAt": "2026-10-28T09:51:26.239Z"
-    },
-    {
       "id": "michendorf-event-2994211",
       "title": "Adventsmarkt in Michendorf",
       "url": "https://www.michendorf.de/veranstaltungen/2994211/2026/11/29/adventsmarkt-in-michendorf",
@@ -1770,14 +1754,6 @@
       "updatedAt": "2026-11-25T13:06:21.925Z"
     },
     {
-      "id": "michendorf-event-2995887",
-      "title": "Rathaus unterwegs in Stücken",
-      "url": "https://www.michendorf.de/veranstaltungen/2995887/2026/12/08/rathaus-unterwegs-in-stuecken",
-      "startDate": "2026-12-08T00:00:00.000Z",
-      "fetchedAt": "2026-11-03T11:02:55.922Z",
-      "updatedAt": "2026-11-03T11:02:55.922Z"
-    },
-    {
       "id": "michendorf-event-3001697",
       "title": "AWO Weihnachtsfeier",
       "url": "https://www.michendorf.de/veranstaltungen/3001697/2026/12/10/awo-weihnachtsfeier",
@@ -1898,12 +1874,28 @@
       "updatedAt": "2026-11-13T11:11:36.441Z"
     },
     {
+      "id": "michendorf-event-2646897",
+      "title": "Sonntags-Frühstück",
+      "url": "https://www.michendorf.de/veranstaltungen/2646897/2026/12/27/sonntags-fruehstueck",
+      "startDate": "2026-12-27T00:00:00.000Z",
+      "fetchedAt": "2026-05-06T12:30:01.632Z",
+      "updatedAt": "2026-11-30T13:54:07.632Z"
+    },
+    {
       "id": "michendorf-event-3001993",
       "title": "Silvestertanz",
       "url": "https://www.michendorf.de/veranstaltungen/3001993/2026/12/31/silvestertanz",
       "startDate": "2026-12-31T00:00:00.000Z",
       "fetchedAt": "2026-11-11T11:10:06.000Z",
       "updatedAt": "2026-11-11T11:10:06.000Z"
+    },
+    {
+      "id": "michendorf-event-2995887",
+      "title": "Rathaus unterwegs in Fresdorf",
+      "url": "https://www.michendorf.de/veranstaltungen/2995887/2027/01/12/rathaus-unterwegs-in-fresdorf",
+      "startDate": "2027-01-12T00:00:00.000Z",
+      "fetchedAt": "2026-11-03T11:02:55.922Z",
+      "updatedAt": "2026-11-30T13:54:07.632Z"
     },
     {
       "id": "michendorf-event-2996170",
@@ -1930,6 +1922,14 @@
       "updatedAt": "2026-11-10T11:24:05.125Z"
     },
     {
+      "id": "michendorf-event-3017785",
+      "title": "Vortrag",
+      "url": "https://www.michendorf.de/veranstaltungen/3017785/2027/01/28/vortrag",
+      "startDate": "2027-01-28T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:54:07.632Z",
+      "updatedAt": "2026-11-30T13:54:07.632Z"
+    },
+    {
       "id": "michendorf-event-3002085",
       "title": "Fastnachten - Umzug und Zempern",
       "url": "https://www.michendorf.de/veranstaltungen/3002085/2027/02/06/fastnachten-umzug-und-zempern",
@@ -1952,6 +1952,14 @@
       "startDate": "2027-02-14T00:00:00.000Z",
       "fetchedAt": "2026-11-11T11:10:06.000Z",
       "updatedAt": "2026-11-11T11:10:06.000Z"
+    },
+    {
+      "id": "michendorf-event-3017825",
+      "title": "Babybegrüßung durch die Bürgermeisterin",
+      "url": "https://www.michendorf.de/veranstaltungen/3017825/2027/02/16/babybegruessung-durch-die-buergermeisterin",
+      "startDate": "2027-02-16T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:54:07.632Z",
+      "updatedAt": "2026-11-30T13:54:07.632Z"
     },
     {
       "id": "michendorf-event-2785341",
@@ -1987,11 +1995,19 @@
     },
     {
       "id": "michendorf-event-3002096",
-      "title": "Osterfeuer",
-      "url": "https://www.michendorf.de/veranstaltungen/3002096/2027/03/27/osterfeuer",
+      "title": "Osterfeuer in Stücken",
+      "url": "https://www.michendorf.de/veranstaltungen/3002096/2027/03/27/osterfeuer-in-stuecken",
       "startDate": "2027-03-27T00:00:00.000Z",
       "fetchedAt": "2026-11-11T11:10:06.000Z",
-      "updatedAt": "2026-11-11T11:10:06.000Z"
+      "updatedAt": "2026-11-30T13:54:07.632Z"
+    },
+    {
+      "id": "michendorf-event-3017803",
+      "title": "Osterfeuer in Michendorf",
+      "url": "https://www.michendorf.de/veranstaltungen/3017803/2027/03/27/osterfeuer-in-michendorf",
+      "startDate": "2027-03-27T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:54:07.632Z",
+      "updatedAt": "2026-11-30T13:54:07.632Z"
     },
     {
       "id": "michendorf-event-3001043",
@@ -2010,12 +2026,36 @@
       "updatedAt": "2026-10-28T09:51:26.239Z"
     },
     {
+      "id": "michendorf-event-3017486",
+      "title": "Streuobstwiesenfest",
+      "url": "https://www.michendorf.de/veranstaltungen/3017486/2027/05/01/streuobstwiesenfest",
+      "startDate": "2027-05-01T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:54:07.632Z",
+      "updatedAt": "2026-11-30T13:54:07.632Z"
+    },
+    {
       "id": "michendorf-event-3001073",
       "title": "STADTRADELN",
       "url": "https://www.michendorf.de/veranstaltungen/3001073/2027/05/05/stadtradeln",
       "startDate": "2027-05-05T00:00:00.000Z",
       "fetchedAt": "2026-11-09T11:45:15.553Z",
       "updatedAt": "2026-11-09T11:45:15.553Z"
+    },
+    {
+      "id": "michendorf-event-3017806",
+      "title": "Pfingstkonzert in Michendorf",
+      "url": "https://www.michendorf.de/veranstaltungen/3017806/2027/05/17/pfingstkonzert-in-michendorf",
+      "startDate": "2027-05-17T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:54:07.632Z",
+      "updatedAt": "2026-11-30T13:54:07.632Z"
+    },
+    {
+      "id": "michendorf-event-3017842",
+      "title": "offener Bürgerdialog",
+      "url": "https://www.michendorf.de/veranstaltungen/3017842/2027/05/20/offener-buergerdialog",
+      "startDate": "2027-05-20T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:54:07.632Z",
+      "updatedAt": "2026-11-30T13:54:07.632Z"
     },
     {
       "id": "michendorf-event-3007430",
@@ -2032,6 +2072,30 @@
       "startDate": "2027-05-29T00:00:00.000Z",
       "fetchedAt": "2026-11-11T11:10:06.000Z",
       "updatedAt": "2026-11-11T11:10:06.000Z"
+    },
+    {
+      "id": "michendorf-event-2796859",
+      "title": "Babybegrüßung durch die Bürgermeisterin",
+      "url": "https://www.michendorf.de/veranstaltungen/2796859/2027/06/08/babybegruessung-durch-die-buergermeisterin",
+      "startDate": "2027-06-08T00:00:00.000Z",
+      "fetchedAt": "2026-05-06T12:30:01.632Z",
+      "updatedAt": "2026-11-30T13:54:07.632Z"
+    },
+    {
+      "id": "michendorf-event-3017871",
+      "title": "Rathaus unterwegs in Stücken",
+      "url": "https://www.michendorf.de/veranstaltungen/3017871/2027/06/08/rathaus-unterwegs-in-stuecken",
+      "startDate": "2027-06-08T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:54:07.632Z",
+      "updatedAt": "2026-11-30T13:54:07.632Z"
+    },
+    {
+      "id": "michendorf-event-3017816",
+      "title": "2.Michendorfer Ausbildungsmesse",
+      "url": "https://www.michendorf.de/veranstaltungen/3017816/2027/06/11/2.michendorfer-ausbildungsmesse",
+      "startDate": "2027-06-11T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:54:07.632Z",
+      "updatedAt": "2026-11-30T13:54:07.632Z"
     },
     {
       "id": "michendorf-event-3002188",
@@ -2056,6 +2120,22 @@
       "startDate": "2027-08-20T00:00:00.000Z",
       "fetchedAt": "2026-11-09T11:45:15.553Z",
       "updatedAt": "2026-11-09T11:45:15.553Z"
+    },
+    {
+      "id": "michendorf-event-3017830",
+      "title": "Babybegrüßung durch die Bürgermeisterin",
+      "url": "https://www.michendorf.de/veranstaltungen/3017830/2027/09/07/babybegruessung-durch-die-buergermeisterin",
+      "startDate": "2027-09-07T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:54:07.632Z",
+      "updatedAt": "2026-11-30T13:54:07.632Z"
+    },
+    {
+      "id": "michendorf-event-3017811",
+      "title": "Sommerfest in Michendorf",
+      "url": "https://www.michendorf.de/veranstaltungen/3017811/2027/09/18/sommerfest-in-michendorf",
+      "startDate": "2027-09-18T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:54:07.632Z",
+      "updatedAt": "2026-11-30T13:54:07.632Z"
     },
     {
       "id": "michendorf-event-3002115",
@@ -2096,6 +2176,14 @@
       "startDate": "2027-11-28T00:00:00.000Z",
       "fetchedAt": "2026-11-28T11:59:04.424Z",
       "updatedAt": "2026-11-28T11:59:04.424Z"
+    },
+    {
+      "id": "michendorf-event-3017833",
+      "title": "Babybegrüßung durch die Bürgermeisterin",
+      "url": "https://www.michendorf.de/veranstaltungen/3017833/2027/11/30/babybegruessung-durch-die-buergermeisterin",
+      "startDate": "2027-11-30T00:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:54:07.632Z",
+      "updatedAt": "2026-11-30T13:54:07.632Z"
     }
   ]
 }

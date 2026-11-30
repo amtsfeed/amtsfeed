@@ -1254,4 +1254,33 @@ SUMMARY:Orange Days - Lesung aus Kriminalroman "Der gefährlichste Ort"
 URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
  orange-days-lesung-aus-kriminalroman-der-gefahrlichste-ort
 END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-finsterbusch-trio-zeit-und-wiederkehr@amtsfeed.
+ de
+DTSTAMP:20261130T135205Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:FINSTERBUSCH TRIO -„ZEIT… UND WIEDERKEHR“
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ finsterbusch-trio-zeit-und-wiederkehr
+END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-berliner-dinner-lesung-mit-musik@amtsfeed.de
+DTSTAMP:20261130T135205Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:BERLINER DINNER-LESUNG MIT MUSIK
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ berliner-dinner-lesung-mit-musik
+END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-weihnachtskonzert-lautet-die-glocken@amtsfeed.d
+ e
+DTSTAMP:20261130T135205Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Weihnachtskonzert „Läutet die Glocken“
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ weihnachtskonzert-lautet-die-glocken
+END:VEVENT
 END:VCALENDAR

@@ -903,6 +903,15 @@ URL:https://www.glienicke.eu/veranstaltungen/904005961-22451.html
 LOCATION:Bürgerhaus\, Moskauer Straße 20\, 16548 Glienicke-Nordbahn
 END:VEVENT
 BEGIN:VEVENT
+UID:glienicke-event-904005984@amtsfeed.de
+DTSTAMP:20261130T135142Z
+DTSTART:20261129T160000Z
+DTEND:20261223T163000Z
+SUMMARY:Lebendiger Adventskalender 2026
+URL:https://www.glienicke.eu/veranstaltungen/904005984-22451.html
+LOCATION:Verschiedene Orte in der Gemeinde Glienicke/Nordbahn
+END:VEVENT
+BEGIN:VEVENT
 UID:glienicke-event-904005960@amtsfeed.de
 DTSTAMP:20261027T090827Z
 DTSTART:20261203T173000Z
@@ -939,12 +948,29 @@ URL:https://www.glienicke.eu/veranstaltungen/904005681-22451.html
 LOCATION:Konferenzraum Neues Rathaus
 END:VEVENT
 BEGIN:VEVENT
+UID:glienicke-event-904005986@amtsfeed.de
+DTSTAMP:20261130T135142Z
+DTSTART:20261212T180000Z
+SUMMARY:Konzert mit dem Gitarrenduo ILIMITADO
+URL:https://www.glienicke.eu/veranstaltungen/904005986-22451.html
+LOCATION:Bürgerhaus\, Moskauer Straße 20\, 16548 Glienicke-Nordbahn
+END:VEVENT
+BEGIN:VEVENT
 UID:glienicke-event-904005743@amtsfeed.de
 DTSTAMP:20260506T180808Z
 DTSTART:20261214T150000Z
 SUMMARY:Sitzung des Seniorenbeirates
 URL:https://www.glienicke.eu/veranstaltungen/904005743-22451.html
 LOCATION:Märkische Allee 72\, 16548 Glienicke/Nordbahn\, Seniorenclub
+END:VEVENT
+BEGIN:VEVENT
+UID:glienicke-event-904005987@amtsfeed.de
+DTSTAMP:20261130T135142Z
+DTSTART:20261214T170000Z
+DTEND:20270302T230000Z
+SUMMARY:Ausstellung „Alhambra“ – Zauberstadt auf dem roten Berg
+URL:https://www.glienicke.eu/veranstaltungen/904005987-22451.html
+LOCATION:Rathaus - Neubau\, Hauptstraße 21\, 16548 Glienicke/Nordbahn
 END:VEVENT
 BEGIN:VEVENT
 UID:glienicke-event-904005982@amtsfeed.de
@@ -956,9 +982,17 @@ URL:https://www.glienicke.eu/veranstaltungen/904005982-22451.html
 LOCATION:Mensa
 END:VEVENT
 BEGIN:VEVENT
+UID:glienicke-event-904005989@amtsfeed.de
+DTSTAMP:20261130T135142Z
+DTSTART:20261216T140000Z
+SUMMARY:Weihnachtsfeier Seniorenclub
+URL:https://www.glienicke.eu/veranstaltungen/904005989-22451.html
+LOCATION:Seniorenclub\, Märkische Allee 72\, 16548 Glienicke/Nordbahn
+END:VEVENT
+BEGIN:VEVENT
 UID:glienicke-event-904005981@amtsfeed.de
-DTSTAMP:20261128T115617Z
-DTSTART:20261217T160000Z
+DTSTAMP:20261130T135142Z
+DTSTART:20261217T170000Z
 SUMMARY:Präventionsveranstaltung zum Einbruchschutz
 URL:https://www.glienicke.eu/veranstaltungen/904005981-22451.html
 LOCATION:Mensa der Grundschule Glienicke\, Hauptstraße 65a\, 16548 Glien
@@ -985,6 +1019,15 @@ LOCATION:Nachbarschaftstreff Glienicke\, Eichenallee 10\, 16548 Glienicke
  -Nordbahn
 END:VEVENT
 BEGIN:VEVENT
+UID:glienicke-event-904005988@amtsfeed.de
+DTSTAMP:20261130T135142Z
+DTSTART:20261221T170000Z
+SUMMARY:Werkschau
+URL:https://www.glienicke.eu/veranstaltungen/904005988-22451.html
+LOCATION:Neues Gymnasium Glienicke\, Schönfließer Straße 16-24\, 16548
+  Glienicke/Nordbahn
+END:VEVENT
+BEGIN:VEVENT
 UID:glienicke-event-904005965@amtsfeed.de
 DTSTAMP:20261023T084221Z
 DTSTART:20261231T093000Z
@@ -1000,6 +1043,32 @@ DTSTART:20270107T180000Z
 SUMMARY:3. Sitzung der AG Wahl
 URL:https://www.glienicke.eu/veranstaltungen/904005983-22451.html
 LOCATION:Konferenzraum Neues Rathaus
+END:VEVENT
+BEGIN:VEVENT
+UID:glienicke-event-904005990@amtsfeed.de
+DTSTAMP:20261130T135142Z
+DTSTART:20270119T133000Z
+SUMMARY:Kino in Seniorenclub
+URL:https://www.glienicke.eu/veranstaltungen/904005990-22451.html
+LOCATION:Seniorenclub\, Märkische Allee 72\, 16548 Glienicke/Nordbahn
+END:VEVENT
+BEGIN:VEVENT
+UID:glienicke-event-904005994@amtsfeed.de
+DTSTAMP:20261130T135142Z
+DTSTART:20270123T090000Z
+DTEND:20270123T120000Z
+SUMMARY:Tag der offenen Tür am NGG und am NbGG
+URL:https://www.glienicke.eu/veranstaltungen/904005994-22451.html
+LOCATION:Neues Gymnasium Glienicke\, Schönfließer Straße 16-24\, 16548
+  Glienicke/Nordbahn
+END:VEVENT
+BEGIN:VEVENT
+UID:glienicke-event-904005985@amtsfeed.de
+DTSTAMP:20261130T135142Z
+DTSTART:20270202T130000Z
+SUMMARY:Fasching im Seniorenclub
+URL:https://www.glienicke.eu/veranstaltungen/904005985-22451.html
+LOCATION:Seniorenclub\, Märkische Allee 72\, 16548 Glienicke/Nordbahn
 END:VEVENT
 BEGIN:VEVENT
 UID:glienicke-event-904005966@amtsfeed.de
@@ -1038,6 +1107,23 @@ URL:https://www.glienicke.eu/veranstaltungen/904005969-22451.html
 LOCATION:Vereinszimmer Dreifeldhalle
 END:VEVENT
 BEGIN:VEVENT
+UID:glienicke-event-904005993@amtsfeed.de
+DTSTAMP:20261130T135142Z
+DTSTART:20270212T170000Z
+SUMMARY:Café Tod
+URL:https://www.glienicke.eu/veranstaltungen/904005993-22451.html
+LOCATION:Nachbarschaftstreff Glienicke\, Eichenallee 10\, 16548 Glienicke
+ -Nordbahn
+END:VEVENT
+BEGIN:VEVENT
+UID:glienicke-event-904005991@amtsfeed.de
+DTSTAMP:20261130T135142Z
+DTSTART:20270216T130000Z
+SUMMARY:Hilfe für Opfer von Kriminalität: Vortrag des Weißen Rings
+URL:https://www.glienicke.eu/veranstaltungen/904005991-22451.html
+LOCATION:Seniorenclub\, Märkische Allee 72\, 16548 Glienicke/Nordbahn
+END:VEVENT
+BEGIN:VEVENT
 UID:glienicke-event-904005970@amtsfeed.de
 DTSTAMP:20261027T090827Z
 DTSTART:20270224T173000Z
@@ -1052,6 +1138,14 @@ DTSTART:20270225T173000Z
 SUMMARY:eventuelle Fortsetzung der 21. Sitzung des Hauptausschusses
 URL:https://www.glienicke.eu/veranstaltungen/904005971-22451.html
 LOCATION:Vereinszimmer Dreifeldhalle
+END:VEVENT
+BEGIN:VEVENT
+UID:glienicke-event-904005992@amtsfeed.de
+DTSTAMP:20261130T135142Z
+DTSTART:20270303T130000Z
+SUMMARY:Hilfe für Opfer von Kriminalität: Vortrag des Weißen Rings
+URL:https://www.glienicke.eu/veranstaltungen/904005992-22451.html
+LOCATION:Seniorenclub\, Märkische Allee 72\, 16548 Glienicke/Nordbahn
 END:VEVENT
 BEGIN:VEVENT
 UID:glienicke-event-904005972@amtsfeed.de

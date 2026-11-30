@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T11:59:48.074Z",
+  "updatedAt": "2026-11-30T13:46:27.445Z",
   "items": [
     {
       "id": "ausstellung-momente-der-stille-und-kraft",
@@ -1714,14 +1714,6 @@
       "updatedAt": "2026-11-18T11:47:10.831Z"
     },
     {
-      "id": "info.php",
-      "title": "Ausschuss für Soziales, Bildung, Ordnung und Kultur (Fachausschuss 2 - F2)",
-      "url": "https://sessionnet.eberswalde.de/sessionnet/bi/info.php",
-      "startDate": "2026-11-26T18:15:00.000Z",
-      "fetchedAt": "2026-09-13T08:21:28.808Z",
-      "updatedAt": "2026-11-25T12:59:50.419Z"
-    },
-    {
       "id": "eberswalder-weihnachtsmarkt-2026",
       "title": "Eberswalder Weihnachtsmarkt 2026",
       "url": "https://www.eberswalde.de/termine/eberswalder-weihnachtsmarkt-2026",
@@ -1876,12 +1868,52 @@
       "updatedAt": "2026-11-29T11:59:48.063Z"
     },
     {
+      "id": "info.php",
+      "title": "Ausschuss für Stadtentwicklung, Wohnen und Umwelt (Fachausschuss 3 - F3)",
+      "url": "https://sessionnet.eberswalde.de/sessionnet/bi/info.php",
+      "startDate": "2026-12-01T18:15:00.000Z",
+      "fetchedAt": "2026-09-13T08:21:28.808Z",
+      "updatedAt": "2026-11-30T13:46:27.434Z"
+    },
+    {
       "id": "biene-weg-regal-leer-welche-rolle-spielt-biodiversitaet-in-unserem-alltag-3",
       "title": "„TerraX – was uns Moore beim Blick unter die Oberfläche verraten und was wir daraus lernen können\"",
       "url": "https://www.eberswalde.de/termine/biene-weg-regal-leer-welche-rolle-spielt-biodiversitaet-in-unserem-alltag-3",
       "startDate": "2026-12-01T19:00:00.000Z",
       "fetchedAt": "2026-11-29T11:59:48.063Z",
       "updatedAt": "2026-11-29T11:59:48.063Z"
+    },
+    {
+      "id": "eberswalder-weihnachtsmarkt-2026-6",
+      "title": "Eberswalder Weihnachtsmarkt 2026",
+      "url": "https://www.eberswalde.de/termine/eberswalder-weihnachtsmarkt-2026-6",
+      "startDate": "2026-12-02T12:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:46:27.434Z",
+      "updatedAt": "2026-11-30T13:46:27.434Z"
+    },
+    {
+      "id": "eberswalder-weihnachtsmarkt-2026-7",
+      "title": "Eberswalder Weihnachtsmarkt 2026",
+      "url": "https://www.eberswalde.de/termine/eberswalder-weihnachtsmarkt-2026-7",
+      "startDate": "2026-12-03T12:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:46:27.434Z",
+      "updatedAt": "2026-11-30T13:46:27.434Z"
+    },
+    {
+      "id": "aschenputtel-3",
+      "title": "Aschenputtel",
+      "url": "https://www.eberswalde.de/termine/aschenputtel-3",
+      "startDate": "2026-12-04T10:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:46:27.434Z",
+      "updatedAt": "2026-11-30T13:46:27.434Z"
+    },
+    {
+      "id": "eberswalder-weihnachtsmarkt-2026-8",
+      "title": "Eberswalder Weihnachtsmarkt 2026",
+      "url": "https://www.eberswalde.de/termine/eberswalder-weihnachtsmarkt-2026-8",
+      "startDate": "2026-12-04T12:00:00.000Z",
+      "fetchedAt": "2026-11-30T13:46:27.434Z",
+      "updatedAt": "2026-11-30T13:46:27.434Z"
     }
   ]
 }

@@ -1270,11 +1270,11 @@ URL:https://www.doberlug-kirchhain.de/veranstaltungen/2964967/2026/12/01/
 END:VEVENT
 BEGIN:VEVENT
 UID:2838839@amtsfeed.de
-DTSTAMP:20261028T094415Z
+DTSTAMP:20261130T134743Z
 DTSTART:20261202T150000Z
-SUMMARY:🧑&zwj\;🎄vorweihnacht-liche Lesung🎄in der Stadtbibliothek
+SUMMARY:vorweihnachtliche Lesung in der Stadtbibliothek🧑&zwj\;🎄
 URL:https://www.doberlug-kirchhain.de/veranstaltungen/2838839/2026/12/02/
- vorweihnacht-liche-lesungin-der-stadtbibliothek
+ vorweihnachtliche-lesung-in-der-stadtbibliothek
 END:VEVENT
 BEGIN:VEVENT
 UID:2943386@amtsfeed.de
@@ -1465,6 +1465,14 @@ URL:https://www.doberlug-kirchhain.de/veranstaltungen/3001740/2027/04/02/
  familientag-wiesenzauber
 END:VEVENT
 BEGIN:VEVENT
+UID:3017464@amtsfeed.de
+DTSTAMP:20261130T134743Z
+DTSTART:20270410T210000Z
+SUMMARY:Konzert- 40 Jahre "Die Art"
+URL:https://www.doberlug-kirchhain.de/veranstaltungen/3017464/2027/04/10/
+ konzert-40-jahre-die-art
+END:VEVENT
+BEGIN:VEVENT
 UID:2960787@amtsfeed.de
 DTSTAMP:20261028T094415Z
 DTSTART;VALUE=DATE:20270411
@@ -1490,6 +1498,14 @@ DTEND;VALUE=DATE:20270430
 SUMMARY:Vortrag über Restaurierungen im Schloss
 URL:https://www.doberlug-kirchhain.de/veranstaltungen/2960797/2027/04/29/
  vortrag-ueber-restaurierungen-im-schloss
+END:VEVENT
+BEGIN:VEVENT
+UID:3017465@amtsfeed.de
+DTSTAMP:20261130T134743Z
+DTSTART:20270501T210000Z
+SUMMARY:FOUR IMAGINARY BOYS- The Cure Tribute
+URL:https://www.doberlug-kirchhain.de/veranstaltungen/3017465/2027/05/01/
+ four-imaginary-boys-the-cure-tribute
 END:VEVENT
 BEGIN:VEVENT
 UID:2960814@amtsfeed.de

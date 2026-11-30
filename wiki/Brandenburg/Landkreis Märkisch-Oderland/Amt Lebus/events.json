@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:03:42.353Z",
+  "updatedAt": "2026-11-30T13:50:57.274Z",
   "items": [
     {
       "id": "2846347",
@@ -1543,6 +1543,15 @@
       "updatedAt": "2026-11-26T12:43:41.643Z"
     },
     {
+      "id": "3017831",
+      "title": "Advents singen in Petershagen",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3017831/2026/12/06/advents-singen-in-petershagen",
+      "startDate": "2026-12-06T00:00:00.000Z",
+      "location": "Petershagen",
+      "fetchedAt": "2026-11-30T13:50:57.259Z",
+      "updatedAt": "2026-11-30T13:50:57.259Z"
+    },
+    {
       "id": "2904735",
       "title": "Fahrt zur Therme",
       "url": "https://www.amt-lebus.de/veranstaltungen/2904735/2026/12/08/fahrt-zur-therme",
@@ -1738,6 +1747,24 @@
       "location": "Kulturhaus Lebus",
       "fetchedAt": "2026-11-13T11:08:41.241Z",
       "updatedAt": "2026-11-13T11:08:41.241Z"
+    },
+    {
+      "id": "3017823",
+      "title": "Seniorennachmittag mit Pfm. Kreipe \"Wenn einer eine Reise tut\"",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3017823/2027/02/18/seniorennachmittag-mit-pfm.-kreipe-wenn-einer-eine-reise-tut",
+      "startDate": "2027-02-18T00:00:00.000Z",
+      "location": "Pfarrkirche Lebus",
+      "fetchedAt": "2026-11-30T13:50:57.259Z",
+      "updatedAt": "2026-11-30T13:50:57.259Z"
+    },
+    {
+      "id": "3017821",
+      "title": "Theater Frankfurt spielt in der Lebuser Kirche \"Kirschgarten Ost\"",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3017821/2027/03/03/theater-frankfurt-spielt-in-der-lebuser-kirche-kirschgarten-ost",
+      "startDate": "2027-03-03T00:00:00.000Z",
+      "location": "Pfarrkirche Lebus",
+      "fetchedAt": "2026-11-30T13:50:57.259Z",
+      "updatedAt": "2026-11-30T13:50:57.259Z"
     }
   ]
 }

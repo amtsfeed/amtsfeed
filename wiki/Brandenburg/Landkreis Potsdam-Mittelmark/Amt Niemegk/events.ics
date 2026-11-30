@@ -907,24 +907,24 @@ LOCATION:Weihnachtshaus Niemegk
 END:VEVENT
 BEGIN:VEVENT
 UID:amt-niemegk-event-2026-11-30-2026-11-30@amtsfeed.de
-DTSTAMP:20261126T124623Z
-DTSTART:20261130T143000Z
+DTSTAMP:20261130T135349Z
+DTSTART:20261130T150000Z
 DTEND:20261130T170000Z
-SUMMARY:Bibliothek mit Heidi\, Mandy und Inga
-URL:https://amt-niemegk.de/events/bibliothek-mit-heidi-und-mandy-539-585-
- 258-411-969-294-833-496-666-910-861-827-728/?occurrence=2026-11-30&#038\;
- time=1796049000
+SUMMARY:Familiencafé mit Anita
+URL:https://amt-niemegk.de/events/familiencafe-mit-daniela-und-anita-2-24
+ 4-607-139-699-777-492-360-279-669-887-678-908/?occurrence=2026-11-30&#038
+ \;time=1796050800
 LOCATION:Familienzentrum Niemegk
 END:VEVENT
 BEGIN:VEVENT
 UID:amt-niemegk-event-2026-12-01-2026-12-01@amtsfeed.de
-DTSTAMP:20261127T123203Z
-DTSTART:20261201T150000Z
-DTEND:20261201T170000Z
-SUMMARY:Cafe für pflegende Zu- und Angehörige
-URL:https://amt-niemegk.de/events/cafe-fuer-pflegende-zu-und-angehoerige/
- ?occurrence=2026-12-01&#038\;time=1796137200
-LOCATION:Familienzentrum Niemegk
+DTSTAMP:20261130T135349Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270101
+SUMMARY:Veranstaltungen im Naturpark Hoher Fläming Dezember 2026
+URL:https://amt-niemegk.de/events/veranstaltungen-im-naturpark-hoher-flae
+ ming-september-2026-394-241-210/?occurrence=2026-12-01&#038\;time=1796126
+ 400
 END:VEVENT
 BEGIN:VEVENT
 UID:amt-niemegk-event-2026-12-02-2026-12-02@amtsfeed.de
@@ -946,5 +946,17 @@ SUMMARY:Bewegter Morgen
 URL:https://amt-niemegk.de/events/bewegter-morgen/?occurrence=2026-12-03&
  #038\;time=1796288400
 LOCATION:Familienzentrum Niemegk
+END:VEVENT
+BEGIN:VEVENT
+UID:amt-niemegk-event-2026-12-05-2026-12-05@amtsfeed.de
+DTSTAMP:20261130T135349Z
+DTSTART:20261205T120000Z
+DTEND:20261206T000000Z
+SUMMARY:weihnachtliche Burgführung
+URL:https://amt-niemegk.de/events/musikalische-neujahrsburgfuehrung-542-4
+ 52-525-339-425-634-614-442-111-199-870-946-894-621-120-404-140-962-467-75
+ 7-365-151-130-780-200-950-660-840-948-216/?occurrence=2026-12-05&#038\;ti
+ me=1796472000
+LOCATION:Burg Rabenstein in Raben
 END:VEVENT
 END:VCALENDAR

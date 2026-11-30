@@ -1736,14 +1736,6 @@ URL:https://www.eberswalde.de/termine/bilderbuchkino-in-der-stadtbiblioth
  ek-20
 END:VEVENT
 BEGIN:VEVENT
-UID:info.php@amtsfeed.de
-DTSTAMP:20261125T125950Z
-DTSTART:20261126T181500Z
-SUMMARY:Ausschuss für Soziales\, Bildung\, Ordnung und Kultur (Fachaussc
- huss 2 - F2)
-URL:https://sessionnet.eberswalde.de/sessionnet/bi/info.php
-END:VEVENT
-BEGIN:VEVENT
 UID:eberswalder-weihnachtsmarkt-2026@amtsfeed.de
 DTSTAMP:20261119T114426Z
 DTSTART:20261127T170000Z
@@ -1891,6 +1883,14 @@ SUMMARY:Eberswalder Weihnachtsmarkt 2026
 URL:https://www.eberswalde.de/termine/eberswalder-weihnachtsmarkt-2026-5
 END:VEVENT
 BEGIN:VEVENT
+UID:info.php@amtsfeed.de
+DTSTAMP:20261130T134627Z
+DTSTART:20261201T181500Z
+SUMMARY:Ausschuss für Stadtentwicklung\, Wohnen und Umwelt (Fachausschus
+ s 3 - F3)
+URL:https://sessionnet.eberswalde.de/sessionnet/bi/info.php
+END:VEVENT
+BEGIN:VEVENT
 UID:biene-weg-regal-leer-welche-rolle-spielt-biodiversitaet-in-unserem-al
  ltag-3@amtsfeed.de
 DTSTAMP:20261129T115948Z
@@ -1899,5 +1899,33 @@ SUMMARY:„TerraX – was uns Moore beim Blick unter die Oberfläche verr
  aten und was wir daraus lernen können"
 URL:https://www.eberswalde.de/termine/biene-weg-regal-leer-welche-rolle-s
  pielt-biodiversitaet-in-unserem-alltag-3
+END:VEVENT
+BEGIN:VEVENT
+UID:eberswalder-weihnachtsmarkt-2026-6@amtsfeed.de
+DTSTAMP:20261130T134627Z
+DTSTART:20261202T120000Z
+SUMMARY:Eberswalder Weihnachtsmarkt 2026
+URL:https://www.eberswalde.de/termine/eberswalder-weihnachtsmarkt-2026-6
+END:VEVENT
+BEGIN:VEVENT
+UID:eberswalder-weihnachtsmarkt-2026-7@amtsfeed.de
+DTSTAMP:20261130T134627Z
+DTSTART:20261203T120000Z
+SUMMARY:Eberswalder Weihnachtsmarkt 2026
+URL:https://www.eberswalde.de/termine/eberswalder-weihnachtsmarkt-2026-7
+END:VEVENT
+BEGIN:VEVENT
+UID:aschenputtel-3@amtsfeed.de
+DTSTAMP:20261130T134627Z
+DTSTART:20261204T100000Z
+SUMMARY:Aschenputtel
+URL:https://www.eberswalde.de/termine/aschenputtel-3
+END:VEVENT
+BEGIN:VEVENT
+UID:eberswalder-weihnachtsmarkt-2026-8@amtsfeed.de
+DTSTAMP:20261130T134627Z
+DTSTART:20261204T120000Z
+SUMMARY:Eberswalder Weihnachtsmarkt 2026
+URL:https://www.eberswalde.de/termine/eberswalder-weihnachtsmarkt-2026-8
 END:VEVENT
 END:VCALENDAR

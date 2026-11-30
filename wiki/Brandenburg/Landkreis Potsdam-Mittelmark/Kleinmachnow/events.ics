@@ -1754,6 +1754,16 @@ URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
  p\;bn=1
 END:VEVENT
 BEGIN:VEVENT
+UID:kleinmachnow-event-2503@amtsfeed.de
+DTSTAMP:20261130T135404Z
+DTSTART:20261204T150000Z
+SUMMARY:Tag der offenen Tür und Winterfest "Seebergfunkeln"
+URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
+ Tag-der-offenen-T%C3%BCr-und-Winterfest-Seebergfunkeln-.php?object=tx\,36
+ 92.4.1&amp\;ModID=11&amp\;FID=3692.2503.1&amp\;NavID=3692.15&amp\;sfodddr
+ t=1&amp\;sfort=1&amp\;bn=1
+END:VEVENT
+BEGIN:VEVENT
 UID:kleinmachnow-event-2299@amtsfeed.de
 DTSTAMP:20261122T113531Z
 DTSTART:20261204T190000Z
@@ -1874,5 +1884,25 @@ URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
  Senioren-und-Seniorinnen-Nachmittag-.php?object=tx\,3692.4.1&amp\;ModID=1
  1&amp\;FID=3692.2290.1&amp\;NavID=3692.15&amp\;sfodddrt=1&amp\;sfort=1&am
  p\;bn=1
+END:VEVENT
+BEGIN:VEVENT
+UID:kleinmachnow-event-2473@amtsfeed.de
+DTSTAMP:20261130T135404Z
+DTSTART:20261211T170000Z
+SUMMARY:Adventssingen beim RSV Eintracht
+URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
+ Adventssingen-beim-RSV-Eintracht.php?object=tx\,3692.4.1&amp\;ModID=11&am
+ p\;FID=3692.2473.1&amp\;NavID=3692.15&amp\;sfodddrt=1&amp\;sfort=1&amp\;b
+ n=1
+END:VEVENT
+BEGIN:VEVENT
+UID:kleinmachnow-event-2336@amtsfeed.de
+DTSTAMP:20261130T135404Z
+DTSTART:20261211T200000Z
+SUMMARY:Cathrin Pfeifers TREZOUL&Eacute\;
+URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
+ Cathrin-Pfeifers-TREZOUL%C3%89.php?object=tx\,3692.4.1&amp\;ModID=11&amp\
+ ;FID=3692.2336.1&amp\;NavID=3692.15&amp\;sfodddrt=1&amp\;sfort=1&amp\;bn=
+ 1
 END:VEVENT
 END:VCALENDAR

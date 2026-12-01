@@ -1608,4 +1608,36 @@ URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/16-Sit
  4.1&amp\;ModID=11&amp\;FID=3631.1199.1&amp\;NavID=3631.15&amp\;sfreg=1&am
  p\;sfort=1
 END:VEVENT
+BEGIN:VEVENT
+UID:velten-event-1040@amtsfeed.de
+DTSTAMP:20261201T211535Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Wochenmarkt
+URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Wochen
+ markt.php?object=tx\,3631.4.1&amp\;ModID=11&amp\;FID=3631.1040.1&amp\;Nav
+ ID=3631.15&amp\;sfreg=1&amp\;sfort=1
+END:VEVENT
+BEGIN:VEVENT
+UID:velten-event-1198@amtsfeed.de
+DTSTAMP:20261201T211535Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:17. Sitzung des Ausschusses für Haushalt\, Wirtschaft und Finanz
+ en
+URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/17-Sit
+ zung-des-Ausschusses-f%C3%BCr-Haushalt-Wirtschaft-und-Finanzen.php?object
+ =tx\,3631.4.1&amp\;ModID=11&amp\;FID=3631.1198.1&amp\;NavID=3631.15&amp\;
+ sfreg=1&amp\;sfort=1
+END:VEVENT
+BEGIN:VEVENT
+UID:velten-event-1197@amtsfeed.de
+DTSTAMP:20261201T211535Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:16. Sitzung des Hauptausschusses
+URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/16-Sit
+ zung-des-Hauptausschusses.php?object=tx\,3631.4.1&amp\;ModID=11&amp\;FID=
+ 3631.1197.1&amp\;NavID=3631.15&amp\;sfreg=1&amp\;sfort=1
+END:VEVENT
 END:VCALENDAR

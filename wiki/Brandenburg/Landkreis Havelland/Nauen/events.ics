@@ -2378,6 +2378,15 @@ URL:https://www.nauen.de/leben-arbeiten/kultur/veranstaltungskalender/12-
 LOCATION:Altstadt Nauen
 END:VEVENT
 BEGIN:VEVENT
+UID:nauen-event-12-13122026-hofweihnacht-nauen-20261212@amtsfeed.de
+DTSTAMP:20261201T211237Z
+DTSTART:20261212T140000Z
+SUMMARY:18. Hofweihnacht Nauen
+URL:https://www.nauen.de/leben-arbeiten/kultur/veranstaltungskalender/12-
+ 13122026-hofweihnacht-nauen/
+LOCATION:Altstadt Nauen
+END:VEVENT
+BEGIN:VEVENT
 UID:nauen-event-16122026-sportgruppe-fuer-senioren-jeden-mittwoch-gr1-202
  61216@amtsfeed.de
 DTSTAMP:20261118T114858Z
@@ -2506,6 +2515,16 @@ SUMMARY:Sportgruppe für Senioren
 URL:https://www.nauen.de/leben-arbeiten/kultur/veranstaltungskalender/060
  12027-sportgruppe-fuer-senioren-jeden-mittwoch-gr-2/
 LOCATION:Ambulantes Pflegeteam Denny Schulz GmbH
+END:VEVENT
+BEGIN:VEVENT
+UID:nauen-event-07012027-frischemarkt-auf-dem-nauener-rathausplatz-202701
+ 07@amtsfeed.de
+DTSTAMP:20261201T211237Z
+DTSTART:20270107T070000Z
+SUMMARY:Frischemarkt auf dem Nauener Rathausplatz
+URL:https://www.nauen.de/leben-arbeiten/kultur/veranstaltungskalender/070
+ 12027-frischemarkt-auf-dem-nauener-rathausplatz/
+LOCATION:Rathausplatz
 END:VEVENT
 BEGIN:VEVENT
 UID:nauen-event-07012027-kaffeeklatsch-mit-gerda-jeden-ersten-und-dritten

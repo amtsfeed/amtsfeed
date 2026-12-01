@@ -541,24 +541,6 @@ URL:https://www.lauchhammer.de/veranstaltungen/2873284/2026/11/27/wichtel
  fest
 END:VEVENT
 BEGIN:VEVENT
-UID:lauchhammer-event-2124462@amtsfeed.de
-DTSTAMP:20261124T135341Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Treffpunkt Bürgertheater
-URL:https://www.lauchhammer.de/veranstaltungen/2124462/2026/11/30/treffpu
- nkt-buergertheater
-END:VEVENT
-BEGIN:VEVENT
-UID:lauchhammer-event-2124466@amtsfeed.de
-DTSTAMP:20261124T135341Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Treffpunkt Bürgertheater
-URL:https://www.lauchhammer.de/veranstaltungen/2124466/2026/11/30/treffpu
- nkt-buergertheater
-END:VEVENT
-BEGIN:VEVENT
 UID:lauchhammer-event-2124475@amtsfeed.de
 DTSTAMP:20261125T130509Z
 DTSTART;VALUE=DATE:20261201
@@ -669,6 +651,24 @@ URL:https://www.lauchhammer.de/veranstaltungen/3013583/2026/12/05/begehba
  rer-adventskalender
 END:VEVENT
 BEGIN:VEVENT
+UID:lauchhammer-event-2124462@amtsfeed.de
+DTSTAMP:20261201T211551Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Treffpunkt Bürgertheater
+URL:https://www.lauchhammer.de/veranstaltungen/2124462/2026/12/07/treffpu
+ nkt-buergertheater
+END:VEVENT
+BEGIN:VEVENT
+UID:lauchhammer-event-2124466@amtsfeed.de
+DTSTAMP:20261201T211551Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Treffpunkt Bürgertheater
+URL:https://www.lauchhammer.de/veranstaltungen/2124466/2026/12/07/treffpu
+ nkt-buergertheater
+END:VEVENT
+BEGIN:VEVENT
 UID:lauchhammer-event-3006946@amtsfeed.de
 DTSTAMP:20261117T120125Z
 DTSTART;VALUE=DATE:20261209
@@ -714,6 +714,15 @@ URL:https://www.lauchhammer.de/veranstaltungen/2925548/2026/12/12/abba-ab
  alance-the-show
 END:VEVENT
 BEGIN:VEVENT
+UID:lauchhammer-event-3018399@amtsfeed.de
+DTSTAMP:20261201T211551Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Begehbarer Adventskalender in der LIE A SON-Apotheke
+URL:https://www.lauchhammer.de/veranstaltungen/3018399/2026/12/12/begehba
+ rer-adventskalender-in-der-lie-a-son-apotheke
+END:VEVENT
+BEGIN:VEVENT
 UID:lauchhammer-event-2558944@amtsfeed.de
 DTSTAMP:20261119T114929Z
 DTSTART;VALUE=DATE:20261216
@@ -748,6 +757,15 @@ DTEND;VALUE=DATE:20261226
 SUMMARY:Gruppentreffen Selbsthilfegruppe Multiple Sklerose
 URL:https://www.lauchhammer.de/veranstaltungen/2918359/2026/12/25/gruppen
  treffen-selbsthilfegruppe-multiple-sklerose
+END:VEVENT
+BEGIN:VEVENT
+UID:lauchhammer-event-3018400@amtsfeed.de
+DTSTAMP:20261201T211551Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Kinderdisco
+URL:https://www.lauchhammer.de/veranstaltungen/3018400/2027/01/03/kinderd
+ isco
 END:VEVENT
 BEGIN:VEVENT
 UID:lauchhammer-event-2989087@amtsfeed.de

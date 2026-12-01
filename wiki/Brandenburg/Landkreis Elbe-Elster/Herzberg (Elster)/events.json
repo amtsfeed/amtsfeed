@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T12:27:50.979Z",
+  "updatedAt": "2026-12-01T21:12:02.070Z",
   "items": [
     {
       "id": "2849506",
@@ -770,22 +770,6 @@
       "updatedAt": "2026-11-06T10:58:04.080Z"
     },
     {
-      "id": "2477269",
-      "title": "Seniorencaf&egrave;",
-      "url": "https://www.herzberg-elster.de/veranstaltungen/2477269/2027/11/24/seniorencafè",
-      "startDate": "2027-11-24T10:00:00.000Z",
-      "fetchedAt": "2026-05-08T18:34:29.680Z",
-      "updatedAt": "2026-11-24T13:48:44.190Z"
-    },
-    {
-      "id": "2439631",
-      "title": "Sprach-Caf&egrave;",
-      "url": "https://www.herzberg-elster.de/veranstaltungen/2439631/2027/11/24/sprach-cafè",
-      "startDate": "2027-11-24T16:00:00.000Z",
-      "fetchedAt": "2026-05-08T18:34:29.680Z",
-      "updatedAt": "2026-11-24T13:48:44.190Z"
-    },
-    {
       "id": "2331049",
       "title": "Wochenmarkt",
       "url": "https://www.herzberg-elster.de/veranstaltungen/2331049/2027/11/25/wochenmarkt",
@@ -800,6 +784,22 @@
       "startDate": "2027-11-27T06:30:00.000Z",
       "fetchedAt": "2026-05-08T18:34:29.680Z",
       "updatedAt": "2026-11-27T12:27:50.970Z"
+    },
+    {
+      "id": "2477269",
+      "title": "Seniorencaf&egrave;",
+      "url": "https://www.herzberg-elster.de/veranstaltungen/2477269/2027/12/01/seniorencafè",
+      "startDate": "2027-12-01T10:00:00.000Z",
+      "fetchedAt": "2026-05-08T18:34:29.680Z",
+      "updatedAt": "2026-12-01T21:12:02.062Z"
+    },
+    {
+      "id": "2439631",
+      "title": "Sprach-Caf&egrave;",
+      "url": "https://www.herzberg-elster.de/veranstaltungen/2439631/2027/12/01/sprach-cafè",
+      "startDate": "2027-12-01T16:00:00.000Z",
+      "fetchedAt": "2026-05-08T18:34:29.680Z",
+      "updatedAt": "2026-12-01T21:12:02.062Z"
     }
   ]
 }

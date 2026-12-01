@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-11-30T13:53:42.808Z",
+  "updatedAt": "2026-12-01T21:16:36.498Z",
   "items": [
+    {
+      "id": "1318328",
+      "title": "Einweihung Friedrich-Ludwig-Jahn-Straße in Brück",
+      "url": "https://www.amt-brueck.de/news/1/1318328/nachrichten/einweihung-friedrich-ludwig-jahn-strasse-in-brueck.html",
+      "fetchedAt": "2026-12-01T21:16:36.490Z",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T21:16:36.490Z"
+    },
+    {
+      "id": "1318302",
+      "title": "Brücker Adventskalender",
+      "url": "https://www.amt-brueck.de/news/1/1318302/nachrichten/bruecker-adventskalender.html",
+      "fetchedAt": "2026-12-01T21:16:36.490Z",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T21:16:36.490Z"
+    },
     {
       "id": "1317807",
       "title": "Nächtliche Bauarbeiten im Bereich Bf Borkheide am 02./03.12.2026 von 22:00-05:00 Uhr",
@@ -32,6 +48,14 @@
       "fetchedAt": "2026-11-30T13:53:42.798Z",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "updatedAt": "2026-11-30T13:53:42.798Z"
+    },
+    {
+      "id": "1317898",
+      "title": "Weihnachtsgrüße aus der Vergangenheit",
+      "url": "https://www.amt-brueck.de/news/1/1317898/nachrichten/weihnachtsgruesse-aus-der-vergangenheit.html",
+      "fetchedAt": "2026-12-01T21:16:36.490Z",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "updatedAt": "2026-12-01T21:16:36.490Z"
     },
     {
       "id": "1312153",
@@ -1324,10 +1348,18 @@
     {
       "id": "882535",
       "title": "Prüftag für Blutdruckmessgeräte",
-      "url": "https://www.amt-brueck.de/news/1/882535/nachrichten/prüftag-für-blutdruckmessgeräte.html",
+      "url": "https://www.amt-brueck.de/news/1/882535/nachrichten/prueftag-fuer-blutdruckmessgeraete.html",
       "fetchedAt": "2026-05-06T11:35:11.177Z",
       "publishedAt": "2023-11-13T00:00:00.000Z",
-      "updatedAt": "2026-05-06T12:30:09.254Z"
+      "updatedAt": "2026-12-01T21:16:36.490Z"
+    },
+    {
+      "id": "881982",
+      "title": "Gewerbegebiet Brück-Linthe jetzt mit Busanbindung",
+      "url": "https://www.amt-brueck.de/news/1/881982/nachrichten/gewerbegebiet-brueck-linthe-jetzt-mit-busanbindung.html",
+      "fetchedAt": "2026-12-01T21:16:36.490Z",
+      "publishedAt": "2023-11-10T00:00:00.000Z",
+      "updatedAt": "2026-12-01T21:16:36.490Z"
     }
   ]
 }

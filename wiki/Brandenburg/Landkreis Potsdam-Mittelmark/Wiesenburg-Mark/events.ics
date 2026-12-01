@@ -1355,26 +1355,6 @@ URL:https://www.wiesenburgmark.de/veranstaltungen/3001718/2026/11/29/adve
  ntsmarkt-in-reetz--gemeinsam-in-die-weihnachtszeit
 END:VEVENT
 BEGIN:VEVENT
-UID:wiesenburg-mark-event-2384478@amtsfeed.de
-DTSTAMP:20261124T135542Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:DRK - Stuhlgymnastik (2 Kurse a&acute\; 1 Stunde)
-URL:https://www.wiesenburgmark.de/veranstaltungen/2384478/2026/11/30/drk-
- stuhlgymnastik-2-kurse-a-1-stunde
-END:VEVENT
-BEGIN:VEVENT
-UID:wiesenburg-mark-event-2915098@amtsfeed.de
-DTSTAMP:20261124T135542Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Kreativer Kindertanz für alle Kinder zwischen 4 und 6 Jahren mit
-  Tanz- und Theaterpädagogin Nina Stemberger
-URL:https://www.wiesenburgmark.de/veranstaltungen/2915098/2026/11/30/krea
- tiver-kindertanz-fuer-alle-kinder-zwischen-4-und-6-jahren-mit-tanz-und-th
- eaterpaedagogin-nina-stemberger
-END:VEVENT
-BEGIN:VEVENT
 UID:wiesenburg-mark-event-2973359@amtsfeed.de
 DTSTAMP:20261028T095155Z
 DTSTART;VALUE=DATE:20261130
@@ -1585,6 +1565,26 @@ URL:https://www.wiesenburgmark.de/veranstaltungen/3015395/2026/12/05/mit-
  der-schmalspurbahn-zum-nikolaus-2026-im-bahnhof-magdeburgerforth
 END:VEVENT
 BEGIN:VEVENT
+UID:wiesenburg-mark-event-2384478@amtsfeed.de
+DTSTAMP:20261201T211716Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:DRK - Stuhlgymnastik (2 Kurse a&acute\; 1 Stunde)
+URL:https://www.wiesenburgmark.de/veranstaltungen/2384478/2026/12/07/drk-
+ stuhlgymnastik-2-kurse-a-1-stunde
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-2915098@amtsfeed.de
+DTSTAMP:20261201T211716Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Kreativer Kindertanz für alle Kinder zwischen 4 und 6 Jahren mit
+  Tanz- und Theaterpädagogin Nina Stemberger
+URL:https://www.wiesenburgmark.de/veranstaltungen/2915098/2026/12/07/krea
+ tiver-kindertanz-fuer-alle-kinder-zwischen-4-und-6-jahren-mit-tanz-und-th
+ eaterpaedagogin-nina-stemberger
+END:VEVENT
+BEGIN:VEVENT
 UID:wiesenburg-mark-event-2928758@amtsfeed.de
 DTSTAMP:20261028T095155Z
 DTSTART;VALUE=DATE:20261211
@@ -1612,6 +1612,15 @@ SUMMARY:Herzliche Einladung der Grundschule Wiesenburg/Mark - Fledermäus
 URL:https://www.wiesenburgmark.de/veranstaltungen/3001869/2026/12/11/herz
  liche-einladung-der-grundschule-wiesenburg-mark-fledermaeuse-feiern-weihn
  achten-in-der-alten-wiesenburger-brauerei
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-3018388@amtsfeed.de
+DTSTAMP:20261201T211716Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Weihnachtsmarkt in Medewitz
+URL:https://www.wiesenburgmark.de/veranstaltungen/3018388/2026/12/12/weih
+ nachtsmarkt-in-medewitz
 END:VEVENT
 BEGIN:VEVENT
 UID:wiesenburg-mark-event-2889585@amtsfeed.de
@@ -1648,6 +1657,16 @@ DTEND;VALUE=DATE:20261214
 SUMMARY:Weihnachtskonzert "Chor am Burgwall" Görzke
 URL:https://www.wiesenburgmark.de/veranstaltungen/3001851/2026/12/13/weih
  nachtskonzert-quotchor-am-burgwall-quot-goerzke
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-3018390@amtsfeed.de
+DTSTAMP:20261201T211716Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Kreativworkshop für Senioren im Rahmen des Projekts „Pflege vo
+ r Ort“
+URL:https://www.wiesenburgmark.de/veranstaltungen/3018390/2026/12/14/krea
+ tivworkshop-fuer-senioren-im-rahmen-des-projekts-pflege-vor-ort
 END:VEVENT
 BEGIN:VEVENT
 UID:wiesenburg-mark-event-2973376@amtsfeed.de

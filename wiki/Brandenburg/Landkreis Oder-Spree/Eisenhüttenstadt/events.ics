@@ -1670,19 +1670,6 @@ URL:https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/
  D=11&amp\;FID=2852.1963.1
 END:VEVENT
 BEGIN:VEVENT
-UID:https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp\;object=t
- x%2C2852.4&amp\;ModID=11&amp\;kat=&amp\;kuo=1&amp\;ort=0&amp\;vo=0&amp\;v
- a=0&amp\;call=0&amp\;bn=0&amp\;sfodddrt=0&amp\;sfvort=0&amp\;sfreg=0&amp\
- ;sfort=0&amp\;k_sub=0&amp\;La=1@amtsfeed.de
-DTSTAMP:20261130T135319Z
-DTSTART:20261130T135319Z
-SUMMARY:Veranstaltungen
-URL:https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp\;object=t
- x%2C2852.4&amp\;ModID=11&amp\;kat=&amp\;kuo=1&amp\;ort=0&amp\;vo=0&amp\;v
- a=0&amp\;call=0&amp\;bn=0&amp\;sfodddrt=0&amp\;sfvort=0&amp\;sfreg=0&amp\
- ;sfort=0&amp\;k_sub=0&amp\;La=1
-END:VEVENT
-BEGIN:VEVENT
 UID:eisenhuettenstadt-event-2852-2034-1@amtsfeed.de
 DTSTAMP:20261120T114817Z
 DTSTART;VALUE=DATE:20261201
@@ -1708,6 +1695,19 @@ LOCATION:dem sich alle wohlfühlen.   Bereits in vier Workshops haben Kit
  mber 2026 um 15 Uhr geht es für alle Anderen los! An diesem Tag bedanken
   sich der Eisenhüttenstädter Bürgermeister und das Museumsteam bei den
   fünf Einrichtungen die den Auftakt gemacht haben
+END:VEVENT
+BEGIN:VEVENT
+UID:https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp\;object=t
+ x%2C2852.4&amp\;ModID=11&amp\;kat=&amp\;kuo=1&amp\;ort=0&amp\;vo=0&amp\;v
+ a=0&amp\;call=0&amp\;bn=0&amp\;sfodddrt=0&amp\;sfvort=0&amp\;sfreg=0&amp\
+ ;sfort=0&amp\;k_sub=0&amp\;La=1@amtsfeed.de
+DTSTAMP:20261201T211616Z
+DTSTART:20261201T211616Z
+SUMMARY:Veranstaltungen
+URL:https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp\;object=t
+ x%2C2852.4&amp\;ModID=11&amp\;kat=&amp\;kuo=1&amp\;ort=0&amp\;vo=0&amp\;v
+ a=0&amp\;call=0&amp\;bn=0&amp\;sfodddrt=0&amp\;sfvort=0&amp\;sfreg=0&amp\
+ ;sfort=0&amp\;k_sub=0&amp\;La=1
 END:VEVENT
 BEGIN:VEVENT
 UID:eisenhuettenstadt-event-2852-1998-1@amtsfeed.de
@@ -1906,6 +1906,17 @@ SUMMARY:Snowy und die Pinguin-Bande
 URL:https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/
  Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/Snowy-und-die-Pinguin-
  Bande.php?ModID=11&amp\;FID=2852.2023.1
+LOCATION:Friedrich-Wolf-Theater
+END:VEVENT
+BEGIN:VEVENT
+UID:eisenhuettenstadt-event-2852-2048-1@amtsfeed.de
+DTSTAMP:20261201T211616Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Snowy und die Pinguin-Bande
+URL:https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/
+ Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/Snowy-und-die-Pinguin-
+ Bande.php?ModID=11&amp\;FID=2852.2048.1
 LOCATION:Friedrich-Wolf-Theater
 END:VEVENT
 BEGIN:VEVENT

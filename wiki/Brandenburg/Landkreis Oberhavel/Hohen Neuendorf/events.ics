@@ -1274,6 +1274,15 @@ URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
  berliner-dinner-lesung-mit-musik
 END:VEVENT
 BEGIN:VEVENT
+UID:hohen-neuendorf-event-treffpunkt-kulturbahnhof-1@amtsfeed.de
+DTSTAMP:20261201T211521Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Treffpunkt Kulturbahnhof
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ treffpunkt-kulturbahnhof-1
+END:VEVENT
+BEGIN:VEVENT
 UID:hohen-neuendorf-event-weihnachtskonzert-lautet-die-glocken@amtsfeed.d
  e
 DTSTAMP:20261130T135205Z

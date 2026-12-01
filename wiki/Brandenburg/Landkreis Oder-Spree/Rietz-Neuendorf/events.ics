@@ -695,13 +695,13 @@ URL:https://www.rietz-neuendorf.de/Leben-Freizeit/Veranstaltungen/Verband
 END:VEVENT
 BEGIN:VEVENT
 UID:rietz-neuendorf-event-3728-910-1@amtsfeed.de
-DTSTAMP:20261127T123150Z
+DTSTAMP:20261201T211628Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:Mitgliederversammlung der Jagdgenoissenschaft Groß Rietz
+SUMMARY:Mitgliederversammlung der Jagdgenossenschaft Groß Rietz
 URL:https://www.rietz-neuendorf.de/Leben-Freizeit/Veranstaltungen/Mitglie
- derversammlung-der-Jagdgenoissenschaft-Gro%C3%9F-Rietz.php?object=tx\,372
- 8.4.1&ModID=11&FID=3728.910.1&NavID=3728.15&sfreg=1
+ derversammlung-der-Jagdgenossenschaft-Gro%C3%9F-Rietz.php?object=tx\,3728
+ .4.1&ModID=11&FID=3728.910.1&NavID=3728.15&sfreg=1
 END:VEVENT
 BEGIN:VEVENT
 UID:rietz-neuendorf-event-3728-890-1@amtsfeed.de
@@ -772,6 +772,16 @@ SUMMARY:Sorglos im Alter
 URL:https://www.rietz-neuendorf.de/Leben-Freizeit/Veranstaltungen/Sorglos
  -im-Alter.php?object=tx\,3728.4.1&ModID=11&FID=3728.898.1&NavID=3728.15&s
  freg=1
+END:VEVENT
+BEGIN:VEVENT
+UID:rietz-neuendorf-event-3728-911-1@amtsfeed.de
+DTSTAMP:20261201T211628Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:zentrales Kinderfest der Gemeinde
+URL:https://www.rietz-neuendorf.de/Leben-Freizeit/Veranstaltungen/zentral
+ es-Kinderfest-der-Gemeinde.php?object=tx\,3728.4.1&ModID=11&FID=3728.911.
+ 1&NavID=3728.15&sfreg=1
 END:VEVENT
 BEGIN:VEVENT
 UID:rietz-neuendorf-event-3728-896-1@amtsfeed.de

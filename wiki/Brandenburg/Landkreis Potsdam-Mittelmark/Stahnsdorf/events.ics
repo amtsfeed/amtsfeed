@@ -457,14 +457,6 @@ SUMMARY:Weiterdenken ─ Jugendgruppe Denksport
 URL:http://www.denksport-verein.de/
 END:VEVENT
 BEGIN:VEVENT
-UID:stahnsdorf-event-6a033acb@amtsfeed.de
-DTSTAMP:20261107T102404Z
-DTSTART:20261104T180000Z
-SUMMARY:Kreativtreff
-URL:https://stahnsdorf.de/aktuell-informativ/veranstaltungen/veranstaltun
- gskalender/
-END:VEVENT
-BEGIN:VEVENT
 UID:stahnsdorf-event-6ad74632@amtsfeed.de
 DTSTAMP:20261029T101041Z
 DTSTART:20261106T170000Z
@@ -823,14 +815,6 @@ URL:https://stahnsdorf.de/../stahnsdorf-umgebung/kommunale-einrichtungen/
  bibliothek/veranstaltungen.html
 END:VEVENT
 BEGIN:VEVENT
-UID:stahnsdorf-event-6ab3a16f@amtsfeed.de
-DTSTAMP:20261029T101041Z
-DTSTART:20261128T140000Z
-SUMMARY:Denksport-Nachmittag
-URL:https://stahnsdorf.de/../images/pictures/veranstaltungen/buergerhaeus
- er/20260923-denksportnachmittage_q426.png
-END:VEVENT
-BEGIN:VEVENT
 UID:stahnsdorf-event-6af2ff15@amtsfeed.de
 DTSTAMP:20261112T112625Z
 DTSTART:20261128T140000Z
@@ -905,6 +889,14 @@ URL:https://stahnsdorf.de/veranstaltungskalender/advent/lebendiger-advent
  skalender-2026-stahnsdorf-weihnachtlich-erleben.html
 END:VEVENT
 BEGIN:VEVENT
+UID:stahnsdorf-event-6a033acb@amtsfeed.de
+DTSTAMP:20261201T211707Z
+DTSTART:20261202T180000Z
+SUMMARY:Kreativtreff
+URL:https://stahnsdorf.de/aktuell-informativ/veranstaltungen/veranstaltun
+ gskalender/
+END:VEVENT
+BEGIN:VEVENT
 UID:stahnsdorf-event-6af18bee@amtsfeed.de
 DTSTAMP:20261109T114526Z
 DTSTART:20261204T163000Z
@@ -967,6 +959,14 @@ URL:https://stahnsdorf.de/aktuell-informativ/veranstaltungen/veranstaltun
  gskalender/
 END:VEVENT
 BEGIN:VEVENT
+UID:stahnsdorf-event-6ab3a16f@amtsfeed.de
+DTSTAMP:20261201T211707Z
+DTSTART:20261212T140000Z
+SUMMARY:Denksport-Nachmittag
+URL:https://stahnsdorf.de/../images/pictures/veranstaltungen/buergerhaeus
+ er/20260923-denksportnachmittage_q426.png
+END:VEVENT
+BEGIN:VEVENT
 UID:stahnsdorf-event-6af18d04@amtsfeed.de
 DTSTAMP:20261112T112625Z
 DTSTART:20261212T163000Z
@@ -981,5 +981,41 @@ DTSTART:20261212T163000Z
 SUMMARY:Lebendiger Adventskalender: Weihnachtlicher Denksportnachmittag
 URL:https://stahnsdorf.de/../images/pictures/veranstaltungen/buergerhaeus
  er/denksportverein-termine-dezember-2026.jpg
+END:VEVENT
+BEGIN:VEVENT
+UID:stahnsdorf-event-6b0d5afe@amtsfeed.de
+DTSTAMP:20261201T211707Z
+DTSTART:20270119T160000Z
+SUMMARY:Vortrag: Vom Industriezeitalter zur digitalen Sichtbarkeit ─ Mo
+ dernes Marketing für Unternehmen der Region
+URL:https://stahnsdorf.de/aktuell-informativ/veranstaltungen/veranstaltun
+ gskalender/
+END:VEVENT
+BEGIN:VEVENT
+UID:stahnsdorf-event-6b0d5bf3@amtsfeed.de
+DTSTAMP:20261201T211707Z
+DTSTART:20270119T160000Z
+SUMMARY:Vortrag: Vom Industriezeitalter zur digitalen Sichtbarkeit ─ Mo
+ dernes Marketing für Unternehmen der Region
+URL:https://stahnsdorf.de/aktuell-informativ/veranstaltungen/veranstaltun
+ gskalender/
+END:VEVENT
+BEGIN:VEVENT
+UID:stahnsdorf-event-6b0d5c24@amtsfeed.de
+DTSTAMP:20261201T211707Z
+DTSTART:20270216T160000Z
+SUMMARY:Vortrag: Digitalisierung und Nachhaltigkeit der Bodenabfertigung 
+ an Flughäfen
+URL:https://stahnsdorf.de/aktuell-informativ/veranstaltungen/veranstaltun
+ gskalender/
+END:VEVENT
+BEGIN:VEVENT
+UID:stahnsdorf-event-6b0d5bfb@amtsfeed.de
+DTSTAMP:20261201T211707Z
+DTSTART:20270216T160000Z
+SUMMARY:Vortrag: Digitalisierung und Nachhaltigkeit der Bodenabfertigung 
+ an Flughäfen
+URL:https://stahnsdorf.de/aktuell-informativ/veranstaltungen/veranstaltun
+ gskalender/
 END:VEVENT
 END:VCALENDAR

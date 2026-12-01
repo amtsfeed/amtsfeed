@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:05:59.171Z",
+  "updatedAt": "2026-12-01T21:16:15.160Z",
   "items": [
     {
       "id": "beeskow-event-28414:0",
@@ -8570,6 +8570,16 @@
       "updatedAt": "2026-11-14T10:35:38.008Z"
     },
     {
+      "id": "beeskow-event-99242445",
+      "title": "Tanztee mit Ronny Gander",
+      "url": "https://burg-beeskow.reservix.de/",
+      "startDate": "2027-04-18T14:30:00.000Z",
+      "endDate": "2027-04-18T18:00:00.000Z",
+      "location": "Burg Beeskow, Konzertsaal",
+      "fetchedAt": "2026-12-01T21:16:15.151Z",
+      "updatedAt": "2026-12-01T21:16:15.151Z"
+    },
+    {
       "id": "beeskow-event-99236567",
       "title": "Stunde für Kreative und Buchliebhaber",
       "url": "https://www.beeskow.de/beeskow-erleben/veranstaltungen/",
@@ -8909,6 +8919,16 @@
       "updatedAt": "2026-11-14T10:35:38.008Z"
     },
     {
+      "id": "beeskow-event-99242444",
+      "title": "Oper Oder Spree 2027 - Operngala  - Internationaler Opernkurs (Kopie)",
+      "url": "https://operoderspree.reservix.de",
+      "startDate": "2027-08-13T20:00:00.000Z",
+      "endDate": "2027-08-13T22:30:00.000Z",
+      "location": "Burg Beeskow, Burghof",
+      "fetchedAt": "2026-12-01T21:16:15.151Z",
+      "updatedAt": "2026-12-01T21:16:15.151Z"
+    },
+    {
       "id": "beeskow-event-99236571",
       "title": "Stunde für Kreative und Buchliebhaber",
       "url": "https://www.beeskow.de/beeskow-erleben/veranstaltungen/",
@@ -8927,6 +8947,26 @@
       "location": "Kupferschmiede Beeskow e.V.",
       "fetchedAt": "2026-11-14T10:35:38.008Z",
       "updatedAt": "2026-11-14T10:35:38.008Z"
+    },
+    {
+      "id": "beeskow-event-99242331",
+      "title": "Oper Oder Spree 2027 - Im weißen Rössl",
+      "url": "https://operoderspree.reservix.de/",
+      "startDate": "2027-08-26T20:00:00.000Z",
+      "endDate": "2027-08-26T22:30:00.000Z",
+      "location": "Burg Beeskow, Burghof",
+      "fetchedAt": "2026-12-01T21:16:15.151Z",
+      "updatedAt": "2026-12-01T21:16:15.151Z"
+    },
+    {
+      "id": "beeskow-event-99242332",
+      "title": "Oper Oder Spree 2027 - Im weißen Rössl",
+      "url": "https://operoderspree.reservix.de/",
+      "startDate": "2027-08-27T20:00:00.000Z",
+      "endDate": "2027-08-27T22:30:00.000Z",
+      "location": "Burg Beeskow, Burghof",
+      "fetchedAt": "2026-12-01T21:16:15.151Z",
+      "updatedAt": "2026-12-01T21:16:15.151Z"
     },
     {
       "id": "beeskow-event-99236583",
@@ -9117,6 +9157,16 @@
       "location": "Kupferschmiede Beeskow e.V.",
       "fetchedAt": "2026-11-29T12:05:59.159Z",
       "updatedAt": "2026-11-29T12:05:59.159Z"
+    },
+    {
+      "id": "beeskow-event-99236563",
+      "title": "Bücherkreis",
+      "url": "https://www.beeskow.de/beeskow-erleben/veranstaltungen/",
+      "startDate": "2027-12-01T10:00:00.000Z",
+      "endDate": "2027-12-01T11:30:00.000Z",
+      "location": "Kupferschmiede Beeskow e.V.",
+      "fetchedAt": "2026-12-01T21:16:15.151Z",
+      "updatedAt": "2026-12-01T21:16:15.151Z"
     }
   ]
 }

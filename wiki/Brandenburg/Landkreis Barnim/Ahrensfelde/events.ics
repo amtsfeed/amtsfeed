@@ -2534,13 +2534,14 @@ LOCATION:Ortsteilzentrum Lindenberg\, Karl-Marx-Straße 20e\, 16356 Ahren
 END:VEVENT
 BEGIN:VEVENT
 UID:ahrensfelde-event-900004776@amtsfeed.de
-DTSTAMP:20260913T082116Z
+DTSTAMP:20261201T211041Z
 DTSTART:20261207T180000Z
 SUMMARY:öffentliche Sitzung des Hauptausschusses
 URL:https://www.ahrensfelde.de/regional/veranstaltungen/oeffentliche-sitz
  ung-des-hauptausschusses-900004776-30601.html
-LOCATION:16356 Ahrensfelde\, Orts- und Gemeindezentrum Ahrensfelde\, Lind
- enberger Straße 1 B\, OT Ahrensfelde (Zugang über den Rathausplatz)
+DESCRIPTION:Zur Tagesordnung
+LOCATION:16356 Ahrensfelde\, Rathaus (Hintereingang)\, Versammlungsraum
+  Raum Nr.106\, Lindenberger Straße 1\, OT Ahrensfelde
 END:VEVENT
 BEGIN:VEVENT
 UID:ahrensfelde-event-900005106@amtsfeed.de
@@ -2876,6 +2877,16 @@ LOCATION:16356 Ahrensfelde\, Orts- und Gemeindezentrum Ahrensfelde\, Lind
  enberger Straße 1 B\, OT Ahrensfelde (Zugang über den Rathausplatz)
 END:VEVENT
 BEGIN:VEVENT
+UID:ahrensfelde-event-900005143@amtsfeed.de
+DTSTAMP:20261201T211041Z
+DTSTART:20270128T180000Z
+SUMMARY:öffentliche Sitzung des Ortsbeirates Lindenberg
+URL:https://www.ahrensfelde.de/regional/veranstaltungen/oeffentliche-sitz
+ ung-des-ortsbeirates-lindenberg-900005143-30601.html
+LOCATION:16356 Ahrensfelde\, Ortszentrum\, Karl-Marx-Straße 20 E\, OT
+  Lindenberg
+END:VEVENT
+BEGIN:VEVENT
 UID:ahrensfelde-event-900005139@amtsfeed.de
 DTSTAMP:20261125T125941Z
 DTSTART:20270129T160000Z
@@ -2932,29 +2943,6 @@ DESCRIPTION:❄️ Unser Winterferienprogramm ist da! ❄️Du hast noch
   05.02.2027\n📩 Anmeldung: unter diesem Link\n\n👉 Schau dir den Flye
  r an und sichere dir schnell deinen Platz. Wir freuen uns auf dich!\n\nTe
  ilnahme ab 10 Jahren (außer Donnerstag)
-LOCATION:Jugendclub Ahrensfelde\, Lindenberger Straße 9\, 16356 Ahrensfe
- lde
-END:VEVENT
-BEGIN:VEVENT
-UID:ahrensfelde-event-900005137@amtsfeed.de
-DTSTAMP:20261127T122646Z
-DTSTART:20270202T080000Z
-DTEND:20270202T130000Z
-SUMMARY:Fun Jump Bernau – Mit Anmeldung (ab 10)
-URL:https://www.ahrensfelde.de/regional/veranstaltungen/fun-jump-bernau-m
- it-anmeldung-ab-10--900005137-30601.html
-DESCRIPTION:Am Dienstag geht es hoch hinaus! Im Fun Jump Bernau können w
- ir uns auf den verschiedenen Trampolinen richtig austoben. Springen\, bal
- ancieren und kleine Herausforderungen sorgen für jede Menge Bewegung\, S
- paß und gute Laune.\nNehmt bitte Fun Jump Socken oder 3 € für neue So
- cken mit.\n\nBitte füllt die Anmeldung nur zusammen mit euren Eltern aus
- . Da das Angebot eine begrenzte Kapazität hat (30 Personen)\, bitten wir
-  um möglichst zeitnahe Anmeldung (spätestens am 17.01.2027). Eine Minde
- stteilnehmerzahl von 12 Personen ist für dieses Angebot erforderlich. \
- n\nIm Teilnehmerbeitrag sind enthalten: Hin- und Rückfahrt mit den öffe
- ntlichen Verkehrsmitteln und Eintritt für 90 Minuten im Fun Jump Bernau.
- \n\nAlle wichtigen Informationen findet ihr in der Beschreibung.\n\nWir f
- reuen uns auf Euch!\n\nEuer Team von der Jugendarbeit Ahrensfelde
 LOCATION:Jugendclub Ahrensfelde\, Lindenberger Straße 9\, 16356 Ahrensfe
  lde
 END:VEVENT

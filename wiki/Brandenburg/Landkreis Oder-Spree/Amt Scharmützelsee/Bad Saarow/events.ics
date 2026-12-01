@@ -1541,9 +1541,9 @@ URL:https://www.scharmuetzelsee.de/event/schwarzblonde-weihnacht-im-theat
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
-DTSTAMP:20261130T135301Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTAMP:20261201T211608Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
 SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
 URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
  ad-saarow
@@ -1617,6 +1617,16 @@ DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:SATAMAs Christmas Crime Night
 URL:https://www.scharmuetzelsee.de/event/satamas-christmas-crime-night
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-weihnachtsmarkt-im-biergarten-goebel-am-scharmuetzels
+ ee@amtsfeed.de
+DTSTAMP:20261201T211608Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Weihnachtsmarkt im Biergarten Göbel am Scharmützelsee
+URL:https://www.scharmuetzelsee.de/event/weihnachtsmarkt-im-biergarten-go
+ ebel-am-scharmuetzelsee
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-movie-night-im-spa@amtsfeed.de

@@ -7783,6 +7783,15 @@ URL:https://www.beeskow.de/beeskow-erleben/veranstaltungen/
 LOCATION:Kupferschmiede Beeskow e.V.
 END:VEVENT
 BEGIN:VEVENT
+UID:beeskow-event-99242445@amtsfeed.de
+DTSTAMP:20261201T211615Z
+DTSTART:20270418T143000Z
+DTEND:20270418T180000Z
+SUMMARY:Tanztee mit Ronny Gander
+URL:https://burg-beeskow.reservix.de/
+LOCATION:Burg Beeskow\, Konzertsaal
+END:VEVENT
+BEGIN:VEVENT
 UID:beeskow-event-99236567@amtsfeed.de
 DTSTAMP:20261114T103538Z
 DTSTART:20270420T100000Z
@@ -8094,6 +8103,16 @@ URL:https://www.beeskow.de/beeskow-erleben/veranstaltungen/
 LOCATION:Kupferschmiede Beeskow e.V.
 END:VEVENT
 BEGIN:VEVENT
+UID:beeskow-event-99242444@amtsfeed.de
+DTSTAMP:20261201T211615Z
+DTSTART:20270813T200000Z
+DTEND:20270813T223000Z
+SUMMARY:Oper Oder Spree 2027 - Operngala  - Internationaler Opernkurs (Ko
+ pie)
+URL:https://operoderspree.reservix.de
+LOCATION:Burg Beeskow\, Burghof
+END:VEVENT
+BEGIN:VEVENT
 UID:beeskow-event-99236571@amtsfeed.de
 DTSTAMP:20261114T103538Z
 DTSTART:20270817T100000Z
@@ -8110,6 +8129,24 @@ DTEND:20270824T150000Z
 SUMMARY:Treff BibKa: Spielestündchen
 URL:https://www.beeskow.de/beeskow-erleben/veranstaltungen/
 LOCATION:Kupferschmiede Beeskow e.V.
+END:VEVENT
+BEGIN:VEVENT
+UID:beeskow-event-99242331@amtsfeed.de
+DTSTAMP:20261201T211615Z
+DTSTART:20270826T200000Z
+DTEND:20270826T223000Z
+SUMMARY:Oper Oder Spree 2027 - Im weißen Rössl
+URL:https://operoderspree.reservix.de/
+LOCATION:Burg Beeskow\, Burghof
+END:VEVENT
+BEGIN:VEVENT
+UID:beeskow-event-99242332@amtsfeed.de
+DTSTAMP:20261201T211615Z
+DTSTART:20270827T200000Z
+DTEND:20270827T223000Z
+SUMMARY:Oper Oder Spree 2027 - Im weißen Rössl
+URL:https://operoderspree.reservix.de/
+LOCATION:Burg Beeskow\, Burghof
 END:VEVENT
 BEGIN:VEVENT
 UID:beeskow-event-99236583@amtsfeed.de
@@ -8283,6 +8320,15 @@ DTSTART:20271129T170000Z
 DTEND:20271129T173000Z
 SUMMARY:Die Welt der Onleihe – elektronische Medien erklärt und vorgef
  ührt
+URL:https://www.beeskow.de/beeskow-erleben/veranstaltungen/
+LOCATION:Kupferschmiede Beeskow e.V.
+END:VEVENT
+BEGIN:VEVENT
+UID:beeskow-event-99236563@amtsfeed.de
+DTSTAMP:20261201T211615Z
+DTSTART:20271201T100000Z
+DTEND:20271201T113000Z
+SUMMARY:Bücherkreis
 URL:https://www.beeskow.de/beeskow-erleben/veranstaltungen/
 LOCATION:Kupferschmiede Beeskow e.V.
 END:VEVENT

@@ -1400,15 +1400,6 @@ URL:https://www.oberkraemer.de/veranstaltungen/2999219/2026/11/29/einscha
  lten-des-boetzower-weihnachtsbaumes
 END:VEVENT
 BEGIN:VEVENT
-UID:oberkraemer-event-2855689@amtsfeed.de
-DTSTAMP:20261124T135319Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:Die Montagshelden - Gymnastik & Bewegung
-URL:https://www.oberkraemer.de/veranstaltungen/2855689/2026/11/30/die-mon
- tagshelden-gymnastik-bewegung
-END:VEVENT
-BEGIN:VEVENT
 UID:oberkraemer-event-2962225@amtsfeed.de
 DTSTAMP:20261028T094920Z
 DTSTART;VALUE=DATE:20261130
@@ -1640,6 +1631,15 @@ DTEND;VALUE=DATE:20261207
 SUMMARY:Adventsbrunch
 URL:https://www.oberkraemer.de/veranstaltungen/2988866/2026/12/06/advents
  brunch
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-2855689@amtsfeed.de
+DTSTAMP:20261201T211531Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Die Montagshelden - Gymnastik & Bewegung
+URL:https://www.oberkraemer.de/veranstaltungen/2855689/2026/12/07/die-mon
+ tagshelden-gymnastik-bewegung
 END:VEVENT
 BEGIN:VEVENT
 UID:oberkraemer-event-2855780@amtsfeed.de

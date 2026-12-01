@@ -1928,4 +1928,19 @@ DTSTART:20261204T120000Z
 SUMMARY:Eberswalder Weihnachtsmarkt 2026
 URL:https://www.eberswalde.de/termine/eberswalder-weihnachtsmarkt-2026-8
 END:VEVENT
+BEGIN:VEVENT
+UID:aschenputtel-4@amtsfeed.de
+DTSTAMP:20261201T211051Z
+DTSTART:20261204T140000Z
+SUMMARY:Aschenputtel
+URL:https://www.eberswalde.de/termine/aschenputtel-4
+END:VEVENT
+BEGIN:VEVENT
+UID:vorweihnachtliche-signier-lesestunde@amtsfeed.de
+DTSTAMP:20261201T211051Z
+DTSTART:20261204T160000Z
+SUMMARY:VORWEIHNACHTLICHE SIGNIER- & LESESTUNDE
+URL:https://www.eberswalde.de/termine/vorweihnachtliche-signier-lesestund
+ e
+END:VEVENT
 END:VCALENDAR

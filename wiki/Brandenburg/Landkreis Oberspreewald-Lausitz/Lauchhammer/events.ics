@@ -541,15 +541,6 @@ URL:https://www.lauchhammer.de/veranstaltungen/2873284/2026/11/27/wichtel
  fest
 END:VEVENT
 BEGIN:VEVENT
-UID:lauchhammer-event-2124475@amtsfeed.de
-DTSTAMP:20261125T130509Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Chorprobe mit dem Stadtchor Lauchhammer
-URL:https://www.lauchhammer.de/veranstaltungen/2124475/2026/12/01/chorpro
- be-mit-dem-stadtchor-lauchhammer
-END:VEVENT
-BEGIN:VEVENT
 UID:lauchhammer-event-2989108@amtsfeed.de
 DTSTAMP:20261028T094944Z
 DTSTART;VALUE=DATE:20261201
@@ -667,6 +658,15 @@ DTEND;VALUE=DATE:20261208
 SUMMARY:Treffpunkt Bürgertheater
 URL:https://www.lauchhammer.de/veranstaltungen/2124466/2026/12/07/treffpu
  nkt-buergertheater
+END:VEVENT
+BEGIN:VEVENT
+UID:lauchhammer-event-2124475@amtsfeed.de
+DTSTAMP:20261203T023003Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Chorprobe mit dem Stadtchor Lauchhammer
+URL:https://www.lauchhammer.de/veranstaltungen/2124475/2026/12/08/chorpro
+ be-mit-dem-stadtchor-lauchhammer
 END:VEVENT
 BEGIN:VEVENT
 UID:lauchhammer-event-3006946@amtsfeed.de
@@ -793,6 +793,15 @@ DTEND;VALUE=DATE:20270112
 SUMMARY:Beratung und Begleitung für von Gewalt betroffene Frauen
 URL:https://www.lauchhammer.de/veranstaltungen/2989079/2027/01/11/beratun
  g-und-begleitung-fuer-von-gewalt-betroffene-frauen
+END:VEVENT
+BEGIN:VEVENT
+UID:lauchhammer-event-3020330@amtsfeed.de
+DTSTAMP:20261203T023003Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Tag der offenen Schule
+URL:https://www.lauchhammer.de/veranstaltungen/3020330/2027/01/14/tag-der
+ -offenen-schule
 END:VEVENT
 BEGIN:VEVENT
 UID:lauchhammer-event-2989089@amtsfeed.de

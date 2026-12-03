@@ -1987,15 +1987,6 @@ SUMMARY:Sportgruppe
 URL:https://www.teltow.de/veranstaltungen/2972255/2026/11/25/sportgruppe
 END:VEVENT
 BEGIN:VEVENT
-UID:teltow-event-2699683@amtsfeed.de
-DTSTAMP:20261120T114905Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:Repair Caf&eacute\; Teltow
-URL:https://www.teltow.de/veranstaltungen/2699683/2026/11/26/repair-café
- -teltow
-END:VEVENT
-BEGIN:VEVENT
 UID:teltow-event-2972285@amtsfeed.de
 DTSTAMP:20261028T095147Z
 DTSTART;VALUE=DATE:20261126
@@ -2075,15 +2066,6 @@ SUMMARY:Skatrunde
 URL:https://www.teltow.de/veranstaltungen/2972290/2026/11/30/skatrunde
 END:VEVENT
 BEGIN:VEVENT
-UID:teltow-event-2930015@amtsfeed.de
-DTSTAMP:20261125T130638Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Offener Lernraum - Lesen\, Schreiben\, Rechnen
-URL:https://www.teltow.de/veranstaltungen/2930015/2026/12/01/offener-lern
- raum-lesen-schreiben-rechnen
-END:VEVENT
-BEGIN:VEVENT
 UID:teltow-event-2972338@amtsfeed.de
 DTSTAMP:20261028T095147Z
 DTSTART;VALUE=DATE:20261201
@@ -2118,15 +2100,6 @@ DTEND;VALUE=DATE:20261202
 SUMMARY:Weihnachtsfeier
 URL:https://www.teltow.de/veranstaltungen/2983330/2026/12/01/weihnachtsfe
  ier
-END:VEVENT
-BEGIN:VEVENT
-UID:teltow-event-2930017@amtsfeed.de
-DTSTAMP:20261126T124649Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Offener Lernraum - Lesen\, Schreiben\, Rechnen\, Basis-Englisch
-URL:https://www.teltow.de/veranstaltungen/2930017/2026/12/02/offener-lern
- raum-lesen-schreiben-rechnen-basis-englisch
 END:VEVENT
 BEGIN:VEVENT
 UID:teltow-event-2972339@amtsfeed.de
@@ -2209,6 +2182,15 @@ SUMMARY:Spielegruppe
 URL:https://www.teltow.de/veranstaltungen/2972341/2026/12/07/spielegruppe
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-2930015@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Offener Lernraum - Lesen\, Schreiben\, Rechnen
+URL:https://www.teltow.de/veranstaltungen/2930015/2026/12/08/offener-lern
+ raum-lesen-schreiben-rechnen
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-2973000@amtsfeed.de
 DTSTAMP:20261028T095147Z
 DTSTART;VALUE=DATE:20261208
@@ -2216,6 +2198,15 @@ DTEND;VALUE=DATE:20261209
 SUMMARY:Die Entwicklung der Robotik und die Rolle Chinas
 URL:https://www.teltow.de/veranstaltungen/2973000/2026/12/08/die-entwickl
  ung-der-robotik-und-die-rolle-chinas
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-2930017@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Offener Lernraum - Lesen\, Schreiben\, Rechnen\, Basis-Englisch
+URL:https://www.teltow.de/veranstaltungen/2930017/2026/12/09/offener-lern
+ raum-lesen-schreiben-rechnen-basis-englisch
 END:VEVENT
 BEGIN:VEVENT
 UID:teltow-event-2972342@amtsfeed.de
@@ -2340,6 +2331,15 @@ URL:https://www.teltow.de/veranstaltungen/2984384/2027/01/05/einschulungs
  anmeldung
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-2699683@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Repair Caf&eacute\; Teltow
+URL:https://www.teltow.de/veranstaltungen/2699683/2027/01/07/repair-café
+ -teltow
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-3018955@amtsfeed.de
 DTSTAMP:20261201T211708Z
 DTSTART;VALUE=DATE:20270122
@@ -2347,6 +2347,15 @@ DTEND;VALUE=DATE:20270123
 SUMMARY:Gesprächsreihe "Freitag mit Freymuth"
 URL:https://www.teltow.de/veranstaltungen/3018955/2027/01/22/gespraechsre
  ihe-freitag-mit-freymuth
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3020208@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Mondschein-Wanderung von Potsdam nach Stahnsdorf
+URL:https://www.teltow.de/veranstaltungen/3020208/2027/01/23/mondschein-w
+ anderung-von-potsdam-nach-stahnsdorf
 END:VEVENT
 BEGIN:VEVENT
 UID:teltow-event-2976312@amtsfeed.de
@@ -2365,6 +2374,15 @@ DTEND;VALUE=DATE:20270201
 SUMMARY:Die Goldenen 20er
 URL:https://www.teltow.de/veranstaltungen/2976315/2027/01/31/die-goldenen
  -20er
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3020036@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Repair Caf&eacute\; Teltow
+URL:https://www.teltow.de/veranstaltungen/3020036/2027/02/02/repair-café
+ -teltow
 END:VEVENT
 BEGIN:VEVENT
 UID:teltow-event-2976317@amtsfeed.de
@@ -2394,6 +2412,15 @@ URL:https://www.teltow.de/veranstaltungen/2976320/2027/02/08/die-goldenen
  -20er
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-3019979@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Gesprächsreihe "Freitag mit Freymuth"
+URL:https://www.teltow.de/veranstaltungen/3019979/2027/02/19/gespraechsre
+ ihe-freitag-mit-freymuth
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-2988990@amtsfeed.de
 DTSTAMP:20261028T095147Z
 DTSTART;VALUE=DATE:20270226
@@ -2403,6 +2430,60 @@ URL:https://www.teltow.de/veranstaltungen/2988990/2027/02/26/schmutzige-l
  ieder
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-3020265@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:„Tag des offenen Rathauses“ mit anschließendem Afterwork
+URL:https://www.teltow.de/veranstaltungen/3020265/2027/03/04/tag-des-offe
+ nen-rathauses-mit-anschliessendem-afterwork
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3019980@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Gesprächsreihe "Freitag mit Freymuth"
+URL:https://www.teltow.de/veranstaltungen/3019980/2027/03/05/gespraechsre
+ ihe-freitag-mit-freymuth
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3020275@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:90er Jahre Party
+URL:https://www.teltow.de/veranstaltungen/3020275/2027/03/06/90er-jahre-p
+ arty
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3020246@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Alte Hakeburg und Straßenbahnwagen der legendären Linie 96
+URL:https://www.teltow.de/veranstaltungen/3020246/2027/03/07/alte-hakebur
+ g-und-strassenbahnwagen-der-legendaeren-linie-96
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3020217@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Industriemuseum Teltow und Gedenkturm von Großbeeren
+URL:https://www.teltow.de/veranstaltungen/3020217/2027/03/14/industriemus
+ eum-teltow-und-gedenkturm-von-grossbeeren
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3020220@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Pilgertreff in Teltow
+URL:https://www.teltow.de/veranstaltungen/3020220/2027/03/15/pilgertreff-
+ in-teltow
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-2984525@amtsfeed.de
 DTSTAMP:20261028T095147Z
 DTSTART;VALUE=DATE:20270319
@@ -2410,5 +2491,105 @@ DTEND;VALUE=DATE:20270320
 SUMMARY:Letzter Schultag vor den Osterferien
 URL:https://www.teltow.de/veranstaltungen/2984525/2027/03/19/letzter-schu
  ltag-vor-den-osterferien
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3020224@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Entlang des Teltowkanals vom Teltower Marktplatz nach Alt-Lankwit
+ z
+URL:https://www.teltow.de/veranstaltungen/3020224/2027/03/20/entlang-des-
+ teltowkanals-vom-teltower-marktplatz-nach-alt-lankwitz
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3020241@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Ein Stück Dorfgeschichte entdecken: die Heimatstube Sputendorf
+URL:https://www.teltow.de/veranstaltungen/3020241/2027/03/21/ein-stueck-d
+ orfgeschichte-entdecken-die-heimatstube-sputendorf
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3020244@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Heimatmuseum Teltow: Ältestes Haus
+URL:https://www.teltow.de/veranstaltungen/3020244/2027/03/28/heimatmuseum
+ -teltow-aeltestes-haus
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3019981@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Gesprächsreihe "Freitag mit Freymuth"
+URL:https://www.teltow.de/veranstaltungen/3019981/2027/04/16/gespraechsre
+ ihe-freitag-mit-freymuth
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3019982@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Gesprächsreihe "Freitag mit Freymuth"
+URL:https://www.teltow.de/veranstaltungen/3019982/2027/05/21/gespraechsre
+ ihe-freitag-mit-freymuth
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3019984@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Gesprächsreihe "Freitag mit Freymuth"
+URL:https://www.teltow.de/veranstaltungen/3019984/2027/06/26/gespraechsre
+ ihe-freitag-mit-freymuth
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3019986@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:Gesprächsreihe "Freitag mit Freymuth"
+URL:https://www.teltow.de/veranstaltungen/3019986/2027/07/23/gespraechsre
+ ihe-freitag-mit-freymuth
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3019988@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:Gesprächsreihe "Freitag mit Freymuth"
+URL:https://www.teltow.de/veranstaltungen/3019988/2027/08/20/gespraechsre
+ ihe-freitag-mit-freymuth
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3019989@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:Gesprächsreihe "Freitag mit Freymuth"
+URL:https://www.teltow.de/veranstaltungen/3019989/2027/09/17/gespraechsre
+ ihe-freitag-mit-freymuth
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3019990@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Gesprächsreihe "Freitag mit Freymuth"
+URL:https://www.teltow.de/veranstaltungen/3019990/2027/10/29/gespraechsre
+ ihe-freitag-mit-freymuth
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3019992@amtsfeed.de
+DTSTAMP:20261203T023151Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:Gesprächsreihe "Freitag mit Freymuth"
+URL:https://www.teltow.de/veranstaltungen/3019992/2027/12/03/gespraechsre
+ ihe-freitag-mit-freymuth
 END:VEVENT
 END:VCALENDAR

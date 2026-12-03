@@ -1265,16 +1265,6 @@ SUMMARY:Timo Wopp - JA SORRY!
 URL:https://www.scharmuetzelsee.de/event/timo-wopp-ja-sorry
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-stadtfuehrung-durch-storkow-mit-dem-gruenen-lutz@amts
- feed.de
-DTSTAMP:20261117T120142Z
-DTSTART;VALUE=DATE:20261121
-DTEND;VALUE=DATE:20261122
-SUMMARY:Stadtführung durch Storkow mit dem grünen Lutz
-URL:https://www.scharmuetzelsee.de/event/stadtfuehrung-durch-storkow-mit-
- dem-gruenen-lutz
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-adventssingen-im-aldo-wendisch-rietz@amtsfeed.de
 DTSTAMP:20261028T095007Z
 DTSTART;VALUE=DATE:20261121
@@ -1540,15 +1530,6 @@ URL:https://www.scharmuetzelsee.de/event/schwarzblonde-weihnacht-im-theat
  er-am-see
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
-DTSTAMP:20261201T211608Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
-URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
- ad-saarow
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-ratschen-und-tratschen-handarbeitsnachmittage-mit-syl
  via-musick@amtsfeed.de
 DTSTAMP:20261130T135301Z
@@ -1574,6 +1555,15 @@ DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Herkuleskeule im Theater am See
 URL:https://www.scharmuetzelsee.de/event/herkuleskeule-im-theater-am-see
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
+DTSTAMP:20261203T023027Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
+URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
+ ad-saarow
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-offener-meditationsabend@amtsfeed.de
@@ -1627,6 +1617,36 @@ DTEND;VALUE=DATE:20261205
 SUMMARY:Weihnachtsmarkt im Biergarten Göbel am Scharmützelsee
 URL:https://www.scharmuetzelsee.de/event/weihnachtsmarkt-im-biergarten-go
  ebel-am-scharmuetzelsee
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-charles-brauer-uschi-bruening-im-theater-am-see@amtsf
+ eed.de
+DTSTAMP:20261203T023027Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Charles Brauer & Uschi Brüning im Theater am See
+URL:https://www.scharmuetzelsee.de/event/charles-brauer-uschi-bruening-im
+ -theater-am-see
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-stadtfuehrung-durch-storkow-mit-dem-gruenen-lutz@amts
+ feed.de
+DTSTAMP:20261203T023027Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Stadtführung durch Storkow mit dem grünen Lutz
+URL:https://www.scharmuetzelsee.de/event/stadtfuehrung-durch-storkow-mit-
+ dem-gruenen-lutz
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-tanztag-am-scharmuetzelsee-mitmachtaenze-aus-aller-we
+ lt@amtsfeed.de
+DTSTAMP:20261203T023027Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Tanztag am Scharmützelsee - Mitmachtänze aus aller Welt
+URL:https://www.scharmuetzelsee.de/event/tanztag-am-scharmuetzelsee-mitma
+ chtaenze-aus-aller-welt
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-movie-night-im-spa@amtsfeed.de

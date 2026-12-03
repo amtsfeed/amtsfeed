@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T21:15:48.677Z",
+  "updatedAt": "2026-12-03T02:29:59.569Z",
   "items": [
     {
       "id": "calau-event-2844573",
@@ -1442,22 +1442,6 @@
       "updatedAt": "2026-11-29T12:05:23.788Z"
     },
     {
-      "id": "calau-event-2290342",
-      "title": "01.12.2026   Calauer Wochenmarkt",
-      "url": "https://www.calau.de/veranstaltungen/2290342/2026/12/01/calauer-wochenmarkt",
-      "startDate": "2026-12-01T00:00:00.000Z",
-      "fetchedAt": "2026-05-31T17:24:56.898Z",
-      "updatedAt": "2026-11-30T13:52:37.884Z"
-    },
-    {
-      "id": "calau-event-1906922",
-      "title": "01.12.2026   Großmarkt auf dem Marktplatz \"In Calau clever kaufen\" bei den Calauer Innenstadthändlern",
-      "url": "https://www.calau.de/veranstaltungen/1906922/2026/12/01/grossmarkt-auf-dem-marktplatz-in-calau-clever-kaufen-bei-den-calauer-innenstadthaendlern",
-      "startDate": "2026-12-01T00:00:00.000Z",
-      "fetchedAt": "2026-05-31T17:24:56.898Z",
-      "updatedAt": "2026-11-29T12:05:23.788Z"
-    },
-    {
       "id": "calau-event-2877141",
       "title": "01.12.2026   Senioren Weihnacht",
       "url": "https://www.calau.de/veranstaltungen/2877141/2026/12/01/senioren-weihnacht",
@@ -1498,36 +1482,44 @@
       "updatedAt": "2026-11-13T11:10:00.595Z"
     },
     {
+      "id": "calau-event-2290342",
+      "title": "03.12.2026   Calauer Wochenmarkt",
+      "url": "https://www.calau.de/veranstaltungen/2290342/2026/12/03/calauer-wochenmarkt",
+      "startDate": "2026-12-03T00:00:00.000Z",
+      "fetchedAt": "2026-05-31T17:24:56.898Z",
+      "updatedAt": "2026-12-03T02:29:59.561Z"
+    },
+    {
       "id": "calau-event-2960239",
-      "title": "Krabbelgruppe in der Kita Kunterbunt",
+      "title": "03.12.2026   Krabbelgruppe in der Kita Kunterbunt",
       "url": "https://www.calau.de/veranstaltungen/2960239/2026/12/03/krabbelgruppe-in-der-kita-kunterbunt",
       "startDate": "2026-12-03T00:00:00.000Z",
       "fetchedAt": "2026-09-11T09:58:44.589Z",
-      "updatedAt": "2026-10-28T09:49:41.065Z"
+      "updatedAt": "2026-12-03T02:29:59.561Z"
     },
     {
       "id": "calau-event-2999553",
-      "title": "Themenabend: \"Weihnachten, ich mag dich, ich mag dich nicht&hellip;\"",
+      "title": "03.12.2026   Themenabend: \"Weihnachten, ich mag dich, ich mag dich nicht&hellip;\"",
       "url": "https://www.calau.de/veranstaltungen/2999553/2026/12/03/themenabend-weihnachten-ich-mag-dich-ich-mag-dich-nicht",
       "startDate": "2026-12-03T00:00:00.000Z",
       "fetchedAt": "2026-11-06T11:01:42.896Z",
-      "updatedAt": "2026-11-06T11:01:42.896Z"
+      "updatedAt": "2026-12-03T02:29:59.561Z"
     },
     {
       "id": "calau-event-3009722",
-      "title": "Adventshütte Calau: Stadt Calau",
+      "title": "03.12.2026   Adventshütte Calau: Stadt Calau",
       "url": "https://www.calau.de/veranstaltungen/3009722/2026/12/03/adventshuette-calau-stadt-calau",
       "startDate": "2026-12-03T00:00:00.000Z",
       "fetchedAt": "2026-11-20T11:47:57.048Z",
-      "updatedAt": "2026-11-20T11:47:57.048Z"
+      "updatedAt": "2026-12-03T02:29:59.561Z"
     },
     {
       "id": "calau-event-2606463",
-      "title": "Barrierefreie Bürgersprechstunde des Einwohnermeldeamtes Calau",
+      "title": "04.12.2026   Barrierefreie Bürgersprechstunde des Einwohnermeldeamtes Calau",
       "url": "https://www.calau.de/veranstaltungen/2606463/2026/12/04/barrierefreie-buergersprechstunde-des-einwohnermeldeamtes-calau",
       "startDate": "2026-12-04T00:00:00.000Z",
       "fetchedAt": "2026-05-31T17:24:56.898Z",
-      "updatedAt": "2026-11-07T10:21:55.532Z"
+      "updatedAt": "2026-12-03T02:29:59.561Z"
     },
     {
       "id": "calau-event-2948040",
@@ -1704,6 +1696,14 @@
       "startDate": "2026-12-31T00:00:00.000Z",
       "fetchedAt": "2026-11-25T13:05:06.529Z",
       "updatedAt": "2026-11-25T13:05:06.529Z"
+    },
+    {
+      "id": "calau-event-1906922",
+      "title": "Großmarkt auf dem Marktplatz \"In Calau clever kaufen\" bei den Calauer Innenstadthändlern",
+      "url": "https://www.calau.de/veranstaltungen/1906922/2027/01/05/grossmarkt-auf-dem-marktplatz-in-calau-clever-kaufen-bei-den-calauer-innenstadthaendlern",
+      "startDate": "2027-01-05T00:00:00.000Z",
+      "fetchedAt": "2026-05-31T17:24:56.898Z",
+      "updatedAt": "2026-12-03T02:29:59.561Z"
     },
     {
       "id": "calau-event-2315266",

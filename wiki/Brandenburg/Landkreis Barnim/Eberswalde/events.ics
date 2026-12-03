@@ -1442,13 +1442,6 @@ URL:https://www.eberswalde.de/termine/galerie-fenster-44-und-45-ausstellu
  ng-fotografien-von-mario-schneider-und-leni-sinclair-5
 END:VEVENT
 BEGIN:VEVENT
-UID:modellbahntage-in-eberswalde@amtsfeed.de
-DTSTAMP:20261105T105933Z
-DTSTART:20261105T100000Z
-SUMMARY:Modellbahntage in Eberswalde
-URL:https://www.eberswalde.de/termine/modellbahntage-in-eberswalde
-END:VEVENT
-BEGIN:VEVENT
 UID:galerie-fenster-44-und-45-ausstellung-fotografien-von-mario-schneider
  -und-leni-sinclair-6@amtsfeed.de
 DTSTAMP:20261029T100143Z
@@ -1942,5 +1935,44 @@ DTSTART:20261204T160000Z
 SUMMARY:VORWEIHNACHTLICHE SIGNIER- & LESESTUNDE
 URL:https://www.eberswalde.de/termine/vorweihnachtliche-signier-lesestund
  e
+END:VEVENT
+BEGIN:VEVENT
+UID:modellbahntage-in-eberswalde@amtsfeed.de
+DTSTAMP:20261203T022425Z
+DTSTART:20261205T100000Z
+SUMMARY:Modellbahntage in Eberswalde
+URL:https://www.eberswalde.de/termine/modellbahntage-in-eberswalde
+END:VEVENT
+BEGIN:VEVENT
+UID:guten-morgen-eberswalde-rotatonics-weihnachten-mit-den-augen-eines-ki
+ ndes@amtsfeed.de
+DTSTAMP:20261203T022425Z
+DTSTART:20261205T103000Z
+SUMMARY:Guten-Morgen-Eberswalde - Rotatonics (Weihnachten mit den Augen e
+ ines Kindes)
+URL:https://www.eberswalde.de/termine/guten-morgen-eberswalde-rotatonics-
+ weihnachten-mit-den-augen-eines-kindes
+END:VEVENT
+BEGIN:VEVENT
+UID:eberswalder-weihnachtsmarkt-2026-9@amtsfeed.de
+DTSTAMP:20261203T022425Z
+DTSTART:20261205T120000Z
+SUMMARY:Eberswalder Weihnachtsmarkt 2026
+URL:https://www.eberswalde.de/termine/eberswalder-weihnachtsmarkt-2026-9
+END:VEVENT
+BEGIN:VEVENT
+UID:aschenputtel-5@amtsfeed.de
+DTSTAMP:20261203T022425Z
+DTSTART:20261205T143000Z
+SUMMARY:Aschenputtel
+URL:https://www.eberswalde.de/termine/aschenputtel-5
+END:VEVENT
+BEGIN:VEVENT
+UID:ehrenamtsauszeichnung-der-stadt-eberswalde@amtsfeed.de
+DTSTAMP:20261203T022425Z
+DTSTART:20261205T150000Z
+SUMMARY:Ehrenamtsauszeichnung der Stadt Eberswalde
+URL:https://www.eberswalde.de/termine/ehrenamtsauszeichnung-der-stadt-ebe
+ rswalde
 END:VEVENT
 END:VCALENDAR

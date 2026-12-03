@@ -12168,6 +12168,15 @@ URL:https://www.osl-online.de/veranstaltungen/2124462/2027/02/15/treffpun
 LOCATION:Mehrgenerationenhaus
 END:VEVENT
 BEGIN:VEVENT
+UID:lk-osl-event-3020198-20270215@amtsfeed.de
+DTSTAMP:20261203T023020Z
+DTSTART:20270215T160000Z
+SUMMARY:Vernissage
+URL:https://www.osl-online.de/veranstaltungen/3020198/2027/02/15/vernissa
+ ge
+LOCATION:Oberschule "Ehm Welk" Lübbenau
+END:VEVENT
+BEGIN:VEVENT
 UID:lk-osl-event-2811973-20270215@amtsfeed.de
 DTSTAMP:20261028T095001Z
 DTSTART:20270215T170000Z
@@ -12785,6 +12794,16 @@ SUMMARY:Wochenendfeier
 URL:https://www.osl-online.de/veranstaltungen/2947776/2027/03/19/wochenen
  dfeier
 LOCATION:Jenaplanhaus Lübbenau
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-3019877-20270319@amtsfeed.de
+DTSTAMP:20261203T023020Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Großräschener Frühjahrsputz
+URL:https://www.osl-online.de/veranstaltungen/3019877/2027/03/19/grossrae
+ schener-fruehjahrsputz
+LOCATION:im gesamten Stadtgebiet
 END:VEVENT
 BEGIN:VEVENT
 UID:lk-osl-event-2947777-20270322@amtsfeed.de
@@ -16534,5 +16553,43 @@ SUMMARY:Calauer Museen öffnen
 URL:https://www.osl-online.de/veranstaltungen/2315266/2027/12/01/calauer-
  museen-oeffnen
 LOCATION:Haus der Heimatgeschichte
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-2290342-20271202@amtsfeed.de
+DTSTAMP:20261203T023020Z
+DTSTART:20271202T080000Z
+SUMMARY:Calauer Wochenmarkt
+URL:https://www.osl-online.de/veranstaltungen/2290342/2027/12/02/calauer-
+ wochenmarkt
+LOCATION:Marktplatz Calau
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-2124494-20271202@amtsfeed.de
+DTSTAMP:20261203T023020Z
+DTSTART:20271202T100000Z
+SUMMARY:Behinderten- und Seniorenberatung
+URL:https://www.osl-online.de/veranstaltungen/2124494/2027/12/02/behinder
+ ten-und-seniorenberatung
+LOCATION:Mehrgenerationenhaus
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-2918357-20271202@amtsfeed.de
+DTSTAMP:20261203T023020Z
+DTSTART:20271202T150000Z
+DTEND:20271202T170000Z
+SUMMARY:Gruppentreffen Selbsthilfegruppe Diabetes Lauchhammer
+URL:https://www.osl-online.de/veranstaltungen/2918357/2027/12/02/gruppent
+ reffen-selbsthilfegruppe-diabetes-lauchhammer
+LOCATION:REKOSI
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-2606463-20271203@amtsfeed.de
+DTSTAMP:20261203T023020Z
+DTSTART:20271203T090000Z
+DTEND:20271203T120000Z
+SUMMARY:Barrierefreie Bürgersprechstunde des Einwohnermeldeamtes Calau
+URL:https://www.osl-online.de/veranstaltungen/2606463/2027/12/03/barriere
+ freie-buergersprechstunde-des-einwohnermeldeamtes-calau
+LOCATION:Familienzentrum Kleeblatt
 END:VEVENT
 END:VCALENDAR

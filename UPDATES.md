@@ -1,5 +1,82 @@
 # Updates
 
+## 2026-12-03 02:32
+
+Insgesamt **872 neu**, **321 aktualisiert**, **3 entfernt** in 70 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Amt Altdöbern | — | +1 | — | — |
+| Amt Barnim-Oderbruch | — | — | +1 | — |
+| Amt Beetzsee | — | ~1 | — | — |
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Britz-Chorin-Oderberg | — | +4 | — | — |
+| Amt Brück | +1 | — | — | — |
+| Amt Lebus | — | ~4 | — | — |
+| Amt Nennhausen | +1 | — | — | — |
+| Amt Neuzelle | +2 | — | — | — |
+| Amt Plessa | — | ~1 | — | — |
+| Amt Scharmützelsee | — | +2 / -2 | — | — |
+| Amt Scharmützelsee / Bad Saarow | — | +2 / ~2 | — | — |
+| Amt Schenkenländchen | — | +2 | — | — |
+| Amt Wusterwitz | — | — | — | +1 |
+| Amt Ziesar | — | — | — | ~24 |
+| Bad Liebenwerda | +1 | — | — | — |
+| Bernau bei Berlin | +3 | +3 / ~27 | — | — |
+| Birkenwerder | +1 | +1 | — | — |
+| Brieselang | +4 | — | — | — |
+| Calau | — | ~6 | — | — |
+| Dallgow-Döberitz | +1 | +1 | — | — |
+| Eberswalde | — | +4 / ~1 | — | — |
+| Eisenhüttenstadt | — | +2 / ~1 | — | — |
+| Falkensee | +3 | +2 / ~1 | — | — |
+| Finsterwalde | +1 | — | — | — |
+| Fredersdorf-Vogelsdorf | — | +4 | — | — |
+| Fürstenberg-Havel | — | — | — | ~2 |
+| Fürstenwalde-Spree | +1 | — | — | — |
+| Glienicke-Nordbahn | +1 | — | — | — |
+| Groß Kreutz | — | ~20 | — | — |
+| Großräschen | — | +1 | — | — |
+| Heideblick | +1 | — | — | — |
+| Hennigsdorf | +1 | — | — | — |
+| Herzberg (Elster) | — | ~1 | — | — |
+| Hohen Neuendorf | +7 | +1 | — | — |
+| Ketzin Havel | — | +1 | — | — |
+| Kleinmachnow | +1 | +2 | — | — |
+| Kloster Lehnin | — | +4 | — | — |
+| Kremmen | +2 | — | — | — |
+| Landkreis Elbe-Elster (LK-Ebene) | +1 | +1 | +1 | — |
+| Landkreis Oberspreewald-Lausitz (LK-Ebene) | ~1 | +6 | — | — |
+| Lauchhammer | +1 | +1 / ~1 | — | — |
+| Löwenberger Land | +1 | — | — | +1 |
+| Lübben (Spreewald) | +1 | — | — | — |
+| Lübbenau Spreewald | — | +683 / ~164 | +1 | — |
+| Luckau | +1 | — | — | — |
+| Michendorf | — | +1 / ~1 | — | — |
+| Mühlenbecker Land | ~1 | +11 | — | — |
+| Nauen | +1 | +6 | — | — |
+| Neuenhagen bei Berlin | +1 / -1 | — | — | — |
+| Nuthetal | — | +4 / ~1 | — | — |
+| Oberkrämer | — | ~2 | — | — |
+| Oderbruch / Amt Seelow-Land | — | — | +1 | — |
+| Oranienburg | — | +2 | — | — |
+| Panketal | — | +1 | — | — |
+| Premnitz | — | +19 / ~2 | — | — |
+| Rietz-Neuendorf | — | — | ~1 | — |
+| Schönefeld | ~3 | ~30 | — | — |
+| Schönwalde-Glien | +1 | — | — | — |
+| Schorfheide | — | +1 | — | — |
+| Senftenberg | +3 | +12 | — | +1 |
+| Storkow (Mark) | +1 | — | — | — |
+| Tauche | +1 | — | — | — |
+| Teltow | +1 | +20 / ~3 | — | — |
+| Velten | +1 | +2 / ~1 | — | — |
+| Verbandsgemeinde Bad Liebenwerda | — | +1 | — | — |
+| Werder (Havel) | +2 | +2 / ~6 | — | +3 |
+| Wiesenburg-Mark | +1 | ~6 | — | ~1 |
+| Wildau | — | — | +1 | — |
+| Zeuthen | +1 | — | — | — |
+
 ## 2026-12-01 21:17
 
 Insgesamt **643 neu**, **254 aktualisiert**, **2 entfernt** in 75 Quellen.

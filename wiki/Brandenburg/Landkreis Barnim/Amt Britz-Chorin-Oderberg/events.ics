@@ -1762,12 +1762,44 @@ URL:https://britz-chorin-oderberg.de/events#event-17264
 LOCATION:16248 Niederfinow – Dorfkirche Niederfinow
 END:VEVENT
 BEGIN:VEVENT
+UID:17401@amtsfeed.de
+DTSTAMP:20261203T022418Z
+DTSTART:20261205T140000Z
+SUMMARY:Adventstreffen in Hohenfinow
+URL:https://britz-chorin-oderberg.de/events#event-17401
+LOCATION:16248 Hohenfinow – Querhaus
+END:VEVENT
+BEGIN:VEVENT
+UID:17403@amtsfeed.de
+DTSTAMP:20261203T022418Z
+DTSTART:20261205T150000Z
+SUMMARY:Kleiner Weinachtsmarkt am Schiffshebewerk
+URL:https://britz-chorin-oderberg.de/events#event-17403
+LOCATION:16248 Niederfinow – Parkplatz am Hebewerk
+END:VEVENT
+BEGIN:VEVENT
 UID:15102@amtsfeed.de
 DTSTAMP:20260526T084943Z
 DTSTART:20261206T100000Z
 SUMMARY:Treffen der Freunde & Paten der Liebenthaler Wildpferde
 URL:https://britz-chorin-oderberg.de/events#event-15102
 LOCATION:16248 Niederfinow – Infozentrum am Hebewerk
+END:VEVENT
+BEGIN:VEVENT
+UID:17399@amtsfeed.de
+DTSTAMP:20261203T022418Z
+DTSTART:20261206T130000Z
+SUMMARY:Weihnachtsbaumverkauf in Britz
+URL:https://britz-chorin-oderberg.de/events#event-17399
+LOCATION:16230 Britz – Gasthaus zu den Kastanien
+END:VEVENT
+BEGIN:VEVENT
+UID:17405@amtsfeed.de
+DTSTAMP:20261203T022418Z
+DTSTART:20261206T150000Z
+SUMMARY:Buchlesung im Bahnhof Chorin
+URL:https://britz-chorin-oderberg.de/events#event-17405
+LOCATION:16230 Chorin – Chorin – Wartehalle am Bahnhof
 END:VEVENT
 BEGIN:VEVENT
 UID:15491@amtsfeed.de

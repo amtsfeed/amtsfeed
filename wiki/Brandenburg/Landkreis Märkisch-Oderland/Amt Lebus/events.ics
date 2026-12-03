@@ -1580,28 +1580,6 @@ URL:https://www.amt-lebus.de/veranstaltungen/3010484/2026/11/29/1.-advent
 LOCATION:Podelzig
 END:VEVENT
 BEGIN:VEVENT
-UID:2464901@amtsfeed.de
-DTSTAMP:20261125T130336Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Selbstverteidigung für Frauen
-URL:https://www.amt-lebus.de/veranstaltungen/2464901/2026/12/01/selbstver
- teidigung-fuer-frauen
-DESCRIPTION:in Mehrzweckhalle Podelzig
-LOCATION:Podelzig
-END:VEVENT
-BEGIN:VEVENT
-UID:2419554@amtsfeed.de
-DTSTAMP:20261125T130336Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Posaunenchor  Probe
-URL:https://www.amt-lebus.de/veranstaltungen/2419554/2026/12/01/posaunenc
- hor-probe
-DESCRIPTION:Jeden Dienstag um 19.00 Uhr Kirche Lebus
-LOCATION:Pfarrkirche Lebus
-END:VEVENT
-BEGIN:VEVENT
 UID:2904743@amtsfeed.de
 DTSTAMP:20261028T094801Z
 DTSTART;VALUE=DATE:20261201
@@ -1620,27 +1598,6 @@ SUMMARY:Seniorenweihnachtsfeier in Lebus
 URL:https://www.amt-lebus.de/veranstaltungen/3002899/2026/12/01/seniorenw
  eihnachtsfeier-in-lebus
 LOCATION:Kulturhaus Lebus
-END:VEVENT
-BEGIN:VEVENT
-UID:2486339@amtsfeed.de
-DTSTAMP:20261126T124341Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Sport für Senioren in Podelzig
-URL:https://www.amt-lebus.de/veranstaltungen/2486339/2026/12/02/sport-fue
- r-senioren-in-podelzig
-LOCATION:Podelzig
-END:VEVENT
-BEGIN:VEVENT
-UID:2464908@amtsfeed.de
-DTSTAMP:20261126T124341Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Fleischerwagen Fleischerei Höhne
-URL:https://www.amt-lebus.de/veranstaltungen/2464908/2026/12/02/fleischer
- wagen-fleischerei-hoehne
-DESCRIPTION:am Dorfteich Podelzig
-LOCATION:Podelzig
 END:VEVENT
 BEGIN:VEVENT
 UID:2846376@amtsfeed.de
@@ -1827,6 +1784,28 @@ DESCRIPTION:Sportlerheim Podelzig
 LOCATION:Podelzig
 END:VEVENT
 BEGIN:VEVENT
+UID:2464901@amtsfeed.de
+DTSTAMP:20261203T022815Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Selbstverteidigung für Frauen
+URL:https://www.amt-lebus.de/veranstaltungen/2464901/2026/12/08/selbstver
+ teidigung-fuer-frauen
+DESCRIPTION:in Mehrzweckhalle Podelzig
+LOCATION:Podelzig
+END:VEVENT
+BEGIN:VEVENT
+UID:2419554@amtsfeed.de
+DTSTAMP:20261203T022815Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Posaunenchor  Probe
+URL:https://www.amt-lebus.de/veranstaltungen/2419554/2026/12/08/posaunenc
+ hor-probe
+DESCRIPTION:Jeden Dienstag um 19.00 Uhr Kirche Lebus
+LOCATION:Pfarrkirche Lebus
+END:VEVENT
+BEGIN:VEVENT
 UID:2904735@amtsfeed.de
 DTSTAMP:20261028T094801Z
 DTSTART;VALUE=DATE:20261208
@@ -1835,6 +1814,27 @@ SUMMARY:Fahrt zur Therme
 URL:https://www.amt-lebus.de/veranstaltungen/2904735/2026/12/08/fahrt-zur
  -therme
 LOCATION:Treffpunkt : Postkasten Lebus
+END:VEVENT
+BEGIN:VEVENT
+UID:2486339@amtsfeed.de
+DTSTAMP:20261203T022815Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Sport für Senioren in Podelzig
+URL:https://www.amt-lebus.de/veranstaltungen/2486339/2026/12/09/sport-fue
+ r-senioren-in-podelzig
+LOCATION:Podelzig
+END:VEVENT
+BEGIN:VEVENT
+UID:2464908@amtsfeed.de
+DTSTAMP:20261203T022815Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Fleischerwagen Fleischerei Höhne
+URL:https://www.amt-lebus.de/veranstaltungen/2464908/2026/12/09/fleischer
+ wagen-fleischerei-hoehne
+DESCRIPTION:am Dorfteich Podelzig
+LOCATION:Podelzig
 END:VEVENT
 BEGIN:VEVENT
 UID:2996322@amtsfeed.de

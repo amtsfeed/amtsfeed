@@ -7464,8 +7464,8 @@ LOCATION:Stadtgalerie KUNST-GESCHOSS
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99233895@amtsfeed.de
-DTSTAMP:20261028T095153Z
-DTSTART:20261203T080000Z
+DTSTAMP:20261203T023159Z
+DTSTART:20261203T023159Z
 SUMMARY:Ausstellung Jüdische Schicksale
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99233895
@@ -7473,8 +7473,8 @@ LOCATION:Kunsthof Glindow
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99240685@amtsfeed.de
-DTSTAMP:20261126T124656Z
-DTSTART:20261203T130000Z
+DTSTAMP:20261203T023159Z
+DTSTART:20261203T023159Z
 SUMMARY:Helge Warme - glasklar
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99240685
@@ -7482,8 +7482,8 @@ LOCATION:Stadtgalerie KUNST-GESCHOSS
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99209770@amtsfeed.de
-DTSTAMP:20260911T111348Z
-DTSTART:20261203T183000Z
+DTSTAMP:20261203T023159Z
+DTSTART:20261203T023159Z
 SUMMARY:Kriminal Dinner - Bluthochzeit im Western-Puff
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99209770
@@ -7491,12 +7491,21 @@ LOCATION:Restaurant Filterhaus
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99233896@amtsfeed.de
-DTSTAMP:20261028T095153Z
-DTSTART:20261204T080000Z
+DTSTAMP:20261203T023159Z
+DTSTART:20261203T023159Z
 SUMMARY:Ausstellung Jüdische Schicksale
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99233896
 LOCATION:Kunsthof Glindow
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-havel-event-99198163@amtsfeed.de
+DTSTAMP:20261203T023159Z
+DTSTART:20261203T023159Z
+SUMMARY:True Crime Slam Werder
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99198163
+LOCATION:Scala-Kulturpalast
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99139362@amtsfeed.de
@@ -7506,15 +7515,6 @@ SUMMARY:Petzow Village Club
 URL:https://www.werder-havel.de/tourismus/veranstaltungen/veranstaltungsk
  alender.html?eventid=99139362
 LOCATION:Schlossgarten Petzow
-END:VEVENT
-BEGIN:VEVENT
-UID:werder-havel-event-99198163@amtsfeed.de
-DTSTAMP:20260911T111348Z
-DTSTART:20261204T190000Z
-SUMMARY:True Crime Slam Werder
-URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
- taltungskalender/veranstaltungsinformationen/?eventid=99198163
-LOCATION:Scala-Kulturpalast
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99235775@amtsfeed.de
@@ -7772,6 +7772,15 @@ URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
 LOCATION:Kunsthof Glindow
 END:VEVENT
 BEGIN:VEVENT
+UID:werder-havel-event-99242911@amtsfeed.de
+DTSTAMP:20261203T023159Z
+DTSTART:20261213T150000Z
+SUMMARY:Weihnachtsmarkt Phöben
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99242911
+LOCATION:Alte Schule Phöben
+END:VEVENT
+BEGIN:VEVENT
 UID:werder-havel-event-99228354@amtsfeed.de
 DTSTAMP:20261007T103009Z
 DTSTART:20261213T160000Z
@@ -7797,6 +7806,15 @@ SUMMARY:Helge Warme - glasklar
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99240691
 LOCATION:Stadtgalerie KUNST-GESCHOSS
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-havel-event-99243773@amtsfeed.de
+DTSTAMP:20261203T023159Z
+DTSTART:20261218T190000Z
+SUMMARY:Nights in Lights – Coldplay\, Adele & More | Winter Edition
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99243773
+LOCATION:Bismarckhöhe Werder (Havel)
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99221846@amtsfeed.de
@@ -7890,8 +7908,8 @@ LOCATION:GaheJuwele
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99240701@amtsfeed.de
-DTSTAMP:20261126T124656Z
-DTSTART:20261224T110000Z
+DTSTAMP:20261203T023159Z
+DTSTART:20261224T100000Z
 SUMMARY:Last-Minute-Weihnachtsshopping - Boutique GaheJuwéle
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99240701

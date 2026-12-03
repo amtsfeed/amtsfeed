@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T21:16:03.425Z",
+  "updatedAt": "2026-12-03T02:30:20.202Z",
   "items": [
     {
       "id": "lk-osl-event-3005612-20260101",
@@ -11870,6 +11870,15 @@
       "updatedAt": "2026-10-28T09:50:01.013Z"
     },
     {
+      "id": "lk-osl-event-3020198-20270215",
+      "title": "Vernissage",
+      "url": "https://www.osl-online.de/veranstaltungen/3020198/2027/02/15/vernissage",
+      "startDate": "2027-02-15T16:00:00.000Z",
+      "location": "Oberschule \"Ehm Welk\" Lübbenau",
+      "fetchedAt": "2026-12-03T02:30:20.237Z",
+      "updatedAt": "2026-12-03T02:30:20.237Z"
+    },
+    {
       "id": "lk-osl-event-2811973-20270215",
       "title": "Demokratiecaf&eacute;",
       "url": "https://www.osl-online.de/veranstaltungen/2811973/2027/02/15/demokratiecafé",
@@ -12478,6 +12487,15 @@
       "location": "Jenaplanhaus Lübbenau",
       "fetchedAt": "2026-09-11T09:58:58.151Z",
       "updatedAt": "2026-10-28T09:50:01.013Z"
+    },
+    {
+      "id": "lk-osl-event-3019877-20270319",
+      "title": "Großräschener Frühjahrsputz",
+      "url": "https://www.osl-online.de/veranstaltungen/3019877/2027/03/19/grossraeschener-fruehjahrsputz",
+      "startDate": "2027-03-19T00:00:00.000Z",
+      "location": "im gesamten Stadtgebiet",
+      "fetchedAt": "2026-12-03T02:30:20.237Z",
+      "updatedAt": "2026-12-03T02:30:20.237Z"
     },
     {
       "id": "lk-osl-event-2947777-20270322",
@@ -16164,6 +16182,44 @@
       "location": "Haus der Heimatgeschichte",
       "fetchedAt": "2026-12-01T21:16:03.465Z",
       "updatedAt": "2026-12-01T21:16:03.465Z"
+    },
+    {
+      "id": "lk-osl-event-2290342-20271202",
+      "title": "Calauer Wochenmarkt",
+      "url": "https://www.osl-online.de/veranstaltungen/2290342/2027/12/02/calauer-wochenmarkt",
+      "startDate": "2027-12-02T08:00:00.000Z",
+      "location": "Marktplatz Calau",
+      "fetchedAt": "2026-12-03T02:30:20.237Z",
+      "updatedAt": "2026-12-03T02:30:20.237Z"
+    },
+    {
+      "id": "lk-osl-event-2124494-20271202",
+      "title": "Behinderten- und Seniorenberatung",
+      "url": "https://www.osl-online.de/veranstaltungen/2124494/2027/12/02/behinderten-und-seniorenberatung",
+      "startDate": "2027-12-02T10:00:00.000Z",
+      "location": "Mehrgenerationenhaus",
+      "fetchedAt": "2026-12-03T02:30:20.237Z",
+      "updatedAt": "2026-12-03T02:30:20.237Z"
+    },
+    {
+      "id": "lk-osl-event-2918357-20271202",
+      "title": "Gruppentreffen Selbsthilfegruppe Diabetes Lauchhammer",
+      "url": "https://www.osl-online.de/veranstaltungen/2918357/2027/12/02/gruppentreffen-selbsthilfegruppe-diabetes-lauchhammer",
+      "startDate": "2027-12-02T15:00:00.000Z",
+      "endDate": "2027-12-02T17:00:00.000Z",
+      "location": "REKOSI",
+      "fetchedAt": "2026-12-03T02:30:20.237Z",
+      "updatedAt": "2026-12-03T02:30:20.237Z"
+    },
+    {
+      "id": "lk-osl-event-2606463-20271203",
+      "title": "Barrierefreie Bürgersprechstunde des Einwohnermeldeamtes Calau",
+      "url": "https://www.osl-online.de/veranstaltungen/2606463/2027/12/03/barrierefreie-buergersprechstunde-des-einwohnermeldeamtes-calau",
+      "startDate": "2027-12-03T09:00:00.000Z",
+      "endDate": "2027-12-03T12:00:00.000Z",
+      "location": "Familienzentrum Kleeblatt",
+      "fetchedAt": "2026-12-03T02:30:20.237Z",
+      "updatedAt": "2026-12-03T02:30:20.237Z"
     }
   ]
 }

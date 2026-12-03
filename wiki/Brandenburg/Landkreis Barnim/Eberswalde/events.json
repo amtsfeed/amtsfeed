@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T21:10:51.322Z",
+  "updatedAt": "2026-12-03T02:24:25.105Z",
   "items": [
     {
       "id": "ausstellung-momente-der-stille-und-kraft",
@@ -1418,14 +1418,6 @@
       "updatedAt": "2026-10-29T10:01:43.740Z"
     },
     {
-      "id": "modellbahntage-in-eberswalde",
-      "title": "Modellbahntage in Eberswalde",
-      "url": "https://www.eberswalde.de/termine/modellbahntage-in-eberswalde",
-      "startDate": "2026-11-05T10:00:00.000Z",
-      "fetchedAt": "2026-11-05T10:59:33.350Z",
-      "updatedAt": "2026-11-05T10:59:33.350Z"
-    },
-    {
       "id": "galerie-fenster-44-und-45-ausstellung-fotografien-von-mario-schneider-und-leni-sinclair-6",
       "title": "Galerie Fenster - 44. und 45. Ausstellung: Fotografien von Mario Schneider und Leni Sinclair",
       "url": "https://www.eberswalde.de/termine/galerie-fenster-44-und-45-ausstellung-fotografien-von-mario-schneider-und-leni-sinclair-6",
@@ -1930,6 +1922,46 @@
       "startDate": "2026-12-04T16:00:00.000Z",
       "fetchedAt": "2026-12-01T21:10:51.314Z",
       "updatedAt": "2026-12-01T21:10:51.314Z"
+    },
+    {
+      "id": "modellbahntage-in-eberswalde",
+      "title": "Modellbahntage in Eberswalde",
+      "url": "https://www.eberswalde.de/termine/modellbahntage-in-eberswalde",
+      "startDate": "2026-12-05T10:00:00.000Z",
+      "fetchedAt": "2026-11-05T10:59:33.350Z",
+      "updatedAt": "2026-12-03T02:24:25.098Z"
+    },
+    {
+      "id": "guten-morgen-eberswalde-rotatonics-weihnachten-mit-den-augen-eines-kindes",
+      "title": "Guten-Morgen-Eberswalde - Rotatonics (Weihnachten mit den Augen eines Kindes)",
+      "url": "https://www.eberswalde.de/termine/guten-morgen-eberswalde-rotatonics-weihnachten-mit-den-augen-eines-kindes",
+      "startDate": "2026-12-05T10:30:00.000Z",
+      "fetchedAt": "2026-12-03T02:24:25.098Z",
+      "updatedAt": "2026-12-03T02:24:25.098Z"
+    },
+    {
+      "id": "eberswalder-weihnachtsmarkt-2026-9",
+      "title": "Eberswalder Weihnachtsmarkt 2026",
+      "url": "https://www.eberswalde.de/termine/eberswalder-weihnachtsmarkt-2026-9",
+      "startDate": "2026-12-05T12:00:00.000Z",
+      "fetchedAt": "2026-12-03T02:24:25.098Z",
+      "updatedAt": "2026-12-03T02:24:25.098Z"
+    },
+    {
+      "id": "aschenputtel-5",
+      "title": "Aschenputtel",
+      "url": "https://www.eberswalde.de/termine/aschenputtel-5",
+      "startDate": "2026-12-05T14:30:00.000Z",
+      "fetchedAt": "2026-12-03T02:24:25.098Z",
+      "updatedAt": "2026-12-03T02:24:25.098Z"
+    },
+    {
+      "id": "ehrenamtsauszeichnung-der-stadt-eberswalde",
+      "title": "Ehrenamtsauszeichnung der Stadt Eberswalde",
+      "url": "https://www.eberswalde.de/termine/ehrenamtsauszeichnung-der-stadt-eberswalde",
+      "startDate": "2026-12-05T15:00:00.000Z",
+      "fetchedAt": "2026-12-03T02:24:25.098Z",
+      "updatedAt": "2026-12-03T02:24:25.098Z"
     }
   ]
 }

@@ -5439,13 +5439,13 @@ URL:https://www.falkensee.de/veranstaltungen/3007301/2026/12/03/svens-duf
 END:VEVENT
 BEGIN:VEVENT
 UID:falkensee-event-3012635-20261203@amtsfeed.de
-DTSTAMP:20261124T134905Z
+DTSTAMP:20261203T022604Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Fahnenhissung zum &bdquo\;Internationalen Tag der Menschen mit Be
  hinderung"
 URL:https://www.falkensee.de/veranstaltungen/3012635/2026/12/03/fahnenhis
- sung-zum-internationalen-tag-der-menschen-mit-behinderung-quot
+ sung-zum-internationalen-tag-der-menschen-mit-behinderung
 END:VEVENT
 BEGIN:VEVENT
 UID:falkensee-event-3015386-20261204@amtsfeed.de
@@ -5965,6 +5965,16 @@ DTEND;VALUE=DATE:20261219
 SUMMARY:Tarzan - das Musical
 URL:https://www.falkensee.de/veranstaltungen/2916077/2026/12/18/tarzan-da
  s-musical
+END:VEVENT
+BEGIN:VEVENT
+UID:falkensee-event-3020298-20261218@amtsfeed.de
+DTSTAMP:20261203T022604Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:AUFBRUCH IST WEIBLICH &ndash\; Junge Autorinnen aus Brandenburg e
+ robern die Bühne!
+URL:https://www.falkensee.de/veranstaltungen/3020298/2026/12/18/aufbruch-
+ ist-weiblich--junge-autorinnen-aus-brandenburg-erobern-die-buehne
 END:VEVENT
 BEGIN:VEVENT
 UID:falkensee-event-2900963-20261219@amtsfeed.de
@@ -9987,5 +9997,14 @@ DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
 SUMMARY:Singkreis
 URL:https://www.falkensee.de/veranstaltungen/2405552/2027/12/01/singkreis
+END:VEVENT
+BEGIN:VEVENT
+UID:falkensee-event-1959131-20271202@amtsfeed.de
+DTSTAMP:20261203T022604Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:Psychosoziale Beratung bei häuslicher Gewalt
+URL:https://www.falkensee.de/veranstaltungen/1959131/2027/12/02/psychosoz
+ iale-beratung-bei-haeuslicher-gewalt
 END:VEVENT
 END:VCALENDAR

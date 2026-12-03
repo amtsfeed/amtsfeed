@@ -1905,4 +1905,23 @@ URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
  ;FID=3692.2336.1&amp\;NavID=3692.15&amp\;sfodddrt=1&amp\;sfort=1&amp\;bn=
  1
 END:VEVENT
+BEGIN:VEVENT
+UID:kleinmachnow-event-2481@amtsfeed.de
+DTSTAMP:20261203T023128Z
+DTSTART:20261213T140000Z
+SUMMARY:Kunstweihnachtsmarkt
+URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
+ Kunstweihnachtsmarkt.php?object=tx\,3692.4.1&amp\;ModID=11&amp\;FID=3692.
+ 2481.1&amp\;NavID=3692.15&amp\;sfodddrt=1&amp\;sfort=1&amp\;bn=1
+END:VEVENT
+BEGIN:VEVENT
+UID:kleinmachnow-event-2504@amtsfeed.de
+DTSTAMP:20261203T023128Z
+DTSTART:20261213T160000Z
+SUMMARY:"Macht hoch die Tür" Weihnachtskonzert
+URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
+ -Macht-hoch-die-T%C3%BCr-Weihnachtskonzert.php?object=tx\,3692.4.1&amp\;M
+ odID=11&amp\;FID=3692.2504.1&amp\;NavID=3692.15&amp\;sfodddrt=1&amp\;sfor
+ t=1&amp\;bn=1
+END:VEVENT
 END:VCALENDAR

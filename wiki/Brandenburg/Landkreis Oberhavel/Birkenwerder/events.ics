@@ -912,6 +912,16 @@ URL:https://www.birkenwerder.de/rathaus/aktuelles/termine/veranstaltungen
 LOCATION:Rathaus Birkenwerder\, Raum 204
 END:VEVENT
 BEGIN:VEVENT
+UID:birkenwerder-event-petra-seeger@amtsfeed.de
+DTSTAMP:20261203T022851Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Adventskonzert mit den Chor der Regine-Hildebrandt-Gesamtschule
+URL:https://www.birkenwerder.de/rathaus/aktuelles/termine/veranstaltungen
+ /details/petra-seeger
+LOCATION:Birkenwerder
+END:VEVENT
+BEGIN:VEVENT
 UID:birkenwerder-event-das-offene-ohr-wir-hoeren-ihnen-zu-10-1@amtsfeed.d
  e
 DTSTAMP:20261201T211457Z

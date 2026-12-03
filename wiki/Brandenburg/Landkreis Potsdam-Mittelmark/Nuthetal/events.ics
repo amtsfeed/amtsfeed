@@ -577,11 +577,11 @@ URL:https://www.nuthetal.de/veranstaltungen/2997153/2026/11/25/infoabend-
 END:VEVENT
 BEGIN:VEVENT
 UID:nuthetal-event-2718105@amtsfeed.de
-DTSTAMP:20261125T130623Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTAMP:20261203T023134Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
 SUMMARY:Unterstütztes Einkaufen - Nahkauf Saarmund
-URL:https://www.nuthetal.de/veranstaltungen/2718105/2026/12/01/unterstuet
+URL:https://www.nuthetal.de/veranstaltungen/2718105/2026/12/08/unterstuet
  ztes-einkaufen-nahkauf-saarmund
 END:VEVENT
 BEGIN:VEVENT
@@ -656,5 +656,41 @@ DTEND;VALUE=DATE:20270621
 SUMMARY:Kanu-/Kajak-Fahrt auf Potsdamer Seen
 URL:https://www.nuthetal.de/veranstaltungen/3002630/2027/06/20/kanu-kajak
  -fahrt-auf-potsdamer-seen
+END:VEVENT
+BEGIN:VEVENT
+UID:nuthetal-event-3019903@amtsfeed.de
+DTSTAMP:20261203T023134Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Fahrradtour zum Sanddorngarten  von Christine Berger in Petzow
+URL:https://www.nuthetal.de/veranstaltungen/3019903/2027/07/18/fahrradtou
+ r-zum-sanddorngarten-von-christine-berger-in-petzow
+END:VEVENT
+BEGIN:VEVENT
+UID:nuthetal-event-3019907@amtsfeed.de
+DTSTAMP:20261203T023134Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:Fahrradtour zum Luftfahrtmuseum Gatow
+URL:https://www.nuthetal.de/veranstaltungen/3019907/2027/08/22/fahrradtou
+ r-zum-luftfahrtmuseum-gatow
+END:VEVENT
+BEGIN:VEVENT
+UID:nuthetal-event-3019911@amtsfeed.de
+DTSTAMP:20261203T023134Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Fahrradtour zur Museumsscheune Diedersdorf
+URL:https://www.nuthetal.de/veranstaltungen/3019911/2027/09/19/fahrradtou
+ r-zur-museumsscheune-diedersdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:nuthetal-event-3019912@amtsfeed.de
+DTSTAMP:20261203T023134Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Feucht-fröhliche Wanderspiele
+URL:https://www.nuthetal.de/veranstaltungen/3019912/2027/11/14/feucht-fro
+ ehliche-wanderspiele
 END:VEVENT
 END:VCALENDAR

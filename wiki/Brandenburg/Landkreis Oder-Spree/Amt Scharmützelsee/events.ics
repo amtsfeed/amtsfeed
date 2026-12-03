@@ -7,25 +7,14 @@ X-WR-CALNAME:Amt Scharmützelsee
 X-WR-CALDESC:Amtliche Veranstaltungen für Amt Scharmützelsee
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:2983424-2026-12-01-weihnachtsbasteln-im-der-bibo-bad-saarow@amtsfeed.
- de
-DTSTAMP:20261118T115225Z
-DTSTART:20261201T130000Z
-SUMMARY:Weihnachtsbasteln im der Bibo Bad Saarow
-URL:https://www.amt-scharmuetzelsee.de/veranstaltungen/2983424/2026/12/01
- /weihnachtsbasteln-im-der-bibo-bad-saarow
-LOCATION:Bibliothek · SaarowCentrum · Ulmenstraße 15 · 15526 Bad Saar
- ow
-END:VEVENT
-BEGIN:VEVENT
-UID:2835565-2026-12-02-herkuleskeule-nur-die-harten-komm-in-garten@amtsfe
- ed.de
-DTSTAMP:20261028T095010Z
-DTSTART:20261202T190000Z
-SUMMARY:HERKULESKEULE: NUR DIE HARTEN KOMM&rsquo\; IN GARTEN!
-URL:https://www.amt-scharmuetzelsee.de/veranstaltungen/2835565/2026/12/02
- /herkuleskeule-nur-die-harten-komm-in-garten
-LOCATION:Theater am See · Seestraße 22 · 15526 Bad Saarow
+UID:3019944-2026-12-04-adventszauber-in-bad-saarow@amtsfeed.de
+DTSTAMP:20261203T023029Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Adventszauber in Bad Saarow
+URL:https://www.amt-scharmuetzelsee.de/veranstaltungen/3019944/2026/12/04
+ /adventszauber-in-bad-saarow
+LOCATION:Erich-Weinert-Platz (Hafen Schifffahrt) · 15526 Bad Saarow
 END:VEVENT
 BEGIN:VEVENT
 UID:2871471-2026-12-04-charles-brauer-uschi-bruening-und-das-jazztrio@amt
@@ -169,6 +158,15 @@ SUMMARY:KLEINKUNST IN DER THEATERLOUNGE im Dezember
 URL:https://www.amt-scharmuetzelsee.de/veranstaltungen/2847501/2026/12/21
  /kleinkunst-in-der-theaterlounge-im-dezember
 LOCATION:Theater am See - Lounge · Seestraße 22 · 15526 Bad Saarow
+END:VEVENT
+BEGIN:VEVENT
+UID:3019919-2026-12-24-weihnachtsmann-in-pieskow@amtsfeed.de
+DTSTAMP:20261203T023029Z
+DTSTART:20261224T143000Z
+SUMMARY:Weihnachtsmann in Pieskow
+URL:https://www.amt-scharmuetzelsee.de/veranstaltungen/3019919/2026/12/24
+ /weihnachtsmann-in-pieskow
+LOCATION:Märchenwald in Pieskow
 END:VEVENT
 BEGIN:VEVENT
 UID:2853530-2026-12-25-weihnachtsfahrt@amtsfeed.de

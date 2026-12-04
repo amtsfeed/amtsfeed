@@ -1036,6 +1036,15 @@ URL:https://www.amt-nennhausen.de/veranstaltungen/2837149/2026/12/13/adve
  ntskonzert-mit-thomas-kuebler-in-premnitz
 END:VEVENT
 BEGIN:VEVENT
+UID:amt-nennhausen-event-3020844-20261213@amtsfeed.de
+DTSTAMP:20261204T042315Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Adventskonzert mit Akkordeonorchester
+URL:https://www.amt-nennhausen.de/veranstaltungen/3020844/2026/12/13/adve
+ ntskonzert-mit-akkordeonorchester
+END:VEVENT
+BEGIN:VEVENT
 UID:amt-nennhausen-event-2841443-20261220@amtsfeed.de
 DTSTAMP:20261028T094445Z
 DTSTART;VALUE=DATE:20261220
@@ -1241,5 +1250,14 @@ DTEND;VALUE=DATE:20271128
 SUMMARY:Weihnachtsmarkt Feldscheune
 URL:https://www.amt-nennhausen.de/veranstaltungen/3014600/2027/11/27/weih
  nachtsmarkt-feldscheune
+END:VEVENT
+BEGIN:VEVENT
+UID:amt-nennhausen-event-3014602-20271204@amtsfeed.de
+DTSTAMP:20261204T042315Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:Rentnerweihnachtsfeier
+URL:https://www.amt-nennhausen.de/veranstaltungen/3014602/2027/12/04/rent
+ nerweihnachtsfeier
 END:VEVENT
 END:VCALENDAR

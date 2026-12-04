@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T21:16:42.330Z",
+  "updatedAt": "2026-12-04T04:28:10.283Z",
   "items": [
     {
       "id": "amt-niemegk-event-2026-05-07-2026-05-07",
@@ -885,6 +885,26 @@
       "location": "Familienzentrum Niemegk",
       "fetchedAt": "2026-12-01T21:16:38.144Z",
       "updatedAt": "2026-12-01T21:16:42.325Z"
+    },
+    {
+      "id": "amt-niemegk-event-2026-12-11-2026-12-11",
+      "title": "Weihnachtscafe mit dem Ortsverein",
+      "url": "https://amt-niemegk.de/events/weihnachtscafe-mit-dem-ortsverein/?occurrence=2026-12-11",
+      "startDate": "2026-12-11T15:00:00.000Z",
+      "endDate": "2026-12-11T00:00:00.000Z",
+      "location": "Familienzentrum Niemegk",
+      "fetchedAt": "2026-12-04T04:28:05.407Z",
+      "updatedAt": "2026-12-04T04:28:10.278Z"
+    },
+    {
+      "id": "amt-niemegk-event-2026-12-12-2026-12-12",
+      "title": "weihnachtliche Burgführung",
+      "url": "https://amt-niemegk.de/events/musikalische-neujahrsburgfuehrung-542-452-525-339-425-634-614-442-111-199-870-946-894-621-120-404-140-962-467-757-365-151-130-780-200-950-660-840-948-216/?occurrence=2026-12-12&#038;time=1797076800",
+      "startDate": "2026-12-12T12:00:00.000Z",
+      "endDate": "2026-12-12T00:00:00.000Z",
+      "location": "Burg Rabenstein in Raben",
+      "fetchedAt": "2026-12-04T04:28:05.407Z",
+      "updatedAt": "2026-12-04T04:28:10.278Z"
     }
   ]
 }

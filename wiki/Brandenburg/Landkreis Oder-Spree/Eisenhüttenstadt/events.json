@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:30:40.952Z",
+  "updatedAt": "2026-12-04T04:27:40.542Z",
   "items": [
     {
       "id": "eisenhuettenstadt-event-2852-1820-1",
@@ -1293,14 +1293,6 @@
       "updatedAt": "2026-11-01T10:38:16.211Z"
     },
     {
-      "id": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
-      "title": "Veranstaltungen",
-      "url": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
-      "startDate": "2026-12-03T02:30:40.946Z",
-      "fetchedAt": "2026-05-06T08:35:22.874Z",
-      "updatedAt": "2026-12-03T02:30:40.946Z"
-    },
-    {
       "id": "eisenhuettenstadt-event-2852-1999-1",
       "title": "Kleine Abendmusik",
       "url": "https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/Kleine-Abendmusik.php?ModID=11&amp;FID=2852.1999.1",
@@ -1325,6 +1317,14 @@
       "location": "Lindenallee Eisenhüttenstadt",
       "fetchedAt": "2026-11-24T13:54:21.805Z",
       "updatedAt": "2026-11-24T13:54:21.805Z"
+    },
+    {
+      "id": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
+      "title": "Veranstaltungen",
+      "url": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
+      "startDate": "2026-12-04T04:27:40.536Z",
+      "fetchedAt": "2026-05-06T08:35:22.874Z",
+      "updatedAt": "2026-12-04T04:27:40.536Z"
     },
     {
       "id": "eisenhuettenstadt-event-2852-1964-1",
@@ -1499,6 +1499,14 @@
       "startDate": "2026-12-13T00:00:00.000Z",
       "fetchedAt": "2026-12-03T02:30:40.946Z",
       "updatedAt": "2026-12-03T02:30:40.946Z"
+    },
+    {
+      "id": "eisenhuettenstadt-event-2852-1877-1",
+      "title": "Tannenduft & Lichterglanz",
+      "url": "https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/Tannenduft-Lichterglanz.php?ModID=11&amp;FID=2852.1877.1",
+      "startDate": "2026-12-13T00:00:00.000Z",
+      "fetchedAt": "2026-12-04T04:27:40.536Z",
+      "updatedAt": "2026-12-04T04:27:40.536Z"
     }
   ]
 }

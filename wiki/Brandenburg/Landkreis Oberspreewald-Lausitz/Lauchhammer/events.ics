@@ -561,24 +561,6 @@ URL:https://www.lauchhammer.de/veranstaltungen/2968413/2026/12/02/wiener-
  operetten-weihnacht
 END:VEVENT
 BEGIN:VEVENT
-UID:lauchhammer-event-2124494@amtsfeed.de
-DTSTAMP:20261127T123118Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Behinderten- und Seniorenberatung
-URL:https://www.lauchhammer.de/veranstaltungen/2124494/2026/12/03/behinde
- rten-und-seniorenberatung
-END:VEVENT
-BEGIN:VEVENT
-UID:lauchhammer-event-2918357@amtsfeed.de
-DTSTAMP:20261106T110146Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Gruppentreffen Selbsthilfegruppe Diabetes Lauchhammer
-URL:https://www.lauchhammer.de/veranstaltungen/2918357/2026/12/03/gruppen
- treffen-selbsthilfegruppe-diabetes-lauchhammer
-END:VEVENT
-BEGIN:VEVENT
 UID:lauchhammer-event-3008459@amtsfeed.de
 DTSTAMP:20261118T115207Z
 DTSTART;VALUE=DATE:20261203
@@ -687,6 +669,15 @@ URL:https://www.lauchhammer.de/veranstaltungen/3015357/2026/12/09/blutspe
  nde-aktion-im-dezember
 END:VEVENT
 BEGIN:VEVENT
+UID:lauchhammer-event-2124494@amtsfeed.de
+DTSTAMP:20261204T042659Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Behinderten- und Seniorenberatung
+URL:https://www.lauchhammer.de/veranstaltungen/2124494/2026/12/10/behinde
+ rten-und-seniorenberatung
+END:VEVENT
+BEGIN:VEVENT
 UID:lauchhammer-event-2873286@amtsfeed.de
 DTSTAMP:20261028T094944Z
 DTSTART;VALUE=DATE:20261210
@@ -775,6 +766,15 @@ DTEND;VALUE=DATE:20270106
 SUMMARY:Beratung und Begleitung für von Gewalt betroffene Frauen
 URL:https://www.lauchhammer.de/veranstaltungen/2989087/2027/01/05/beratun
  g-und-begleitung-fuer-von-gewalt-betroffene-frauen
+END:VEVENT
+BEGIN:VEVENT
+UID:lauchhammer-event-2918357@amtsfeed.de
+DTSTAMP:20261204T042659Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Gruppentreffen Selbsthilfegruppe Diabetes Lauchhammer
+URL:https://www.lauchhammer.de/veranstaltungen/2918357/2027/01/07/gruppen
+ treffen-selbsthilfegruppe-diabetes-lauchhammer
 END:VEVENT
 BEGIN:VEVENT
 UID:lauchhammer-event-3002164@amtsfeed.de

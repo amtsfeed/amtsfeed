@@ -756,4 +756,15 @@ URL:https://www.hennigsdorf.de/Stadtleben/Veranstaltungen/Konzert-Udo-J%C
  0.826.1&amp\;NavID=2713.9&amp\;kat%5B0%5D=1%2C2713.5&amp\;startkat=2713.5
  &amp\;max=9&amp\;k_sub=1
 END:VEVENT
+BEGIN:VEVENT
+UID:hennigsdorf-event-883@amtsfeed.de
+DTSTAMP:20261204T042623Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Weihnachtskonzert - Kammerchor "Leo Wistuba" e.V.
+URL:https://www.hennigsdorf.de/Stadtleben/Veranstaltungen/Weihnachtskonze
+ rt-Kammerchor-Leo-Wistuba-e-V-.php?object=tx\,3590.4.1&amp\;ModID=11&amp\
+ ;FID=3590.883.1&amp\;NavID=2713.9&amp\;kat%5B0%5D=1%2C2713.5&amp\;startka
+ t=2713.5&amp\;max=9&amp\;k_sub=1
+END:VEVENT
 END:VCALENDAR

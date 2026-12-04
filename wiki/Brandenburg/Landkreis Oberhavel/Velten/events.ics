@@ -1618,6 +1618,16 @@ URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/16-Sit
  freg=1&amp\;sfort=1
 END:VEVENT
 BEGIN:VEVENT
+UID:velten-event-1268@amtsfeed.de
+DTSTAMP:20261204T042643Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Infoveranstaltung zur Gesamtschule Velten
+URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Infove
+ ranstaltung-zur-Gesamtschule-Velten.php?object=tx\,3631.4.1&amp\;ModID=11
+ &amp\;FID=3631.1268.1&amp\;NavID=3631.15&amp\;sfreg=1&amp\;sfort=1
+END:VEVENT
+BEGIN:VEVENT
 UID:velten-event-1199@amtsfeed.de
 DTSTAMP:20261129T120512Z
 DTSTART;VALUE=DATE:20270119

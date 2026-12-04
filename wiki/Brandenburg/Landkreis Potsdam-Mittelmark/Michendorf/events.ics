@@ -1850,24 +1850,6 @@ URL:https://www.michendorf.de/veranstaltungen/3000925/2026/12/01/unterneh
  mensfruehstueck-potsdam-mittelmark
 END:VEVENT
 BEGIN:VEVENT
-UID:michendorf-event-2959533@amtsfeed.de
-DTSTAMP:20261127T123215Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Jugendclub "MICHECK" geöffnet
-URL:https://www.michendorf.de/veranstaltungen/2959533/2026/12/03/jugendcl
- ub-micheck-geoeffnet
-END:VEVENT
-BEGIN:VEVENT
-UID:michendorf-event-2986753@amtsfeed.de
-DTSTAMP:20261127T123215Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Einkaufshilfe - gemeinsam Lieferapp einrichten
-URL:https://www.michendorf.de/veranstaltungen/2986753/2026/12/03/einkaufs
- hilfe-gemeinsam-lieferapp-einrichten
-END:VEVENT
-BEGIN:VEVENT
 UID:michendorf-event-3006922@amtsfeed.de
 DTSTAMP:20261117T120245Z
 DTSTART;VALUE=DATE:20261203
@@ -1992,6 +1974,24 @@ DTEND;VALUE=DATE:20261209
 SUMMARY:Trauercaf&eacute\;
 URL:https://www.michendorf.de/veranstaltungen/2798288/2026/12/08/trauerca
  fé
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-2959533@amtsfeed.de
+DTSTAMP:20261204T042826Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Jugendclub "MICHECK" geöffnet
+URL:https://www.michendorf.de/veranstaltungen/2959533/2026/12/10/jugendcl
+ ub-micheck-geoeffnet
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-2986753@amtsfeed.de
+DTSTAMP:20261204T042826Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Einkaufshilfe - gemeinsam Lieferapp einrichten
+URL:https://www.michendorf.de/veranstaltungen/2986753/2026/12/10/einkaufs
+ hilfe-gemeinsam-lieferapp-einrichten
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-3001697@amtsfeed.de
@@ -2227,6 +2227,15 @@ URL:https://www.michendorf.de/veranstaltungen/3017825/2027/02/16/babybegr
  uessung-durch-die-buergermeisterin
 END:VEVENT
 BEGIN:VEVENT
+UID:michendorf-event-3020846@amtsfeed.de
+DTSTAMP:20261204T042826Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Rathaus unterwegs in Wildenbruch
+URL:https://www.michendorf.de/veranstaltungen/3020846/2027/02/16/rathaus-
+ unterwegs-in-wildenbruch
+END:VEVENT
+BEGIN:VEVENT
 UID:michendorf-event-3020219@amtsfeed.de
 DTSTAMP:20261203T023132Z
 DTSTART;VALUE=DATE:20270221
@@ -2243,6 +2252,26 @@ DTEND;VALUE=DATE:20270302
 SUMMARY:Michendorfer Gesundheitswochen
 URL:https://www.michendorf.de/veranstaltungen/2785341/2027/03/01/michendo
  rfer-gesundheitswochen
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-3020865@amtsfeed.de
+DTSTAMP:20261204T042826Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Für Frauen - Dein Körper spricht mit dir\, lerne ihn zu versteh
+ en
+URL:https://www.michendorf.de/veranstaltungen/3020865/2027/03/01/fuer-fra
+ uen-dein-koerper-spricht-mit-dir-lerne-ihn-zu-verstehen
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-3020870@amtsfeed.de
+DTSTAMP:20261204T042826Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Wenn die Gedanken nicht aufhören: Stille ist lernbar\, probiere 
+ es aus
+URL:https://www.michendorf.de/veranstaltungen/3020870/2027/03/08/wenn-die
+ -gedanken-nicht-aufhoeren-stille-ist-lernbar-probiere-es-aus
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-2987689@amtsfeed.de
@@ -2290,6 +2319,15 @@ URL:https://www.michendorf.de/veranstaltungen/3017803/2027/03/27/osterfeu
  er-in-michendorf
 END:VEVENT
 BEGIN:VEVENT
+UID:michendorf-event-3020847@amtsfeed.de
+DTSTAMP:20261204T042826Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Rathaus unterwegs in Wilhemshorst
+URL:https://www.michendorf.de/veranstaltungen/3020847/2027/03/30/rathaus-
+ unterwegs-in-wilhemshorst
+END:VEVENT
+BEGIN:VEVENT
 UID:michendorf-event-3001043@amtsfeed.de
 DTSTAMP:20261109T114515Z
 DTSTART;VALUE=DATE:20270409
@@ -2297,6 +2335,15 @@ DTEND;VALUE=DATE:20270410
 SUMMARY:Frühlingsempfang der Bürgermeisterin
 URL:https://www.michendorf.de/veranstaltungen/3001043/2027/04/09/fruehlin
  gsempfang-der-buergermeisterin
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-3020849@amtsfeed.de
+DTSTAMP:20261204T042826Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Rathaus unterwegs in Langerwisch
+URL:https://www.michendorf.de/veranstaltungen/3020849/2027/04/13/rathaus-
+ unterwegs-in-langerwisch
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-2979856@amtsfeed.de
@@ -2333,6 +2380,15 @@ DTEND;VALUE=DATE:20270518
 SUMMARY:Pfingstkonzert in Michendorf
 URL:https://www.michendorf.de/veranstaltungen/3017806/2027/05/17/pfingstk
  onzert-in-michendorf
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-3020850@amtsfeed.de
+DTSTAMP:20261204T042826Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Rathaus unterwegs in Michendorf
+URL:https://www.michendorf.de/veranstaltungen/3020850/2027/05/18/rathaus-
+ unterwegs-in-michendorf
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-3017842@amtsfeed.de
@@ -2381,12 +2437,12 @@ URL:https://www.michendorf.de/veranstaltungen/3017871/2027/06/08/rathaus-
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-3017816@amtsfeed.de
-DTSTAMP:20261130T135407Z
+DTSTAMP:20261204T042826Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
-SUMMARY:2.Michendorfer Ausbildungsmesse
-URL:https://www.michendorf.de/veranstaltungen/3017816/2027/06/11/2.michen
- dorfer-ausbildungsmesse
+SUMMARY:2. Michendorfer Ausbildungsmesse
+URL:https://www.michendorf.de/veranstaltungen/3017816/2027/06/11/2.-miche
+ ndorfer-ausbildungsmesse
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-3002188@amtsfeed.de
@@ -2407,6 +2463,15 @@ URL:https://www.michendorf.de/veranstaltungen/3002121/2027/07/04/blasmusi
  kfest
 END:VEVENT
 BEGIN:VEVENT
+UID:michendorf-event-3020851@amtsfeed.de
+DTSTAMP:20261204T042826Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:Rathaus unterwegs in Wildenbruch
+URL:https://www.michendorf.de/veranstaltungen/3020851/2027/07/13/rathaus-
+ unterwegs-in-wildenbruch
+END:VEVENT
+BEGIN:VEVENT
 UID:michendorf-event-3001093@amtsfeed.de
 DTSTAMP:20261109T114515Z
 DTSTART;VALUE=DATE:20270820
@@ -2414,6 +2479,15 @@ DTEND;VALUE=DATE:20270821
 SUMMARY:100 Jahre Ortswehr Fresdorf
 URL:https://www.michendorf.de/veranstaltungen/3001093/2027/08/20/100-jahr
  e-ortswehr-fresdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-3020853@amtsfeed.de
+DTSTAMP:20261204T042826Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Rathaus unterwegs in Fresdorf
+URL:https://www.michendorf.de/veranstaltungen/3020853/2027/08/31/rathaus-
+ unterwegs-in-fresdorf
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-3017830@amtsfeed.de

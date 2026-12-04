@@ -1413,6 +1413,15 @@ URL:https://www.doberlug-kirchhain.de/veranstaltungen/3006852/2027/02/26/
  hland
 END:VEVENT
 BEGIN:VEVENT
+UID:3020900@amtsfeed.de
+DTSTAMP:20261204T042256Z
+DTSTART:20270305T190000Z
+SUMMARY:"Der verflixte Beethoven" mit Pianist und Musikkomödiant Felix R
+ euter
+URL:https://www.doberlug-kirchhain.de/veranstaltungen/3020900/2027/03/05/
+ der-verflixte-beethoven-mit-pianist-und-musikkomoediant-felix-reuter
+END:VEVENT
+BEGIN:VEVENT
 UID:3004549@amtsfeed.de
 DTSTAMP:20261113T110325Z
 DTSTART:20270308T180000Z
@@ -1480,6 +1489,14 @@ DTEND;VALUE=DATE:20270412
 SUMMARY:Familiensonntag
 URL:https://www.doberlug-kirchhain.de/veranstaltungen/2960787/2027/04/11/
  familiensonntag
+END:VEVENT
+BEGIN:VEVENT
+UID:3020910@amtsfeed.de
+DTSTAMP:20261204T042256Z
+DTSTART:20270413T190000Z
+SUMMARY:"Zum Mittagessen bei den Kanaken" Lesung mit Michael Neudeck
+URL:https://www.doberlug-kirchhain.de/veranstaltungen/3020910/2027/04/13/
+ zum-mittagessen-bei-den-kanaken-lesung-mit-michael-neudeck
 END:VEVENT
 BEGIN:VEVENT
 UID:2960794@amtsfeed.de
@@ -1798,5 +1815,14 @@ DTEND;VALUE=DATE:20271120
 SUMMARY:" Der Landkreis liest"  Kriminalgeschichten mit Regionalbezug
 URL:https://www.doberlug-kirchhain.de/veranstaltungen/2962026/2027/11/19/
  der-landkreis-liest-kriminalgeschichten-mit-regionalbezug
+END:VEVENT
+BEGIN:VEVENT
+UID:2962030@amtsfeed.de
+DTSTAMP:20261204T042256Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:Weihnachtsmarkt
+URL:https://www.doberlug-kirchhain.de/veranstaltungen/2962030/2027/12/04/
+ weihnachtsmarkt
 END:VEVENT
 END:VCALENDAR

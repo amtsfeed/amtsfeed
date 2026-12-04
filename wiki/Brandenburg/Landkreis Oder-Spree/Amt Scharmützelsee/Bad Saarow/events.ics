@@ -1388,15 +1388,6 @@ URL:https://www.scharmuetzelsee.de/event/schweriner-hofweihnacht-auf-dem-
  hof-dobrasee
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-weihnachtsbaeckerei-im-scharmuntzelland@amtsfeed.de
-DTSTAMP:20261126T124542Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Weihnachtsbäckerei im Scharmuntzelland
-URL:https://www.scharmuetzelsee.de/event/weihnachtsbaeckerei-im-scharmunt
- zelland
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-besuch-bei-muemmel-quieki-zur-adventszeit@amtsfeed.de
 DTSTAMP:20261126T124542Z
 DTSTART;VALUE=DATE:20261128
@@ -1557,15 +1548,6 @@ SUMMARY:Herkuleskeule im Theater am See
 URL:https://www.scharmuetzelsee.de/event/herkuleskeule-im-theater-am-see
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
-DTSTAMP:20261203T023027Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
-URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
- ad-saarow
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-offener-meditationsabend@amtsfeed.de
 DTSTAMP:20261130T135301Z
 DTSTART;VALUE=DATE:20261203
@@ -1581,6 +1563,15 @@ DTEND;VALUE=DATE:20261204
 SUMMARY:Musical-Gala-Abend im Freilich am See
 URL:https://www.scharmuetzelsee.de/event/musical-gala-abend-im-freilich-a
  m-see
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
+DTSTAMP:20261204T042720Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
+URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
+ ad-saarow
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-weihnachtszauber-burg-storkow-weihnachtsmarkt@amtsfee
@@ -1629,6 +1620,15 @@ URL:https://www.scharmuetzelsee.de/event/charles-brauer-uschi-bruening-im
  -theater-am-see
 END:VEVENT
 BEGIN:VEVENT
+UID:scharmuetzelsee-weihnachtsbaeckerei-im-scharmuntzelland@amtsfeed.de
+DTSTAMP:20261204T042720Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Weihnachtsbäckerei im Scharmuntzelland
+URL:https://www.scharmuetzelsee.de/event/weihnachtsbaeckerei-im-scharmunt
+ zelland
+END:VEVENT
+BEGIN:VEVENT
 UID:scharmuetzelsee-stadtfuehrung-durch-storkow-mit-dem-gruenen-lutz@amts
  feed.de
 DTSTAMP:20261203T023027Z
@@ -1647,6 +1647,16 @@ DTEND;VALUE=DATE:20261206
 SUMMARY:Tanztag am Scharmützelsee - Mitmachtänze aus aller Welt
 URL:https://www.scharmuetzelsee.de/event/tanztag-am-scharmuetzelsee-mitma
  chtaenze-aus-aller-welt
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-bau-dir-dein-lebkuchenhaus-im-altstadtcafe-domichowsk
+ i@amtsfeed.de
+DTSTAMP:20261204T042720Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Bau dir dein Lebkuchenhaus im Altstadtcafé Domichowski
+URL:https://www.scharmuetzelsee.de/event/bau-dir-dein-lebkuchenhaus-im-al
+ tstadtcafe-domichowski
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-movie-night-im-spa@amtsfeed.de

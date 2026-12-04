@@ -7930,10 +7930,10 @@ LOCATION:Feuerwehr Beeskow
 END:VEVENT
 BEGIN:VEVENT
 UID:beeskow-event-99242031@amtsfeed.de
-DTSTAMP:20261128T115809Z
+DTSTAMP:20261204T042738Z
 DTSTART:20270606T110000Z
 DTEND:20270606T120000Z
-SUMMARY:Oper Oder Spree - Musiktheater für Kinder
+SUMMARY:Oper Oder Spree 2027 - Musiktheater für Kinder
 URL:https://operoderspree.reservix.de/tickets-der-kleine-sommernachtstrau
  m-in-beeskow-burg-beeskow-burghof-am-8-6-2024/e2230066
 LOCATION:Burg Beeskow
@@ -7955,6 +7955,15 @@ DTEND;VALUE=DATE:20270614
 SUMMARY:Neuendorf Rockt
 URL:https://www.beeskow.de/beeskow-erleben/veranstaltungen/
 LOCATION:Neuendorf
+END:VEVENT
+BEGIN:VEVENT
+UID:beeskow-event-99244230@amtsfeed.de
+DTSTAMP:20261204T042738Z
+DTSTART:20270611T203000Z
+DTEND:20270611T223000Z
+SUMMARY:Der Supergau - 2. Beeskower Comedy-Nacht
+URL:https://burg-beeskow.reservix.de/
+LOCATION:Burg Beeskow
 END:VEVENT
 BEGIN:VEVENT
 UID:beeskow-event-99236569@amtsfeed.de
@@ -8104,11 +8113,10 @@ LOCATION:Kupferschmiede Beeskow e.V.
 END:VEVENT
 BEGIN:VEVENT
 UID:beeskow-event-99242444@amtsfeed.de
-DTSTAMP:20261201T211615Z
+DTSTAMP:20261204T042738Z
 DTSTART:20270813T200000Z
 DTEND:20270813T223000Z
-SUMMARY:Oper Oder Spree 2027 - Operngala  - Internationaler Opernkurs (Ko
- pie)
+SUMMARY:Oper Oder Spree 2027 - Operngala  - Internationaler Opernkurs
 URL:https://operoderspree.reservix.de
 LOCATION:Burg Beeskow\, Burghof
 END:VEVENT

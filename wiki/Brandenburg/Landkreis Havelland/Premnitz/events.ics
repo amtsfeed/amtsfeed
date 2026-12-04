@@ -20435,6 +20435,15 @@ URL:https://www.premnitz.de/veranstaltungen/3019569/2026/12/13/weihnachts
  markt-phoeben
 END:VEVENT
 BEGIN:VEVENT
+UID:premnitz-event-3020486-20261213@amtsfeed.de
+DTSTAMP:20261204T042353Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Vom Beet auf den Teller &ndash\; Gemeinsam Kochen
+URL:https://www.premnitz.de/veranstaltungen/3020486/2026/12/13/vom-beet-a
+ uf-den-teller--gemeinsam-kochen
+END:VEVENT
+BEGIN:VEVENT
 UID:premnitz-event-2999023-20261214@amtsfeed.de
 DTSTAMP:20261114T103159Z
 DTSTART;VALUE=DATE:20261214
@@ -20780,6 +20789,16 @@ DTEND;VALUE=DATE:20261219
 SUMMARY:Sing mit uns &ndash\; Rathenower Weihnachtssingen
 URL:https://www.premnitz.de/veranstaltungen/3018142/2026/12/18/sing-mit-u
  ns--rathenower-weihnachtssingen
+END:VEVENT
+BEGIN:VEVENT
+UID:premnitz-event-3020487-20261218@amtsfeed.de
+DTSTAMP:20261204T042353Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Nights in Lights &ndash\; Coldplay\, Adele & More | Winter Editio
+ n
+URL:https://www.premnitz.de/veranstaltungen/3020487/2026/12/18/nights-in-
+ lights--coldplay-adele-more-winter-edition
 END:VEVENT
 BEGIN:VEVENT
 UID:premnitz-event-2999924-20261219@amtsfeed.de
@@ -21877,5 +21896,23 @@ SUMMARY:Neujahrskonzert 2027 - Philharmonisches Kammerorchester Wernigero
  de
 URL:https://www.premnitz.de/veranstaltungen/2997031/2027/01/03/neujahrsko
  nzert-2027-philharmonisches-kammerorchester-wernigerode
+END:VEVENT
+BEGIN:VEVENT
+UID:premnitz-event-3008165-20270104@amtsfeed.de
+DTSTAMP:20261204T042353Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Weihnachtsmarkt im Designer Outlet Berlin
+URL:https://www.premnitz.de/veranstaltungen/3008165/2027/01/04/weihnachts
+ markt-im-designer-outlet-berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:premnitz-event-3012616-20270104@amtsfeed.de
+DTSTAMP:20261204T042353Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Elternsprechtag
+URL:https://www.premnitz.de/veranstaltungen/3012616/2027/01/04/elternspre
+ chtag
 END:VEVENT
 END:VCALENDAR

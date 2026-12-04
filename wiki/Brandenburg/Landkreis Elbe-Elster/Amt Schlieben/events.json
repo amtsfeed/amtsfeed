@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-26T12:40:54.377Z",
+  "updatedAt": "2026-12-04T04:22:52.448Z",
   "items": [
     {
       "id": "schlieben-event-20260508-awo-spielenachmittag",
@@ -552,6 +552,38 @@
       "startDate": "2026-12-24T21:00:00.000Z",
       "fetchedAt": "2026-11-10T11:17:43.326Z",
       "updatedAt": "2026-11-10T11:17:43.326Z"
+    },
+    {
+      "id": "schlieben-event-20270313-frauentagsfeier",
+      "title": "Frauentagsfeier",
+      "url": "https://www.amt-schlieben.de/tourismus/kultur/termine/",
+      "startDate": "2027-03-13T00:00:00.000Z",
+      "fetchedAt": "2026-12-04T04:22:52.455Z",
+      "updatedAt": "2026-12-04T04:22:52.455Z"
+    },
+    {
+      "id": "schlieben-event-20270516-pfingstsingen",
+      "title": "Pfingstsingen",
+      "url": "https://www.amt-schlieben.de/tourismus/kultur/termine/",
+      "startDate": "2027-05-16T00:00:00.000Z",
+      "fetchedAt": "2026-12-04T04:22:52.455Z",
+      "updatedAt": "2026-12-04T04:22:52.455Z"
+    },
+    {
+      "id": "schlieben-event-20270911-oktoberfest",
+      "title": "Oktoberfest",
+      "url": "https://www.amt-schlieben.de/tourismus/kultur/termine/",
+      "startDate": "2027-09-11T00:00:00.000Z",
+      "fetchedAt": "2026-12-04T04:22:52.455Z",
+      "updatedAt": "2026-12-04T04:22:52.455Z"
+    },
+    {
+      "id": "schlieben-event-20271003-kellerstra-enfest",
+      "title": "Kellerstraßenfest",
+      "url": "https://www.amt-schlieben.de/tourismus/kultur/termine/",
+      "startDate": "2027-10-03T00:00:00.000Z",
+      "fetchedAt": "2026-12-04T04:22:52.455Z",
+      "updatedAt": "2026-12-04T04:22:52.455Z"
     }
   ]
 }

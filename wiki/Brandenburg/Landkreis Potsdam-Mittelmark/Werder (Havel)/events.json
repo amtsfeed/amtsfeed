@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:31:59.919Z",
+  "updatedAt": "2026-12-04T04:28:52.128Z",
   "items": [
     {
       "id": "werder-havel-event-99127087",
@@ -7439,19 +7439,64 @@
       "id": "werder-havel-event-99233896",
       "title": "Ausstellung Jüdische Schicksale",
       "url": "https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/veranstaltungskalender/veranstaltungsinformationen/?eventid=99233896",
-      "startDate": "2026-12-03T02:31:59.929Z",
+      "startDate": "2026-12-04T04:28:52.139Z",
       "location": "Kunsthof Glindow",
       "fetchedAt": "2026-10-28T09:51:53.256Z",
-      "updatedAt": "2026-12-03T02:31:59.929Z"
+      "updatedAt": "2026-12-04T04:28:52.139Z"
     },
     {
       "id": "werder-havel-event-99198163",
       "title": "True Crime Slam Werder",
       "url": "https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/veranstaltungskalender/veranstaltungsinformationen/?eventid=99198163",
-      "startDate": "2026-12-03T02:31:59.929Z",
+      "startDate": "2026-12-04T04:28:52.139Z",
       "location": "Scala-Kulturpalast",
       "fetchedAt": "2026-09-11T11:01:13.754Z",
-      "updatedAt": "2026-12-03T02:31:59.929Z"
+      "updatedAt": "2026-12-04T04:28:52.139Z"
+    },
+    {
+      "id": "werder-havel-event-99235574",
+      "title": "Kreativ- & Antikmarkt",
+      "url": "https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/veranstaltungskalender/veranstaltungsinformationen/?eventid=99235574",
+      "startDate": "2026-12-04T04:28:52.139Z",
+      "location": "EKZ Werderpark",
+      "fetchedAt": "2026-11-07T10:24:14.961Z",
+      "updatedAt": "2026-12-04T04:28:52.139Z"
+    },
+    {
+      "id": "werder-havel-event-99128759",
+      "title": "\"Und immer lockt die Kunst - 30 Jahre Stilus\"",
+      "url": "https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/veranstaltungskalender/veranstaltungsinformationen/?eventid=99128759",
+      "startDate": "2026-12-04T04:28:52.139Z",
+      "location": "Kulturkirche Petzow",
+      "fetchedAt": "2026-05-06T12:42:21.268Z",
+      "updatedAt": "2026-12-04T04:28:52.139Z"
+    },
+    {
+      "id": "werder-havel-event-99240686",
+      "title": "Helge Warme - glasklar",
+      "url": "https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/veranstaltungskalender/veranstaltungsinformationen/?eventid=99240686",
+      "startDate": "2026-12-04T04:28:52.139Z",
+      "location": "Stadtgalerie KUNST-GESCHOSS",
+      "fetchedAt": "2026-11-26T12:46:56.770Z",
+      "updatedAt": "2026-12-04T04:28:52.139Z"
+    },
+    {
+      "id": "werder-havel-event-99128332",
+      "title": "Töplitzer Weihnachtsmarkt",
+      "url": "https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/veranstaltungskalender/veranstaltungsinformationen/?eventid=99128332",
+      "startDate": "2026-12-04T04:28:52.139Z",
+      "location": "Dorfplatz am Bürgerhaus Töplitz",
+      "fetchedAt": "2026-05-06T12:42:21.268Z",
+      "updatedAt": "2026-12-04T04:28:52.139Z"
+    },
+    {
+      "id": "werder-havel-event-99240699",
+      "title": "Ein Abend für alle Sinne mit kleiner Festmodenschau",
+      "url": "https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/veranstaltungskalender/veranstaltungsinformationen/?eventid=99240699",
+      "startDate": "2026-12-04T04:28:52.139Z",
+      "location": "GaheJuwele",
+      "fetchedAt": "2026-11-26T12:46:56.770Z",
+      "updatedAt": "2026-12-04T04:28:52.139Z"
     },
     {
       "id": "werder-havel-event-99139362",
@@ -7479,51 +7524,6 @@
       "location": "EKZ Werderpark",
       "fetchedAt": "2026-09-11T11:01:13.754Z",
       "updatedAt": "2026-09-11T11:13:48.343Z"
-    },
-    {
-      "id": "werder-havel-event-99235574",
-      "title": "Kreativ- & Antikmarkt",
-      "url": "https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/veranstaltungskalender/veranstaltungsinformationen/?eventid=99235574",
-      "startDate": "2026-12-05T09:00:00.000Z",
-      "location": "EKZ Werderpark",
-      "fetchedAt": "2026-11-07T10:24:14.961Z",
-      "updatedAt": "2026-11-07T10:24:14.961Z"
-    },
-    {
-      "id": "werder-havel-event-99128759",
-      "title": "\"Und immer lockt die Kunst - 30 Jahre Stilus\"",
-      "url": "https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/veranstaltungskalender/veranstaltungsinformationen/?eventid=99128759",
-      "startDate": "2026-12-05T12:00:00.000Z",
-      "location": "Kulturkirche Petzow",
-      "fetchedAt": "2026-05-06T12:42:21.268Z",
-      "updatedAt": "2026-09-11T11:13:48.343Z"
-    },
-    {
-      "id": "werder-havel-event-99240686",
-      "title": "Helge Warme - glasklar",
-      "url": "https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/veranstaltungskalender/veranstaltungsinformationen/?eventid=99240686",
-      "startDate": "2026-12-05T13:00:00.000Z",
-      "location": "Stadtgalerie KUNST-GESCHOSS",
-      "fetchedAt": "2026-11-26T12:46:56.770Z",
-      "updatedAt": "2026-11-26T12:46:56.770Z"
-    },
-    {
-      "id": "werder-havel-event-99128332",
-      "title": "Töplitzer Weihnachtsmarkt",
-      "url": "https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/veranstaltungskalender/veranstaltungsinformationen/?eventid=99128332",
-      "startDate": "2026-12-05T15:00:00.000Z",
-      "location": "Dorfplatz am Bürgerhaus Töplitz",
-      "fetchedAt": "2026-05-06T12:42:21.268Z",
-      "updatedAt": "2026-09-11T11:13:48.343Z"
-    },
-    {
-      "id": "werder-havel-event-99240699",
-      "title": "Ein Abend für alle Sinne mit kleiner Festmodenschau",
-      "url": "https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/veranstaltungskalender/veranstaltungsinformationen/?eventid=99240699",
-      "startDate": "2026-12-05T18:00:00.000Z",
-      "location": "GaheJuwele",
-      "fetchedAt": "2026-11-26T12:46:56.770Z",
-      "updatedAt": "2026-11-26T12:46:56.770Z"
     },
     {
       "id": "werder-havel-event-99127916",
@@ -7623,6 +7623,15 @@
       "location": "Stadtgalerie KUNST-GESCHOSS",
       "fetchedAt": "2026-11-26T12:46:56.770Z",
       "updatedAt": "2026-11-26T12:46:56.770Z"
+    },
+    {
+      "id": "werder-havel-event-99244390",
+      "title": "\"Vom Klang der Märchen\" Erzählnachmittag",
+      "url": "https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/veranstaltungskalender/veranstaltungsinformationen/?eventid=99244390",
+      "startDate": "2026-12-11T15:30:00.000Z",
+      "location": "Stadtbibliothek Werder (Havel)",
+      "fetchedAt": "2026-12-04T04:28:52.139Z",
+      "updatedAt": "2026-12-04T04:28:52.139Z"
     },
     {
       "id": "werder-havel-event-99234804",
@@ -7740,6 +7749,15 @@
       "location": "Katholische Kirche Maria Meeresstern",
       "fetchedAt": "2026-11-05T11:08:44.476Z",
       "updatedAt": "2026-11-05T11:08:44.476Z"
+    },
+    {
+      "id": "werder-havel-event-99244387",
+      "title": "Café Leselust",
+      "url": "https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/veranstaltungskalender/veranstaltungsinformationen/?eventid=99244387",
+      "startDate": "2026-12-16T14:30:00.000Z",
+      "location": "Stadtbibliothek Werder (Havel)",
+      "fetchedAt": "2026-12-04T04:28:52.139Z",
+      "updatedAt": "2026-12-04T04:28:52.139Z"
     },
     {
       "id": "werder-havel-event-99240691",

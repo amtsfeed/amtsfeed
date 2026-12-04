@@ -7491,8 +7491,8 @@ LOCATION:Restaurant Filterhaus
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99233896@amtsfeed.de
-DTSTAMP:20261203T023159Z
-DTSTART:20261203T023159Z
+DTSTAMP:20261204T042852Z
+DTSTART:20261204T042852Z
 SUMMARY:Ausstellung Jüdische Schicksale
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99233896
@@ -7500,12 +7500,57 @@ LOCATION:Kunsthof Glindow
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99198163@amtsfeed.de
-DTSTAMP:20261203T023159Z
-DTSTART:20261203T023159Z
+DTSTAMP:20261204T042852Z
+DTSTART:20261204T042852Z
 SUMMARY:True Crime Slam Werder
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99198163
 LOCATION:Scala-Kulturpalast
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-havel-event-99235574@amtsfeed.de
+DTSTAMP:20261204T042852Z
+DTSTART:20261204T042852Z
+SUMMARY:Kreativ- & Antikmarkt
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99235574
+LOCATION:EKZ Werderpark
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-havel-event-99128759@amtsfeed.de
+DTSTAMP:20261204T042852Z
+DTSTART:20261204T042852Z
+SUMMARY:"Und immer lockt die Kunst - 30 Jahre Stilus"
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99128759
+LOCATION:Kulturkirche Petzow
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-havel-event-99240686@amtsfeed.de
+DTSTAMP:20261204T042852Z
+DTSTART:20261204T042852Z
+SUMMARY:Helge Warme - glasklar
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99240686
+LOCATION:Stadtgalerie KUNST-GESCHOSS
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-havel-event-99128332@amtsfeed.de
+DTSTAMP:20261204T042852Z
+DTSTART:20261204T042852Z
+SUMMARY:Töplitzer Weihnachtsmarkt
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99128332
+LOCATION:Dorfplatz am Bürgerhaus Töplitz
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-havel-event-99240699@amtsfeed.de
+DTSTAMP:20261204T042852Z
+DTSTART:20261204T042852Z
+SUMMARY:Ein Abend für alle Sinne mit kleiner Festmodenschau
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99240699
+LOCATION:GaheJuwele
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99139362@amtsfeed.de
@@ -7533,51 +7578,6 @@ SUMMARY:Kreativ- & Antikmarkt
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99221845
 LOCATION:EKZ Werderpark
-END:VEVENT
-BEGIN:VEVENT
-UID:werder-havel-event-99235574@amtsfeed.de
-DTSTAMP:20261107T102414Z
-DTSTART:20261205T090000Z
-SUMMARY:Kreativ- & Antikmarkt
-URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
- taltungskalender/veranstaltungsinformationen/?eventid=99235574
-LOCATION:EKZ Werderpark
-END:VEVENT
-BEGIN:VEVENT
-UID:werder-havel-event-99128759@amtsfeed.de
-DTSTAMP:20260911T111348Z
-DTSTART:20261205T120000Z
-SUMMARY:"Und immer lockt die Kunst - 30 Jahre Stilus"
-URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
- taltungskalender/veranstaltungsinformationen/?eventid=99128759
-LOCATION:Kulturkirche Petzow
-END:VEVENT
-BEGIN:VEVENT
-UID:werder-havel-event-99240686@amtsfeed.de
-DTSTAMP:20261126T124656Z
-DTSTART:20261205T130000Z
-SUMMARY:Helge Warme - glasklar
-URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
- taltungskalender/veranstaltungsinformationen/?eventid=99240686
-LOCATION:Stadtgalerie KUNST-GESCHOSS
-END:VEVENT
-BEGIN:VEVENT
-UID:werder-havel-event-99128332@amtsfeed.de
-DTSTAMP:20260911T111348Z
-DTSTART:20261205T150000Z
-SUMMARY:Töplitzer Weihnachtsmarkt
-URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
- taltungskalender/veranstaltungsinformationen/?eventid=99128332
-LOCATION:Dorfplatz am Bürgerhaus Töplitz
-END:VEVENT
-BEGIN:VEVENT
-UID:werder-havel-event-99240699@amtsfeed.de
-DTSTAMP:20261126T124656Z
-DTSTART:20261205T180000Z
-SUMMARY:Ein Abend für alle Sinne mit kleiner Festmodenschau
-URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
- taltungskalender/veranstaltungsinformationen/?eventid=99240699
-LOCATION:GaheJuwele
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99127916@amtsfeed.de
@@ -7678,6 +7678,15 @@ SUMMARY:Helge Warme - glasklar
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99240688
 LOCATION:Stadtgalerie KUNST-GESCHOSS
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-havel-event-99244390@amtsfeed.de
+DTSTAMP:20261204T042852Z
+DTSTART:20261211T153000Z
+SUMMARY:"Vom Klang der Märchen" Erzählnachmittag
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99244390
+LOCATION:Stadtbibliothek Werder (Havel)
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99234804@amtsfeed.de
@@ -7797,6 +7806,15 @@ SUMMARY:Ein Leuchten durch die Herzen geht - Weihnacht international
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99234803
 LOCATION:Katholische Kirche Maria Meeresstern
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-havel-event-99244387@amtsfeed.de
+DTSTAMP:20261204T042852Z
+DTSTART:20261216T143000Z
+SUMMARY:Café Leselust
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99244387
+LOCATION:Stadtbibliothek Werder (Havel)
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99240691@amtsfeed.de

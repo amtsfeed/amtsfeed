@@ -1675,15 +1675,6 @@ URL:https://www.calau.de/veranstaltungen/3004467/2026/12/01/maerchenlesun
  gen-im-info-punkt
 END:VEVENT
 BEGIN:VEVENT
-UID:calau-event-2290342@amtsfeed.de
-DTSTAMP:20261203T022959Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:03.12.2026   Calauer Wochenmarkt
-URL:https://www.calau.de/veranstaltungen/2290342/2026/12/03/calauer-woche
- nmarkt
-END:VEVENT
-BEGIN:VEVENT
 UID:calau-event-2960239@amtsfeed.de
 DTSTAMP:20261203T022959Z
 DTSTART;VALUE=DATE:20261203
@@ -1723,38 +1714,38 @@ URL:https://www.calau.de/veranstaltungen/2606463/2026/12/04/barrierefreie
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-2948040@amtsfeed.de
-DTSTAMP:20261028T094941Z
+DTSTAMP:20261204T042656Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:Weihnachtsmarkt Calau 2026
+SUMMARY:05.12.2026    bis 06.12.2026   Weihnachtsmarkt Calau 2026
 URL:https://www.calau.de/veranstaltungen/2948040/2026/12/05/weihnachtsmar
  kt-calau-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-3004468@amtsfeed.de
-DTSTAMP:20261113T111000Z
+DTSTAMP:20261204T042656Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:Midissage im Info-Punkt mit dem Künstlertrio
+SUMMARY:05.12.2026   Midissage im Info-Punkt mit dem Künstlertrio
 URL:https://www.calau.de/veranstaltungen/3004468/2026/12/05/midissage-im-
  info-punkt-mit-dem-kuenstlertrio
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-2982872@amtsfeed.de
-DTSTAMP:20261028T094941Z
+DTSTAMP:20261204T042656Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:Das Amateurtheater "Die Calauer" präsentiert "Das tapfere Schnei
- derlein"
+SUMMARY:06.12.2026   Das Amateurtheater "Die Calauer" präsentiert "Das t
+ apfere Schneiderlein"
 URL:https://www.calau.de/veranstaltungen/2982872/2026/12/06/das-amateurth
  eater-die-calauer-praesentiert-das-tapfere-schneiderlein
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-2898942@amtsfeed.de
-DTSTAMP:20261028T094941Z
+DTSTAMP:20261204T042656Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:"Malen für die Seele" - offene Malgruppe
+SUMMARY:07.12.2026   "Malen für die Seele" - offene Malgruppe
 URL:https://www.calau.de/veranstaltungen/2898942/2026/12/07/malen-fuer-di
  e-seele-offene-malgruppe
 END:VEVENT
@@ -1775,6 +1766,15 @@ DTEND;VALUE=DATE:20261208
 SUMMARY:Adventshütte Calau: Geschichtenerzählerin Stefanie Jungwirth
 URL:https://www.calau.de/veranstaltungen/3011750/2026/12/07/adventshuette
  -calau-geschichtenerzaehlerin-stefanie-jungwirth
+END:VEVENT
+BEGIN:VEVENT
+UID:calau-event-2290342@amtsfeed.de
+DTSTAMP:20261204T042656Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Calauer Wochenmarkt
+URL:https://www.calau.de/veranstaltungen/2290342/2026/12/08/calauer-woche
+ nmarkt
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-2024997@amtsfeed.de
@@ -1829,6 +1829,15 @@ DTEND;VALUE=DATE:20261211
 SUMMARY:Adventshütte Calau: JSG Calau / E- und D-Jugend
 URL:https://www.calau.de/veranstaltungen/3011752/2026/12/10/adventshuette
  -calau-jsg-calau-e-und-d-jugend
+END:VEVENT
+BEGIN:VEVENT
+UID:calau-event-3020858@amtsfeed.de
+DTSTAMP:20261204T042656Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Tag der offenen Tür
+URL:https://www.calau.de/veranstaltungen/3020858/2026/12/10/tag-der-offen
+ en-tuer
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-2858230@amtsfeed.de

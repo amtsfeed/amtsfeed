@@ -1276,15 +1276,6 @@ URL:https://www.amt-schradenland.de/veranstaltungen/2829993/2026/12/02/we
  ihnachtsfeier-seniorenverein
 END:VEVENT
 BEGIN:VEVENT
-UID:2897451@amtsfeed.de
-DTSTAMP:20261127T122744Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Krabbelgruppe Kita Gröden
-URL:https://www.amt-schradenland.de/veranstaltungen/2897451/2026/12/03/kr
- abbelgruppe-kita-groeden
-END:VEVENT
-BEGIN:VEVENT
 UID:3001910@amtsfeed.de
 DTSTAMP:20261110T111744Z
 DTSTART;VALUE=DATE:20261203
@@ -1319,6 +1310,15 @@ DTEND;VALUE=DATE:20261208
 SUMMARY:Nähen\, Stricken \, Häkeln
 URL:https://www.amt-schradenland.de/veranstaltungen/2952576/2026/12/07/na
  ehen-stricken--haekeln
+END:VEVENT
+BEGIN:VEVENT
+UID:2897451@amtsfeed.de
+DTSTAMP:20261204T042253Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Krabbelgruppe Kita Gröden
+URL:https://www.amt-schradenland.de/veranstaltungen/2897451/2026/12/10/kr
+ abbelgruppe-kita-groeden
 END:VEVENT
 BEGIN:VEVENT
 UID:2829997@amtsfeed.de

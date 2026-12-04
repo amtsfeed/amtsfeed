@@ -1452,13 +1452,6 @@ URL:https://www.eberswalde.de/termine/galerie-fenster-44-und-45-ausstellu
  ng-fotografien-von-mario-schneider-und-leni-sinclair-6
 END:VEVENT
 BEGIN:VEVENT
-UID:modellbahntage-in-eberswalde-2@amtsfeed.de
-DTSTAMP:20261105T105933Z
-DTSTART:20261106T100000Z
-SUMMARY:Modellbahntage in Eberswalde
-URL:https://www.eberswalde.de/termine/modellbahntage-in-eberswalde-2
-END:VEVENT
-BEGIN:VEVENT
 UID:lesung-mit-ines-villiger-die-direktorinnen-vom-reichshof@amtsfeed.de
 DTSTAMP:20261029T100143Z
 DTSTART:20261106T183000Z
@@ -1974,5 +1967,12 @@ DTSTART:20261205T150000Z
 SUMMARY:Ehrenamtsauszeichnung der Stadt Eberswalde
 URL:https://www.eberswalde.de/termine/ehrenamtsauszeichnung-der-stadt-ebe
  rswalde
+END:VEVENT
+BEGIN:VEVENT
+UID:modellbahntage-in-eberswalde-2@amtsfeed.de
+DTSTAMP:20261204T042154Z
+DTSTART:20261206T100000Z
+SUMMARY:Modellbahntage in Eberswalde
+URL:https://www.eberswalde.de/termine/modellbahntage-in-eberswalde-2
 END:VEVENT
 END:VCALENDAR

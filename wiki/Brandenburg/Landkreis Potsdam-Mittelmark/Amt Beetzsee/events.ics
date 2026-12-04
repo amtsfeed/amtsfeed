@@ -733,15 +733,6 @@ URL:https://www.amt-beetzsee.de/veranstaltungen/3002857/2026/12/02/abgesa
  gt-workshop-digitale-kommunikation
 END:VEVENT
 BEGIN:VEVENT
-UID:amt-beetzsee-event-2645431@amtsfeed.de
-DTSTAMP:20261106T110258Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Beetzseebücherei
-URL:https://www.amt-beetzsee.de/veranstaltungen/2645431/2026/12/03/beetzs
- eebuecherei
-END:VEVENT
-BEGIN:VEVENT
 UID:amt-beetzsee-event-2908449@amtsfeed.de
 DTSTAMP:20261028T095053Z
 DTSTART;VALUE=DATE:20261207
@@ -815,6 +806,15 @@ DTEND;VALUE=DATE:20270106
 SUMMARY:Dorfstammtisch Butzow
 URL:https://www.amt-beetzsee.de/veranstaltungen/2202003/2027/01/05/dorfst
  ammtisch-butzow
+END:VEVENT
+BEGIN:VEVENT
+UID:amt-beetzsee-event-2645431@amtsfeed.de
+DTSTAMP:20261204T042801Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Beetzseebücherei
+URL:https://www.amt-beetzsee.de/veranstaltungen/2645431/2027/01/07/beetzs
+ eebuecherei
 END:VEVENT
 BEGIN:VEVENT
 UID:amt-beetzsee-event-3004151@amtsfeed.de

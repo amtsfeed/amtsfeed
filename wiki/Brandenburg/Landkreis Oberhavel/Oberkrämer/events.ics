@@ -1454,15 +1454,6 @@ URL:https://www.oberkraemer.de/veranstaltungen/2935373/2026/12/02/gong-ab
  end
 END:VEVENT
 BEGIN:VEVENT
-UID:oberkraemer-event-2855733@amtsfeed.de
-DTSTAMP:20261127T123102Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Nordic-Walking in Vehlefanz
-URL:https://www.oberkraemer.de/veranstaltungen/2855733/2026/12/03/nordic-
- walking-in-vehlefanz
-END:VEVENT
-BEGIN:VEVENT
 UID:oberkraemer-event-2855707@amtsfeed.de
 DTSTAMP:20261106T110127Z
 DTSTART;VALUE=DATE:20261203
@@ -1685,6 +1676,15 @@ DTEND;VALUE=DATE:20261210
 SUMMARY:Weihnachtliche Lesung
 URL:https://www.oberkraemer.de/veranstaltungen/2999565/2026/12/09/weihnac
  htliche-lesung
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-2855733@amtsfeed.de
+DTSTAMP:20261204T042637Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Nordic-Walking in Vehlefanz
+URL:https://www.oberkraemer.de/veranstaltungen/2855733/2026/12/10/nordic-
+ walking-in-vehlefanz
 END:VEVENT
 BEGIN:VEVENT
 UID:oberkraemer-event-2968516@amtsfeed.de

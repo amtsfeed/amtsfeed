@@ -1098,15 +1098,6 @@ URL:https://www.grossraeschen.de/veranstaltungen/2791032/2026/12/01/kultu
  rcafé-im-quartierstreff
 END:VEVENT
 BEGIN:VEVENT
-UID:grossraeschen-event-2830505@amtsfeed.de
-DTSTAMP:20261105T110609Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Orientalischer Kochkurs
-URL:https://www.grossraeschen.de/veranstaltungen/2830505/2026/12/02/orien
- talischer-kochkurs
-END:VEVENT
-BEGIN:VEVENT
 UID:grossraeschen-event-2957496@amtsfeed.de
 DTSTAMP:20261028T094942Z
 DTSTART;VALUE=DATE:20261203
@@ -1161,6 +1152,15 @@ URL:https://www.grossraeschen.de/veranstaltungen/2977311/2026/12/05/exoti
  cboerse
 END:VEVENT
 BEGIN:VEVENT
+UID:grossraeschen-event-3020698@amtsfeed.de
+DTSTAMP:20261204T042658Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Kulinarischer Genuss am 2. Advent | 5-Gänge-Menü im VASUNAflair
+URL:https://www.grossraeschen.de/veranstaltungen/3020698/2026/12/06/kulin
+ arischer-genuss-am-2.-advent-5-gaenge-menue-im-vasunaflair
+END:VEVENT
+BEGIN:VEVENT
 UID:grossraeschen-event-2791037@amtsfeed.de
 DTSTAMP:20261103T110121Z
 DTSTART;VALUE=DATE:20261207
@@ -1186,6 +1186,15 @@ DTEND;VALUE=DATE:20261209
 SUMMARY:Großräschener Seniorenweihnacht
 URL:https://www.grossraeschen.de/veranstaltungen/2998310/2026/12/08/gross
  raeschener-seniorenweihnacht
+END:VEVENT
+BEGIN:VEVENT
+UID:grossraeschen-event-2830505@amtsfeed.de
+DTSTAMP:20261204T042658Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Orientalischer Kochkurs
+URL:https://www.grossraeschen.de/veranstaltungen/2830505/2026/12/09/orien
+ talischer-kochkurs
 END:VEVENT
 BEGIN:VEVENT
 UID:grossraeschen-event-2885565@amtsfeed.de
@@ -1240,6 +1249,15 @@ DTEND;VALUE=DATE:20261214
 SUMMARY:Sternenfest
 URL:https://www.grossraeschen.de/veranstaltungen/2957483/2026/12/13/stern
  enfest
+END:VEVENT
+BEGIN:VEVENT
+UID:grossraeschen-event-3020702@amtsfeed.de
+DTSTAMP:20261204T042658Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Kulinarischer Genuss am 3. Advent | 5-Gänge-Menü im VASUNAflair
+URL:https://www.grossraeschen.de/veranstaltungen/3020702/2026/12/13/kulin
+ arischer-genuss-am-3.-advent-5-gaenge-menue-im-vasunaflair
 END:VEVENT
 BEGIN:VEVENT
 UID:grossraeschen-event-3015768@amtsfeed.de
@@ -1314,6 +1332,15 @@ URL:https://www.grossraeschen.de/veranstaltungen/2981045/2026/12/20/irish
  -christmas
 END:VEVENT
 BEGIN:VEVENT
+UID:grossraeschen-event-3020704@amtsfeed.de
+DTSTAMP:20261204T042658Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Kulinarischer Genuss am 4. Advent | 5-Gänge-Menü im VASUNAflair
+URL:https://www.grossraeschen.de/veranstaltungen/3020704/2026/12/20/kulin
+ arischer-genuss-am-4.-advent-5-gaenge-menue-im-vasunaflair
+END:VEVENT
+BEGIN:VEVENT
 UID:grossraeschen-event-2811973@amtsfeed.de
 DTSTAMP:20261117T120123Z
 DTSTART;VALUE=DATE:20261221
@@ -1339,6 +1366,26 @@ DTEND;VALUE=DATE:20261222
 SUMMARY:gesund und vital
 URL:https://www.grossraeschen.de/veranstaltungen/3015769/2026/12/21/gesun
  d-und-vital
+END:VEVENT
+BEGIN:VEVENT
+UID:grossraeschen-event-3020706@amtsfeed.de
+DTSTAMP:20261204T042658Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Kulinarischer Genuss am 1. Weihnachtsfeiertag – 5-Gänge-Menü 
+ im VASUNAflair
+URL:https://www.grossraeschen.de/veranstaltungen/3020706/2026/12/25/kulin
+ arischer-genuss-am-1.-weihnachtsfeiertag--5-gaenge-menue-im-vasunaflair
+END:VEVENT
+BEGIN:VEVENT
+UID:grossraeschen-event-3020708@amtsfeed.de
+DTSTAMP:20261204T042658Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Kulinarischer Genuss am 2. Weihnachtsfeiertag | 5-Gänge-Menü im
+  VASUNAflair
+URL:https://www.grossraeschen.de/veranstaltungen/3020708/2026/12/26/kulin
+ arischer-genuss-am-2.-weihnachtsfeiertag-5-gaenge-menue-im-vasunaflair
 END:VEVENT
 BEGIN:VEVENT
 UID:grossraeschen-event-2790925@amtsfeed.de

@@ -1302,4 +1302,23 @@ SUMMARY:Jazz-Advents-Dämmerschoppen : Vocal Jazz Duo
 URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
  jazz-advents-dammerschoppen-vocal-jazz-duo
 END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-triologie-zwischen-klangtiefen-und-zeitenwandel
+ @amtsfeed.de
+DTSTAMP:20261205T120526Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:TRIOLOGIE - Zwischen Klangtiefen und Zeitenwandel
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ triologie-zwischen-klangtiefen-und-zeitenwandel
+END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-sprachcafe-8@amtsfeed.de
+DTSTAMP:20261205T120526Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Sprachcafé
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ sprachcafe-8
+END:VEVENT
 END:VCALENDAR

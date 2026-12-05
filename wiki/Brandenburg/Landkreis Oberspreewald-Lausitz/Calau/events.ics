@@ -1703,16 +1703,6 @@ URL:https://www.calau.de/veranstaltungen/3009722/2026/12/03/adventshuette
  -calau-stadt-calau
 END:VEVENT
 BEGIN:VEVENT
-UID:calau-event-2606463@amtsfeed.de
-DTSTAMP:20261203T022959Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:04.12.2026   Barrierefreie Bürgersprechstunde des Einwohnermelde
- amtes Calau
-URL:https://www.calau.de/veranstaltungen/2606463/2026/12/04/barrierefreie
- -buergersprechstunde-des-einwohnermeldeamtes-calau
-END:VEVENT
-BEGIN:VEVENT
 UID:calau-event-2948040@amtsfeed.de
 DTSTAMP:20261204T042656Z
 DTSTART;VALUE=DATE:20261205
@@ -1729,6 +1719,15 @@ DTEND;VALUE=DATE:20261206
 SUMMARY:05.12.2026   Midissage im Info-Punkt mit dem Künstlertrio
 URL:https://www.calau.de/veranstaltungen/3004468/2026/12/05/midissage-im-
  info-punkt-mit-dem-kuenstlertrio
+END:VEVENT
+BEGIN:VEVENT
+UID:calau-event-3022262@amtsfeed.de
+DTSTAMP:20261205T120552Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:05.12.2026   Weihnachtsmarkt in Calau
+URL:https://www.calau.de/veranstaltungen/3022262/2026/12/05/weihnachtsmar
+ kt-in-calau
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-2982872@amtsfeed.de
@@ -2010,6 +2009,15 @@ DTEND;VALUE=DATE:20270205
 SUMMARY:Weiberfastnacht des CCC
 URL:https://www.calau.de/veranstaltungen/3003005/2027/02/04/weiberfastnac
  ht-des-ccc
+END:VEVENT
+BEGIN:VEVENT
+UID:calau-event-2606463@amtsfeed.de
+DTSTAMP:20261205T120552Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Barrierefreie Bürgersprechstunde des Einwohnermeldeamtes Calau
+URL:https://www.calau.de/veranstaltungen/2606463/2027/02/05/barrierefreie
+ -buergersprechstunde-des-einwohnermeldeamtes-calau
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-3003006@amtsfeed.de

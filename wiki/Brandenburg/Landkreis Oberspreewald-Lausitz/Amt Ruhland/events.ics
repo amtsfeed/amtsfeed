@@ -1011,6 +1011,16 @@ DESCRIPTION:Schlagworte: Ruhland
 LOCATION:Geschwister-Scholle-Oberschule Ruhland
 END:VEVENT
 BEGIN:VEVENT
+UID:ruhland-event-7615@amtsfeed.de
+DTSTAMP:20261205T120550Z
+DTSTART:20261212T150000Z
+DTEND:20261212T160000Z
+SUMMARY:Adventssingen in Hohenbocka
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Gaststätte "Zur Linde"
+END:VEVENT
+BEGIN:VEVENT
 UID:ruhland-event-6199@amtsfeed.de
 DTSTAMP:20260911T111227Z
 DTSTART:20261212T180000Z
@@ -1037,6 +1047,16 @@ DTEND:20270109T203000Z
 SUMMARY:Kabarettabend mit Uwe Steimle
 URL:https://www.amt-ruhland.de/veranstaltungen/
 LOCATION:Schützenhaus Ruhland
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7624@amtsfeed.de
+DTSTAMP:20261205T120550Z
+DTSTART:20270111T160000Z
+DTEND:20270111T183000Z
+SUMMARY:Tag der offenen Tür - Oberschule Ruhland
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Ruhland
+LOCATION:Geschwister-Scholle-Oberschule Ruhland
 END:VEVENT
 BEGIN:VEVENT
 UID:ruhland-event-7429@amtsfeed.de

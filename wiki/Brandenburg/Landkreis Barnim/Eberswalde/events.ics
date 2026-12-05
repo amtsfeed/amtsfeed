@@ -1975,4 +1975,35 @@ DTSTART:20261206T100000Z
 SUMMARY:Modellbahntage in Eberswalde
 URL:https://www.eberswalde.de/termine/modellbahntage-in-eberswalde-2
 END:VEVENT
+BEGIN:VEVENT
+UID:weihnachtskunstmarkt@amtsfeed.de
+DTSTAMP:20261205T120044Z
+DTSTART:20261206T100000Z
+SUMMARY:WeihnachtsKUNSTmarkt
+URL:https://www.eberswalde.de/termine/weihnachtskunstmarkt
+END:VEVENT
+BEGIN:VEVENT
+UID:eberswalder-weihnachtsmarkt-2026-10@amtsfeed.de
+DTSTAMP:20261205T120044Z
+DTSTART:20261206T120000Z
+SUMMARY:Eberswalder Weihnachtsmarkt 2026
+URL:https://www.eberswalde.de/termine/eberswalder-weihnachtsmarkt-2026-10
+END:VEVENT
+BEGIN:VEVENT
+UID:aschenputtel-6@amtsfeed.de
+DTSTAMP:20261205T120044Z
+DTSTART:20261206T143000Z
+SUMMARY:Aschenputtel
+URL:https://www.eberswalde.de/termine/aschenputtel-6
+END:VEVENT
+BEGIN:VEVENT
+UID:lebendiger-adventskalender-vorm-kiezeck-gedichte-und-geschichten-2@am
+ tsfeed.de
+DTSTAMP:20261205T120044Z
+DTSTART:20261206T160000Z
+SUMMARY:Lebendiger Adventskalender vorm Kiezeck - Improvisationstheater m
+ it „Die Backsteindorsche“
+URL:https://www.eberswalde.de/termine/lebendiger-adventskalender-vorm-kie
+ zeck-gedichte-und-geschichten-2
+END:VEVENT
 END:VCALENDAR

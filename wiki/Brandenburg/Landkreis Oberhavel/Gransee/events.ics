@@ -5428,6 +5428,14 @@ URL:https://www.gransee.de/event/vortrag-im-gartensaal-des-gutshauses-zer
 LOCATION:Gartensaal im Gutshaus\, Zernikow
 END:VEVENT
 BEGIN:VEVENT
+UID:gransee-event-27170@amtsfeed.de
+DTSTAMP:20261205T120502Z
+DTSTART:20270109T170000Z
+SUMMARY:Weihnachtsbaumverbrennen
+URL:https://www.gransee.de/event/weihnachtsbaumverbrennen-2/
+LOCATION:Gemeindehaus Seilershof\, Seilershof
+END:VEVENT
+BEGIN:VEVENT
 UID:gransee-event-26929@amtsfeed.de
 DTSTAMP:20261119T114847Z
 DTSTART:20270111T154500Z
@@ -5831,6 +5839,14 @@ DTEND:20270322T180000Z
 SUMMARY:Volleyball
 URL:https://www.gransee.de/event/volleyball-17/
 LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27172@amtsfeed.de
+DTSTAMP:20261205T120502Z
+DTSTART:20270327T180000Z
+SUMMARY:Osterfeuer
+URL:https://www.gransee.de/event/osterfeuer-17/
+LOCATION:Badewiese Seilershof
 END:VEVENT
 BEGIN:VEVENT
 UID:gransee-event-26981@amtsfeed.de
@@ -6530,6 +6546,14 @@ URL:https://www.gransee.de/event/volleyball-36/
 LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
 END:VEVENT
 BEGIN:VEVENT
+UID:gransee-event-27174@amtsfeed.de
+DTSTAMP:20261205T120502Z
+DTSTART:20270807T140000Z
+SUMMARY:Promenadenfest
+URL:https://www.gransee.de/event/promenadenfest-4/
+LOCATION:Badewiese Seilershof
+END:VEVENT
+BEGIN:VEVENT
 UID:gransee-event-27086@amtsfeed.de
 DTSTAMP:20261124T135240Z
 DTSTART:20270809T154500Z
@@ -6669,6 +6693,15 @@ URL:https://www.gransee.de/event/blutspendetag/
 LOCATION:Stechlinsee-Center\, Stechlin OT Neuglobsow
 END:VEVENT
 BEGIN:VEVENT
+UID:gransee-event-27180@amtsfeed.de
+DTSTAMP:20261205T120502Z
+DTSTART:20270906T154500Z
+DTEND:20270906T164500Z
+SUMMARY:Stepp Aerobic
+URL:https://www.gransee.de/event/stepp-aerobic-33/
+LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
+END:VEVENT
+BEGIN:VEVENT
 UID:gransee-event-26881@amtsfeed.de
 DTSTAMP:20261118T115123Z
 DTSTART:20270906T190000Z
@@ -6721,6 +6754,24 @@ LOCATION:Umweltbahnhof Dannenwalde e. V. (UBD e. V.)\, Gransee\, OT Danne
  nwalde
 END:VEVENT
 BEGIN:VEVENT
+UID:gransee-event-27182@amtsfeed.de
+DTSTAMP:20261205T120502Z
+DTSTART:20270913T154500Z
+DTEND:20270913T164500Z
+SUMMARY:Stepp Aerobic
+URL:https://www.gransee.de/event/stepp-aerobic-35/
+LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27188@amtsfeed.de
+DTSTAMP:20261205T120502Z
+DTSTART:20270913T160000Z
+DTEND:20270913T180000Z
+SUMMARY:Volleyball
+URL:https://www.gransee.de/event/volleyball-42/
+LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
+END:VEVENT
+BEGIN:VEVENT
 UID:gransee-event-26913@amtsfeed.de
 DTSTAMP:20261118T115123Z
 DTSTART;VALUE=DATE:20270914
@@ -6758,6 +6809,42 @@ URL:https://www.gransee.de/event/stadtverordnetenversammlung-der-stadt-gr
 LOCATION:Saal der Amtsverwaltung\, Gransee
 END:VEVENT
 BEGIN:VEVENT
+UID:gransee-event-27184@amtsfeed.de
+DTSTAMP:20261205T120502Z
+DTSTART:20270920T154500Z
+DTEND:20270920T164500Z
+SUMMARY:Stepp Aerobic
+URL:https://www.gransee.de/event/stepp-aerobic-36/
+LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27190@amtsfeed.de
+DTSTAMP:20261205T120502Z
+DTSTART:20270920T160000Z
+DTEND:20270920T180000Z
+SUMMARY:Volleyball
+URL:https://www.gransee.de/event/volleyball-43/
+LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27186@amtsfeed.de
+DTSTAMP:20261205T120502Z
+DTSTART:20270927T154500Z
+DTEND:20270927T164500Z
+SUMMARY:Stepp Aerobic
+URL:https://www.gransee.de/event/stepp-aerobic-37/
+LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27192@amtsfeed.de
+DTSTAMP:20261205T120502Z
+DTSTART:20270927T160000Z
+DTEND:20270927T180000Z
+SUMMARY:Volleyball
+URL:https://www.gransee.de/event/volleyball-44/
+LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
+END:VEVENT
+BEGIN:VEVENT
 UID:gransee-event-26845@amtsfeed.de
 DTSTAMP:20261118T115123Z
 DTSTART:20271002T140000Z
@@ -6766,6 +6853,42 @@ SUMMARY:42. Mitgliederversammlung UBD e.V.
 URL:https://www.gransee.de/event/42-mitgliederversammlung-ubd-e-v/
 LOCATION:Umweltbahnhof Dannenwalde e. V. (UBD e. V.)\, Gransee\, OT Danne
  nwalde
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27198@amtsfeed.de
+DTSTAMP:20261205T120502Z
+DTSTART:20271004T154500Z
+DTEND:20271004T164500Z
+SUMMARY:Stepp Aerobic
+URL:https://www.gransee.de/event/stepp-aerobic-38/
+LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27194@amtsfeed.de
+DTSTAMP:20261205T120502Z
+DTSTART:20271004T160000Z
+DTEND:20271004T180000Z
+SUMMARY:Volleyball
+URL:https://www.gransee.de/event/volleyball-45/
+LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27200@amtsfeed.de
+DTSTAMP:20261205T120502Z
+DTSTART:20271011T154500Z
+DTEND:20271011T164500Z
+SUMMARY:Stepp Aerobic
+URL:https://www.gransee.de/event/stepp-aerobic-39/
+LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27206@amtsfeed.de
+DTSTAMP:20261205T120502Z
+DTSTART:20271011T160000Z
+DTEND:20271011T180000Z
+SUMMARY:Volleyball
+URL:https://www.gransee.de/event/volleyball-46/
+LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
 END:VEVENT
 BEGIN:VEVENT
 UID:gransee-event-27142@amtsfeed.de
@@ -6804,6 +6927,49 @@ DTEND:20271017T160000Z
 SUMMARY:Vogelausstellung
 URL:https://www.gransee.de/event/vogelausstellung-8/
 LOCATION:Alte Feuerwehr\, Gransee
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27202@amtsfeed.de
+DTSTAMP:20261205T120502Z
+DTSTART:20271018T154500Z
+DTEND:20271018T164500Z
+SUMMARY:Stepp Aerobic
+URL:https://www.gransee.de/event/stepp-aerobic-40/
+LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27208@amtsfeed.de
+DTSTAMP:20261205T120502Z
+DTSTART:20271018T160000Z
+DTEND:20271018T180000Z
+SUMMARY:Volleyball
+URL:https://www.gransee.de/event/volleyball-47/
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27204@amtsfeed.de
+DTSTAMP:20261205T120502Z
+DTSTART:20271025T154500Z
+DTEND:20271025T164500Z
+SUMMARY:Stepp Aerobic
+URL:https://www.gransee.de/event/stepp-aerobic-41/
+LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27210@amtsfeed.de
+DTSTAMP:20261205T120502Z
+DTSTART:20271025T160000Z
+DTEND:20271025T180000Z
+SUMMARY:Volleyball
+URL:https://www.gransee.de/event/volleyball-48/
+LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27177@amtsfeed.de
+DTSTAMP:20261205T120502Z
+DTSTART:20271030T170000Z
+SUMMARY:Halloweenfest
+URL:https://www.gransee.de/event/halloweenfest-2/
+LOCATION:Gemeindehaus Seilershof\, Seilershof
 END:VEVENT
 BEGIN:VEVENT
 UID:gransee-event-27144@amtsfeed.de

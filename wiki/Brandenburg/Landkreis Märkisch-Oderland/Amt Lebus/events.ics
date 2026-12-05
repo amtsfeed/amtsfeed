@@ -1612,26 +1612,6 @@ DESCRIPTION:Ansprechpartner    Frau Gudrun Garschhammer    Tel. 03360
 LOCATION:Frankfurter Hütte    Bergstraße 166\, 15230 Frankfurt (Oder)
 END:VEVENT
 BEGIN:VEVENT
-UID:2464906@amtsfeed.de
-DTSTAMP:20261128T115534Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Selbstverteidigung für Kinder von 5-13 Jahren
-URL:https://www.amt-lebus.de/veranstaltungen/2464906/2026/12/04/selbstver
- teidigung-fuer-kinder-von-5-13-jahren
-LOCATION:Podelzig
-END:VEVENT
-BEGIN:VEVENT
-UID:2464907@amtsfeed.de
-DTSTAMP:20261128T115534Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Selbstverteidigung für Jugendliche ab 13 Jahren
-URL:https://www.amt-lebus.de/veranstaltungen/2464907/2026/12/04/selbstver
- teidigung-fuer-jugendliche-ab-13-jahren
-LOCATION:Podelzig
-END:VEVENT
-BEGIN:VEVENT
 UID:2996286@amtsfeed.de
 DTSTAMP:20261103T105945Z
 DTSTART;VALUE=DATE:20261204
@@ -1868,6 +1848,26 @@ URL:https://www.amt-lebus.de/veranstaltungen/2957512/2026/12/10/seniorenn
 LOCATION:Pfarrkirche Lebus
 END:VEVENT
 BEGIN:VEVENT
+UID:2464906@amtsfeed.de
+DTSTAMP:20261205T120428Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Selbstverteidigung für Kinder von 5-13 Jahren
+URL:https://www.amt-lebus.de/veranstaltungen/2464906/2026/12/11/selbstver
+ teidigung-fuer-kinder-von-5-13-jahren
+LOCATION:Podelzig
+END:VEVENT
+BEGIN:VEVENT
+UID:2464907@amtsfeed.de
+DTSTAMP:20261205T120428Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Selbstverteidigung für Jugendliche ab 13 Jahren
+URL:https://www.amt-lebus.de/veranstaltungen/2464907/2026/12/11/selbstver
+ teidigung-fuer-jugendliche-ab-13-jahren
+LOCATION:Podelzig
+END:VEVENT
+BEGIN:VEVENT
 UID:2996297@amtsfeed.de
 DTSTAMP:20261103T105945Z
 DTSTART;VALUE=DATE:20261211
@@ -1982,6 +1982,16 @@ URL:https://www.amt-lebus.de/veranstaltungen/2996329/2026/12/20/krippensp
 LOCATION:Kirchenruine Mallnow
 END:VEVENT
 BEGIN:VEVENT
+UID:3021865@amtsfeed.de
+DTSTAMP:20261205T120428Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Weihnachtskonzert in Alt Zeschdorf
+URL:https://www.amt-lebus.de/veranstaltungen/3021865/2026/12/22/weihnacht
+ skonzert-in-alt-zeschdorf
+LOCATION:Kulturhaus Alt Zeschdorf
+END:VEVENT
+BEGIN:VEVENT
 UID:2993152@amtsfeed.de
 DTSTAMP:20261030T100902Z
 DTSTART;VALUE=DATE:20270109
@@ -1990,6 +2000,19 @@ SUMMARY:Weihnachtsbaum Verbrennung in Lebus
 URL:https://www.amt-lebus.de/veranstaltungen/2993152/2027/01/09/weihnacht
  sbaum-verbrennung-in-lebus
 LOCATION:Lebus Parkplatz Anglerheim
+END:VEVENT
+BEGIN:VEVENT
+UID:3021912@amtsfeed.de
+DTSTAMP:20261205T120428Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Bowling für Senioren
+URL:https://www.amt-lebus.de/veranstaltungen/3021912/2027/01/13/bowling-f
+ uer-senioren
+DESCRIPTION:Ansprechpartner    Frau Gudrun Garschhammer    Tel. 03360
+ 4 5535 g.e.garschhammer(at)gmail.com
+LOCATION:Frankfurter Hütte    Bergstraße 166\, 15230 Frankfurt (Oder)\,
+  www.frankfurter-huette.de
 END:VEVENT
 BEGIN:VEVENT
 UID:3003649@amtsfeed.de
@@ -2024,6 +2047,19 @@ SUMMARY:Seniorenkarnaval
 URL:https://www.amt-lebus.de/veranstaltungen/3003733/2027/01/31/seniorenk
  arnaval
 LOCATION:Kulturhaus Lebus
+END:VEVENT
+BEGIN:VEVENT
+UID:3021913@amtsfeed.de
+DTSTAMP:20261205T120428Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Bowling für Senioren
+URL:https://www.amt-lebus.de/veranstaltungen/3021913/2027/02/03/bowling-f
+ uer-senioren
+DESCRIPTION:Ansprechpartner    Frau Gudrun Garschhammer    Tel. 03360
+ 4 5535 g.e.garschhammer(at)gmail.com
+LOCATION:Frankfurter Hütte    Bergstraße 166\, 15230 Frankfurt (Oder)\,
+  www.frankfurter-huette.de
 END:VEVENT
 BEGIN:VEVENT
 UID:3003800@amtsfeed.de
@@ -2077,5 +2113,135 @@ SUMMARY:Theater Frankfurt spielt in der Lebuser Kirche "Kirschgarten Ost"
 URL:https://www.amt-lebus.de/veranstaltungen/3017821/2027/03/03/theater-f
  rankfurt-spielt-in-der-lebuser-kirche-kirschgarten-ost
 LOCATION:Pfarrkirche Lebus
+END:VEVENT
+BEGIN:VEVENT
+UID:3021915@amtsfeed.de
+DTSTAMP:20261205T120428Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Bowling für Senioren
+URL:https://www.amt-lebus.de/veranstaltungen/3021915/2027/03/03/bowling-f
+ uer-senioren
+DESCRIPTION:Ansprechpartner    Frau Gudrun Garschhammer    Tel. 03360
+ 4 5535 g.e.garschhammer(at)gmail.com
+LOCATION:Frankfurter Hütte    Bergstraße 166\, 15230 Frankfurt (Oder)\,
+  www.frankfurter-huette.de
+END:VEVENT
+BEGIN:VEVENT
+UID:3021916@amtsfeed.de
+DTSTAMP:20261205T120428Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Bowling für Senioren
+URL:https://www.amt-lebus.de/veranstaltungen/3021916/2027/04/07/bowling-f
+ uer-senioren
+DESCRIPTION:Ansprechpartner    Frau Gudrun Garschhammer    Tel. 03360
+ 4 5535 g.e.garschhammer(at)gmail.com
+LOCATION:Frankfurter Hütte    Bergstraße 166\, 15230 Frankfurt (Oder)\,
+  www.frankfurter-huette.de
+END:VEVENT
+BEGIN:VEVENT
+UID:3021917@amtsfeed.de
+DTSTAMP:20261205T120428Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Bowling für Senioren
+URL:https://www.amt-lebus.de/veranstaltungen/3021917/2027/05/05/bowling-f
+ uer-senioren
+DESCRIPTION:Ansprechpartner    Frau Gudrun Garschhammer    Tel. 03360
+ 4 5535 g.e.garschhammer(at)gmail.com
+LOCATION:Frankfurter Hütte    Bergstraße 166\, 15230 Frankfurt (Oder)\,
+  www.frankfurter-huette.de
+END:VEVENT
+BEGIN:VEVENT
+UID:3021918@amtsfeed.de
+DTSTAMP:20261205T120428Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:Bowling für Senioren
+URL:https://www.amt-lebus.de/veranstaltungen/3021918/2027/06/09/bowling-f
+ uer-senioren
+DESCRIPTION:Ansprechpartner    Frau Gudrun Garschhammer    Tel. 03360
+ 4 5535 g.e.garschhammer(at)gmail.com
+LOCATION:Frankfurter Hütte    Bergstraße 166\, 15230 Frankfurt (Oder)\,
+  www.frankfurter-huette.de
+END:VEVENT
+BEGIN:VEVENT
+UID:3021919@amtsfeed.de
+DTSTAMP:20261205T120428Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:Bowling für Senioren
+URL:https://www.amt-lebus.de/veranstaltungen/3021919/2027/07/07/bowling-f
+ uer-senioren
+DESCRIPTION:Ansprechpartner    Frau Gudrun Garschhammer    Tel. 03360
+ 4 5535 g.e.garschhammer(at)gmail.com
+LOCATION:Frankfurter Hütte    Bergstraße 166\, 15230 Frankfurt (Oder)\,
+  www.frankfurter-huette.de
+END:VEVENT
+BEGIN:VEVENT
+UID:3021920@amtsfeed.de
+DTSTAMP:20261205T120428Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Bowling für Senioren
+URL:https://www.amt-lebus.de/veranstaltungen/3021920/2027/08/04/bowling-f
+ uer-senioren
+DESCRIPTION:Ansprechpartner    Frau Gudrun Garschhammer    Tel. 03360
+ 4 5535 g.e.garschhammer(at)gmail.com
+LOCATION:Frankfurter Hütte    Bergstraße 166\, 15230 Frankfurt (Oder)\,
+  www.frankfurter-huette.de
+END:VEVENT
+BEGIN:VEVENT
+UID:3021921@amtsfeed.de
+DTSTAMP:20261205T120428Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Bowling für Senioren
+URL:https://www.amt-lebus.de/veranstaltungen/3021921/2027/09/01/bowling-f
+ uer-senioren
+DESCRIPTION:Ansprechpartner    Frau Gudrun Garschhammer    Tel. 03360
+ 4 5535 g.e.garschhammer(at)gmail.com
+LOCATION:Frankfurter Hütte    Bergstraße 166\, 15230 Frankfurt (Oder)\,
+  www.frankfurter-huette.de
+END:VEVENT
+BEGIN:VEVENT
+UID:3021922@amtsfeed.de
+DTSTAMP:20261205T120428Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+SUMMARY:Bowling für Senioren
+URL:https://www.amt-lebus.de/veranstaltungen/3021922/2027/10/06/bowling-f
+ uer-senioren
+DESCRIPTION:Ansprechpartner    Frau Gudrun Garschhammer    Tel. 03360
+ 4 5535 g.e.garschhammer(at)gmail.com
+LOCATION:Frankfurter Hütte    Bergstraße 166\, 15230 Frankfurt (Oder)\,
+  www.frankfurter-huette.de
+END:VEVENT
+BEGIN:VEVENT
+UID:3021923@amtsfeed.de
+DTSTAMP:20261205T120428Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Bowling für Senioren
+URL:https://www.amt-lebus.de/veranstaltungen/3021923/2027/11/03/bowling-f
+ uer-senioren
+DESCRIPTION:Ansprechpartner    Frau Gudrun Garschhammer    Tel. 03360
+ 4 5535 g.e.garschhammer(at)gmail.com
+LOCATION:Frankfurter Hütte    Bergstraße 166\, 15230 Frankfurt (Oder)\,
+  www.frankfurter-huette.de
+END:VEVENT
+BEGIN:VEVENT
+UID:3021924@amtsfeed.de
+DTSTAMP:20261205T120428Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Bowling für Senioren
+URL:https://www.amt-lebus.de/veranstaltungen/3021924/2027/12/01/bowling-f
+ uer-senioren
+DESCRIPTION:Ansprechpartner    Frau Gudrun Garschhammer    Tel. 03360
+ 4 5535 g.e.garschhammer(at)gmail.com
+LOCATION:Frankfurter Hütte    Bergstraße 166\, 15230 Frankfurt (Oder)\,
+  www.frankfurter-huette.de
 END:VEVENT
 END:VCALENDAR

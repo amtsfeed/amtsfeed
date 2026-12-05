@@ -10111,6 +10111,16 @@ URL:https://www.osl-online.de/veranstaltungen/2948040/2026/12/05/weihnach
 LOCATION:Marktplatz Calau\, Platz des Friedens 10
 END:VEVENT
 BEGIN:VEVENT
+UID:lk-osl-event-3022262-20261205@amtsfeed.de
+DTSTAMP:20261205T120606Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Weihnachtsmarkt in Calau
+URL:https://www.osl-online.de/veranstaltungen/3022262/2026/12/05/weihnach
+ tsmarkt-in-calau
+LOCATION:Heimatverein Calau e.V.
+END:VEVENT
+BEGIN:VEVENT
 UID:lk-osl-event-2873954-20261205@amtsfeed.de
 DTSTAMP:20260531T184206Z
 DTSTART:20261205T100000Z
@@ -10235,6 +10245,15 @@ URL:https://www.osl-online.de/veranstaltungen/2838354/2026/12/06/schwarzh
 LOCATION:Dorfaue an der Lutherkirche
 END:VEVENT
 BEGIN:VEVENT
+UID:lk-osl-event-3021562-20261206@amtsfeed.de
+DTSTAMP:20261205T120606Z
+DTSTART:20261206T153000Z
+SUMMARY:Adventskonzert mit dem Volkschor Schipkau e.V.
+URL:https://www.osl-online.de/veranstaltungen/3021562/2026/12/06/adventsk
+ onzert-mit-dem-volkschor-schipkau-e.v
+LOCATION:Bürgerzentrum Schipkau
+END:VEVENT
+BEGIN:VEVENT
 UID:lk-osl-event-2982872-20261206@amtsfeed.de
 DTSTAMP:20261028T095001Z
 DTSTART:20261206T160000Z
@@ -10339,6 +10358,16 @@ SUMMARY:Großräschener Seniorenweihnacht
 URL:https://www.osl-online.de/veranstaltungen/2998310/2026/12/08/grossrae
  schener-seniorenweihnacht
 LOCATION:Kurmärker Bürgerhaus
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-3021717-20261208@amtsfeed.de
+DTSTAMP:20261205T120606Z
+DTSTART:20261208T150000Z
+DTEND:20261208T180000Z
+SUMMARY:PlätzchenContest und Adventscaf&eacute\;
+URL:https://www.osl-online.de/veranstaltungen/3021717/2026/12/08/plaetzch
+ encontest-und-adventscafé
+LOCATION:KooperationsAnstiftung e.V.
 END:VEVENT
 BEGIN:VEVENT
 UID:lk-osl-event-3011751-20261208@amtsfeed.de

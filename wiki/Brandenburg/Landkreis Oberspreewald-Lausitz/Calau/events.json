@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T04:26:56.419Z",
+  "updatedAt": "2026-12-05T12:05:52.117Z",
   "items": [
     {
       "id": "calau-event-2844573",
@@ -1506,14 +1506,6 @@
       "updatedAt": "2026-12-03T02:29:59.561Z"
     },
     {
-      "id": "calau-event-2606463",
-      "title": "04.12.2026   Barrierefreie Bürgersprechstunde des Einwohnermeldeamtes Calau",
-      "url": "https://www.calau.de/veranstaltungen/2606463/2026/12/04/barrierefreie-buergersprechstunde-des-einwohnermeldeamtes-calau",
-      "startDate": "2026-12-04T00:00:00.000Z",
-      "fetchedAt": "2026-05-31T17:24:56.898Z",
-      "updatedAt": "2026-12-03T02:29:59.561Z"
-    },
-    {
       "id": "calau-event-2948040",
       "title": "05.12.2026    bis 06.12.2026   Weihnachtsmarkt Calau 2026",
       "url": "https://www.calau.de/veranstaltungen/2948040/2026/12/05/weihnachtsmarkt-calau-2026",
@@ -1528,6 +1520,14 @@
       "startDate": "2026-12-05T00:00:00.000Z",
       "fetchedAt": "2026-11-13T11:10:00.595Z",
       "updatedAt": "2026-12-04T04:26:56.412Z"
+    },
+    {
+      "id": "calau-event-3022262",
+      "title": "05.12.2026   Weihnachtsmarkt in Calau",
+      "url": "https://www.calau.de/veranstaltungen/3022262/2026/12/05/weihnachtsmarkt-in-calau",
+      "startDate": "2026-12-05T00:00:00.000Z",
+      "fetchedAt": "2026-12-05T12:05:52.108Z",
+      "updatedAt": "2026-12-05T12:05:52.108Z"
     },
     {
       "id": "calau-event-2982872",
@@ -1776,6 +1776,14 @@
       "startDate": "2027-02-04T00:00:00.000Z",
       "fetchedAt": "2026-11-12T11:23:50.994Z",
       "updatedAt": "2026-11-12T11:23:50.994Z"
+    },
+    {
+      "id": "calau-event-2606463",
+      "title": "Barrierefreie Bürgersprechstunde des Einwohnermeldeamtes Calau",
+      "url": "https://www.calau.de/veranstaltungen/2606463/2027/02/05/barrierefreie-buergersprechstunde-des-einwohnermeldeamtes-calau",
+      "startDate": "2027-02-05T00:00:00.000Z",
+      "fetchedAt": "2026-05-31T17:24:56.898Z",
+      "updatedAt": "2026-12-05T12:05:52.108Z"
     },
     {
       "id": "calau-event-3003006",

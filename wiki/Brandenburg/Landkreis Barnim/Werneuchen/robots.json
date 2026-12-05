@@ -2,7 +2,7 @@
   {
     "domain": "www.werneuchen-barnim.de",
     "baseUrl": "https://www.werneuchen-barnim.de",
-    "updatedAt": "2026-12-04T04:22:01.195Z",
+    "updatedAt": "2026-12-05T12:00:48.952Z",
     "content": "User-agent: *\nDisallow: /barrierefreiheit/barriere_melden.html\nDisallow: /portal/kontakt.html\nDisallow: /portal/suche.html\nDisallow: /portal/suche2.html\nDisallow: /portal/weiterempfehlen.html\nDisallow: /allris/___tmp/\nUser-agent: WebCopier\nDisallow: /\nUser-agent: HTTrack*\nDisallow: /"
   }
 ]

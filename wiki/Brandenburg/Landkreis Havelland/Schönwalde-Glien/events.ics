@@ -3544,6 +3544,15 @@ URL:https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/
 LOCATION:Feuerwehrdepot Grünefeld
 END:VEVENT
 BEGIN:VEVENT
+UID:schoenwalde-glien-event-55027-0@amtsfeed.de
+DTSTAMP:20261205T120300Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261215
+SUMMARY:Fußball Hallenturnier des SV Rot Weiß Flatow
+URL:https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/
+LOCATION:Rathaus
+END:VEVENT
+BEGIN:VEVENT
 UID:schoenwalde-glien-event-54763-0@amtsfeed.de
 DTSTAMP:20261119T114633Z
 DTSTART:20261203T160000Z
@@ -3551,6 +3560,15 @@ DTEND:20261203T190000Z
 SUMMARY:Plätzchen backen
 URL:https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/
 LOCATION:Jugendclub Schönwalde-Siedlung
+END:VEVENT
+BEGIN:VEVENT
+UID:schoenwalde-glien-event-55027-1@amtsfeed.de
+DTSTAMP:20261205T120300Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261216
+SUMMARY:Fußball Hallenturnier des SV Rot Weiß Flatow
+URL:https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/
+LOCATION:Rathaus
 END:VEVENT
 BEGIN:VEVENT
 UID:schoenwalde-glien-event-54844-0@amtsfeed.de

@@ -1370,14 +1370,6 @@ URL:https://www.scharmuetzelsee.de/event/saarower-klavierkonzert-weihnach
  tszauber
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-adventsfahrt@amtsfeed.de
-DTSTAMP:20261123T125653Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Adventsfahrt
-URL:https://www.scharmuetzelsee.de/event/adventsfahrt
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-schweriner-hofweihnacht-auf-dem-hof-dobrasee@amtsfeed
  .de
 DTSTAMP:20261125T130526Z
@@ -1386,25 +1378,6 @@ DTEND;VALUE=DATE:20261129
 SUMMARY:Schweriner Hofweihnacht auf dem Hof Dobrasee
 URL:https://www.scharmuetzelsee.de/event/schweriner-hofweihnacht-auf-dem-
  hof-dobrasee
-END:VEVENT
-BEGIN:VEVENT
-UID:scharmuetzelsee-besuch-bei-muemmel-quieki-zur-adventszeit@amtsfeed.de
-DTSTAMP:20261126T124542Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Besuch bei Mümmel & Quieki zur Adventszeit
-URL:https://www.scharmuetzelsee.de/event/besuch-bei-muemmel-quieki-zur-ad
- ventszeit
-END:VEVENT
-BEGIN:VEVENT
-UID:scharmuetzelsee-kuschelstunde-mit-zwergschafen-zur-adventszeit@amtsfe
- ed.de
-DTSTAMP:20261126T124542Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Kuschelstunde mit Zwergschafen zur Adventszeit
-URL:https://www.scharmuetzelsee.de/event/kuschelstunde-mit-zwergschafen-z
- ur-adventszeit
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-the-oskar-strock-und-eddie-rosner-orchestra-in-kooper
@@ -1565,49 +1538,12 @@ URL:https://www.scharmuetzelsee.de/event/musical-gala-abend-im-freilich-a
  m-see
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
-DTSTAMP:20261204T042720Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
-URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
- ad-saarow
-END:VEVENT
-BEGIN:VEVENT
-UID:scharmuetzelsee-weihnachtszauber-burg-storkow-weihnachtsmarkt@amtsfee
- d.de
-DTSTAMP:20261028T095007Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261207
-SUMMARY:Weihnachtszauber Burg Storkow Weihnachtsmarkt
-URL:https://www.scharmuetzelsee.de/event/weihnachtszauber-burg-storkow-we
- ihnachtsmarkt
-END:VEVENT
-BEGIN:VEVENT
-UID:scharmuetzelsee-adventszauber-bad-saarow@amtsfeed.de
-DTSTAMP:20261111T110849Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261207
-SUMMARY:Adventszauber Bad Saarow
-URL:https://www.scharmuetzelsee.de/event/adventszauber-bad-saarow
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-satamas-christmas-crime-night@amtsfeed.de
 DTSTAMP:20261124T135406Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:SATAMAs Christmas Crime Night
 URL:https://www.scharmuetzelsee.de/event/satamas-christmas-crime-night
-END:VEVENT
-BEGIN:VEVENT
-UID:scharmuetzelsee-weihnachtsmarkt-im-biergarten-goebel-am-scharmuetzels
- ee@amtsfeed.de
-DTSTAMP:20261201T211608Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Weihnachtsmarkt im Biergarten Göbel am Scharmützelsee
-URL:https://www.scharmuetzelsee.de/event/weihnachtsmarkt-im-biergarten-go
- ebel-am-scharmuetzelsee
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-charles-brauer-uschi-bruening-im-theater-am-see@amtsf
@@ -1618,6 +1554,70 @@ DTEND;VALUE=DATE:20261205
 SUMMARY:Charles Brauer & Uschi Brüning im Theater am See
 URL:https://www.scharmuetzelsee.de/event/charles-brauer-uschi-bruening-im
  -theater-am-see
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-adventsfahrt@amtsfeed.de
+DTSTAMP:20261205T120617Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Adventsfahrt
+URL:https://www.scharmuetzelsee.de/event/adventsfahrt
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-besuch-bei-muemmel-quieki-zur-adventszeit@amtsfeed.de
+DTSTAMP:20261205T120617Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Besuch bei Mümmel & Quieki zur Adventszeit
+URL:https://www.scharmuetzelsee.de/event/besuch-bei-muemmel-quieki-zur-ad
+ ventszeit
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-kuschelstunde-mit-zwergschafen-zur-adventszeit@amtsfe
+ ed.de
+DTSTAMP:20261205T120617Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Kuschelstunde mit Zwergschafen zur Adventszeit
+URL:https://www.scharmuetzelsee.de/event/kuschelstunde-mit-zwergschafen-z
+ ur-adventszeit
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
+DTSTAMP:20261205T120617Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
+URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
+ ad-saarow
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-weihnachtszauber-burg-storkow-weihnachtsmarkt@amtsfee
+ d.de
+DTSTAMP:20261205T120617Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+SUMMARY:Weihnachtszauber Burg Storkow Weihnachtsmarkt
+URL:https://www.scharmuetzelsee.de/event/weihnachtszauber-burg-storkow-we
+ ihnachtsmarkt
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-adventszauber-bad-saarow@amtsfeed.de
+DTSTAMP:20261205T120617Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+SUMMARY:Adventszauber Bad Saarow
+URL:https://www.scharmuetzelsee.de/event/adventszauber-bad-saarow
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-weihnachtsmarkt-im-biergarten-goebel-am-scharmuetzels
+ ee@amtsfeed.de
+DTSTAMP:20261205T120617Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Weihnachtsmarkt im Biergarten Göbel am Scharmützelsee
+URL:https://www.scharmuetzelsee.de/event/weihnachtsmarkt-im-biergarten-go
+ ebel-am-scharmuetzelsee
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-weihnachtsbaeckerei-im-scharmuntzelland@amtsfeed.de
@@ -1657,6 +1657,34 @@ DTEND;VALUE=DATE:20261206
 SUMMARY:Bau dir dein Lebkuchenhaus im Altstadtcafé Domichowski
 URL:https://www.scharmuetzelsee.de/event/bau-dir-dein-lebkuchenhaus-im-al
  tstadtcafe-domichowski
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-weihnachtsmarkt-am-awo-seniorenzentrum-wendisch-rietz
+ @amtsfeed.de
+DTSTAMP:20261205T120617Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Weihnachtsmarkt am AWO Seniorenzentrum Wendisch Rietz
+URL:https://www.scharmuetzelsee.de/event/weihnachtsmarkt-am-awo-seniorenz
+ entrum-wendisch-rietz
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-saarower-klavierkonzert-von-barock-bis-romantik@amtsf
+ eed.de
+DTSTAMP:20261205T120617Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:"Saarower Klavierkonzert" - von Barock bis Romantik
+URL:https://www.scharmuetzelsee.de/event/saarower-klavierkonzert-von-baro
+ ck-bis-romantik
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-kuechenparty-im-hotel-esplanade@amtsfeed.de
+DTSTAMP:20261205T120617Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Küchenparty im Hotel Esplanade
+URL:https://www.scharmuetzelsee.de/event/kuechenparty-im-hotel-esplanade
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-movie-night-im-spa@amtsfeed.de

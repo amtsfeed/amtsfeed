@@ -2,7 +2,7 @@
   {
     "domain": "www.nauen.de",
     "baseUrl": "https://www.nauen.de",
-    "updatedAt": "2026-12-04T04:23:35.618Z",
+    "updatedAt": "2026-12-05T12:02:19.555Z",
     "content": "# SEO Checker for Umbraco \r\nSitemap: http://www.nauen.de/sitemap.xml\r\nUser-Agent: *\r\nAllow: DependencyHandler.axd\r\nDisallow: /aspnet_client/\r\nDisallow: /bin/\r\nDisallow: /config/\r\nDisallow: /data/\r\nDisallow: /macroScripts/\r\nDisallow: /umbraco/\r\nDisallow: /umbraco_client/\r\nDisallow: /usercontrols/\r\nDisallow: /xslt/\r\nDisallow: /*.axd"
   }
 ]

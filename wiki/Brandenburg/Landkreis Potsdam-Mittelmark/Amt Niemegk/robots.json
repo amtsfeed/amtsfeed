@@ -2,7 +2,7 @@
   {
     "domain": "amt-niemegk.de",
     "baseUrl": "https://amt-niemegk.de",
-    "updatedAt": "2026-12-04T04:28:04.540Z",
+    "updatedAt": "2026-12-05T12:06:50.163Z",
     "content": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://amt-niemegk.de/wp-sitemap.xml\n\nUser-agent: *\nDisallow: /wp-content/uploads/wpo/wpo-plugins-tables-list.json\n"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T04:25:27.811Z",
+  "updatedAt": "2026-12-05T12:04:28.352Z",
   "items": [
     {
       "id": "2846347",
@@ -1367,24 +1367,6 @@
       "updatedAt": "2026-10-28T09:48:01.755Z"
     },
     {
-      "id": "2464906",
-      "title": "Selbstverteidigung für Kinder von 5-13 Jahren",
-      "url": "https://www.amt-lebus.de/veranstaltungen/2464906/2026/12/04/selbstverteidigung-fuer-kinder-von-5-13-jahren",
-      "startDate": "2026-12-04T00:00:00.000Z",
-      "location": "Podelzig",
-      "fetchedAt": "2026-05-05T14:58:26.635Z",
-      "updatedAt": "2026-11-28T11:55:34.923Z"
-    },
-    {
-      "id": "2464907",
-      "title": "Selbstverteidigung für Jugendliche ab 13 Jahren",
-      "url": "https://www.amt-lebus.de/veranstaltungen/2464907/2026/12/04/selbstverteidigung-fuer-jugendliche-ab-13-jahren",
-      "startDate": "2026-12-04T00:00:00.000Z",
-      "location": "Podelzig",
-      "fetchedAt": "2026-05-05T14:58:26.635Z",
-      "updatedAt": "2026-11-28T11:55:34.923Z"
-    },
-    {
       "id": "2996286",
       "title": "Senorenweihnachtsfeier in Reitwein",
       "url": "https://www.amt-lebus.de/veranstaltungen/2996286/2026/12/04/senorenweihnachtsfeier-in-reitwein",
@@ -1589,6 +1571,24 @@
       "updatedAt": "2026-10-28T09:48:01.755Z"
     },
     {
+      "id": "2464906",
+      "title": "Selbstverteidigung für Kinder von 5-13 Jahren",
+      "url": "https://www.amt-lebus.de/veranstaltungen/2464906/2026/12/11/selbstverteidigung-fuer-kinder-von-5-13-jahren",
+      "startDate": "2026-12-11T00:00:00.000Z",
+      "location": "Podelzig",
+      "fetchedAt": "2026-05-05T14:58:26.635Z",
+      "updatedAt": "2026-12-05T12:04:28.341Z"
+    },
+    {
+      "id": "2464907",
+      "title": "Selbstverteidigung für Jugendliche ab 13 Jahren",
+      "url": "https://www.amt-lebus.de/veranstaltungen/2464907/2026/12/11/selbstverteidigung-fuer-jugendliche-ab-13-jahren",
+      "startDate": "2026-12-11T00:00:00.000Z",
+      "location": "Podelzig",
+      "fetchedAt": "2026-05-05T14:58:26.635Z",
+      "updatedAt": "2026-12-05T12:04:28.341Z"
+    },
+    {
       "id": "2996297",
       "title": "Seniorenfrühstück - Dorfgemeinschaftshaus Reitwein",
       "url": "https://www.amt-lebus.de/veranstaltungen/2996297/2026/12/11/seniorenfruehstueck-dorfgemeinschaftshaus-reitwein",
@@ -1683,6 +1683,15 @@
       "updatedAt": "2026-11-03T10:59:45.483Z"
     },
     {
+      "id": "3021865",
+      "title": "Weihnachtskonzert in Alt Zeschdorf",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3021865/2026/12/22/weihnachtskonzert-in-alt-zeschdorf",
+      "startDate": "2026-12-22T00:00:00.000Z",
+      "location": "Kulturhaus Alt Zeschdorf",
+      "fetchedAt": "2026-12-05T12:04:28.341Z",
+      "updatedAt": "2026-12-05T12:04:28.341Z"
+    },
+    {
       "id": "2993152",
       "title": "Weihnachtsbaum Verbrennung in Lebus",
       "url": "https://www.amt-lebus.de/veranstaltungen/2993152/2027/01/09/weihnachtsbaum-verbrennung-in-lebus",
@@ -1690,6 +1699,16 @@
       "location": "Lebus Parkplatz Anglerheim",
       "fetchedAt": "2026-10-30T10:09:02.916Z",
       "updatedAt": "2026-10-30T10:09:02.916Z"
+    },
+    {
+      "id": "3021912",
+      "title": "Bowling für Senioren",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3021912/2027/01/13/bowling-fuer-senioren",
+      "startDate": "2027-01-13T00:00:00.000Z",
+      "location": "Frankfurter Hütte    Bergstraße 166, 15230 Frankfurt (Oder), www.frankfurter-huette.de",
+      "description": "Ansprechpartner    Frau Gudrun Garschhammer    Tel. 033604 5535 g.e.garschhammer(at)gmail.com",
+      "fetchedAt": "2026-12-05T12:04:28.341Z",
+      "updatedAt": "2026-12-05T12:04:28.341Z"
     },
     {
       "id": "3003649",
@@ -1719,6 +1738,16 @@
       "location": "Kulturhaus Lebus",
       "fetchedAt": "2026-11-12T11:22:14.213Z",
       "updatedAt": "2026-11-12T11:22:14.213Z"
+    },
+    {
+      "id": "3021913",
+      "title": "Bowling für Senioren",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3021913/2027/02/03/bowling-fuer-senioren",
+      "startDate": "2027-02-03T00:00:00.000Z",
+      "location": "Frankfurter Hütte    Bergstraße 166, 15230 Frankfurt (Oder), www.frankfurter-huette.de",
+      "description": "Ansprechpartner    Frau Gudrun Garschhammer    Tel. 033604 5535 g.e.garschhammer(at)gmail.com",
+      "fetchedAt": "2026-12-05T12:04:28.341Z",
+      "updatedAt": "2026-12-05T12:04:28.341Z"
     },
     {
       "id": "3003800",
@@ -1765,6 +1794,106 @@
       "location": "Pfarrkirche Lebus",
       "fetchedAt": "2026-11-30T13:50:57.259Z",
       "updatedAt": "2026-11-30T13:50:57.259Z"
+    },
+    {
+      "id": "3021915",
+      "title": "Bowling für Senioren",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3021915/2027/03/03/bowling-fuer-senioren",
+      "startDate": "2027-03-03T00:00:00.000Z",
+      "location": "Frankfurter Hütte    Bergstraße 166, 15230 Frankfurt (Oder), www.frankfurter-huette.de",
+      "description": "Ansprechpartner    Frau Gudrun Garschhammer    Tel. 033604 5535 g.e.garschhammer(at)gmail.com",
+      "fetchedAt": "2026-12-05T12:04:28.341Z",
+      "updatedAt": "2026-12-05T12:04:28.341Z"
+    },
+    {
+      "id": "3021916",
+      "title": "Bowling für Senioren",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3021916/2027/04/07/bowling-fuer-senioren",
+      "startDate": "2027-04-07T00:00:00.000Z",
+      "location": "Frankfurter Hütte    Bergstraße 166, 15230 Frankfurt (Oder), www.frankfurter-huette.de",
+      "description": "Ansprechpartner    Frau Gudrun Garschhammer    Tel. 033604 5535 g.e.garschhammer(at)gmail.com",
+      "fetchedAt": "2026-12-05T12:04:28.341Z",
+      "updatedAt": "2026-12-05T12:04:28.341Z"
+    },
+    {
+      "id": "3021917",
+      "title": "Bowling für Senioren",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3021917/2027/05/05/bowling-fuer-senioren",
+      "startDate": "2027-05-05T00:00:00.000Z",
+      "location": "Frankfurter Hütte    Bergstraße 166, 15230 Frankfurt (Oder), www.frankfurter-huette.de",
+      "description": "Ansprechpartner    Frau Gudrun Garschhammer    Tel. 033604 5535 g.e.garschhammer(at)gmail.com",
+      "fetchedAt": "2026-12-05T12:04:28.341Z",
+      "updatedAt": "2026-12-05T12:04:28.341Z"
+    },
+    {
+      "id": "3021918",
+      "title": "Bowling für Senioren",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3021918/2027/06/09/bowling-fuer-senioren",
+      "startDate": "2027-06-09T00:00:00.000Z",
+      "location": "Frankfurter Hütte    Bergstraße 166, 15230 Frankfurt (Oder), www.frankfurter-huette.de",
+      "description": "Ansprechpartner    Frau Gudrun Garschhammer    Tel. 033604 5535 g.e.garschhammer(at)gmail.com",
+      "fetchedAt": "2026-12-05T12:04:28.341Z",
+      "updatedAt": "2026-12-05T12:04:28.341Z"
+    },
+    {
+      "id": "3021919",
+      "title": "Bowling für Senioren",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3021919/2027/07/07/bowling-fuer-senioren",
+      "startDate": "2027-07-07T00:00:00.000Z",
+      "location": "Frankfurter Hütte    Bergstraße 166, 15230 Frankfurt (Oder), www.frankfurter-huette.de",
+      "description": "Ansprechpartner    Frau Gudrun Garschhammer    Tel. 033604 5535 g.e.garschhammer(at)gmail.com",
+      "fetchedAt": "2026-12-05T12:04:28.341Z",
+      "updatedAt": "2026-12-05T12:04:28.341Z"
+    },
+    {
+      "id": "3021920",
+      "title": "Bowling für Senioren",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3021920/2027/08/04/bowling-fuer-senioren",
+      "startDate": "2027-08-04T00:00:00.000Z",
+      "location": "Frankfurter Hütte    Bergstraße 166, 15230 Frankfurt (Oder), www.frankfurter-huette.de",
+      "description": "Ansprechpartner    Frau Gudrun Garschhammer    Tel. 033604 5535 g.e.garschhammer(at)gmail.com",
+      "fetchedAt": "2026-12-05T12:04:28.341Z",
+      "updatedAt": "2026-12-05T12:04:28.341Z"
+    },
+    {
+      "id": "3021921",
+      "title": "Bowling für Senioren",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3021921/2027/09/01/bowling-fuer-senioren",
+      "startDate": "2027-09-01T00:00:00.000Z",
+      "location": "Frankfurter Hütte    Bergstraße 166, 15230 Frankfurt (Oder), www.frankfurter-huette.de",
+      "description": "Ansprechpartner    Frau Gudrun Garschhammer    Tel. 033604 5535 g.e.garschhammer(at)gmail.com",
+      "fetchedAt": "2026-12-05T12:04:28.341Z",
+      "updatedAt": "2026-12-05T12:04:28.341Z"
+    },
+    {
+      "id": "3021922",
+      "title": "Bowling für Senioren",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3021922/2027/10/06/bowling-fuer-senioren",
+      "startDate": "2027-10-06T00:00:00.000Z",
+      "location": "Frankfurter Hütte    Bergstraße 166, 15230 Frankfurt (Oder), www.frankfurter-huette.de",
+      "description": "Ansprechpartner    Frau Gudrun Garschhammer    Tel. 033604 5535 g.e.garschhammer(at)gmail.com",
+      "fetchedAt": "2026-12-05T12:04:28.341Z",
+      "updatedAt": "2026-12-05T12:04:28.341Z"
+    },
+    {
+      "id": "3021923",
+      "title": "Bowling für Senioren",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3021923/2027/11/03/bowling-fuer-senioren",
+      "startDate": "2027-11-03T00:00:00.000Z",
+      "location": "Frankfurter Hütte    Bergstraße 166, 15230 Frankfurt (Oder), www.frankfurter-huette.de",
+      "description": "Ansprechpartner    Frau Gudrun Garschhammer    Tel. 033604 5535 g.e.garschhammer(at)gmail.com",
+      "fetchedAt": "2026-12-05T12:04:28.341Z",
+      "updatedAt": "2026-12-05T12:04:28.341Z"
+    },
+    {
+      "id": "3021924",
+      "title": "Bowling für Senioren",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3021924/2027/12/01/bowling-fuer-senioren",
+      "startDate": "2027-12-01T00:00:00.000Z",
+      "location": "Frankfurter Hütte    Bergstraße 166, 15230 Frankfurt (Oder), www.frankfurter-huette.de",
+      "description": "Ansprechpartner    Frau Gudrun Garschhammer    Tel. 033604 5535 g.e.garschhammer(at)gmail.com",
+      "fetchedAt": "2026-12-05T12:04:28.341Z",
+      "updatedAt": "2026-12-05T12:04:28.341Z"
     }
   ]
 }

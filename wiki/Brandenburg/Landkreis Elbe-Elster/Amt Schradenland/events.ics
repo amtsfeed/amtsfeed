@@ -1312,6 +1312,24 @@ URL:https://www.amt-schradenland.de/veranstaltungen/2952576/2026/12/07/na
  ehen-stricken--haekeln
 END:VEVENT
 BEGIN:VEVENT
+UID:3021636@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Seniorennachmittag - GEMEINSAM STATT EINSAM in Merzdorf
+URL:https://www.amt-schradenland.de/veranstaltungen/3021636/2026/12/09/se
+ niorennachmittag-gemeinsam-statt-einsam-in-merzdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:3021634@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Seniorennachmittag - GEMEINSAM STATT EINSAM in Großthiemig
+URL:https://www.amt-schradenland.de/veranstaltungen/3021634/2026/12/09/se
+ niorennachmittag-gemeinsam-statt-einsam-in-grossthiemig
+END:VEVENT
+BEGIN:VEVENT
 UID:2897451@amtsfeed.de
 DTSTAMP:20261204T042253Z
 DTSTART;VALUE=DATE:20261210
@@ -1319,6 +1337,15 @@ DTEND;VALUE=DATE:20261211
 SUMMARY:Krabbelgruppe Kita Gröden
 URL:https://www.amt-schradenland.de/veranstaltungen/2897451/2026/12/10/kr
  abbelgruppe-kita-groeden
+END:VEVENT
+BEGIN:VEVENT
+UID:3021638@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Rumkugeln
+URL:https://www.amt-schradenland.de/veranstaltungen/3021638/2026/12/12/ru
+ mkugeln
 END:VEVENT
 BEGIN:VEVENT
 UID:2829997@amtsfeed.de
@@ -1348,6 +1375,24 @@ URL:https://www.amt-schradenland.de/veranstaltungen/3015127/2026/12/13/go
  ttesdienst
 END:VEVENT
 BEGIN:VEVENT
+UID:3021631@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Seniorennachmittag - GEMEINSAM STATT EINSAM in Gröden
+URL:https://www.amt-schradenland.de/veranstaltungen/3021631/2026/12/16/se
+ niorennachmittag-gemeinsam-statt-einsam-in-groeden
+END:VEVENT
+BEGIN:VEVENT
+UID:3021640@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Vorlese-Nachmittag für Kinder
+URL:https://www.amt-schradenland.de/veranstaltungen/3021640/2026/12/16/vo
+ rlese-nachmittag-fuer-kinder
+END:VEVENT
+BEGIN:VEVENT
 UID:3015131@amtsfeed.de
 DTSTAMP:20261126T124055Z
 DTSTART;VALUE=DATE:20261217
@@ -1355,6 +1400,33 @@ DTEND;VALUE=DATE:20261218
 SUMMARY:Gottesdienst
 URL:https://www.amt-schradenland.de/veranstaltungen/3015131/2026/12/17/go
  ttesdienst
+END:VEVENT
+BEGIN:VEVENT
+UID:3021642@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Himmlisch kreativ für Kinder
+URL:https://www.amt-schradenland.de/veranstaltungen/3021642/2026/12/17/hi
+ mmlisch-kreativ-fuer-kinder
+END:VEVENT
+BEGIN:VEVENT
+UID:3021629@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Seniorennachmittag - GEMEINSAM STATT EINSAM in Hirschfeld
+URL:https://www.amt-schradenland.de/veranstaltungen/3021629/2026/12/17/se
+ niorennachmittag-gemeinsam-statt-einsam-in-hirschfeld
+END:VEVENT
+BEGIN:VEVENT
+UID:3021641@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Kinderfilmnachmittag
+URL:https://www.amt-schradenland.de/veranstaltungen/3021641/2026/12/18/ki
+ nderfilmnachmittag
 END:VEVENT
 BEGIN:VEVENT
 UID:2830005@amtsfeed.de
@@ -1447,6 +1519,24 @@ URL:https://www.amt-schradenland.de/veranstaltungen/3015147/2026/12/31/go
  ttesdienst
 END:VEVENT
 BEGIN:VEVENT
+UID:3021644@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Bring & Share
+URL:https://www.amt-schradenland.de/veranstaltungen/3021644/2027/01/01/br
+ ing-share
+END:VEVENT
+BEGIN:VEVENT
+UID:3021664@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Ermutigungszelle
+URL:https://www.amt-schradenland.de/veranstaltungen/3021664/2027/01/07/er
+ mutigungszelle
+END:VEVENT
+BEGIN:VEVENT
 UID:3015165@amtsfeed.de
 DTSTAMP:20261126T124055Z
 DTSTART;VALUE=DATE:20270108
@@ -1465,6 +1555,78 @@ URL:https://www.amt-schradenland.de/veranstaltungen/3015150/2027/01/10/go
  ttesdienst
 END:VEVENT
 BEGIN:VEVENT
+UID:3021670@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Zampern Kita Merzdorf
+URL:https://www.amt-schradenland.de/veranstaltungen/3021670/2027/01/11/za
+ mpern-kita-merzdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:3021673@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Kreativmittag für Erwachsene
+URL:https://www.amt-schradenland.de/veranstaltungen/3021673/2027/01/12/kr
+ eativmittag-fuer-erwachsene
+END:VEVENT
+BEGIN:VEVENT
+UID:3021675@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Kinderchor
+URL:https://www.amt-schradenland.de/veranstaltungen/3021675/2027/01/13/ki
+ nderchor
+END:VEVENT
+BEGIN:VEVENT
+UID:3021680@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Malen nach Zahlen
+URL:https://www.amt-schradenland.de/veranstaltungen/3021680/2027/01/14/ma
+ len-nach-zahlen
+END:VEVENT
+BEGIN:VEVENT
+UID:3021683@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Zampern Hort Gröden
+URL:https://www.amt-schradenland.de/veranstaltungen/3021683/2027/01/15/za
+ mpern-hort-groeden
+END:VEVENT
+BEGIN:VEVENT
+UID:3021685@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Zampern Kita Gröden
+URL:https://www.amt-schradenland.de/veranstaltungen/3021685/2027/01/18/za
+ mpern-kita-groeden
+END:VEVENT
+BEGIN:VEVENT
+UID:3021688@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Zampern Kita und Hort Hirschfeld
+URL:https://www.amt-schradenland.de/veranstaltungen/3021688/2027/01/22/za
+ mpern-kita-und-hort-hirschfeld
+END:VEVENT
+BEGIN:VEVENT
+UID:3021690@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Zampern Karneval Gröden
+URL:https://www.amt-schradenland.de/veranstaltungen/3021690/2027/01/23/za
+ mpern-karneval-groeden
+END:VEVENT
+BEGIN:VEVENT
 UID:3015153@amtsfeed.de
 DTSTAMP:20261126T124055Z
 DTSTART;VALUE=DATE:20270124
@@ -1472,6 +1634,33 @@ DTEND;VALUE=DATE:20270125
 SUMMARY:Gottesdienst
 URL:https://www.amt-schradenland.de/veranstaltungen/3015153/2027/01/24/go
  ttesdienst
+END:VEVENT
+BEGIN:VEVENT
+UID:3021694@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Offenes Singen in Gröden
+URL:https://www.amt-schradenland.de/veranstaltungen/3021694/2027/01/25/of
+ fenes-singen-in-groeden
+END:VEVENT
+BEGIN:VEVENT
+UID:3021696@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Zampern Grundschule Gröden
+URL:https://www.amt-schradenland.de/veranstaltungen/3021696/2027/01/27/za
+ mpern-grundschule-groeden
+END:VEVENT
+BEGIN:VEVENT
+UID:3021723@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Minitreff Gröden
+URL:https://www.amt-schradenland.de/veranstaltungen/3021723/2027/01/28/mi
+ nitreff-groeden
 END:VEVENT
 BEGIN:VEVENT
 UID:3015156@amtsfeed.de
@@ -1519,6 +1708,15 @@ URL:https://www.amt-schradenland.de/veranstaltungen/3015162/2027/02/21/go
  ttesdienst
 END:VEVENT
 BEGIN:VEVENT
+UID:3021726@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Jugendfastnacht Hirschfeld
+URL:https://www.amt-schradenland.de/veranstaltungen/3021726/2027/02/26/ju
+ gendfastnacht-hirschfeld
+END:VEVENT
+BEGIN:VEVENT
 UID:3015163@amtsfeed.de
 DTSTAMP:20261126T124055Z
 DTSTART;VALUE=DATE:20270308
@@ -1526,5 +1724,86 @@ DTEND;VALUE=DATE:20270309
 SUMMARY:Gottesdienst
 URL:https://www.amt-schradenland.de/veranstaltungen/3015163/2027/03/08/go
  ttesdienst
+END:VEVENT
+BEGIN:VEVENT
+UID:3021729@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Jugendfastnacht Gröden
+URL:https://www.amt-schradenland.de/veranstaltungen/3021729/2027/03/12/ju
+ gendfastnacht-groeden
+END:VEVENT
+BEGIN:VEVENT
+UID:3021736@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Teenie-Party Gröden
+URL:https://www.amt-schradenland.de/veranstaltungen/3021736/2027/04/30/te
+ enie-party-groeden
+END:VEVENT
+BEGIN:VEVENT
+UID:3021743@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Oldtimertreffen
+URL:https://www.amt-schradenland.de/veranstaltungen/3021743/2027/05/01/ol
+ dtimertreffen
+END:VEVENT
+BEGIN:VEVENT
+UID:3021747@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:Musikfest Hirschfeld
+URL:https://www.amt-schradenland.de/veranstaltungen/3021747/2027/06/11/mu
+ sikfest-hirschfeld
+END:VEVENT
+BEGIN:VEVENT
+UID:3021753@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:24-Stunden-Schwimmen
+URL:https://www.amt-schradenland.de/veranstaltungen/3021753/2027/06/26/24
+ -stunden-schwimmen
+END:VEVENT
+BEGIN:VEVENT
+UID:3021749@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:24-Stunden-Schwimmen
+URL:https://www.amt-schradenland.de/veranstaltungen/3021749/2027/06/26/24
+ -stunden-schwimmen
+END:VEVENT
+BEGIN:VEVENT
+UID:3021756@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Beachparty Merzdorf
+URL:https://www.amt-schradenland.de/veranstaltungen/3021756/2027/07/02/be
+ achparty-merzdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:3021759@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:Football Beatz & Beer
+URL:https://www.amt-schradenland.de/veranstaltungen/3021759/2027/07/10/fo
+ otball-beatz-beer
+END:VEVENT
+BEGIN:VEVENT
+UID:3021764@amtsfeed.de
+DTSTAMP:20261205T120142Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:Amtsseniorentreffen in Hirschfeld
+URL:https://www.amt-schradenland.de/veranstaltungen/3021764/2027/08/04/am
+ tsseniorentreffen-in-hirschfeld
 END:VEVENT
 END:VCALENDAR

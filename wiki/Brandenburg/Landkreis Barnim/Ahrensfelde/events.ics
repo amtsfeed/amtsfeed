@@ -2518,6 +2518,16 @@ DESCRIPTION:Beim traditionellen Plätzchenmarkt stehen besonders die Kind
 LOCATION:Feuerwehrgebäude Mehrow
 END:VEVENT
 BEGIN:VEVENT
+UID:ahrensfelde-event-900005153@amtsfeed.de
+DTSTAMP:20261205T120035Z
+DTSTART:20261206T133000Z
+DTEND:20261206T143000Z
+SUMMARY:Adventskonzert mit dem Duo Mezzo Piano
+URL:https://www.ahrensfelde.de/regional/veranstaltungen/adventskonzert-mi
+ t-dem-duo-mezzo-piano-900005153-30601.html
+LOCATION:Kirche Lindenberg\, Wartenberger Straße 3\, 16356 Ahrensfelde
+END:VEVENT
+BEGIN:VEVENT
 UID:ahrensfelde-event-900004986@amtsfeed.de
 DTSTAMP:20260911T110619Z
 DTSTART:20261207T090000Z
@@ -2594,13 +2604,14 @@ LOCATION:Friedrichstadtpalast Berlin
 END:VEVENT
 BEGIN:VEVENT
 UID:ahrensfelde-event-900004839@amtsfeed.de
-DTSTAMP:20260920T083753Z
+DTSTAMP:20261205T120035Z
 DTSTART:20261210T180000Z
 SUMMARY:öffentliche Sitzung des Ausschusses für Wirtschaft\, Bauwesen\,
   Umwelt und Natur
 URL:https://www.ahrensfelde.de/regional/veranstaltungen/oeffentliche-sitz
  ung-des-ausschusses-fuer-wirtschaft-bauwesen-umwelt-und-natur-900004839-3
  0601.html
+DESCRIPTION:Zur Tagesordnung
 LOCATION:16356 Ahrensfelde\, Orts- und Gemeindezentrum Ahrensfelde\, Lind
  enberger Straße 1 B\, OT Ahrensfelde (Zugang über den Rathausplatz)
 END:VEVENT
@@ -2925,25 +2936,6 @@ DESCRIPTION:Wir starten unsere Winterferien mit einem actionreichen Tag i
  spannende Aktivitäten. Gemeinsam können wir schwimmen\, rutschen und ei
  nen tollen Ferientag genießen.\nWebseite: https://www.schwapp.de/spassb
  ad-erlebnisbad
-LOCATION:Jugendclub Ahrensfelde\, Lindenberger Straße 9\, 16356 Ahrensfe
- lde
-END:VEVENT
-BEGIN:VEVENT
-UID:ahrensfelde-event-900005048@amtsfeed.de
-DTSTAMP:20261127T122646Z
-DTSTART:20270201T090000Z
-DTEND:20270201T160000Z
-SUMMARY:Winterferienprogramm 2027
-URL:https://www.ahrensfelde.de/regional/veranstaltungen/winterferienprogr
- amm-2027-900005048-30601.html
-DESCRIPTION:❄️ Unser Winterferienprogramm ist da! ❄️Du hast noch 
- keine Pläne für die Winterferien? Kein Problem! Bei uns erwartet dich e
- in buntes Programm voller Action\, Kreativität und Spaß. Egal ob du Lus
- t auf sportliche Aktivitäten\, einen coolen Museumsbesuch oder etwas Kre
- atives hast – hier ist für jeden etwas dabei!\n📅 Wann? 01.02.2027 -
-  05.02.2027\n📩 Anmeldung: unter diesem Link\n\n👉 Schau dir den Flye
- r an und sichere dir schnell deinen Platz. Wir freuen uns auf dich!\n\nTe
- ilnahme ab 10 Jahren (außer Donnerstag)
 LOCATION:Jugendclub Ahrensfelde\, Lindenberger Straße 9\, 16356 Ahrensfe
  lde
 END:VEVENT

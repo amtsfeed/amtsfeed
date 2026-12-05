@@ -1499,23 +1499,6 @@ URL:https://www.oberkraemer.de/veranstaltungen/2988865/2026/12/03/weihnac
  htsschmaus
 END:VEVENT
 BEGIN:VEVENT
-UID:oberkraemer-event-2855745@amtsfeed.de
-DTSTAMP:20261128T115706Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Schach
-URL:https://www.oberkraemer.de/veranstaltungen/2855745/2026/12/04/schach
-END:VEVENT
-BEGIN:VEVENT
-UID:oberkraemer-event-2991606@amtsfeed.de
-DTSTAMP:20261128T115706Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:WIR.PUNKT
-URL:https://www.oberkraemer.de/veranstaltungen/2991606/2026/12/04/wir.pun
- kt
-END:VEVENT
-BEGIN:VEVENT
 UID:oberkraemer-event-2961772@amtsfeed.de
 DTSTAMP:20260922T084022Z
 DTSTART;VALUE=DATE:20261204
@@ -1725,6 +1708,23 @@ URL:https://www.oberkraemer.de/veranstaltungen/2977679/2026/12/10/traditi
  onelles-weihnachtslieder-singen-beim-letzten-klönkaffee-im-jahr.html
 END:VEVENT
 BEGIN:VEVENT
+UID:oberkraemer-event-2855745@amtsfeed.de
+DTSTAMP:20261205T120535Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Schach
+URL:https://www.oberkraemer.de/veranstaltungen/2855745/2026/12/11/schach
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-2991606@amtsfeed.de
+DTSTAMP:20261205T120535Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:WIR.PUNKT
+URL:https://www.oberkraemer.de/veranstaltungen/2991606/2026/12/11/wir.pun
+ kt
+END:VEVENT
+BEGIN:VEVENT
 UID:oberkraemer-event-2891499@amtsfeed.de
 DTSTAMP:20261127T123102Z
 DTSTART;VALUE=DATE:20261211
@@ -1905,6 +1905,15 @@ URL:https://www.oberkraemer.de/veranstaltungen/2972673/2026/12/29/winterf
  euer-in-vehlefanz
 END:VEVENT
 BEGIN:VEVENT
+UID:oberkraemer-event-3021616@amtsfeed.de
+DTSTAMP:20261205T120535Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Atemreise
+URL:https://www.oberkraemer.de/veranstaltungen/3021616/2026/12/29/atemrei
+ se
+END:VEVENT
+BEGIN:VEVENT
 UID:oberkraemer-event-2825881@amtsfeed.de
 DTSTAMP:20260922T084022Z
 DTSTART;VALUE=DATE:20261231
@@ -1975,6 +1984,15 @@ DTEND;VALUE=DATE:20270123
 SUMMARY:Konzert - Neuköllner Laternenquartett
 URL:https://www.oberkraemer.de/veranstaltungen/2986116/2027/01/22/konzert
  -neukoellner-laternenquartett
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-3021585@amtsfeed.de
+DTSTAMP:20261205T120535Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Caf&eacute\; Kaffeeduft
+URL:https://www.oberkraemer.de/veranstaltungen/3021585/2027/01/27/café-k
+ affeeduft
 END:VEVENT
 BEGIN:VEVENT
 UID:oberkraemer-event-2962232@amtsfeed.de

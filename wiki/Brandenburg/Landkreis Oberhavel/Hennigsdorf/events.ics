@@ -767,4 +767,37 @@ URL:https://www.hennigsdorf.de/Stadtleben/Veranstaltungen/Weihnachtskonze
  ;FID=3590.883.1&amp\;NavID=2713.9&amp\;kat%5B0%5D=1%2C2713.5&amp\;startka
  t=2713.5&amp\;max=9&amp\;k_sub=1
 END:VEVENT
+BEGIN:VEVENT
+UID:hennigsdorf-event-882@amtsfeed.de
+DTSTAMP:20261206T120249Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Friedenslicht | Brauchtum
+URL:https://www.hennigsdorf.de/Stadtleben/Veranstaltungen/Friedenslicht-B
+ rauchtum.php?object=tx\,3590.4.1&amp\;ModID=11&amp\;FID=3590.882.1&amp\;N
+ avID=2713.9&amp\;kat%5B0%5D=1%2C2713.5&amp\;startkat=2713.5&amp\;max=9&am
+ p\;k_sub=1
+END:VEVENT
+BEGIN:VEVENT
+UID:hennigsdorf-event-760@amtsfeed.de
+DTSTAMP:20261206T120249Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:SAUNA-THEMENTAG 2026
+URL:https://www.hennigsdorf.de/Stadtleben/Veranstaltungen/SAUNA-THEMENTAG
+ -2026.php?object=tx\,3590.4.1&amp\;ModID=11&amp\;FID=3590.760.1&amp\;NavI
+ D=2713.9&amp\;kat%5B0%5D=1%2C2713.5&amp\;startkat=2713.5&amp\;max=9&amp\;
+ k_sub=1
+END:VEVENT
+BEGIN:VEVENT
+UID:hennigsdorf-event-827@amtsfeed.de
+DTSTAMP:20261206T120249Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Eine Weihnachtsgeschichte nach Charles Dickens
+URL:https://www.hennigsdorf.de/Stadtleben/Veranstaltungen/Eine-Weihnachts
+ geschichte-nach-Charles-Dickens.php?object=tx\,3590.4.1&amp\;ModID=11&amp
+ \;FID=3590.827.1&amp\;NavID=2713.9&amp\;kat%5B0%5D=1%2C2713.5&amp\;startk
+ at=2713.5&amp\;max=9&amp\;k_sub=1
+END:VEVENT
 END:VCALENDAR

@@ -1,5 +1,48 @@
 # Updates
 
+## 2026-12-06 12:04
+
+Insgesamt **56 neu**, **157 aktualisiert**, **3 entfernt** in 36 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Altlandsberg | — | ~1 | — | — |
+| Amt Beetzsee | — | +1 | — | — |
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Lebus | — | ~2 | — | — |
+| Amt Niemegk | — | +1 | — | — |
+| Amt Plessa | — | ~2 | — | — |
+| Amt Scharmützelsee | — | -3 | — | — |
+| Amt Scharmützelsee / Bad Saarow | — | +1 / ~9 | — | — |
+| Amt Schenkenländchen | — | +1 | — | — |
+| Amt Ziesar | — | — | — | ~24 |
+| Bad Freienwalde (Oder) | +1 | — | — | — |
+| Bernau bei Berlin | — | +4 / ~25 | — | — |
+| Calau | — | ~2 | — | — |
+| Eberswalde | — | +4 / ~1 | — | — |
+| Eisenhüttenstadt | — | +4 / ~1 | — | — |
+| Falkensee | — | +1 | — | — |
+| Fürstenberg-Havel | — | — | — | ~2 |
+| Groß Kreutz | — | ~43 | — | — |
+| Hennigsdorf | — | +3 | — | — |
+| Hohen Neuendorf | — | +2 | — | — |
+| Hoppegarten | — | +1 | — | — |
+| Ketzin Havel | — | +1 | — | — |
+| Kleinmachnow | — | +1 | — | — |
+| Landkreis Elbe-Elster (LK-Ebene) | — | +1 | — | — |
+| Landkreis Oberspreewald-Lausitz (LK-Ebene) | — | +2 | — | — |
+| Lauchhammer | ~1 | — | — | — |
+| Löwenberger Land | — | +1 | — | — |
+| Milower Land | +1 | — | — | — |
+| Mühlenbecker Land | — | +2 | — | — |
+| Oranienburg | — | +4 / ~1 | — | — |
+| Premnitz | — | +3 | — | — |
+| Schönefeld | — | ~30 | — | — |
+| Schöneiche bei Berlin | — | +1 | — | — |
+| Senftenberg | — | +7 | — | — |
+| Sonnewalde | — | +8 | — | — |
+| Werder (Havel) | — | ~7 | — | — |
+
 ## 2026-12-05 12:07
 
 Insgesamt **868 neu**, **645 aktualisiert**, **3 entfernt** in 63 Quellen.

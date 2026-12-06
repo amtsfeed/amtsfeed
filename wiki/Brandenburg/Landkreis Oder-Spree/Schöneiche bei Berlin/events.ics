@@ -353,4 +353,12 @@ SUMMARY:Weihnachtskonzert Audite
 URL:https://www.schoeneiche.de/freizeit/kultur/veranstaltung/weihnachtsko
  nzert-audite-4
 END:VEVENT
+BEGIN:VEVENT
+UID:schoeneiche-event-weihnachtssingen@amtsfeed.de
+DTSTAMP:20261206T120400Z
+DTSTART:20261218T180000Z
+SUMMARY:Weihnachtssingen
+URL:https://www.schoeneiche.de/freizeit/kultur/veranstaltung/weihnachtssi
+ ngen
+END:VEVENT
 END:VCALENDAR

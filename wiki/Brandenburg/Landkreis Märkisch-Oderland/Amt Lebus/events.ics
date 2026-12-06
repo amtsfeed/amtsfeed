@@ -1623,18 +1623,6 @@ DESCRIPTION:Anmeldung bei Frau Bäcker
 LOCATION:Dorfgemeinschaftshaus in Reitwein
 END:VEVENT
 BEGIN:VEVENT
-UID:2464910@amtsfeed.de
-DTSTAMP:20261129T120342Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Bäckerwagen in Podelzig
-URL:https://www.amt-lebus.de/veranstaltungen/2464910/2026/12/05/baeckerwa
- gen-in-podelzig
-DESCRIPTION:Bäckerwagen\, im Unterdorf\, am Neubau\, Wuhdener Weg nur am
-  Dorfteich
-LOCATION:Podelzig
-END:VEVENT
-BEGIN:VEVENT
 UID:2989197@amtsfeed.de
 DTSTAMP:20261028T094801Z
 DTSTART;VALUE=DATE:20261205
@@ -1697,11 +1685,11 @@ LOCATION:Speichercafé im Ökospeicher Wulkow
 END:VEVENT
 BEGIN:VEVENT
 UID:3014587@amtsfeed.de
-DTSTAMP:20261126T124341Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+DTSTAMP:20261206T120158Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
 SUMMARY:"15. Hofadvent bei der Reitweiner Wiesenkeramik
-URL:https://www.amt-lebus.de/veranstaltungen/3014587/2026/12/05/15.-hofad
+URL:https://www.amt-lebus.de/veranstaltungen/3014587/2026/12/06/15.-hofad
  vent-bei-der-reitweiner-wiesenkeramik
 DESCRIPTION:Bezaubernde Windlichter\, Lichterbäumchen\, Schneemänner un
  d noch viel Schönes mehr... Genießen Sie die Vorweihnachtszeit in unser
@@ -1887,6 +1875,18 @@ URL:https://www.amt-lebus.de/veranstaltungen/2993163/2026/12/11/3.-podelz
  iger-weihnachtssingen
 DESCRIPTION:Weihnachtssingen für Groß und Klein - Die SV-Bande und Geme
  inde lädt zu einem gemeinsamen vorweihnachtlichen Singen ein.
+LOCATION:Podelzig
+END:VEVENT
+BEGIN:VEVENT
+UID:2464910@amtsfeed.de
+DTSTAMP:20261206T120158Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Bäckerwagen in Podelzig
+URL:https://www.amt-lebus.de/veranstaltungen/2464910/2026/12/12/baeckerwa
+ gen-in-podelzig
+DESCRIPTION:Bäckerwagen\, im Unterdorf\, am Neubau\, Wuhdener Weg nur am
+  Dorfteich
 LOCATION:Podelzig
 END:VEVENT
 BEGIN:VEVENT

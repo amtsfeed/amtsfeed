@@ -1869,14 +1869,6 @@ SUMMARY:Eberswalder Weihnachtsmarkt 2026
 URL:https://www.eberswalde.de/termine/eberswalder-weihnachtsmarkt-2026-5
 END:VEVENT
 BEGIN:VEVENT
-UID:info.php@amtsfeed.de
-DTSTAMP:20261130T134627Z
-DTSTART:20261201T181500Z
-SUMMARY:Ausschuss für Stadtentwicklung\, Wohnen und Umwelt (Fachausschus
- s 3 - F3)
-URL:https://sessionnet.eberswalde.de/sessionnet/bi/info.php
-END:VEVENT
-BEGIN:VEVENT
 UID:biene-weg-regal-leer-welche-rolle-spielt-biodiversitaet-in-unserem-al
  ltag-3@amtsfeed.de
 DTSTAMP:20261129T115948Z
@@ -2005,5 +1997,44 @@ SUMMARY:Lebendiger Adventskalender vorm Kiezeck - Improvisationstheater m
  it „Die Backsteindorsche“
 URL:https://www.eberswalde.de/termine/lebendiger-adventskalender-vorm-kie
  zeck-gedichte-und-geschichten-2
+END:VEVENT
+BEGIN:VEVENT
+UID:puppentheater-mischkas-wundersame-reise@amtsfeed.de
+DTSTAMP:20261206T115856Z
+DTSTART:20261207T160000Z
+SUMMARY:Puppentheater "Mischkas wundersame Reise"
+URL:https://www.eberswalde.de/termine/puppentheater-mischkas-wundersame-r
+ eise
+END:VEVENT
+BEGIN:VEVENT
+UID:seniorennachmittag-im-familiengarten-2@amtsfeed.de
+DTSTAMP:20261206T115856Z
+DTSTART:20261208T133000Z
+SUMMARY:Seniorennachmittag im Familiengarten
+URL:https://www.eberswalde.de/termine/seniorennachmittag-im-familiengarte
+ n-2
+END:VEVENT
+BEGIN:VEVENT
+UID:seniorennachmittag-im-familiengarten@amtsfeed.de
+DTSTAMP:20261206T115856Z
+DTSTART:20261208T140000Z
+SUMMARY:Seniorennachmittag im Familiengarten
+URL:https://www.eberswalde.de/termine/seniorennachmittag-im-familiengarte
+ n
+END:VEVENT
+BEGIN:VEVENT
+UID:silent-reading-in-der-stadtbibliothek@amtsfeed.de
+DTSTAMP:20261206T115856Z
+DTSTART:20261208T180000Z
+SUMMARY:Silent reading in der Stadtbibliothek
+URL:https://www.eberswalde.de/termine/silent-reading-in-der-stadtbiblioth
+ ek
+END:VEVENT
+BEGIN:VEVENT
+UID:info.php@amtsfeed.de
+DTSTAMP:20261206T115856Z
+DTSTART:20261210T170000Z
+SUMMARY:Stadtverordnetenversammlung
+URL:https://sessionnet.eberswalde.de/sessionnet/bi/info.php
 END:VEVENT
 END:VCALENDAR

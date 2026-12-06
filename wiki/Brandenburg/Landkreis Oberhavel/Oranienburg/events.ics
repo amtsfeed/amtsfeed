@@ -2496,16 +2496,6 @@ URL:https://oranienburg.de/Stadtleben/Kultur-Freizeit/Veranstaltungskalen
  110.1&amp\;NavID=2967.39&amp\;sfreg=1&amp\;bn=1
 END:VEVENT
 BEGIN:VEVENT
-UID:oranienburg-event-7973@amtsfeed.de
-DTSTAMP:20261125T130452Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Singen - Volkslieder aus allen Jahreszeiten
-URL:https://oranienburg.de/Stadtleben/Kultur-Freizeit/Veranstaltungskalen
- der/Singen-Volkslieder-aus-allen-Jahreszeiten.php?object=tx\,2967.4&amp\;
- ModID=11&amp\;FID=2967.7973.1&amp\;NavID=2967.39&amp\;sfreg=1&amp\;bn=1
-END:VEVENT
-BEGIN:VEVENT
 UID:oranienburg-event-7549@amtsfeed.de
 DTSTAMP:20261129T120509Z
 DTSTART;VALUE=DATE:20261207
@@ -2652,5 +2642,58 @@ SUMMARY:Nordlichter
 URL:https://oranienburg.de/Stadtleben/Kultur-Freizeit/Veranstaltungskalen
  der/Nordlichter.php?object=tx\,2967.4&amp\;ModID=11&amp\;FID=2967.8078.1&
  amp\;NavID=2967.39&amp\;sfreg=1&amp\;bn=1
+END:VEVENT
+BEGIN:VEVENT
+UID:oranienburg-event-7790@amtsfeed.de
+DTSTAMP:20261206T120303Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Musikalische Weihnacht im Schloss - Lesung und Musik
+URL:https://oranienburg.de/Stadtleben/Kultur-Freizeit/Veranstaltungskalen
+ der/Musikalische-Weihnacht-im-Schloss-Lesung-und-Musik.php?object=tx\,296
+ 7.4&amp\;ModID=11&amp\;FID=2967.7790.1&amp\;NavID=2967.39&amp\;sfreg=1&am
+ p\;bn=1
+END:VEVENT
+BEGIN:VEVENT
+UID:oranienburg-event-7794@amtsfeed.de
+DTSTAMP:20261206T120303Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Musikalische Weihnacht im Schloss - Lesung und Musik
+URL:https://oranienburg.de/Stadtleben/Kultur-Freizeit/Veranstaltungskalen
+ der/Musikalische-Weihnacht-im-Schloss-Lesung-und-Musik.php?object=tx\,296
+ 7.4&amp\;ModID=11&amp\;FID=2967.7794.1&amp\;NavID=2967.39&amp\;sfreg=1&am
+ p\;bn=1
+END:VEVENT
+BEGIN:VEVENT
+UID:oranienburg-event-8094@amtsfeed.de
+DTSTAMP:20261206T120303Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:"Lars' Christmas" - Weihnachts-comedy mit Lars Redlich
+URL:https://oranienburg.de/Stadtleben/Kultur-Freizeit/Veranstaltungskalen
+ der/-Lars-Christmas-Weihnachts-comedy-mit-Lars-Redlich.php?object=tx\,296
+ 7.4&amp\;ModID=11&amp\;FID=2967.8094.1&amp\;NavID=2967.39&amp\;sfreg=1&am
+ p\;bn=1
+END:VEVENT
+BEGIN:VEVENT
+UID:oranienburg-event-7973@amtsfeed.de
+DTSTAMP:20261206T120303Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Singen - Volkslieder aus allen Jahreszeiten
+URL:https://oranienburg.de/Stadtleben/Kultur-Freizeit/Veranstaltungskalen
+ der/Singen-Volkslieder-aus-allen-Jahreszeiten.php?object=tx\,2967.4&amp\;
+ ModID=11&amp\;FID=2967.7973.1&amp\;NavID=2967.39&amp\;sfreg=1&amp\;bn=1
+END:VEVENT
+BEGIN:VEVENT
+UID:oranienburg-event-7496@amtsfeed.de
+DTSTAMP:20261206T120303Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Orgelmusik zur Mittagszeit
+URL:https://oranienburg.de/Stadtleben/Kultur-Freizeit/Veranstaltungskalen
+ der/Orgelmusik-zur-Mittagszeit.php?object=tx\,2967.4&amp\;ModID=11&amp\;F
+ ID=2967.7496.1&amp\;NavID=2967.39&amp\;sfreg=1&amp\;bn=1
 END:VEVENT
 END:VCALENDAR

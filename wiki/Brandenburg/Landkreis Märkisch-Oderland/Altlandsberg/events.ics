@@ -671,21 +671,6 @@ DESCRIPTION:"Freitag 3 nach 8" - Live American Country Musik mit der Band
 LOCATION:Bürger- und Kreativhaus Bruchmühle
 END:VEVENT
 BEGIN:VEVENT
-UID:4@amtsfeed.de
-DTSTAMP:20261122T113203Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Altlandsberger Weihnachtsmarkt
-URL:https://www.altlandsberg.de/leben-wohnen/kultur-freizeit/veranstaltun
- gen/altlandsberger-weihnachtsmarkt-4/
-DESCRIPTION:Am 5. und 6. Dezember 2026 verwandeln sich der Kirchplatz\, d
- ie Stadtkirche und das Schlossgut in einen stimmungsvollen Weihnachtsmark
- t mit Musik\, Theater\, Kunsthandwerk und vielen Angeboten für Familien.
- Am Samstag\, 5. Dezember\, von 15 bis 21 Uhr und am Sonntag\, 6. Dezember
- \, von 12 bis 18 Uhr findet der...
-LOCATION:Stadtpfarrkirche St. Marien\, Altlandsberg
-END:VEVENT
-BEGIN:VEVENT
 UID:7@amtsfeed.de
 DTSTAMP:20261009T104131Z
 DTSTART;VALUE=DATE:20261205
@@ -785,6 +770,23 @@ DESCRIPTION:Die Aufführung mit dem traditionellen Puppentheater entführ
  und Kreativhaus Bruchmühle.Eintritt: 10 €\, Ermäßigung: 9€\, Ticke
  ts an der Abendkasse ab 30 Minuten vor...
 LOCATION:Bürger- und Kreativhaus Bruchmühle
+END:VEVENT
+BEGIN:VEVENT
+UID:4@amtsfeed.de
+DTSTAMP:20261206T120122Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Workshop: "Kalligrafie" - Wörter und Schriftzüge entdecken mit.
+ ..
+URL:https://www.altlandsberg.de/leben-wohnen/kultur-freizeit/veranstaltun
+ gen/workshop-kalligrafie-woerter-und-schriftzuege-entdecken-mit-hilde-gol
+ d-4/
+DESCRIPTION:Im Kalligrafie-Workshop wird die kunstvolle Gestaltung von Sc
+ hrift in den Mittelpunkt gestellt. Unter der Anleitung von Hilde Gold ent
+ decken die Teilnehmenden den besonderen Reiz von Feder\, Tinte und harmon
+ ischen Linien. Schritt für Schritt werden grundlegende Techniken der Sch
+ önschrift vermittelt\, verschiedene...
+LOCATION:Schlossgut Altlandsberg
 END:VEVENT
 BEGIN:VEVENT
 UID:3-konzert-der-winterkonzertreihe-weihnachtsprogramm-des-paul-robeson-

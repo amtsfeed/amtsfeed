@@ -1321,4 +1321,24 @@ SUMMARY:Sprachcafé
 URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
  sprachcafe-8
 END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-rendez-vous-au-centre-bagatelle-ulli-zelle-u-ga
+ yle-tufts@amtsfeed.de
+DTSTAMP:20261206T120252Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:RENDEZ VOUS AU CENTRE BAGATELLE - Ulli Zelle u. Gayle Tufts
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ rendez-vous-au-centre-bagatelle-ulli-zelle-u-gayle-tufts
+END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-dr-t-r-hoffmann-claude-monet-wegbereiter-des-im
+ pressionismus@amtsfeed.de
+DTSTAMP:20261206T120252Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:DR. T. R. HOFFMANN Claude Monet - Wegbereiter des Impressionismus
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ dr-t-r-hoffmann-claude-monet-wegbereiter-des-impressionismus
+END:VEVENT
 END:VCALENDAR

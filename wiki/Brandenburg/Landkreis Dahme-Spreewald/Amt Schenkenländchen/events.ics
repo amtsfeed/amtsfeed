@@ -2354,12 +2354,14 @@ URL:https://www.amt-schenkenlaendchen.de/veranstaltungen/2785310/2026/12/
 END:VEVENT
 BEGIN:VEVENT
 UID:amt-schenkenlaendchen-event-3003136-20261209@amtsfeed.de
-DTSTAMP:20261112T111813Z
+DTSTAMP:20261207T133319Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:Schulhofweihnacht
+SUMMARY:Der angekündigte Termin zur Schulhofweihnacht fällt witterungsb
+ edingt aus
 URL:https://www.amt-schenkenlaendchen.de/veranstaltungen/3003136/2026/12/
- 09/schulhofweihnacht
+ 09/der-angekuendigte-termin-zur-schulhofweihnacht-faellt-witterungsbeding
+ t-aus
 END:VEVENT
 BEGIN:VEVENT
 UID:amt-schenkenlaendchen-event-2861706-20261210@amtsfeed.de
@@ -4335,5 +4337,14 @@ DTEND;VALUE=DATE:20271207
 SUMMARY:MGH "Franz Fühmann": Frühstückstreff
 URL:https://www.amt-schenkenlaendchen.de/veranstaltungen/2668097/2027/12/
  06/mgh-franz-fuehmann-fruehstueckstreff
+END:VEVENT
+BEGIN:VEVENT
+UID:amt-schenkenlaendchen-event-2668124-20271207@amtsfeed.de
+DTSTAMP:20261207T133319Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Reparaturcaf&eacute\; - Reparieren statt wegwerfen
+URL:https://www.amt-schenkenlaendchen.de/veranstaltungen/2668124/2027/12/
+ 07/reparaturcafé-reparieren-statt-wegwerfen
 END:VEVENT
 END:VCALENDAR

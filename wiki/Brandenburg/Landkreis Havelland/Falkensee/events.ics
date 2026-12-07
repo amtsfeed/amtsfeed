@@ -5706,6 +5706,15 @@ URL:https://www.falkensee.de/veranstaltungen/3020722/2026/12/09/treffen-d
  er-arbeitsgruppe-falkensee-des-nabu-rv-osthavelland
 END:VEVENT
 BEGIN:VEVENT
+UID:falkensee-event-3023458-20261209@amtsfeed.de
+DTSTAMP:20261207T133434Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Bürgerdialog
+URL:https://www.falkensee.de/veranstaltungen/3023458/2026/12/09/buergerdi
+ alog
+END:VEVENT
+BEGIN:VEVENT
 UID:falkensee-event-3020693-20261210@amtsfeed.de
 DTSTAMP:20261204T042321Z
 DTSTART;VALUE=DATE:20261210
@@ -10260,5 +10269,23 @@ DTEND;VALUE=DATE:20271207
 SUMMARY:Strick- und Häkeltreff
 URL:https://www.falkensee.de/veranstaltungen/2715010/2027/12/06/strick-un
  d-haekeltreff
+END:VEVENT
+BEGIN:VEVENT
+UID:falkensee-event-2188424-20271207@amtsfeed.de
+DTSTAMP:20261207T133434Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Seniorenskat - für Freunde des Kartenspiels
+URL:https://www.falkensee.de/veranstaltungen/2188424/2027/12/07/seniorens
+ kat-fuer-freunde-des-kartenspiels
+END:VEVENT
+BEGIN:VEVENT
+UID:falkensee-event-3001340-20271207@amtsfeed.de
+DTSTAMP:20261207T133434Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Offene Sprechstunde
+URL:https://www.falkensee.de/veranstaltungen/3001340/2027/12/07/offene-sp
+ rechstunde
 END:VEVENT
 END:VCALENDAR

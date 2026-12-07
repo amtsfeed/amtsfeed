@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T12:03:00.555Z",
+  "updatedAt": "2026-12-07T13:37:21.269Z",
   "items": [
     {
       "id": "muehlenbecker-land-event-58800972",
@@ -5582,6 +5582,24 @@
       "location": "Gemeinderaum Am Anger 1, 16567 Schönfließ",
       "fetchedAt": "2026-12-06T12:03:00.555Z",
       "updatedAt": "2026-12-06T12:03:00.555Z"
+    },
+    {
+      "id": "muehlenbecker-land-event-58900672",
+      "title": "Wohncafé",
+      "url": "https://exchange.cmcitymedia.de/muehlenbeckerland/veranstaltungenIcal.php?id=58900672",
+      "startDate": "2027-01-19T15:00:00.000Z",
+      "location": "Mühlenbecker Wohnzimmer / Mönchmühlenallee 3 / 16567 Mühlenbeck",
+      "fetchedAt": "2026-12-07T13:37:21.269Z",
+      "updatedAt": "2026-12-07T13:37:21.269Z"
+    },
+    {
+      "id": "muehlenbecker-land-event-58900605",
+      "title": "Sprechzeiten Mühlenbecker Wohnzimmer in Schildow",
+      "url": "https://exchange.cmcitymedia.de/muehlenbeckerland/veranstaltungenIcal.php?id=58900605",
+      "startDate": "2027-01-26T14:30:00.000Z",
+      "location": "Schildow, Schmalfußstr. 6 / 16552 Schildow",
+      "fetchedAt": "2026-12-07T13:37:21.269Z",
+      "updatedAt": "2026-12-07T13:37:21.269Z"
     }
   ]
 }

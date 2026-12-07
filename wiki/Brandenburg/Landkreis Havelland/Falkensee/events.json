@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T12:00:15.617Z",
+  "updatedAt": "2026-12-07T13:34:34.076Z",
   "items": [
     {
       "id": "falkensee-event-2878175-20260415",
@@ -4882,6 +4882,14 @@
       "updatedAt": "2026-12-04T04:23:21.919Z"
     },
     {
+      "id": "falkensee-event-3023458-20261209",
+      "title": "Bürgerdialog",
+      "url": "https://www.falkensee.de/veranstaltungen/3023458/2026/12/09/buergerdialog",
+      "startDate": "2026-12-09T00:00:00.000Z",
+      "fetchedAt": "2026-12-07T13:34:34.083Z",
+      "updatedAt": "2026-12-07T13:34:34.083Z"
+    },
+    {
       "id": "falkensee-event-3020693-20261210",
       "title": "Svens Duft & Klangmassage",
       "url": "https://www.falkensee.de/veranstaltungen/3020693/2026/12/10/svens-duft-klangmassage",
@@ -8896,6 +8904,22 @@
       "startDate": "2027-12-06T00:00:00.000Z",
       "fetchedAt": "2026-12-06T12:00:15.626Z",
       "updatedAt": "2026-12-06T12:00:15.626Z"
+    },
+    {
+      "id": "falkensee-event-2188424-20271207",
+      "title": "Seniorenskat - für Freunde des Kartenspiels",
+      "url": "https://www.falkensee.de/veranstaltungen/2188424/2027/12/07/seniorenskat-fuer-freunde-des-kartenspiels",
+      "startDate": "2027-12-07T00:00:00.000Z",
+      "fetchedAt": "2026-12-07T13:34:34.083Z",
+      "updatedAt": "2026-12-07T13:34:34.083Z"
+    },
+    {
+      "id": "falkensee-event-3001340-20271207",
+      "title": "Offene Sprechstunde",
+      "url": "https://www.falkensee.de/veranstaltungen/3001340/2027/12/07/offene-sprechstunde",
+      "startDate": "2027-12-07T00:00:00.000Z",
+      "fetchedAt": "2026-12-07T13:34:34.083Z",
+      "updatedAt": "2026-12-07T13:34:34.083Z"
     }
   ]
 }

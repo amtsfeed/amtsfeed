@@ -800,4 +800,15 @@ URL:https://www.hennigsdorf.de/Stadtleben/Veranstaltungen/Eine-Weihnachts
  \;FID=3590.827.1&amp\;NavID=2713.9&amp\;kat%5B0%5D=1%2C2713.5&amp\;startk
  at=2713.5&amp\;max=9&amp\;k_sub=1
 END:VEVENT
+BEGIN:VEVENT
+UID:hennigsdorf-event-914@amtsfeed.de
+DTSTAMP:20261207T133710Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Krippenspielmusical
+URL:https://www.hennigsdorf.de/Stadtleben/Veranstaltungen/Krippenspielmus
+ ical-.php?object=tx\,3590.4.1&amp\;ModID=11&amp\;FID=3590.914.1&amp\;NavI
+ D=2713.9&amp\;kat%5B0%5D=1%2C2713.5&amp\;startkat=2713.5&amp\;max=9&amp\;
+ k_sub=1
+END:VEVENT
 END:VCALENDAR

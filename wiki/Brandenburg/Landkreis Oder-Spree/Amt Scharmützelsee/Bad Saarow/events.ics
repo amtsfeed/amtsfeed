@@ -1100,16 +1100,6 @@ URL:https://www.scharmuetzelsee.de/event/lesung-aus-dem-buch-guenter-de-b
  ruyns-maerkische-fahrten
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-kaffeeverkostung-von-der-plantage-in-die-tasse@amtsfe
- ed.de
-DTSTAMP:20261104T110501Z
-DTSTART;VALUE=DATE:20261106
-DTEND;VALUE=DATE:20261107
-SUMMARY:Kaffeeverkostung von der Plantage in die Tasse
-URL:https://www.scharmuetzelsee.de/event/kaffeeverkostung-von-der-plantag
- e-in-die-tasse
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-du-und-dein-garten-im-naturpark-obstbaumschnitt-an-ju
  ngbaeumen-theorieseminar@amtsfeed.de
 DTSTAMP:20261103T110147Z
@@ -1484,14 +1474,6 @@ SUMMARY:Herkuleskeule im Theater am See
 URL:https://www.scharmuetzelsee.de/event/herkuleskeule-im-theater-am-see
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-offener-meditationsabend@amtsfeed.de
-DTSTAMP:20261130T135301Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Offener Meditationsabend
-URL:https://www.scharmuetzelsee.de/event/offener-meditationsabend
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-musical-gala-abend-im-freilich-am-see@amtsfeed.de
 DTSTAMP:20261130T135301Z
 DTSTART;VALUE=DATE:20261203
@@ -1631,15 +1613,6 @@ URL:https://www.scharmuetzelsee.de/event/adventssingen-im-scharmuntzellan
  d
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
-DTSTAMP:20261206T120337Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
-URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
- ad-saarow
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-weihnachtszauber-burg-storkow-weihnachtsmarkt@amtsfee
  d.de
 DTSTAMP:20261206T120337Z
@@ -1698,12 +1671,68 @@ URL:https://www.scharmuetzelsee.de/event/seniorenkino-im-cinema-bad-saaro
  w
 END:VEVENT
 BEGIN:VEVENT
+UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
+DTSTAMP:20261207T133758Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
+URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
+ ad-saarow
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-offener-meditationsabend@amtsfeed.de
+DTSTAMP:20261207T133758Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Offener Meditationsabend
+URL:https://www.scharmuetzelsee.de/event/offener-meditationsabend
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-saarower-lesen-fuer-saarower-und-gaeste@amtsfeed.de
+DTSTAMP:20261207T133758Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Saarower lesen für Saarower und Gäste
+URL:https://www.scharmuetzelsee.de/event/saarower-lesen-fuer-saarower-und
+ -gaeste
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-anna-mateur-feinde-im-theater-am-see@amtsfeed.de
+DTSTAMP:20261207T133758Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Anna Mateur & Feinde - im Theater am See
+URL:https://www.scharmuetzelsee.de/event/anna-mateur-feinde-im-theater-am
+ -see
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-kaffeeverkostung-von-der-plantage-in-die-tasse@amtsfe
+ ed.de
+DTSTAMP:20261207T133758Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Kaffeeverkostung von der Plantage in die Tasse
+URL:https://www.scharmuetzelsee.de/event/kaffeeverkostung-von-der-plantag
+ e-in-die-tasse
+END:VEVENT
+BEGIN:VEVENT
 UID:scharmuetzelsee-movie-night-im-spa@amtsfeed.de
 DTSTAMP:20261017T075557Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Movie-Night im Spa
 URL:https://www.scharmuetzelsee.de/event/movie-night-im-spa
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-buchvorstellung-wendisch-rietz-die-wiege-des-tourismu
+ s-am-scharmuetzelsee@amtsfeed.de
+DTSTAMP:20261207T133758Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Buchvorstellung - " Wendisch Rietz - Die Wiege des Tourismus am S
+ charmützelsee"
+URL:https://www.scharmuetzelsee.de/event/buchvorstellung-wendisch-rietz-d
+ ie-wiege-des-tourismus-am-scharmuetzelsee
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-wendisch-rietzer-weihnachten@amtsfeed.de

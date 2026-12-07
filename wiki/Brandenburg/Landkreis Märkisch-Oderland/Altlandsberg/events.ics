@@ -714,21 +714,6 @@ DESCRIPTION:Parallel zum Altlandsberger Weihnachtsmarkt öffnet Ute Hein
 LOCATION:Atelier Ute Hein
 END:VEVENT
 BEGIN:VEVENT
-UID:2@amtsfeed.de
-DTSTAMP:20261129T120258Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Märchenmusical "Die Bremer Stadtmusikanten"
-URL:https://www.altlandsberg.de/leben-wohnen/kultur-freizeit/veranstaltun
- gen/maerchenmusical-die-bremer-stadtmusikanten-2/
-DESCRIPTION:Ein tierisch starkes Märchenmusical mit Witz und Pfiff nach 
- Motiven der Brüder GrimmNichts und niemand ist sicher! Kein Wanderer\, k
- eine Postkutsche\, kein Geldtransport\, kein Markthändler. Landein-landa
- us versetzen die fiesen Räuber Hau\, Kau und Klau alle Leute in Angst un
- d Schrecken. Besiegen vier alternde...
-LOCATION:Gutshaus Altlandsberg
-END:VEVENT
-BEGIN:VEVENT
 UID:1@amtsfeed.de
 DTSTAMP:20261129T120246Z
 DTSTART;VALUE=DATE:20261206
@@ -740,21 +725,6 @@ DESCRIPTION:Parallel zum Altlandsberger Weihnachtsmarkt öffnet Ute Hein
  ihr Atelier für eine Weihnachtsausstellung. Besucherinnen und Besucher k
  önnen Werke der Malerei\, Bildhauerei und Keramik besichtigen.
 LOCATION:Atelier Ute Hein
-END:VEVENT
-BEGIN:VEVENT
-UID:5@amtsfeed.de
-DTSTAMP:20261112T112142Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Altlandsberger Weihnachtsmarkt
-URL:https://www.altlandsberg.de/leben-wohnen/kultur-freizeit/veranstaltun
- gen/altlandsberger-weihnachtsmarkt-5/
-DESCRIPTION:Am 5. und 6. Dezember 2026 verwandeln sich der Kirchplatz\, d
- ie Stadtkirche und das Schlossgut in einen stimmungsvollen Weihnachtsmark
- t mit Musik\, Theater\, Kunsthandwerk und vielen Angeboten für Familien.
- Am Samstag\, 5. Dezember\, von 15 bis 21 Uhr und am Sonntag\, 6. Dezember
- \, von 12 bis 18 Uhr findet der...
-LOCATION:Stadtpfarrkirche St. Marien\, Altlandsberg
 END:VEVENT
 BEGIN:VEVENT
 UID:3@amtsfeed.de
@@ -770,6 +740,38 @@ DESCRIPTION:Die Aufführung mit dem traditionellen Puppentheater entführ
  und Kreativhaus Bruchmühle.Eintritt: 10 €\, Ermäßigung: 9€\, Ticke
  ts an der Abendkasse ab 30 Minuten vor...
 LOCATION:Bürger- und Kreativhaus Bruchmühle
+END:VEVENT
+BEGIN:VEVENT
+UID:2@amtsfeed.de
+DTSTAMP:20261207T133523Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Handpan Schnupper-Workshop für Anfänger
+URL:https://www.altlandsberg.de/leben-wohnen/kultur-freizeit/veranstaltun
+ gen/handpan-schnupper-workshop-fuer-anfaenger-2/
+DESCRIPTION:Handpan entdecken – Klang erleben – selbst ausprobieren!D
+ u hast die faszinierenden Klänge der Handpan gehört und möchtest das I
+ nstrument selbst einmal ausprobieren? Dann ist dieser Schnupperworkshop g
+ enau das Richtige für dich!In entspannter Atmosphäre bekommst du die M
+ öglichkeit\, die Handpan ganz unverbindlich...
+LOCATION:Katja Baumheier
+END:VEVENT
+BEGIN:VEVENT
+UID:5@amtsfeed.de
+DTSTAMP:20261207T133536Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Workshop: "Kalligrafie" - Wörter und Schriftzüge entdecken mit.
+ ..
+URL:https://www.altlandsberg.de/leben-wohnen/kultur-freizeit/veranstaltun
+ gen/workshop-kalligrafie-woerter-und-schriftzuege-entdecken-mit-hilde-gol
+ d-5/
+DESCRIPTION:Im Kalligrafie-Workshop wird die kunstvolle Gestaltung von Sc
+ hrift in den Mittelpunkt gestellt. Unter der Anleitung von Hilde Gold ent
+ decken die Teilnehmenden den besonderen Reiz von Feder\, Tinte und harmon
+ ischen Linien. Schritt für Schritt werden grundlegende Techniken der Sch
+ önschrift vermittelt\, verschiedene...
+LOCATION:Schlossgut Altlandsberg
 END:VEVENT
 BEGIN:VEVENT
 UID:4@amtsfeed.de

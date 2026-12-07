@@ -1770,19 +1770,19 @@ URL:https://www.calau.de/veranstaltungen/3011750/2026/12/07/adventshuette
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-2290342@amtsfeed.de
-DTSTAMP:20261204T042656Z
+DTSTAMP:20261207T133737Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:Calauer Wochenmarkt
+SUMMARY:08.12.2026   Calauer Wochenmarkt
 URL:https://www.calau.de/veranstaltungen/2290342/2026/12/08/calauer-woche
  nmarkt
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-2024997@amtsfeed.de
-DTSTAMP:20261111T110824Z
+DTSTAMP:20261207T133737Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:IHK-Sprechtag in Calau
+SUMMARY:08.12.2026   IHK-Sprechtag in Calau
 URL:https://www.calau.de/veranstaltungen/2024997/2026/12/08/ihk-sprechtag
  -in-calau
 END:VEVENT
@@ -1856,6 +1856,15 @@ DTEND;VALUE=DATE:20261214
 SUMMARY:Weihnachtsmarkt
 URL:https://www.calau.de/veranstaltungen/2837183/2026/12/13/weihnachtsmar
  kt
+END:VEVENT
+BEGIN:VEVENT
+UID:calau-event-3023467@amtsfeed.de
+DTSTAMP:20261207T133737Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Adventsmarkt in Reuden bei Calau
+URL:https://www.calau.de/veranstaltungen/3023467/2026/12/13/adventsmarkt-
+ in-reuden-bei-calau
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-3011753@amtsfeed.de

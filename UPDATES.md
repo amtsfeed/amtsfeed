@@ -1,5 +1,76 @@
 # Updates
 
+## 2026-12-08 14:36
+
+Insgesamt **868 neu**, **829 aktualisiert**, **1 entfernt** in 64 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Amt Beetzsee | — | ~1 | — | — |
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Brück | +1 | — | — | — |
+| Amt Friesack | ~1 | — | +1 | — |
+| Amt Lebus | +1 | ~3 | — | — |
+| Amt Nennhausen | — | +1 | — | — |
+| Amt Niemegk | — | +2 | — | — |
+| Amt Scharmützelsee / Bad Saarow | — | +1 / ~1 | — | — |
+| Amt Schenkenländchen | — | +1 | — | — |
+| Amt Schradenland | — | ~1 | — | — |
+| Amt Spreenhagen | +1 | — | — | — |
+| Amt Ziesar | +1 | — | — | ~25 |
+| Bernau bei Berlin | +1 / ~1 | +1 / ~29 | — | — |
+| Brieselang | +3 | +2 | — | — |
+| Calau | +1 | ~2 | — | — |
+| Dallgow-Döberitz | +1 | — | — | — |
+| Doberlug-Kirchhain | — | +6 / ~2 | — | — |
+| Eberswalde | — | ~1 | — | — |
+| Eisenhüttenstadt | — | +1 / ~1 | — | — |
+| Falkensee | — | +3 | — | — |
+| Fredersdorf-Vogelsdorf | — | +2 | — | — |
+| Fürstenberg-Havel | +2 | — | +1 | ~2 |
+| Fürstenwalde-Spree | +1 | — | — | — |
+| Glienicke-Nordbahn | +1 | — | — | — |
+| Groß Kreutz | — | ~42 | — | — |
+| Großräschen | ~1 | — | — | — |
+| Grünheide (Mark) | — | — | — | +1 / ~185 |
+| Heideblick | ~1 | — | — | — |
+| Herzberg (Elster) | — | +1 / ~2 | — | — |
+| Hohen Neuendorf | +1 | — | — | — |
+| Hoppegarten | — | +1 / ~1 | — | — |
+| Kleinmachnow | +2 | — | — | — |
+| Landkreis Oberspreewald-Lausitz (LK-Ebene) | — | +1 | — | — |
+| Lauchhammer | — | ~2 | — | — |
+| Lübben (Spreewald) | +2 | — | — | — |
+| Lübbenau Spreewald | — | +653 / ~180 | — | — |
+| Luckau | +2 | — | — | — |
+| Michendorf | — | +1 | — | — |
+| Mühlenbecker Land | ~1 | +5 | — | — |
+| Müncheberg | +1 | — | — | — |
+| Nauen | +2 | — | — | — |
+| Nuthetal | +2 | — | — | — |
+| Oberkrämer | — | ~1 | — | ~1 |
+| Oranienburg | +1 | +2 | — | — |
+| Panketal | — | +1 | — | — |
+| Premnitz | +1 | +2 | — | — |
+| Rathenow | — | +2 | — | — |
+| Schönefeld | — | ~30 | — | — |
+| Schönwalde-Glien | +1 | — | — | — |
+| Schorfheide | — | +1 | — | — |
+| Schwarzheide | — | +1 | — | +1 / ~300 |
+| Schwielowsee | — | — | +1 | — |
+| Seddiner See | +1 | — | — | — |
+| Senftenberg | — | +3 | — | +1 |
+| Strausberg | +4 | +115 | — | — |
+| Teltow | +2 | +5 / ~1 | — | — |
+| Verbandsgemeinde Bad Liebenwerda | — | +1 / ~1 | — | — |
+| Vetschau Spreewald | +1 | — | — | — |
+| Werder (Havel) | — | ~2 | — | — |
+| Werneuchen | +1 / -1 | +1 | — | — |
+| Wiesenburg-Mark | +1 | +2 / ~2 | — | — |
+| Woltersdorf | +1 | — | +1 | — |
+| Wustermark | +1 | — | — | — |
+| Zeuthen | +2 | — | — | — |
+
 ## 2026-12-07 13:39
 
 Insgesamt **808 neu**, **306 aktualisiert**, **3 entfernt** in 61 Quellen.

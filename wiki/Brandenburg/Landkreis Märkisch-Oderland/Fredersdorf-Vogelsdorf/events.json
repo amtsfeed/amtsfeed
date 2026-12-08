@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:36:10.646Z",
+  "updatedAt": "2026-12-08T14:33:10.207Z",
   "items": [
     {
       "id": "2896012",
@@ -1140,6 +1140,16 @@
       "updatedAt": "2026-11-27T12:30:04.335Z"
     },
     {
+      "id": "3024541",
+      "title": "Weihnachtssingen",
+      "url": "https://www.fredersdorf-vogelsdorf.de/veranstaltungen/3024541/2026/12/18/weihnachtssingen",
+      "startDate": "2026-12-18T17:00:00.000Z",
+      "endDate": "2026-12-18T19:00:00.000Z",
+      "location": "Gutshof Fredersdorf Süd",
+      "fetchedAt": "2026-12-08T14:33:10.197Z",
+      "updatedAt": "2026-12-08T14:33:10.197Z"
+    },
+    {
       "id": "3001234",
       "title": "Weihnachten allein zuhaus - und noch keinen Plan?",
       "url": "https://www.fredersdorf-vogelsdorf.de/veranstaltungen/3001234/2026/12/25/weihnachten-allein-zuhaus-und-noch-keinen-plan",
@@ -1822,6 +1832,16 @@
       "location": "Sitzungssaal, Verwaltungsgebäude, Lindenallee 3, 15370 Fredersdorf-Vogelsdorf",
       "fetchedAt": "2026-11-25T13:03:40.952Z",
       "updatedAt": "2026-11-25T13:03:40.952Z"
+    },
+    {
+      "id": "3023785",
+      "title": "Beiratssitzung des Seniorenbeirates Fredersdorf-Vogelsdorf",
+      "url": "https://www.fredersdorf-vogelsdorf.de/veranstaltungen/3023785/2027/12/08/beiratssitzung-des-seniorenbeirates-fredersdorf-vogelsdorf",
+      "startDate": "2027-12-08T09:00:00.000Z",
+      "endDate": "2027-12-08T12:00:00.000Z",
+      "location": "hinterer Teil Sitzungssaal, Verwaltungsgebäude, Lindenallee 3, 15370 Fredersdorf-Vogelsdorf",
+      "fetchedAt": "2026-12-08T14:33:10.197Z",
+      "updatedAt": "2026-12-08T14:33:10.197Z"
     }
   ]
 }

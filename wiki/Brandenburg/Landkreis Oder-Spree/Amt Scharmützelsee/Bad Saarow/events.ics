@@ -1528,15 +1528,6 @@ URL:https://www.scharmuetzelsee.de/event/kuschelstunde-mit-zwergschafen-z
  ur-adventszeit
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-weihnachtsbaeckerei-im-scharmuntzelland@amtsfeed.de
-DTSTAMP:20261204T042720Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Weihnachtsbäckerei im Scharmuntzelland
-URL:https://www.scharmuetzelsee.de/event/weihnachtsbaeckerei-im-scharmunt
- zelland
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-stadtfuehrung-durch-storkow-mit-dem-gruenen-lutz@amts
  feed.de
 DTSTAMP:20261203T023027Z
@@ -1735,12 +1726,31 @@ URL:https://www.scharmuetzelsee.de/event/buchvorstellung-wendisch-rietz-d
  ie-wiege-des-tourismus-am-scharmuetzelsee
 END:VEVENT
 BEGIN:VEVENT
+UID:scharmuetzelsee-weihnachtsbaeckerei-im-scharmuntzelland@amtsfeed.de
+DTSTAMP:20261208T143457Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Weihnachtsbäckerei im Scharmuntzelland
+URL:https://www.scharmuetzelsee.de/event/weihnachtsbaeckerei-im-scharmunt
+ zelland
+END:VEVENT
+BEGIN:VEVENT
 UID:scharmuetzelsee-wendisch-rietzer-weihnachten@amtsfeed.de
 DTSTAMP:20261028T095007Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Wendisch Rietzer Weihnachten
 URL:https://www.scharmuetzelsee.de/event/wendisch-rietzer-weihnachten
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-zauberhafte-maerchenfuehrung-mit-den-gefaehrten-der-n
+ acht@amtsfeed.de
+DTSTAMP:20261208T143457Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Zauberhafte Märchenführung mit den Gefährten der Nacht
+URL:https://www.scharmuetzelsee.de/event/zauberhafte-maerchenfuehrung-mit
+ -den-gefaehrten-der-nacht
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-eine-weihnachtsgeschichte-im-theater-am-see-bad-saaro

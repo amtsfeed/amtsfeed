@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T04:23:03.596Z",
+  "updatedAt": "2026-12-08T14:31:26.163Z",
   "items": [
     {
       "id": "2849506",
@@ -690,6 +690,14 @@
       "updatedAt": "2026-11-26T12:41:04.238Z"
     },
     {
+      "id": "3023930",
+      "title": "Yalda 2026 &ndash; Gemeinsam feiern, Vielfalt erleben!",
+      "url": "https://www.herzberg-elster.de/veranstaltungen/3023930/2026/12/20/yalda-2026--gemeinsam-feiern-vielfalt-erleben",
+      "startDate": "2026-12-20T14:00:00.000Z",
+      "fetchedAt": "2026-12-08T14:31:26.154Z",
+      "updatedAt": "2026-12-08T14:31:26.154Z"
+    },
+    {
       "id": "3015277",
       "title": "Adventszauber",
       "url": "https://www.herzberg-elster.de/veranstaltungen/3015277/2026/12/20/adventszauber",
@@ -770,22 +778,6 @@
       "updatedAt": "2026-11-06T10:58:04.080Z"
     },
     {
-      "id": "2477269",
-      "title": "Seniorencaf&egrave;",
-      "url": "https://www.herzberg-elster.de/veranstaltungen/2477269/2027/12/01/seniorencafè",
-      "startDate": "2027-12-01T10:00:00.000Z",
-      "fetchedAt": "2026-05-08T18:34:29.680Z",
-      "updatedAt": "2026-12-01T21:12:02.062Z"
-    },
-    {
-      "id": "2439631",
-      "title": "Sprach-Caf&egrave;",
-      "url": "https://www.herzberg-elster.de/veranstaltungen/2439631/2027/12/01/sprach-cafè",
-      "startDate": "2027-12-01T16:00:00.000Z",
-      "fetchedAt": "2026-05-08T18:34:29.680Z",
-      "updatedAt": "2026-12-01T21:12:02.062Z"
-    },
-    {
       "id": "2331049",
       "title": "Wochenmarkt",
       "url": "https://www.herzberg-elster.de/veranstaltungen/2331049/2027/12/02/wochenmarkt",
@@ -800,6 +792,22 @@
       "startDate": "2027-12-04T06:30:00.000Z",
       "fetchedAt": "2026-05-08T18:34:29.680Z",
       "updatedAt": "2026-12-04T04:23:03.588Z"
+    },
+    {
+      "id": "2477269",
+      "title": "Seniorencaf&egrave;",
+      "url": "https://www.herzberg-elster.de/veranstaltungen/2477269/2027/12/08/seniorencafè",
+      "startDate": "2027-12-08T10:00:00.000Z",
+      "fetchedAt": "2026-05-08T18:34:29.680Z",
+      "updatedAt": "2026-12-08T14:31:26.154Z"
+    },
+    {
+      "id": "2439631",
+      "title": "Sprach-Caf&egrave;",
+      "url": "https://www.herzberg-elster.de/veranstaltungen/2439631/2027/12/08/sprach-cafè",
+      "startDate": "2027-12-08T16:00:00.000Z",
+      "fetchedAt": "2026-05-08T18:34:29.680Z",
+      "updatedAt": "2026-12-08T14:31:26.154Z"
     }
   ]
 }

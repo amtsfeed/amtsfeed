@@ -2719,4 +2719,24 @@ URL:https://oranienburg.de/Stadtleben/Kultur-Freizeit/Veranstaltungskalen
  ct=tx\,2967.4&amp\;ModID=11&amp\;FID=2967.8029.1&amp\;NavID=2967.39&amp\;
  sfreg=1&amp\;bn=1
 END:VEVENT
+BEGIN:VEVENT
+UID:oranienburg-event-8109@amtsfeed.de
+DTSTAMP:20261208T143417Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:A Swinging Christmas
+URL:https://oranienburg.de/Stadtleben/Kultur-Freizeit/Veranstaltungskalen
+ der/A-Swinging-Christmas.php?object=tx\,2967.4&amp\;ModID=11&amp\;FID=296
+ 7.8109.1&amp\;NavID=2967.39&amp\;sfreg=1&amp\;bn=1
+END:VEVENT
+BEGIN:VEVENT
+UID:oranienburg-event-7446@amtsfeed.de
+DTSTAMP:20261208T143417Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Klaviermusik im Kerzenschein
+URL:https://oranienburg.de/Stadtleben/Kultur-Freizeit/Veranstaltungskalen
+ der/Klaviermusik-im-Kerzenschein-.php?object=tx\,2967.4&amp\;ModID=11&amp
+ \;FID=2967.7446.1&amp\;NavID=2967.39&amp\;sfreg=1&amp\;bn=1
+END:VEVENT
 END:VCALENDAR

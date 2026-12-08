@@ -708,6 +708,14 @@ URL:https://www.herzberg-elster.de/veranstaltungen/3015276/2026/12/20/sam
  -und-der-weihnachtsmann
 END:VEVENT
 BEGIN:VEVENT
+UID:3023930@amtsfeed.de
+DTSTAMP:20261208T143126Z
+DTSTART:20261220T140000Z
+SUMMARY:Yalda 2026 &ndash\; Gemeinsam feiern\, Vielfalt erleben!
+URL:https://www.herzberg-elster.de/veranstaltungen/3023930/2026/12/20/yal
+ da-2026--gemeinsam-feiern-vielfalt-erleben
+END:VEVENT
+BEGIN:VEVENT
 UID:3015277@amtsfeed.de
 DTSTAMP:20261126T124104Z
 DTSTART:20261220T163000Z
@@ -788,22 +796,6 @@ URL:https://www.herzberg-elster.de/veranstaltungen/2999189/2027/01/03/org
  elmusik-im-kerzenschein
 END:VEVENT
 BEGIN:VEVENT
-UID:2477269@amtsfeed.de
-DTSTAMP:20261201T211202Z
-DTSTART:20271201T100000Z
-SUMMARY:Seniorencaf&egrave\;
-URL:https://www.herzberg-elster.de/veranstaltungen/2477269/2027/12/01/sen
- iorencafè
-END:VEVENT
-BEGIN:VEVENT
-UID:2439631@amtsfeed.de
-DTSTAMP:20261201T211202Z
-DTSTART:20271201T160000Z
-SUMMARY:Sprach-Caf&egrave\;
-URL:https://www.herzberg-elster.de/veranstaltungen/2439631/2027/12/01/spr
- ach-cafè
-END:VEVENT
-BEGIN:VEVENT
 UID:2331049@amtsfeed.de
 DTSTAMP:20261203T022544Z
 DTSTART:20271202T060000Z
@@ -818,5 +810,21 @@ DTSTART:20271204T063000Z
 SUMMARY:Wochenmarkt
 URL:https://www.herzberg-elster.de/veranstaltungen/2331050/2027/12/04/woc
  henmarkt
+END:VEVENT
+BEGIN:VEVENT
+UID:2477269@amtsfeed.de
+DTSTAMP:20261208T143126Z
+DTSTART:20271208T100000Z
+SUMMARY:Seniorencaf&egrave\;
+URL:https://www.herzberg-elster.de/veranstaltungen/2477269/2027/12/08/sen
+ iorencafè
+END:VEVENT
+BEGIN:VEVENT
+UID:2439631@amtsfeed.de
+DTSTAMP:20261208T143126Z
+DTSTART:20271208T160000Z
+SUMMARY:Sprach-Caf&egrave\;
+URL:https://www.herzberg-elster.de/veranstaltungen/2439631/2027/12/08/spr
+ ach-cafè
 END:VEVENT
 END:VCALENDAR

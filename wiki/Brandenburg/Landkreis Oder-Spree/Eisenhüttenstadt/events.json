@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:38:06.700Z",
+  "updatedAt": "2026-12-08T14:35:17.470Z",
   "items": [
     {
       "id": "eisenhuettenstadt-event-2852-1820-1",
@@ -1397,14 +1397,6 @@
       "updatedAt": "2026-11-20T11:48:17.446Z"
     },
     {
-      "id": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
-      "title": "Veranstaltungen",
-      "url": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
-      "startDate": "2026-12-07T13:38:06.693Z",
-      "fetchedAt": "2026-05-06T08:35:22.874Z",
-      "updatedAt": "2026-12-07T13:38:06.693Z"
-    },
-    {
       "id": "eisenhuettenstadt-event-2852-2021-1",
       "title": "Snowy und die Pinguin-Bande",
       "url": "https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/Snowy-und-die-Pinguin-Bande.php?ModID=11&amp;FID=2852.2021.1",
@@ -1412,6 +1404,14 @@
       "location": "Friedrich-Wolf-Theater",
       "fetchedAt": "2026-11-08T10:33:35.840Z",
       "updatedAt": "2026-11-08T10:33:35.840Z"
+    },
+    {
+      "id": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
+      "title": "Veranstaltungen",
+      "url": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
+      "startDate": "2026-12-08T14:35:17.463Z",
+      "fetchedAt": "2026-05-06T08:35:22.874Z",
+      "updatedAt": "2026-12-08T14:35:17.463Z"
     },
     {
       "id": "eisenhuettenstadt-event-2852-2022-1",
@@ -1603,6 +1603,15 @@
       "location": "Friedrich-Wolf-Theater",
       "fetchedAt": "2026-12-07T13:38:06.693Z",
       "updatedAt": "2026-12-07T13:38:06.693Z"
+    },
+    {
+      "id": "eisenhuettenstadt-event-2852-2029-1",
+      "title": "Snowy und die Pinguin-Bande",
+      "url": "https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/Snowy-und-die-Pinguin-Bande.php?ModID=11&amp;FID=2852.2029.1",
+      "startDate": "2026-12-23T00:00:00.000Z",
+      "location": "Friedrich-Wolf-Theater",
+      "fetchedAt": "2026-12-08T14:35:17.463Z",
+      "updatedAt": "2026-12-08T14:35:17.463Z"
     }
   ]
 }

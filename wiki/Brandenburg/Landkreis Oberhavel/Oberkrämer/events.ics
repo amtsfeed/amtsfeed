@@ -1589,15 +1589,6 @@ URL:https://www.oberkraemer.de/veranstaltungen/2988866/2026/12/06/advents
  brunch
 END:VEVENT
 BEGIN:VEVENT
-UID:oberkraemer-event-2855689@amtsfeed.de
-DTSTAMP:20261201T211531Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Die Montagshelden - Gymnastik & Bewegung
-URL:https://www.oberkraemer.de/veranstaltungen/2855689/2026/12/07/die-mon
- tagshelden-gymnastik-bewegung
-END:VEVENT
-BEGIN:VEVENT
 UID:oberkraemer-event-2855686@amtsfeed.de
 DTSTAMP:20261203T022936Z
 DTSTART;VALUE=DATE:20261208
@@ -1786,6 +1777,15 @@ DTEND;VALUE=DATE:20261214
 SUMMARY:Weihnachtssingen in Vehlefanz
 URL:https://www.oberkraemer.de/veranstaltungen/3014484/2026/12/13/weihnac
  htssingen-in-vehlefanz
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-2855689@amtsfeed.de
+DTSTAMP:20261208T143414Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Die Montagshelden - Gymnastik & Bewegung
+URL:https://www.oberkraemer.de/veranstaltungen/2855689/2026/12/14/die-mon
+ tagshelden-gymnastik-bewegung
 END:VEVENT
 BEGIN:VEVENT
 UID:oberkraemer-event-2986448@amtsfeed.de

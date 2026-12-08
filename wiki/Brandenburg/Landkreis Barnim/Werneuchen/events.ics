@@ -711,4 +711,14 @@ DESCRIPTION:Am Samstag\, den 5. Dezember 2026\, lädt der Werneuchener We
  n Beisammensein ein.
 LOCATION:Marktplatz\, Marktplatz 5\, 16356 Werneuchen
 END:VEVENT
+BEGIN:VEVENT
+UID:werneuchen-event-900001395@amtsfeed.de
+DTSTAMP:20261208T143025Z
+DTSTART:20261208T133000Z
+SUMMARY:Kaffeenachmittag
+URL:https://www.werneuchen-barnim.de/veranstaltungen/veranstaltungen/vera
+ nstaltung/900001395-30690.html
+LOCATION:Vereinsgelände Verein der Siedler Amselhain e.V.\, Lindenstraß
+ e 36\,
+END:VEVENT
 END:VCALENDAR

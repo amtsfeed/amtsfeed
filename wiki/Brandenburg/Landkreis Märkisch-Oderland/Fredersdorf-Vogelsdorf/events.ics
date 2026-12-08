@@ -1280,6 +1280,16 @@ LOCATION:Sitzungssaal\, Verwaltungsgebäude\, Lindenallee 3\, 15370 Frede
  rsdorf-Vogelsdorf
 END:VEVENT
 BEGIN:VEVENT
+UID:3024541@amtsfeed.de
+DTSTAMP:20261208T143310Z
+DTSTART:20261218T170000Z
+DTEND:20261218T190000Z
+SUMMARY:Weihnachtssingen
+URL:https://www.fredersdorf-vogelsdorf.de/veranstaltungen/3024541/2026/12
+ /18/weihnachtssingen
+LOCATION:Gutshof Fredersdorf Süd
+END:VEVENT
+BEGIN:VEVENT
 UID:3001234@amtsfeed.de
 DTSTAMP:20261110T112133Z
 DTSTART:20261225T140000Z
@@ -2053,5 +2063,16 @@ URL:https://www.fredersdorf-vogelsdorf.de/veranstaltungen/3013906/2027/11
  /25/sitzung-der-gemeindevertretung
 LOCATION:Sitzungssaal\, Verwaltungsgebäude\, Lindenallee 3\, 15370 Frede
  rsdorf-Vogelsdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:3023785@amtsfeed.de
+DTSTAMP:20261208T143310Z
+DTSTART:20271208T090000Z
+DTEND:20271208T120000Z
+SUMMARY:Beiratssitzung des Seniorenbeirates Fredersdorf-Vogelsdorf
+URL:https://www.fredersdorf-vogelsdorf.de/veranstaltungen/3023785/2027/12
+ /08/beiratssitzung-des-seniorenbeirates-fredersdorf-vogelsdorf
+LOCATION:hinterer Teil Sitzungssaal\, Verwaltungsgebäude\, Lindenallee 3
+ \, 15370 Fredersdorf-Vogelsdorf
 END:VEVENT
 END:VCALENDAR

@@ -1303,15 +1303,6 @@ URL:https://www.amt-schradenland.de/veranstaltungen/2835519/2026/12/06/we
  ihnachtsmarkt-groeden
 END:VEVENT
 BEGIN:VEVENT
-UID:2952576@amtsfeed.de
-DTSTAMP:20261201T211153Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Nähen\, Stricken \, Häkeln
-URL:https://www.amt-schradenland.de/veranstaltungen/2952576/2026/12/07/na
- ehen-stricken--haekeln
-END:VEVENT
-BEGIN:VEVENT
 UID:3021636@amtsfeed.de
 DTSTAMP:20261205T120142Z
 DTSTART;VALUE=DATE:20261209
@@ -1373,6 +1364,15 @@ DTEND;VALUE=DATE:20261214
 SUMMARY:Gottesdienst
 URL:https://www.amt-schradenland.de/veranstaltungen/3015127/2026/12/13/go
  ttesdienst
+END:VEVENT
+BEGIN:VEVENT
+UID:2952576@amtsfeed.de
+DTSTAMP:20261208T143118Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Nähen\, Stricken \, Häkeln
+URL:https://www.amt-schradenland.de/veranstaltungen/2952576/2026/12/14/na
+ ehen-stricken--haekeln
 END:VEVENT
 BEGIN:VEVENT
 UID:3021631@amtsfeed.de

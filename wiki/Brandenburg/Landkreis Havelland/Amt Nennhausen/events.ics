@@ -1260,4 +1260,13 @@ SUMMARY:Rentnerweihnachtsfeier
 URL:https://www.amt-nennhausen.de/veranstaltungen/3014602/2027/12/04/rent
  nerweihnachtsfeier
 END:VEVENT
+BEGIN:VEVENT
+UID:amt-nennhausen-event-3014603-20271208@amtsfeed.de
+DTSTAMP:20261208T143135Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Weihnachtsfeier der Volkssolidarität
+URL:https://www.amt-nennhausen.de/veranstaltungen/3014603/2027/12/08/weih
+ nachtsfeier-der-volkssolidaritaet
+END:VEVENT
 END:VCALENDAR

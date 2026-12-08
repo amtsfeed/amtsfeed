@@ -2491,6 +2491,17 @@ URL:https://www.rathenow.de/kultur-tourismus/veranstaltungskalender/alle-
 LOCATION:HavelSalon Rathenow\, Milower Landstraße 7\, 14712 Rathenow
 END:VEVENT
 BEGIN:VEVENT
+UID:rathenow-event-1867-20270113@amtsfeed.de
+DTSTAMP:20261208T143212Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Regionalgeschichte unterwegs in Rathenow
+URL:https://www.rathenow.de/kultur-tourismus/veranstaltungskalender/alle-
+ events-im-ueberblick/veranstaltung/detail/regionalgeschichte-unterwegs-in
+ -rathenow/
+LOCATION:Stadtbibliothek Rathenow Schleusenplatz 4
+END:VEVENT
+BEGIN:VEVENT
 UID:rathenow-event-1829-20270115@amtsfeed.de
 DTSTAMP:20261118T114903Z
 DTSTART;VALUE=DATE:20270115
@@ -2897,6 +2908,17 @@ URL:https://www.rathenow.de/kultur-tourismus/veranstaltungskalender/alle-
  events-im-ueberblick/veranstaltung/detail/laufgruppe-werner-buenger-somme
  rsonnenwendelauf/
 LOCATION:Ferchesarer Weg
+END:VEVENT
+BEGIN:VEVENT
+UID:rathenow-event-1868-20270622@amtsfeed.de
+DTSTAMP:20261208T143212Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:AGIL: Renate Bergmann - Aber bitte mit Sahne!
+URL:https://www.rathenow.de/kultur-tourismus/veranstaltungskalender/alle-
+ events-im-ueberblick/veranstaltung/detail/agil-renate-bergmann-aber-bitte
+ -mit-sahne/
+LOCATION:Aula der Grundschule "Am Weinberg"
 END:VEVENT
 BEGIN:VEVENT
 UID:rathenow-event-1782-20270701@amtsfeed.de

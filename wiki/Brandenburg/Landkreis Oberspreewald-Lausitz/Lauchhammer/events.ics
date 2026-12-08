@@ -624,24 +624,6 @@ URL:https://www.lauchhammer.de/veranstaltungen/3013583/2026/12/05/begehba
  rer-adventskalender
 END:VEVENT
 BEGIN:VEVENT
-UID:lauchhammer-event-2124462@amtsfeed.de
-DTSTAMP:20261201T211551Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Treffpunkt Bürgertheater
-URL:https://www.lauchhammer.de/veranstaltungen/2124462/2026/12/07/treffpu
- nkt-buergertheater
-END:VEVENT
-BEGIN:VEVENT
-UID:lauchhammer-event-2124466@amtsfeed.de
-DTSTAMP:20261201T211551Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Treffpunkt Bürgertheater
-URL:https://www.lauchhammer.de/veranstaltungen/2124466/2026/12/07/treffpu
- nkt-buergertheater
-END:VEVENT
-BEGIN:VEVENT
 UID:lauchhammer-event-2124475@amtsfeed.de
 DTSTAMP:20261203T023003Z
 DTSTART;VALUE=DATE:20261208
@@ -721,6 +703,24 @@ DTEND;VALUE=DATE:20261213
 SUMMARY:Begehbarer Adventskalender in der LIE A SON-Apotheke
 URL:https://www.lauchhammer.de/veranstaltungen/3018399/2026/12/12/begehba
  rer-adventskalender-in-der-lie-a-son-apotheke
+END:VEVENT
+BEGIN:VEVENT
+UID:lauchhammer-event-2124462@amtsfeed.de
+DTSTAMP:20261208T143435Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Treffpunkt Bürgertheater
+URL:https://www.lauchhammer.de/veranstaltungen/2124462/2026/12/14/treffpu
+ nkt-buergertheater
+END:VEVENT
+BEGIN:VEVENT
+UID:lauchhammer-event-2124466@amtsfeed.de
+DTSTAMP:20261208T143435Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Treffpunkt Bürgertheater
+URL:https://www.lauchhammer.de/veranstaltungen/2124466/2026/12/14/treffpu
+ nkt-buergertheater
 END:VEVENT
 BEGIN:VEVENT
 UID:lauchhammer-event-2558944@amtsfeed.de

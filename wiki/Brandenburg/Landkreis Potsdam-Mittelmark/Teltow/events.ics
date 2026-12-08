@@ -2157,15 +2157,6 @@ URL:https://www.teltow.de/veranstaltungen/2972986/2026/12/06/das-heimatmu
  seum-im-aeltesten-haus-teltows-ist-geoeffnet
 END:VEVENT
 BEGIN:VEVENT
-UID:teltow-event-2930009@amtsfeed.de
-DTSTAMP:20261201T211708Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Offener Lernraum - Digitales Lernen und Arbeiten am Computer
-URL:https://www.teltow.de/veranstaltungen/2930009/2026/12/07/offener-lern
- raum-digitales-lernen-und-arbeiten-am-computer
-END:VEVENT
-BEGIN:VEVENT
 UID:teltow-event-2972340@amtsfeed.de
 DTSTAMP:20261028T095147Z
 DTSTART;VALUE=DATE:20261207
@@ -2226,6 +2217,14 @@ URL:https://www.teltow.de/veranstaltungen/2972343/2026/12/10/spielnachmit
  tag
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-3024572@amtsfeed.de
+DTSTAMP:20261208T143623Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:VocaLadies
+URL:https://www.teltow.de/veranstaltungen/3024572/2026/12/11/vocaladies
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-2983323@amtsfeed.de
 DTSTAMP:20261028T095147Z
 DTSTART;VALUE=DATE:20261212
@@ -2252,6 +2251,24 @@ DTEND;VALUE=DATE:20261214
 SUMMARY:Teltower Weihnachtsmarkt
 URL:https://www.teltow.de/veranstaltungen/2973476/2026/12/13/teltower-wei
  hnachtsmarkt
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024569@amtsfeed.de
+DTSTAMP:20261208T143623Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Musik zum Weihnachtsmarkt
+URL:https://www.teltow.de/veranstaltungen/3024569/2026/12/13/musik-zum-we
+ ihnachtsmarkt
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-2930009@amtsfeed.de
+DTSTAMP:20261208T143623Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Offener Lernraum - Digitales Lernen und Arbeiten am Computer
+URL:https://www.teltow.de/veranstaltungen/2930009/2026/12/14/offener-lern
+ raum-digitales-lernen-und-arbeiten-am-computer
 END:VEVENT
 BEGIN:VEVENT
 UID:teltow-event-2972346@amtsfeed.de
@@ -2322,6 +2339,24 @@ URL:https://www.teltow.de/veranstaltungen/2972989/2026/12/20/das-heimatmu
  seum-im-aeltesten-haus-teltows-ist-geoeffnet
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-3024576@amtsfeed.de
+DTSTAMP:20261208T143623Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Musik zur Christnacht
+URL:https://www.teltow.de/veranstaltungen/3024576/2026/12/24/musik-zur-ch
+ ristnacht
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024581@amtsfeed.de
+DTSTAMP:20261208T143623Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Vorsilvesterparty
+URL:https://www.teltow.de/veranstaltungen/3024581/2026/12/30/vorsilvester
+ party
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-2984384@amtsfeed.de
 DTSTAMP:20261028T095147Z
 DTSTART;VALUE=DATE:20270105
@@ -2365,6 +2400,15 @@ DTEND;VALUE=DATE:20270124
 SUMMARY:Mondschein-Wanderung von Potsdam nach Stahnsdorf
 URL:https://www.teltow.de/veranstaltungen/3020208/2027/01/23/mondschein-w
  anderung-von-potsdam-nach-stahnsdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024604@amtsfeed.de
+DTSTAMP:20261208T143623Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Von singenden\, klingenden Märchen
+URL:https://www.teltow.de/veranstaltungen/3024604/2027/01/23/von-singende
+ n-klingenden-maerchen
 END:VEVENT
 BEGIN:VEVENT
 UID:teltow-event-2976312@amtsfeed.de

@@ -1457,26 +1457,6 @@ URL:https://www.wiesenburgmark.de/veranstaltungen/3015395/2026/12/05/mit-
  der-schmalspurbahn-zum-nikolaus-2026-im-bahnhof-magdeburgerforth
 END:VEVENT
 BEGIN:VEVENT
-UID:wiesenburg-mark-event-2384478@amtsfeed.de
-DTSTAMP:20261201T211716Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:DRK - Stuhlgymnastik (2 Kurse a&acute\; 1 Stunde)
-URL:https://www.wiesenburgmark.de/veranstaltungen/2384478/2026/12/07/drk-
- stuhlgymnastik-2-kurse-a-1-stunde
-END:VEVENT
-BEGIN:VEVENT
-UID:wiesenburg-mark-event-2915098@amtsfeed.de
-DTSTAMP:20261201T211716Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Kreativer Kindertanz für alle Kinder zwischen 4 und 6 Jahren mit
-  Tanz- und Theaterpädagogin Nina Stemberger
-URL:https://www.wiesenburgmark.de/veranstaltungen/2915098/2026/12/07/krea
- tiver-kindertanz-fuer-alle-kinder-zwischen-4-und-6-jahren-mit-tanz-und-th
- eaterpaedagogin-nina-stemberger
-END:VEVENT
-BEGIN:VEVENT
 UID:wiesenburg-mark-event-2424330@amtsfeed.de
 DTSTAMP:20261203T023201Z
 DTSTART;VALUE=DATE:20261208
@@ -1650,6 +1630,26 @@ URL:https://www.wiesenburgmark.de/veranstaltungen/3001851/2026/12/13/weih
  nachtskonzert-quotchor-am-burgwall-quot-goerzke
 END:VEVENT
 BEGIN:VEVENT
+UID:wiesenburg-mark-event-2384478@amtsfeed.de
+DTSTAMP:20261208T143631Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:DRK - Stuhlgymnastik (2 Kurse a&acute\; 1 Stunde)
+URL:https://www.wiesenburgmark.de/veranstaltungen/2384478/2026/12/14/drk-
+ stuhlgymnastik-2-kurse-a-1-stunde
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-2915098@amtsfeed.de
+DTSTAMP:20261208T143631Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Kreativer Kindertanz für alle Kinder zwischen 4 und 6 Jahren mit
+  Tanz- und Theaterpädagogin Nina Stemberger
+URL:https://www.wiesenburgmark.de/veranstaltungen/2915098/2026/12/14/krea
+ tiver-kindertanz-fuer-alle-kinder-zwischen-4-und-6-jahren-mit-tanz-und-th
+ eaterpaedagogin-nina-stemberger
+END:VEVENT
+BEGIN:VEVENT
 UID:wiesenburg-mark-event-3018390@amtsfeed.de
 DTSTAMP:20261201T211716Z
 DTSTART;VALUE=DATE:20261214
@@ -1667,6 +1667,15 @@ DTEND;VALUE=DATE:20261218
 SUMMARY:Spielrunde & Mittagessen für Senior:innen
 URL:https://www.wiesenburgmark.de/veranstaltungen/2907847/2026/12/17/spie
  lrunde-mittagessen-fuer-senior-innen
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-3024556@amtsfeed.de
+DTSTAMP:20261208T143631Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Vokü
+URL:https://www.wiesenburgmark.de/veranstaltungen/3024556/2026/12/17/voku
+ e
 END:VEVENT
 BEGIN:VEVENT
 UID:wiesenburg-mark-event-2973376@amtsfeed.de
@@ -1694,6 +1703,15 @@ DTEND;VALUE=DATE:20261222
 SUMMARY:Weihnachts-Shopping
 URL:https://www.wiesenburgmark.de/veranstaltungen/3021954/2026/12/21/weih
  nachts-shopping
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-3024553@amtsfeed.de
+DTSTAMP:20261208T143631Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Vokü
+URL:https://www.wiesenburgmark.de/veranstaltungen/3024553/2027/01/07/voku
+ e
 END:VEVENT
 BEGIN:VEVENT
 UID:wiesenburg-mark-event-2890181@amtsfeed.de

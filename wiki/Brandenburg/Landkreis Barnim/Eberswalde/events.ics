@@ -1621,14 +1621,6 @@ SUMMARY:Die grosse Orakelshow
 URL:https://www.eberswalde.de/termine/die-grosse-orakelshow-6
 END:VEVENT
 BEGIN:VEVENT
-UID:beirat-fuer-menschen-mit-behinderungen@amtsfeed.de
-DTSTAMP:20261113T110219Z
-DTSTART:20261116T100000Z
-SUMMARY:Beirat für Menschen mit Behinderungen
-URL:https://www.eberswalde.de/termine/beirat-fuer-menschen-mit-behinderun
- gen
-END:VEVENT
-BEGIN:VEVENT
 UID:eroeffnung-der-rathausausstellung-mallust-von-ulf-brykczynski@amtsfee
  d.de
 DTSTAMP:20261114T102954Z
@@ -2081,5 +2073,13 @@ SUMMARY:Lebendiger Adventskalender vorm Kiezeck - Feministisches Weihnach
  tsmärchen mit Lonna und Jane
 URL:https://www.eberswalde.de/termine/lebendiger-adventskalender-vorm-kie
  zeck-gedichte-und-geschichten-2-2
+END:VEVENT
+BEGIN:VEVENT
+UID:beirat-fuer-menschen-mit-behinderungen@amtsfeed.de
+DTSTAMP:20261208T143019Z
+DTSTART:20261214T100000Z
+SUMMARY:Beirat für Menschen mit Behinderungen
+URL:https://www.eberswalde.de/termine/beirat-fuer-menschen-mit-behinderun
+ gen
 END:VEVENT
 END:VCALENDAR

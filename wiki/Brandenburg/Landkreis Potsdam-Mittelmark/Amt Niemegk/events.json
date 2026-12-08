@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T12:04:13.553Z",
+  "updatedAt": "2026-12-08T14:35:45.175Z",
   "items": [
     {
       "id": "amt-niemegk-event-2026-05-07-2026-05-07",
@@ -925,6 +925,26 @@
       "location": "Familienzentrum Niemegk",
       "fetchedAt": "2026-12-06T12:04:08.442Z",
       "updatedAt": "2026-12-06T12:04:13.549Z"
+    },
+    {
+      "id": "amt-niemegk-event-2026-12-15-2026-12-15",
+      "title": "Eltern- Kind- Turnen mit Daniela",
+      "url": "https://amt-niemegk.de/events/eltern-kind-turnen-mit-daniela-563-202-372-874-338-364-354-319-353-215/?occurrence=2026-12-15&#038;time=1797348600",
+      "startDate": "2026-12-15T15:30:00.000Z",
+      "endDate": "2026-12-15T16:30:00.000Z",
+      "location": "Turnhalle Niemegk",
+      "fetchedAt": "2026-12-08T14:35:40.436Z",
+      "updatedAt": "2026-12-08T14:35:45.170Z"
+    },
+    {
+      "id": "amt-niemegk-event-2026-12-16-2026-12-16",
+      "title": "Willkommen- Baby- Frühstück",
+      "url": "https://amt-niemegk.de/events/willkommen-baby-fruehstueck-3-911-925-786-401-808-698-320-746-273/?occurrence=2026-12-16&#038;time=1797413400",
+      "startDate": "2026-12-16T09:30:00.000Z",
+      "endDate": "2026-12-16T11:00:00.000Z",
+      "location": "Familienzentrum Niemegk",
+      "fetchedAt": "2026-12-08T14:35:40.436Z",
+      "updatedAt": "2026-12-08T14:35:45.170Z"
     }
   ]
 }

@@ -1508,6 +1508,14 @@ URL:https://www.doberlug-kirchhain.de/veranstaltungen/2960794/2027/04/14/
  fuehrung-mit-kammerzofe-annette
 END:VEVENT
 BEGIN:VEVENT
+UID:3024390@amtsfeed.de
+DTSTAMP:20261208T143120Z
+DTSTART:20270422T190000Z
+SUMMARY:Bastian Sick präsentiert Höhepunkte aus 20 Jahren
+URL:https://www.doberlug-kirchhain.de/veranstaltungen/3024390/2027/04/22/
+ bastian-sick-praesentiert-hoehepunkte-aus-20-jahren
+END:VEVENT
+BEGIN:VEVENT
 UID:2960797@amtsfeed.de
 DTSTAMP:20261028T094415Z
 DTSTART;VALUE=DATE:20270429
@@ -1704,6 +1712,15 @@ URL:https://www.doberlug-kirchhain.de/veranstaltungen/2976115/2027/09/02/
  naturparkfest-in-werenzhain
 END:VEVENT
 BEGIN:VEVENT
+UID:3024404@amtsfeed.de
+DTSTAMP:20261208T143120Z
+DTSTART:20270910T190000Z
+SUMMARY:Jubiläum: 30 Jahre Förderverein Schloss Doberlug e.V. - Festver
+ anstaltung
+URL:https://www.doberlug-kirchhain.de/veranstaltungen/3024404/2027/09/10/
+ jubilaeum-30-jahre-foerderverein-schloss-doberlug-e.v.-festveranstaltung
+END:VEVENT
+BEGIN:VEVENT
 UID:2960874@amtsfeed.de
 DTSTAMP:20261028T094415Z
 DTSTART;VALUE=DATE:20270911
@@ -1722,6 +1739,14 @@ DTEND;VALUE=DATE:20270912
 SUMMARY:43. Dressur- und Springturnier in Werenzhain
 URL:https://www.doberlug-kirchhain.de/veranstaltungen/2998510/2027/09/11/
  43.-dressur-und-springturnier-in-werenzhain
+END:VEVENT
+BEGIN:VEVENT
+UID:3024413@amtsfeed.de
+DTSTAMP:20261208T143120Z
+DTSTART:20270911T140000Z
+SUMMARY:"Elbe-Elster Schlösserfest" auf Schloss Doberlug
+URL:https://www.doberlug-kirchhain.de/veranstaltungen/3024413/2027/09/11/
+ elbe-elster-schloesserfest-auf-schloss-doberlug
 END:VEVENT
 BEGIN:VEVENT
 UID:2960879@amtsfeed.de
@@ -1765,6 +1790,14 @@ URL:https://www.doberlug-kirchhain.de/veranstaltungen/3018998/2027/09/21/
  ffmann
 END:VEVENT
 BEGIN:VEVENT
+UID:3024415@amtsfeed.de
+DTSTAMP:20261208T143120Z
+DTSTART:20270921T190000Z
+SUMMARY:"Over ... is back" humorvolle Krimi-Lesung mit Roland Jankowski
+URL:https://www.doberlug-kirchhain.de/veranstaltungen/3024415/2027/09/21/
+ over-.-is-back-humorvolle-krimi-lesung-mit-roland-jankowski
+END:VEVENT
+BEGIN:VEVENT
 UID:2962018@amtsfeed.de
 DTSTAMP:20261028T094415Z
 DTSTART;VALUE=DATE:20271003
@@ -1772,6 +1805,14 @@ DTEND;VALUE=DATE:20271004
 SUMMARY:Weinfest 2027
 URL:https://www.doberlug-kirchhain.de/veranstaltungen/2962018/2027/10/03/
  weinfest-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:3024420@amtsfeed.de
+DTSTAMP:20261208T143120Z
+DTSTART:20271003T140000Z
+SUMMARY:Weinfest auf Schloss Doberlug
+URL:https://www.doberlug-kirchhain.de/veranstaltungen/3024420/2027/10/03/
+ weinfest-auf-schloss-doberlug
 END:VEVENT
 BEGIN:VEVENT
 UID:3001751@amtsfeed.de
@@ -1783,10 +1824,10 @@ URL:https://www.doberlug-kirchhain.de/veranstaltungen/3001751/2027/10/19/
 END:VEVENT
 BEGIN:VEVENT
 UID:2962022@amtsfeed.de
-DTSTAMP:20261028T094415Z
+DTSTAMP:20261208T143120Z
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271021
-SUMMARY:Lesung zur Sagenwelt In Elbe-Elster
+SUMMARY:Lesung zur Sagenwelt in Elbe-Elster
 URL:https://www.doberlug-kirchhain.de/veranstaltungen/2962022/2027/10/20/
  lesung-zur-sagenwelt-in-elbe-elster
 END:VEVENT
@@ -1818,11 +1859,19 @@ URL:https://www.doberlug-kirchhain.de/veranstaltungen/2962026/2027/11/19/
 END:VEVENT
 BEGIN:VEVENT
 UID:2962030@amtsfeed.de
-DTSTAMP:20261204T042256Z
+DTSTAMP:20261208T143120Z
 DTSTART;VALUE=DATE:20271204
 DTEND;VALUE=DATE:20271205
-SUMMARY:Weihnachtsmarkt
+SUMMARY:Weihnachtsmarkt auf Schloss Doberlug
 URL:https://www.doberlug-kirchhain.de/veranstaltungen/2962030/2027/12/04/
- weihnachtsmarkt
+ weihnachtsmarkt-auf-schloss-doberlug
+END:VEVENT
+BEGIN:VEVENT
+UID:3024429@amtsfeed.de
+DTSTAMP:20261208T143120Z
+DTSTART:20271207T190000Z
+SUMMARY:"Christkind\, Whiskey und Festgebäck" mit Annett Renneberg
+URL:https://www.doberlug-kirchhain.de/veranstaltungen/3024429/2027/12/07/
+ christkind-whiskey-und-festgebaeck-mit-annett-renneberg
 END:VEVENT
 END:VCALENDAR

@@ -2173,15 +2173,6 @@ SUMMARY:Spielegruppe
 URL:https://www.teltow.de/veranstaltungen/2972341/2026/12/07/spielegruppe
 END:VEVENT
 BEGIN:VEVENT
-UID:teltow-event-2930015@amtsfeed.de
-DTSTAMP:20261203T023151Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Offener Lernraum - Lesen\, Schreiben\, Rechnen
-URL:https://www.teltow.de/veranstaltungen/2930015/2026/12/08/offener-lern
- raum-lesen-schreiben-rechnen
-END:VEVENT
-BEGIN:VEVENT
 UID:teltow-event-2973000@amtsfeed.de
 DTSTAMP:20261028T095147Z
 DTSTART;VALUE=DATE:20261208
@@ -2295,6 +2286,15 @@ SUMMARY:Spielegruppe
 URL:https://www.teltow.de/veranstaltungen/2972347/2026/12/14/spielegruppe
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-2930015@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Offener Lernraum - Lesen\, Schreiben\, Rechnen
+URL:https://www.teltow.de/veranstaltungen/2930015/2026/12/15/offener-lern
+ raum-lesen-schreiben-rechnen
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-2972350@amtsfeed.de
 DTSTAMP:20261028T095147Z
 DTSTART;VALUE=DATE:20261215
@@ -2357,6 +2357,31 @@ URL:https://www.teltow.de/veranstaltungen/3024581/2026/12/30/vorsilvester
  party
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-3025089@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Das Heimatmuseum im ältesten Haus Teltows ist geöffnet!
+URL:https://www.teltow.de/veranstaltungen/3025089/2027/01/03/das-heimatmu
+ seum-im-aeltesten-haus-teltows-ist-geoeffnet
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024740@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Sitztanz
+URL:https://www.teltow.de/veranstaltungen/3024740/2027/01/04/sitztanz
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024742@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Spielegruppe
+URL:https://www.teltow.de/veranstaltungen/3024742/2027/01/04/spielegruppe
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-2984384@amtsfeed.de
 DTSTAMP:20261028T095147Z
 DTSTART;VALUE=DATE:20270105
@@ -2364,6 +2389,23 @@ DTEND;VALUE=DATE:20270106
 SUMMARY:Einschulungsanmeldung
 URL:https://www.teltow.de/veranstaltungen/2984384/2027/01/05/einschulungs
  anmeldung
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024746@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Tanz für Senioren
+URL:https://www.teltow.de/veranstaltungen/3024746/2027/01/05/tanz-fuer-se
+ nioren
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024748@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Sportgruppe
+URL:https://www.teltow.de/veranstaltungen/3024748/2027/01/06/sportgruppe
 END:VEVENT
 BEGIN:VEVENT
 UID:teltow-event-2699683@amtsfeed.de
@@ -2375,6 +2417,66 @@ URL:https://www.teltow.de/veranstaltungen/2699683/2027/01/07/repair-café
  -teltow
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-3024749@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Neujahrsfrühstück im Seniorentreff
+URL:https://www.teltow.de/veranstaltungen/3024749/2027/01/07/neujahrsfrue
+ hstueck-im-seniorentreff
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024750@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Der PC-Senior
+URL:https://www.teltow.de/veranstaltungen/3024750/2027/01/07/der-pc-senio
+ r
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3025090@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Das Heimatmuseum im ältesten Haus Teltows ist geöffnet!
+URL:https://www.teltow.de/veranstaltungen/3025090/2027/01/10/das-heimatmu
+ seum-im-aeltesten-haus-teltows-ist-geoeffnet
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024752@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Sitztanz
+URL:https://www.teltow.de/veranstaltungen/3024752/2027/01/11/sitztanz
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024756@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Skatrunde
+URL:https://www.teltow.de/veranstaltungen/3024756/2027/01/11/skatrunde
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024754@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Spielegruppe
+URL:https://www.teltow.de/veranstaltungen/3024754/2027/01/11/spielegruppe
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024758@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Singe mit Susi!
+URL:https://www.teltow.de/veranstaltungen/3024758/2027/01/12/singe-mit-su
+ si
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-3021728@amtsfeed.de
 DTSTAMP:20261205T120728Z
 DTSTART;VALUE=DATE:20270113
@@ -2382,6 +2484,82 @@ DTEND;VALUE=DATE:20270114
 SUMMARY:Teltow singt - Das Mitsingkonzert
 URL:https://www.teltow.de/veranstaltungen/3021728/2027/01/13/teltow-singt
  -das-mitsingkonzert
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024759@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Sportgruppe
+URL:https://www.teltow.de/veranstaltungen/3024759/2027/01/13/sportgruppe
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024761@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Spielnachmittag
+URL:https://www.teltow.de/veranstaltungen/3024761/2027/01/14/spielnachmit
+ tag
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3025091@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Das Heimatmuseum im ältesten Haus Teltows ist geöffnet!
+URL:https://www.teltow.de/veranstaltungen/3025091/2027/01/17/das-heimatmu
+ seum-im-aeltesten-haus-teltows-ist-geoeffnet
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024763@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Sitztanz
+URL:https://www.teltow.de/veranstaltungen/3024763/2027/01/18/sitztanz
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024764@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Spielegruppe
+URL:https://www.teltow.de/veranstaltungen/3024764/2027/01/18/spielegruppe
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024766@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Preisskat
+URL:https://www.teltow.de/veranstaltungen/3024766/2027/01/19/preisskat
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3025162@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Vom Industriezeitalter zur digitalen Sichtbarkeit
+URL:https://www.teltow.de/veranstaltungen/3025162/2027/01/19/vom-industri
+ ezeitalter-zur-digitalen-sichtbarkeit
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024769@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Sportgruppe
+URL:https://www.teltow.de/veranstaltungen/3024769/2027/01/20/sportgruppe
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024773@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Musik zur Kaffeestunde
+URL:https://www.teltow.de/veranstaltungen/3024773/2027/01/21/musik-zur-ka
+ ffeestunde
 END:VEVENT
 BEGIN:VEVENT
 UID:teltow-event-3018955@amtsfeed.de
@@ -2411,6 +2589,84 @@ URL:https://www.teltow.de/veranstaltungen/3024604/2027/01/23/von-singende
  n-klingenden-maerchen
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-3025092@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Das Heimatmuseum im ältesten Haus Teltows ist geöffnet!
+URL:https://www.teltow.de/veranstaltungen/3025092/2027/01/24/das-heimatmu
+ seum-im-aeltesten-haus-teltows-ist-geoeffnet
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024774@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Sitztanz
+URL:https://www.teltow.de/veranstaltungen/3024774/2027/01/25/sitztanz
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024776@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Skatrunde
+URL:https://www.teltow.de/veranstaltungen/3024776/2027/01/25/skatrunde
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024775@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Spielegruppe
+URL:https://www.teltow.de/veranstaltungen/3024775/2027/01/25/spielegruppe
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024778@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Gedächtnistraining
+URL:https://www.teltow.de/veranstaltungen/3024778/2027/01/26/gedaechtnist
+ raining
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3025137@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Teltower Salon: „Gutspark Ruhlsdorf“ - Kulturerbe nachhaltig 
+ bewahren
+URL:https://www.teltow.de/veranstaltungen/3025137/2027/01/26/teltower-sal
+ on-gutspark-ruhlsdorf-kulturerbe-nachhaltig-bewahren
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024781@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Sportgruppe
+URL:https://www.teltow.de/veranstaltungen/3024781/2027/01/27/sportgruppe
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024785@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:KlatschKaffee
+URL:https://www.teltow.de/veranstaltungen/3024785/2027/01/28/klatschkaffe
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024786@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Beratung für Senioren
+URL:https://www.teltow.de/veranstaltungen/3024786/2027/01/28/beratung-fue
+ r-senioren
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-2976312@amtsfeed.de
 DTSTAMP:20261028T095147Z
 DTSTART;VALUE=DATE:20270130
@@ -2429,6 +2685,31 @@ URL:https://www.teltow.de/veranstaltungen/2976315/2027/01/31/die-goldenen
  -20er
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-3025093@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Das Heimatmuseum im ältesten Haus Teltows ist geöffnet!
+URL:https://www.teltow.de/veranstaltungen/3025093/2027/01/31/das-heimatmu
+ seum-im-aeltesten-haus-teltows-ist-geoeffnet
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024639@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Sitztanz
+URL:https://www.teltow.de/veranstaltungen/3024639/2027/02/01/sitztanz
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024641@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Spielegruppe
+URL:https://www.teltow.de/veranstaltungen/3024641/2027/02/01/spielegruppe
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-3020036@amtsfeed.de
 DTSTAMP:20261203T023151Z
 DTSTART;VALUE=DATE:20270202
@@ -2436,6 +2717,32 @@ DTEND;VALUE=DATE:20270203
 SUMMARY:Repair Caf&eacute\; Teltow
 URL:https://www.teltow.de/veranstaltungen/3020036/2027/02/02/repair-café
  -teltow
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024646@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Fasching im Seniorentreff
+URL:https://www.teltow.de/veranstaltungen/3024646/2027/02/02/fasching-im-
+ seniorentreff
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024648@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Sportgruppe
+URL:https://www.teltow.de/veranstaltungen/3024648/2027/02/03/sportgruppe
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024651@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Der PC-Senior
+URL:https://www.teltow.de/veranstaltungen/3024651/2027/02/04/der-pc-senio
+ r
 END:VEVENT
 BEGIN:VEVENT
 UID:teltow-event-2976317@amtsfeed.de
@@ -2465,6 +2772,15 @@ URL:https://www.teltow.de/veranstaltungen/2976318/2027/02/06/die-goldenen
  -20er
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-3025094@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Das Heimatmuseum im ältesten Haus Teltows ist geöffnet!
+URL:https://www.teltow.de/veranstaltungen/3025094/2027/02/07/das-heimatmu
+ seum-im-aeltesten-haus-teltows-ist-geoeffnet
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-2976320@amtsfeed.de
 DTSTAMP:20261028T095147Z
 DTSTART;VALUE=DATE:20270208
@@ -2474,6 +2790,30 @@ URL:https://www.teltow.de/veranstaltungen/2976320/2027/02/08/die-goldenen
  -20er
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-3024652@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Sitztanz
+URL:https://www.teltow.de/veranstaltungen/3024652/2027/02/08/sitztanz
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024656@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Skatrunde
+URL:https://www.teltow.de/veranstaltungen/3024656/2027/02/08/skatrunde
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024654@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Spielegruppe
+URL:https://www.teltow.de/veranstaltungen/3024654/2027/02/08/spielegruppe
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-3021676@amtsfeed.de
 DTSTAMP:20261205T120728Z
 DTSTART;VALUE=DATE:20270209
@@ -2481,6 +2821,101 @@ DTEND;VALUE=DATE:20270210
 SUMMARY:„Motte\, die klitzekleine Moorhexe rettet das Elfenschloss“
 URL:https://www.teltow.de/veranstaltungen/3021676/2027/02/09/motte-die-kl
  itzekleine-moorhexe-rettet-das-elfenschloss
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3025103@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:„Ruhlsdorfer Dreiklang – Kulturerbe nachhaltig bewahren“
+URL:https://www.teltow.de/veranstaltungen/3025103/2027/02/09/ruhlsdorfer-
+ dreiklang--kulturerbe-nachhaltig-bewahren
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024658@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Sportgruppe
+URL:https://www.teltow.de/veranstaltungen/3024658/2027/02/10/sportgruppe
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024662@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Spielnachmittag
+URL:https://www.teltow.de/veranstaltungen/3024662/2027/02/11/spielnachmit
+ tag
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3025106@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:„Spinnen – ein uraltes Handwerk“
+URL:https://www.teltow.de/veranstaltungen/3025106/2027/02/13/spinnen--ein
+ -uraltes-handwerk
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3025113@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Das Heimatmuseum im ältesten Haus Teltows ist geöffnet!
+URL:https://www.teltow.de/veranstaltungen/3025113/2027/02/14/das-heimatmu
+ seum-im-aeltesten-haus-teltows-ist-geoeffnet
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024688@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Sitztanz
+URL:https://www.teltow.de/veranstaltungen/3024688/2027/02/15/sitztanz
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024691@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Spielegruppe
+URL:https://www.teltow.de/veranstaltungen/3024691/2027/02/15/spielegruppe
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024694@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Preisskat
+URL:https://www.teltow.de/veranstaltungen/3024694/2027/02/16/preisskat
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3025164@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Digitalisierung und Nachhaltigkeit der Bodenabfertigung an Flugh
+ äfen
+URL:https://www.teltow.de/veranstaltungen/3025164/2027/02/16/digitalisier
+ ung-und-nachhaltigkeit-der-bodenabfertigung-an-flughaefen
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024695@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Sportgruppe
+URL:https://www.teltow.de/veranstaltungen/3024695/2027/02/17/sportgruppe
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024699@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Musik zur Kaffeestunde
+URL:https://www.teltow.de/veranstaltungen/3024699/2027/02/18/musik-zur-ka
+ ffeestunde
 END:VEVENT
 BEGIN:VEVENT
 UID:teltow-event-3019979@amtsfeed.de
@@ -2501,6 +2936,39 @@ URL:https://www.teltow.de/veranstaltungen/3021758/2027/02/19/jedem-das-se
  ine
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-3025114@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Das Heimatmuseum im ältesten Haus Teltows ist geöffnet!
+URL:https://www.teltow.de/veranstaltungen/3025114/2027/02/21/das-heimatmu
+ seum-im-aeltesten-haus-teltows-ist-geoeffnet
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024700@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Sitztanz
+URL:https://www.teltow.de/veranstaltungen/3024700/2027/02/22/sitztanz
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024705@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Skatrunde
+URL:https://www.teltow.de/veranstaltungen/3024705/2027/02/22/skatrunde
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024702@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Spielegruppe
+URL:https://www.teltow.de/veranstaltungen/3024702/2027/02/22/spielegruppe
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-3021678@amtsfeed.de
 DTSTAMP:20261205T120728Z
 DTSTART;VALUE=DATE:20270223
@@ -2510,6 +2978,24 @@ URL:https://www.teltow.de/veranstaltungen/3021678/2027/02/23/wir-erleben-
  das-jahr
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-3024707@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Singe mit Susi!
+URL:https://www.teltow.de/veranstaltungen/3024707/2027/02/23/singe-mit-su
+ si
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3025140@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Teltower Salon: „Bäume im Stadtgebiet“
+URL:https://www.teltow.de/veranstaltungen/3025140/2027/02/23/teltower-sal
+ on-baeume-im-stadtgebiet
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-3021730@amtsfeed.de
 DTSTAMP:20261205T120728Z
 DTSTART;VALUE=DATE:20270224
@@ -2517,6 +3003,32 @@ DTEND;VALUE=DATE:20270225
 SUMMARY:Teltow singt - Das Mitsingkonzert
 URL:https://www.teltow.de/veranstaltungen/3021730/2027/02/24/teltow-singt
  -das-mitsingkonzert
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024708@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Sportgruppe
+URL:https://www.teltow.de/veranstaltungen/3024708/2027/02/24/sportgruppe
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024710@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Beratung für Senioren
+URL:https://www.teltow.de/veranstaltungen/3024710/2027/02/25/beratung-fue
+ r-senioren
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024709@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:KlatschKaffee
+URL:https://www.teltow.de/veranstaltungen/3024709/2027/02/25/klatschkaffe
+ e
 END:VEVENT
 BEGIN:VEVENT
 UID:teltow-event-2988990@amtsfeed.de
@@ -2537,6 +3049,31 @@ URL:https://www.teltow.de/veranstaltungen/3021740/2027/02/26/hot-jazz-fri
  day
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-3025115@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Das Heimatmuseum im ältesten Haus Teltows ist geöffnet!
+URL:https://www.teltow.de/veranstaltungen/3025115/2027/02/28/das-heimatmu
+ seum-im-aeltesten-haus-teltows-ist-geoeffnet
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024711@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Sitztanz
+URL:https://www.teltow.de/veranstaltungen/3024711/2027/03/01/sitztanz
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024712@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Spielegruppe
+URL:https://www.teltow.de/veranstaltungen/3024712/2027/03/01/spielegruppe
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-3021682@amtsfeed.de
 DTSTAMP:20261205T120728Z
 DTSTART;VALUE=DATE:20270302
@@ -2544,6 +3081,23 @@ DTEND;VALUE=DATE:20270303
 SUMMARY:„Mia hat Fußhusten“
 URL:https://www.teltow.de/veranstaltungen/3021682/2027/03/02/mia-hat-fuss
  husten
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024713@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Tanz für Senioren
+URL:https://www.teltow.de/veranstaltungen/3024713/2027/03/02/tanz-fuer-se
+ nioren
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024714@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Sportgruppe
+URL:https://www.teltow.de/veranstaltungen/3024714/2027/03/03/sportgruppe
 END:VEVENT
 BEGIN:VEVENT
 UID:teltow-event-3020265@amtsfeed.de
@@ -2555,6 +3109,15 @@ URL:https://www.teltow.de/veranstaltungen/3020265/2027/03/04/tag-des-offe
  nen-rathauses-mit-anschliessendem-afterwork
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-3024715@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Der PC-Senior
+URL:https://www.teltow.de/veranstaltungen/3024715/2027/03/04/der-pc-senio
+ r
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-3019980@amtsfeed.de
 DTSTAMP:20261203T023151Z
 DTSTART;VALUE=DATE:20270305
@@ -2562,6 +3125,15 @@ DTEND;VALUE=DATE:20270306
 SUMMARY:Gesprächsreihe "Freitag mit Freymuth"
 URL:https://www.teltow.de/veranstaltungen/3019980/2027/03/05/gespraechsre
  ihe-freitag-mit-freymuth
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3025085@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:„Geschichten in Gesichtern“
+URL:https://www.teltow.de/veranstaltungen/3025085/2027/03/05/geschichten-
+ in-gesichtern
 END:VEVENT
 BEGIN:VEVENT
 UID:teltow-event-3020275@amtsfeed.de
@@ -2582,6 +3154,74 @@ URL:https://www.teltow.de/veranstaltungen/3020241/2027/03/07/ein-stueck-d
  orfgeschichte-entdecken-die-heimatstube-sputendorf
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-3025120@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:„Weidenwerk – Körbe flechten wie früher“
+URL:https://www.teltow.de/veranstaltungen/3025120/2027/03/07/weidenwerk--
+ koerbe-flechten-wie-frueher
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3025116@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Das Heimatmuseum im ältesten Haus Teltows ist geöffnet!
+URL:https://www.teltow.de/veranstaltungen/3025116/2027/03/07/das-heimatmu
+ seum-im-aeltesten-haus-teltows-ist-geoeffnet
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024716@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Sitztanz
+URL:https://www.teltow.de/veranstaltungen/3024716/2027/03/08/sitztanz
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024718@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Skatrunde
+URL:https://www.teltow.de/veranstaltungen/3024718/2027/03/08/skatrunde
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024717@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Spielegruppe
+URL:https://www.teltow.de/veranstaltungen/3024717/2027/03/08/spielegruppe
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3025086@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:„Wenn Lebensrealitäten sich kreuzen“
+URL:https://www.teltow.de/veranstaltungen/3025086/2027/03/08/wenn-lebensr
+ ealitaeten-sich-kreuzen
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024720@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Frauen & Flamenco
+URL:https://www.teltow.de/veranstaltungen/3024720/2027/03/09/frauen-flame
+ nco
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024721@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Sportgruppe
+URL:https://www.teltow.de/veranstaltungen/3024721/2027/03/10/sportgruppe
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-3021659@amtsfeed.de
 DTSTAMP:20261205T120728Z
 DTSTART;VALUE=DATE:20270311
@@ -2589,6 +3229,15 @@ DTEND;VALUE=DATE:20270312
 SUMMARY:3D-Show „Costa Rica“ mit Stephan Schulz
 URL:https://www.teltow.de/veranstaltungen/3021659/2027/03/11/3d-show-cost
  a-rica-mit-stephan-schulz
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024722@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Spielnachmittag
+URL:https://www.teltow.de/veranstaltungen/3024722/2027/03/11/spielnachmit
+ tag
 END:VEVENT
 BEGIN:VEVENT
 UID:teltow-event-3021560@amtsfeed.de
@@ -2600,6 +3249,14 @@ URL:https://www.teltow.de/veranstaltungen/3021560/2027/03/13/fruehlingspu
  tz
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-3025167@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Erlebnistag
+URL:https://www.teltow.de/veranstaltungen/3025167/2027/03/13/erlebnistag
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-3020217@amtsfeed.de
 DTSTAMP:20261203T023151Z
 DTSTART;VALUE=DATE:20270314
@@ -2607,6 +3264,15 @@ DTEND;VALUE=DATE:20270315
 SUMMARY:Industriemuseum Teltow und Gedenkturm von Großbeeren
 URL:https://www.teltow.de/veranstaltungen/3020217/2027/03/14/industriemus
  eum-teltow-und-gedenkturm-von-grossbeeren
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3025121@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Das Heimatmuseum im ältesten Haus Teltows ist geöffnet!
+URL:https://www.teltow.de/veranstaltungen/3025121/2027/03/14/das-heimatmu
+ seum-im-aeltesten-haus-teltows-ist-geoeffnet
 END:VEVENT
 BEGIN:VEVENT
 UID:teltow-event-3020220@amtsfeed.de
@@ -2618,6 +3284,30 @@ URL:https://www.teltow.de/veranstaltungen/3020220/2027/03/15/pilgertreff-
  in-teltow
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-3024723@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Sitztanz
+URL:https://www.teltow.de/veranstaltungen/3024723/2027/03/15/sitztanz
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024724@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Spielegruppe
+URL:https://www.teltow.de/veranstaltungen/3024724/2027/03/15/spielegruppe
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024725@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Preisskat
+URL:https://www.teltow.de/veranstaltungen/3024725/2027/03/16/preisskat
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-3021735@amtsfeed.de
 DTSTAMP:20261205T120728Z
 DTSTART;VALUE=DATE:20270317
@@ -2625,6 +3315,23 @@ DTEND;VALUE=DATE:20270318
 SUMMARY:Teltow singt - Das Mitsingkonzert
 URL:https://www.teltow.de/veranstaltungen/3021735/2027/03/17/teltow-singt
  -das-mitsingkonzert
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024726@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Sportgruppe
+URL:https://www.teltow.de/veranstaltungen/3024726/2027/03/17/sportgruppe
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024727@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Musik zur Kaffeestunde
+URL:https://www.teltow.de/veranstaltungen/3024727/2027/03/18/musik-zur-ka
+ ffeestunde
 END:VEVENT
 BEGIN:VEVENT
 UID:teltow-event-2984525@amtsfeed.de
@@ -2655,6 +3362,67 @@ URL:https://www.teltow.de/veranstaltungen/3020246/2027/03/21/alte-hakebur
  g-und-strassenbahnwagen-der-legendaeren-linie-96
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-3025123@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Das Heimatmuseum im ältesten Haus Teltows ist geöffnet!
+URL:https://www.teltow.de/veranstaltungen/3025123/2027/03/21/das-heimatmu
+ seum-im-aeltesten-haus-teltows-ist-geoeffnet
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024728@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Sitztanz
+URL:https://www.teltow.de/veranstaltungen/3024728/2027/03/22/sitztanz
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024729@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Spielegruppe
+URL:https://www.teltow.de/veranstaltungen/3024729/2027/03/22/spielegruppe
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024730@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Skatrunde
+URL:https://www.teltow.de/veranstaltungen/3024730/2027/03/22/skatrunde
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024731@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Singe mit Susi!
+URL:https://www.teltow.de/veranstaltungen/3024731/2027/03/23/singe-mit-su
+ si
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3025149@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Teltower Salon: „Die anerkannten "Naturschutzverbände\, ihre A
+ ufgaben\, ihre Arbeitsschwerpunkte“
+URL:https://www.teltow.de/veranstaltungen/3025149/2027/03/23/teltower-sal
+ on-die-anerkannten-naturschutzverbaende-ihre-aufgaben-ihre-arbeitsschwerp
+ unkte
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024732@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Sportgruppe
+URL:https://www.teltow.de/veranstaltungen/3024732/2027/03/24/sportgruppe
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-3021668@amtsfeed.de
 DTSTAMP:20261205T120728Z
 DTSTART;VALUE=DATE:20270325
@@ -2672,6 +3440,24 @@ URL:https://www.teltow.de/veranstaltungen/3021686/2027/03/25/ostern-feier
  n-mit-emma-und-paul
 END:VEVENT
 BEGIN:VEVENT
+UID:teltow-event-3024734@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Beratung für Senioren
+URL:https://www.teltow.de/veranstaltungen/3024734/2027/03/25/beratung-fue
+ r-senioren
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024733@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:KlatschKaffee
+URL:https://www.teltow.de/veranstaltungen/3024733/2027/03/25/klatschkaffe
+ e
+END:VEVENT
+BEGIN:VEVENT
 UID:teltow-event-3020244@amtsfeed.de
 DTSTAMP:20261203T023151Z
 DTSTART;VALUE=DATE:20270328
@@ -2679,6 +3465,42 @@ DTEND;VALUE=DATE:20270329
 SUMMARY:Heimatmuseum Teltow: Ältestes Haus
 URL:https://www.teltow.de/veranstaltungen/3020244/2027/03/28/heimatmuseum
  -teltow-aeltestes-haus
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3025125@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Das Heimatmuseum im ältesten Haus Teltows ist geöffnet!
+URL:https://www.teltow.de/veranstaltungen/3025125/2027/03/28/das-heimatmu
+ seum-im-aeltesten-haus-teltows-ist-geoeffnet
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024736@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Gedächtnistraining
+URL:https://www.teltow.de/veranstaltungen/3024736/2027/03/30/gedaechtnist
+ raining
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3024738@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Sportgruppe
+URL:https://www.teltow.de/veranstaltungen/3024738/2027/03/31/sportgruppe
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-3025171@amtsfeed.de
+DTSTAMP:20261209T165711Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Die Argus Motoren GmbH – Berühmte Flugmotoren einer vergessene
+ n Firma
+URL:https://www.teltow.de/veranstaltungen/3025171/2027/04/13/die-argus-mo
+ toren-gmbh--beruehmte-flugmotoren-einer-vergessenen-firma
 END:VEVENT
 BEGIN:VEVENT
 UID:teltow-event-3019981@amtsfeed.de

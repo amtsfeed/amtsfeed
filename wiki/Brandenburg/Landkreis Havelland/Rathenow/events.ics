@@ -2308,11 +2308,21 @@ LOCATION:Musik- und Kunstschule Rathenow Konzertsaal Alte Mühle Schweden
  damm 1
 END:VEVENT
 BEGIN:VEVENT
+UID:rathenow-event-1869-20261210@amtsfeed.de
+DTSTAMP:20261209T165243Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:After Work mit DJ Pasi
+URL:https://www.rathenow.de/kultur-tourismus/veranstaltungskalender/alle-
+ events-im-ueberblick/veranstaltung/detail/after-work-mit-dj-pasi/
+LOCATION:Kulturzentrum Rathenow
+END:VEVENT
+BEGIN:VEVENT
 UID:rathenow-event-1775-20261212@amtsfeed.de
-DTSTAMP:20261014T084845Z
+DTSTAMP:20261209T165243Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
-SUMMARY:JA sie findet statt: Die Waldweihnacht Rathenow 2026
+SUMMARY:Rathenower Waldweihnacht + Bühnenprogramm!
 URL:https://www.rathenow.de/kultur-tourismus/veranstaltungskalender/alle-
  events-im-ueberblick/veranstaltung/detail/ja-es-findet-statt-die-waldweih
  nacht-rathenow-2026/
@@ -2448,6 +2458,16 @@ URL:https://www.rathenow.de/kultur-tourismus/veranstaltungskalender/alle-
 LOCATION:Kulturzentrum Rathenow Theatersaal
 END:VEVENT
 BEGIN:VEVENT
+UID:rathenow-event-1870-20261220@amtsfeed.de
+DTSTAMP:20261209T165243Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Es weihnachtet sehr!
+URL:https://www.rathenow.de/kultur-tourismus/veranstaltungskalender/alle-
+ events-im-ueberblick/veranstaltung/detail/es-weihnachtet-sehr/
+LOCATION:Auferstehungskirche ev. Friedhof Rathenow
+END:VEVENT
+BEGIN:VEVENT
 UID:rathenow-event-1770-20261226@amtsfeed.de
 DTSTAMP:20261012T110217Z
 DTSTART;VALUE=DATE:20261226
@@ -2489,6 +2509,16 @@ URL:https://www.rathenow.de/kultur-tourismus/veranstaltungskalender/alle-
  events-im-ueberblick/veranstaltung/detail/tanz-grundkurs-im-havelsalon-ra
  thenow/
 LOCATION:HavelSalon Rathenow\, Milower Landstraße 7\, 14712 Rathenow
+END:VEVENT
+BEGIN:VEVENT
+UID:rathenow-event-1871-20270107@amtsfeed.de
+DTSTAMP:20261209T165243Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Sternsinger im Rathaus
+URL:https://www.rathenow.de/kultur-tourismus/veranstaltungskalender/alle-
+ events-im-ueberblick/veranstaltung/detail/sternsinger-im-rathaus/
+LOCATION:Rathaus Rathenow
 END:VEVENT
 BEGIN:VEVENT
 UID:rathenow-event-1867-20270113@amtsfeed.de

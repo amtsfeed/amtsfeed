@@ -727,21 +727,6 @@ DESCRIPTION:Parallel zum Altlandsberger Weihnachtsmarkt öffnet Ute Hein
 LOCATION:Atelier Ute Hein
 END:VEVENT
 BEGIN:VEVENT
-UID:3@amtsfeed.de
-DTSTAMP:20261122T113211Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Puppentheater Rabatz
-URL:https://www.altlandsberg.de/leben-wohnen/kultur-freizeit/veranstaltun
- gen/puppentheater-rabatz-3/
-DESCRIPTION:Die Aufführung mit dem traditionellen Puppentheater entführ
- t die Kinder in eine bunte Phantasiewelt.Am 08. Dezember präsentiert das
-  Puppentheater Rabatz 'Frau Holle' nach den Gebrüdern Grimm im Bürger- 
- und Kreativhaus Bruchmühle.Eintritt: 10 €\, Ermäßigung: 9€\, Ticke
- ts an der Abendkasse ab 30 Minuten vor...
-LOCATION:Bürger- und Kreativhaus Bruchmühle
-END:VEVENT
-BEGIN:VEVENT
 UID:2@amtsfeed.de
 DTSTAMP:20261207T133523Z
 DTSTART;VALUE=DATE:20261210
@@ -806,6 +791,21 @@ DESCRIPTION:Der Freundeskreis Stadtkirche Altlandsberg veranstaltet auch
  u Gast. Ab 15 Uhr erwartet duie Gäste Kaffee\, Kuchen und Schmalzstullen
  .
 LOCATION:Stadtkirche Altlandsberg
+END:VEVENT
+BEGIN:VEVENT
+UID:3@amtsfeed.de
+DTSTAMP:20261209T165311Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Handpan Schnupper-Workshop für Anfänger
+URL:https://www.altlandsberg.de/leben-wohnen/kultur-freizeit/veranstaltun
+ gen/handpan-schnupper-workshop-fuer-anfaenger-3/
+DESCRIPTION:Handpan entdecken – Klang erleben – selbst ausprobieren!D
+ u hast die faszinierenden Klänge der Handpan gehört und möchtest das I
+ nstrument selbst einmal ausprobieren? Dann ist dieser Schnupperworkshop g
+ enau das Richtige für dich!In entspannter Atmosphäre bekommst du die M
+ öglichkeit\, die Handpan ganz unverbindlich...
+LOCATION:Katja Baumheier
 END:VEVENT
 BEGIN:VEVENT
 UID:30@amtsfeed.de

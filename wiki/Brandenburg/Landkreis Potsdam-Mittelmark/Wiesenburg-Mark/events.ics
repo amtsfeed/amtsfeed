@@ -1458,39 +1458,12 @@ URL:https://www.wiesenburgmark.de/veranstaltungen/3015395/2026/12/05/mit-
 END:VEVENT
 BEGIN:VEVENT
 UID:wiesenburg-mark-event-2424330@amtsfeed.de
-DTSTAMP:20261203T023201Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
+DTSTAMP:20261209T165721Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
 SUMMARY:Offener Jugendraum "WiBu" - begleitet von Franziska Kottwitz
-URL:https://www.wiesenburgmark.de/veranstaltungen/2424330/2026/12/08/offe
+URL:https://www.wiesenburgmark.de/veranstaltungen/2424330/2026/12/09/offe
  ner-jugendraum-wibu-begleitet-von-franziska-kottwitz
-END:VEVENT
-BEGIN:VEVENT
-UID:wiesenburg-mark-event-2384481@amtsfeed.de
-DTSTAMP:20261203T023201Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Krabbelgruppe - für Eltern mit Babys ab 3 Monaten
-URL:https://www.wiesenburgmark.de/veranstaltungen/2384481/2026/12/08/krab
- belgruppe-fuer-eltern-mit-babys-ab-3-monaten
-END:VEVENT
-BEGIN:VEVENT
-UID:wiesenburg-mark-event-2889794@amtsfeed.de
-DTSTAMP:20261203T023201Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Breakdance-Kurs für Kids (7 - 12 J.)
-URL:https://www.wiesenburgmark.de/veranstaltungen/2889794/2026/12/08/brea
- kdance-kurs-fuer-kids-7-12-j
-END:VEVENT
-BEGIN:VEVENT
-UID:wiesenburg-mark-event-2889798@amtsfeed.de
-DTSTAMP:20261203T023201Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Breakdance-Kurs für Jugendliche (ab 13 J.)
-URL:https://www.wiesenburgmark.de/veranstaltungen/2889798/2026/12/08/brea
- kdance-kurs-fuer-jugendliche-ab-13-j
 END:VEVENT
 BEGIN:VEVENT
 UID:wiesenburg-mark-event-2842616@amtsfeed.de
@@ -1658,6 +1631,33 @@ SUMMARY:Kreativworkshop für Senioren im Rahmen des Projekts „Pflege vo
  r Ort“
 URL:https://www.wiesenburgmark.de/veranstaltungen/3018390/2026/12/14/krea
  tivworkshop-fuer-senioren-im-rahmen-des-projekts-pflege-vor-ort
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-2384481@amtsfeed.de
+DTSTAMP:20261209T165721Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Krabbelgruppe - für Eltern mit Babys ab 3 Monaten
+URL:https://www.wiesenburgmark.de/veranstaltungen/2384481/2026/12/15/krab
+ belgruppe-fuer-eltern-mit-babys-ab-3-monaten
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-2889794@amtsfeed.de
+DTSTAMP:20261209T165721Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Breakdance-Kurs für Kids (7 - 12 J.)
+URL:https://www.wiesenburgmark.de/veranstaltungen/2889794/2026/12/15/brea
+ kdance-kurs-fuer-kids-7-12-j
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-2889798@amtsfeed.de
+DTSTAMP:20261209T165721Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Breakdance-Kurs für Jugendliche (ab 13 J.)
+URL:https://www.wiesenburgmark.de/veranstaltungen/2889798/2026/12/15/brea
+ kdance-kurs-fuer-jugendliche-ab-13-j
 END:VEVENT
 BEGIN:VEVENT
 UID:wiesenburg-mark-event-2907847@amtsfeed.de

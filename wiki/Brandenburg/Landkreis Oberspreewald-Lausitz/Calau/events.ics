@@ -1769,24 +1769,6 @@ URL:https://www.calau.de/veranstaltungen/3011750/2026/12/07/adventshuette
  -calau-geschichtenerzaehlerin-stefanie-jungwirth
 END:VEVENT
 BEGIN:VEVENT
-UID:calau-event-2290342@amtsfeed.de
-DTSTAMP:20261207T133737Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:08.12.2026   Calauer Wochenmarkt
-URL:https://www.calau.de/veranstaltungen/2290342/2026/12/08/calauer-woche
- nmarkt
-END:VEVENT
-BEGIN:VEVENT
-UID:calau-event-2024997@amtsfeed.de
-DTSTAMP:20261207T133737Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:08.12.2026   IHK-Sprechtag in Calau
-URL:https://www.calau.de/veranstaltungen/2024997/2026/12/08/ihk-sprechtag
- -in-calau
-END:VEVENT
-BEGIN:VEVENT
 UID:calau-event-3011751@amtsfeed.de
 DTSTAMP:20261208T143432Z
 DTSTART;VALUE=DATE:20261208
@@ -1807,6 +1789,15 @@ URL:https://www.calau.de/veranstaltungen/3011992/2026/12/09/infoveranstal
  tung-weiterbildung-zum-w³lotsen-online
 END:VEVENT
 BEGIN:VEVENT
+UID:calau-event-2290342@amtsfeed.de
+DTSTAMP:20261209T165523Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:10.12.2026   Calauer Wochenmarkt
+URL:https://www.calau.de/veranstaltungen/2290342/2026/12/10/calauer-woche
+ nmarkt
+END:VEVENT
+BEGIN:VEVENT
 UID:calau-event-2885237@amtsfeed.de
 DTSTAMP:20260531T184201Z
 DTSTART;VALUE=DATE:20261210
@@ -1817,28 +1808,28 @@ URL:https://www.calau.de/veranstaltungen/2885237/2026/12/10/krabbelgruppe
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-2951714@amtsfeed.de
-DTSTAMP:20261028T094941Z
+DTSTAMP:20261209T165523Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:VorLeseKuschelZeit: "Dr. Brumm feiert Weihnachten"
+SUMMARY:10.12.2026   VorLeseKuschelZeit: "Dr. Brumm feiert Weihnachten"
 URL:https://www.calau.de/veranstaltungen/2951714/2026/12/10/vorlesekusche
  lzeit-dr.-brumm-feiert-weihnachten
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-3011752@amtsfeed.de
-DTSTAMP:20261123T125625Z
+DTSTAMP:20261209T165523Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:Adventshütte Calau: JSG Calau / E- und D-Jugend
+SUMMARY:10.12.2026   Adventshütte Calau: JSG Calau / E- und D-Jugend
 URL:https://www.calau.de/veranstaltungen/3011752/2026/12/10/adventshuette
  -calau-jsg-calau-e-und-d-jugend
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-3020858@amtsfeed.de
-DTSTAMP:20261204T042656Z
+DTSTAMP:20261209T165523Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:Tag der offenen Tür
+SUMMARY:10.12.2026   Tag der offenen Tür
 URL:https://www.calau.de/veranstaltungen/3020858/2026/12/10/tag-der-offen
  en-tuer
 END:VEVENT
@@ -1986,6 +1977,15 @@ DTEND;VALUE=DATE:20270112
 SUMMARY:"Malen für die Seele" - kleine Malgruppe
 URL:https://www.calau.de/veranstaltungen/3004022/2027/01/11/malen-fuer-di
  e-seele-kleine-malgruppe
+END:VEVENT
+BEGIN:VEVENT
+UID:calau-event-2024997@amtsfeed.de
+DTSTAMP:20261209T165523Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:IHK-Sprechtag in Calau
+URL:https://www.calau.de/veranstaltungen/2024997/2027/01/12/ihk-sprechtag
+ -in-calau
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-2922158@amtsfeed.de

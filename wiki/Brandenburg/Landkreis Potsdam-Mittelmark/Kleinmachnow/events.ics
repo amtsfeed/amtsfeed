@@ -1460,15 +1460,6 @@ URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
  ID=3692.2083.1&amp\;NavID=3692.15&amp\;sfodddrt=1&amp\;sfort=1&amp\;bn=1
 END:VEVENT
 BEGIN:VEVENT
-UID:kleinmachnow-event-2422@amtsfeed.de
-DTSTAMP:20261106T110319Z
-DTSTART:20261117T163000Z
-SUMMARY:LEA-Leseklub
-URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
- LEA-Leseklub.php?object=tx\,3692.4.1&amp\;ModID=11&amp\;FID=3692.2422.1&a
- mp\;NavID=3692.15&amp\;sfodddrt=1&amp\;sfort=1&amp\;bn=1
-END:VEVENT
-BEGIN:VEVENT
 UID:kleinmachnow-event-2325@amtsfeed.de
 DTSTAMP:20261106T110319Z
 DTSTART:20261118T150000Z
@@ -2028,5 +2019,33 @@ URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
  Ausverkauft-Silvesterkonzert-2026-Camerata-Potsdam-G%C3%A4ste-.php?object
  =tx\,3692.4.1&amp\;ModID=11&amp\;FID=3692.2031.1&amp\;NavID=3692.15&amp\;
  sfodddrt=1&amp\;sfort=1&amp\;bn=1
+END:VEVENT
+BEGIN:VEVENT
+UID:kleinmachnow-event-2466@amtsfeed.de
+DTSTAMP:20261209T165648Z
+DTSTART:20261231T170000Z
+SUMMARY:Silvesterkonzert der Berliner Philharmoniker live im Kino
+URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
+ Silvesterkonzert-der-Berliner-Philharmoniker-live-im-Kino.php?object=tx\,
+ 3692.4.1&amp\;ModID=11&amp\;FID=3692.2466.1&amp\;NavID=3692.15&amp\;sfodd
+ drt=1&amp\;sfort=1&amp\;bn=1
+END:VEVENT
+BEGIN:VEVENT
+UID:kleinmachnow-event-2073@amtsfeed.de
+DTSTAMP:20261209T165648Z
+DTSTART:20270105T100000Z
+SUMMARY:Sprechstunde "Pflege vor Ort"
+URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
+ Sprechstunde-Pflege-vor-Ort-.php?object=tx\,3692.4.1&amp\;ModID=11&amp\;F
+ ID=3692.2073.1&amp\;NavID=3692.15&amp\;sfodddrt=1&amp\;sfort=1&amp\;bn=1
+END:VEVENT
+BEGIN:VEVENT
+UID:kleinmachnow-event-2422@amtsfeed.de
+DTSTAMP:20261209T165648Z
+DTSTART:20270105T163000Z
+SUMMARY:LEA-Leseklub
+URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
+ LEA-Leseklub.php?object=tx\,3692.4.1&amp\;ModID=11&amp\;FID=3692.2422.1&a
+ mp\;NavID=3692.15&amp\;sfodddrt=1&amp\;sfort=1&amp\;bn=1
 END:VEVENT
 END:VCALENDAR

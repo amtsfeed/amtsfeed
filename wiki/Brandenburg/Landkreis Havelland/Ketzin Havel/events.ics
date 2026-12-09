@@ -2462,6 +2462,15 @@ URL:https://www.ketzin.de/veranstaltungen/2862354/2026/12/20/paretzer-dor
  fweihnacht
 END:VEVENT
 BEGIN:VEVENT
+UID:ketzin-havel-event-3025883-20261220@amtsfeed.de
+DTSTAMP:20261209T165207Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Krippenspiel zur Paretzer Dorfweihnacht
+URL:https://www.ketzin.de/veranstaltungen/3025883/2026/12/20/krippenspiel
+ -zur-paretzer-dorfweihnacht
+END:VEVENT
+BEGIN:VEVENT
 UID:ketzin-havel-event-2842560-20261221@amtsfeed.de
 DTSTAMP:20260531T141353Z
 DTSTART;VALUE=DATE:20261221
@@ -5101,5 +5110,13 @@ DTEND;VALUE=DATE:20271208
 SUMMARY:Seniorengymnastik mit dem Seniorenverein Falkenrehde e.V.
 URL:https://www.ketzin.de/veranstaltungen/2457429/2027/12/07/seniorengymn
  astik-mit-dem-seniorenverein-falkenrehde-e.v
+END:VEVENT
+BEGIN:VEVENT
+UID:ketzin-havel-event-2663053-20271209@amtsfeed.de
+DTSTAMP:20261209T165207Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Mühlencaf&eacute\;
+URL:https://www.ketzin.de/veranstaltungen/2663053/2027/12/09/muehlencafé
 END:VEVENT
 END:VCALENDAR

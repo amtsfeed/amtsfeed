@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:38:53.899Z",
+  "updatedAt": "2026-12-09T16:56:48.202Z",
   "items": [
     {
       "id": "kleinmachnow-event-2016",
@@ -1178,14 +1178,6 @@
       "updatedAt": "2026-11-04T11:06:08.868Z"
     },
     {
-      "id": "kleinmachnow-event-2422",
-      "title": "LEA-Leseklub",
-      "url": "https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/LEA-Leseklub.php?object=tx,3692.4.1&amp;ModID=11&amp;FID=3692.2422.1&amp;NavID=3692.15&amp;sfodddrt=1&amp;sfort=1&amp;bn=1",
-      "startDate": "2026-11-17T16:30:00.000Z",
-      "fetchedAt": "2026-11-06T11:03:19.323Z",
-      "updatedAt": "2026-11-06T11:03:19.323Z"
-    },
-    {
       "id": "kleinmachnow-event-2325",
       "title": "Tanz im November",
       "url": "https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/Tanz-im-November.php?object=tx,3692.4.1&amp;ModID=11&amp;FID=3692.2325.1&amp;NavID=3692.15&amp;sfodddrt=1&amp;sfort=1&amp;bn=1",
@@ -1648,6 +1640,30 @@
       "startDate": "2026-12-31T16:00:00.000Z",
       "fetchedAt": "2026-12-07T13:38:53.898Z",
       "updatedAt": "2026-12-07T13:38:53.898Z"
+    },
+    {
+      "id": "kleinmachnow-event-2466",
+      "title": "Silvesterkonzert der Berliner Philharmoniker live im Kino",
+      "url": "https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/Silvesterkonzert-der-Berliner-Philharmoniker-live-im-Kino.php?object=tx,3692.4.1&amp;ModID=11&amp;FID=3692.2466.1&amp;NavID=3692.15&amp;sfodddrt=1&amp;sfort=1&amp;bn=1",
+      "startDate": "2026-12-31T17:00:00.000Z",
+      "fetchedAt": "2026-12-09T16:56:48.201Z",
+      "updatedAt": "2026-12-09T16:56:48.201Z"
+    },
+    {
+      "id": "kleinmachnow-event-2073",
+      "title": "Sprechstunde \"Pflege vor Ort\"",
+      "url": "https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/Sprechstunde-Pflege-vor-Ort-.php?object=tx,3692.4.1&amp;ModID=11&amp;FID=3692.2073.1&amp;NavID=3692.15&amp;sfodddrt=1&amp;sfort=1&amp;bn=1",
+      "startDate": "2027-01-05T10:00:00.000Z",
+      "fetchedAt": "2026-12-09T16:56:48.201Z",
+      "updatedAt": "2026-12-09T16:56:48.201Z"
+    },
+    {
+      "id": "kleinmachnow-event-2422",
+      "title": "LEA-Leseklub",
+      "url": "https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/LEA-Leseklub.php?object=tx,3692.4.1&amp;ModID=11&amp;FID=3692.2422.1&amp;NavID=3692.15&amp;sfodddrt=1&amp;sfort=1&amp;bn=1",
+      "startDate": "2027-01-05T16:30:00.000Z",
+      "fetchedAt": "2026-11-06T11:03:19.323Z",
+      "updatedAt": "2026-12-09T16:56:48.201Z"
     }
   ]
 }

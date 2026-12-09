@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:35:45.175Z",
+  "updatedAt": "2026-12-09T16:56:33.524Z",
   "items": [
     {
       "id": "amt-niemegk-event-2026-05-07-2026-05-07",
@@ -878,13 +878,13 @@
     },
     {
       "id": "amt-niemegk-event-2026-12-09-2026-12-09",
-      "title": "Entdeckungsraum mit Anita",
-      "url": "https://amt-niemegk.de/events/entdeckungsraum-mit-anita-und-daniela-2-138-336-851-428-980-903-718-896-424-566-392/?occurrence=2026-12-09&#038;time=1796808600",
-      "startDate": "2026-12-09T09:30:00.000Z",
-      "endDate": "2026-12-09T11:00:00.000Z",
+      "title": "Schneiderwerkstatt mit Anita",
+      "url": "https://amt-niemegk.de/events/schneiderwerkstatt-mit-anita-858-696-534-108-474-350-920/?occurrence=2026-12-09&#038;time=1796841000",
+      "startDate": "2026-12-09T18:30:00.000Z",
+      "endDate": "2026-12-09T21:00:00.000Z",
       "location": "Familienzentrum Niemegk",
       "fetchedAt": "2026-12-01T21:16:38.144Z",
-      "updatedAt": "2026-12-01T21:16:42.325Z"
+      "updatedAt": "2026-12-09T16:56:33.519Z"
     },
     {
       "id": "amt-niemegk-event-2026-12-11-2026-12-11",
@@ -945,6 +945,16 @@
       "location": "Familienzentrum Niemegk",
       "fetchedAt": "2026-12-08T14:35:40.436Z",
       "updatedAt": "2026-12-08T14:35:45.170Z"
+    },
+    {
+      "id": "amt-niemegk-event-2026-12-17-2026-12-17",
+      "title": "Bewegter Morgen",
+      "url": "https://amt-niemegk.de/events/bewegter-morgen/?occurrence=2026-12-17&#038;time=1797498000",
+      "startDate": "2026-12-17T09:00:00.000Z",
+      "endDate": "2026-12-17T10:30:00.000Z",
+      "location": "Familienzentrum Niemegk",
+      "fetchedAt": "2026-12-09T16:56:28.408Z",
+      "updatedAt": "2026-12-09T16:56:33.519Z"
     }
   ]
 }

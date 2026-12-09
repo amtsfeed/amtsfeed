@@ -1614,7 +1614,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:brieselang-event-Informationsabend-zur-Einbruchspraevention-und-Siche
  rheit-20261221@amtsfeed.de
-DTSTAMP:20261208T143138Z
+DTSTAMP:20261209T165201Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Informationsabend zur Einbruchsprävention und Sicherheit
@@ -1622,10 +1622,26 @@ URL:https://www.gemeindebrieselang.de/Aktuelles/Veranstaltungen.htm/Veran
  staltungen/Informationsabend-zur-Einbruchspraevention-und-Sicherheit.html
  ?
 DESCRIPTION:Wie lässt sich das eigene Zuhause besser vor Einbrüchen sch
- ützen? Dazu veranstaltet die FDP am Montag\, 21. Dezember 2026\, um 19 U
- hr einen öffentlichen Informationsabend im Bürgersaal des Bürgerhauses
- .
+ ützen? Dazu veranstaltet die FDP-Ortsgruppe Brieselang am Montag\, 21. D
+ ezember 2026\, um 19 Uhr einen öffentlichen Informationsabend im Bürger
+ saal des Bürgerhauses.
 LOCATION:Bürgerhaus\, Gemeindesaal\,
+END:VEVENT
+BEGIN:VEVENT
+UID:brieselang-event-Digitaler-Stammtisch-des-Seniorenbeirats-20270104@am
+ tsfeed.de
+DTSTAMP:20261209T165201Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270302
+SUMMARY:Digitaler Stammtisch des Seniorenbeirats
+URL:https://www.gemeindebrieselang.de/Aktuelles/Veranstaltungen.htm/Veran
+ staltungen/Digitaler-Stammtisch-des-Seniorenbeirats.html?
+DESCRIPTION:Ob Bildbearbeitung mit künstlicher Intelligenz\, der richtig
+ e Umgang mit dem Smartphone oder Sicherheit im Internet: Der Seniorenbeir
+ at der Gemeinde Brieselang setzt seinen digitalen Stammtisch auch im komm
+ enden Jahr fort. Die Treffen finden jeweils am ersten Montag im Monat von
+  14 bis 17 Uhr im Rathaussaal statt.
+LOCATION:Gemeinde Brieselang\,
 END:VEVENT
 BEGIN:VEVENT
 UID:brieselang-event-Friedhofsentwicklung-Verwaltung-laedt-zur-zweiten-Bu

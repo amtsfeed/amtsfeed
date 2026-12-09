@@ -1556,6 +1556,16 @@ URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Wochen
  ID=3631.15&amp\;sfreg=1&amp\;sfort=1
 END:VEVENT
 BEGIN:VEVENT
+UID:velten-event-1273@amtsfeed.de
+DTSTAMP:20261209T165506Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Christmas Night Party
+URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Christ
+ mas-Night-Party.php?object=tx\,3631.4.1&amp\;ModID=11&amp\;FID=3631.1273.
+ 1&amp\;NavID=3631.15&amp\;sfreg=1&amp\;sfort=1
+END:VEVENT
+BEGIN:VEVENT
 UID:velten-event-1037@amtsfeed.de
 DTSTAMP:20261119T114916Z
 DTSTART;VALUE=DATE:20261230

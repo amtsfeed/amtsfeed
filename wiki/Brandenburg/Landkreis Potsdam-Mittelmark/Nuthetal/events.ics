@@ -576,15 +576,6 @@ URL:https://www.nuthetal.de/veranstaltungen/2997153/2026/11/25/infoabend-
  ende
 END:VEVENT
 BEGIN:VEVENT
-UID:nuthetal-event-2718105@amtsfeed.de
-DTSTAMP:20261203T023134Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Unterstütztes Einkaufen - Nahkauf Saarmund
-URL:https://www.nuthetal.de/veranstaltungen/2718105/2026/12/08/unterstuet
- ztes-einkaufen-nahkauf-saarmund
-END:VEVENT
-BEGIN:VEVENT
 UID:nuthetal-event-2989137@amtsfeed.de
 DTSTAMP:20261028T095129Z
 DTSTART;VALUE=DATE:20261211
@@ -613,6 +604,15 @@ URL:https://www.nuthetal.de/veranstaltungen/3023468/2026/12/13/offene-hoe
  fe-zum-3.-advent
 END:VEVENT
 BEGIN:VEVENT
+UID:nuthetal-event-2718105@amtsfeed.de
+DTSTAMP:20261209T165654Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Unterstütztes Einkaufen - Nahkauf Saarmund
+URL:https://www.nuthetal.de/veranstaltungen/2718105/2026/12/15/unterstuet
+ ztes-einkaufen-nahkauf-saarmund
+END:VEVENT
+BEGIN:VEVENT
 UID:nuthetal-event-3002608@amtsfeed.de
 DTSTAMP:20261111T111008Z
 DTSTART;VALUE=DATE:20270101
@@ -620,6 +620,24 @@ DTEND;VALUE=DATE:20270102
 SUMMARY:Neujahrslauf / Neujahrswanderung
 URL:https://www.nuthetal.de/veranstaltungen/3002608/2027/01/01/neujahrsla
  uf-neujahrswanderung
+END:VEVENT
+BEGIN:VEVENT
+UID:nuthetal-event-3025500@amtsfeed.de
+DTSTAMP:20261209T165654Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Seniorentreff: Bingo 2027
+URL:https://www.nuthetal.de/veranstaltungen/3025500/2027/01/28/seniorentr
+ eff-bingo-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:nuthetal-event-3025509@amtsfeed.de
+DTSTAMP:20261209T165654Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Seniorentreff: Steine bemalen
+URL:https://www.nuthetal.de/veranstaltungen/3025509/2027/02/11/seniorentr
+ eff-steine-bemalen
 END:VEVENT
 BEGIN:VEVENT
 UID:nuthetal-event-3002612@amtsfeed.de
@@ -631,6 +649,24 @@ URL:https://www.nuthetal.de/veranstaltungen/3002612/2027/02/21/wanderung-
  durch-wald-und-flur
 END:VEVENT
 BEGIN:VEVENT
+UID:nuthetal-event-3025523@amtsfeed.de
+DTSTAMP:20261209T165654Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Seniorentreff: Handy und Co. für Senioren
+URL:https://www.nuthetal.de/veranstaltungen/3025523/2027/02/25/seniorentr
+ eff-handy-und-co.-fuer-senioren
+END:VEVENT
+BEGIN:VEVENT
+UID:nuthetal-event-3025515@amtsfeed.de
+DTSTAMP:20261209T165654Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Seniorentreff: Frauentagsfeier - gemeinsames Kaffeetrinken
+URL:https://www.nuthetal.de/veranstaltungen/3025515/2027/03/11/seniorentr
+ eff-frauentagsfeier-gemeinsames-kaffeetrinken
+END:VEVENT
+BEGIN:VEVENT
 UID:nuthetal-event-3002615@amtsfeed.de
 DTSTAMP:20261111T111008Z
 DTSTART;VALUE=DATE:20270321
@@ -638,6 +674,15 @@ DTEND;VALUE=DATE:20270322
 SUMMARY:Bowling-Nachmittag
 URL:https://www.nuthetal.de/veranstaltungen/3002615/2027/03/21/bowling-na
  chmittag
+END:VEVENT
+BEGIN:VEVENT
+UID:nuthetal-event-3025703@amtsfeed.de
+DTSTAMP:20261209T165654Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Seniorentreff: Lesung des Schreibkurses Akademie 2. Lebenshälfte
+URL:https://www.nuthetal.de/veranstaltungen/3025703/2027/04/08/seniorentr
+ eff-lesung-des-schreibkurses-akademie-2.-lebenshaelfte
 END:VEVENT
 BEGIN:VEVENT
 UID:nuthetal-event-3002622@amtsfeed.de
@@ -649,6 +694,15 @@ URL:https://www.nuthetal.de/veranstaltungen/3002622/2027/04/11/fahrradtou
  r-zum-adventure-minigolfplatz-ludwigsfelde
 END:VEVENT
 BEGIN:VEVENT
+UID:nuthetal-event-3025666@amtsfeed.de
+DTSTAMP:20261209T165654Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:Seniorentreff: Modenschau und Verkauf
+URL:https://www.nuthetal.de/veranstaltungen/3025666/2027/04/29/seniorentr
+ eff-modenschau-und-verkauf
+END:VEVENT
+BEGIN:VEVENT
 UID:nuthetal-event-3002626@amtsfeed.de
 DTSTAMP:20261111T111008Z
 DTSTART;VALUE=DATE:20270502
@@ -658,6 +712,15 @@ URL:https://www.nuthetal.de/veranstaltungen/3002626/2027/05/02/radtour-zu
  m-baumbluetenfest-nach-werder
 END:VEVENT
 BEGIN:VEVENT
+UID:nuthetal-event-3025681@amtsfeed.de
+DTSTAMP:20261209T165654Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Seniorentreff: Yoga auf dem Stuhl
+URL:https://www.nuthetal.de/veranstaltungen/3025681/2027/05/20/seniorentr
+ eff-yoga-auf-dem-stuhl
+END:VEVENT
+BEGIN:VEVENT
 UID:nuthetal-event-3002630@amtsfeed.de
 DTSTAMP:20261111T111008Z
 DTSTART;VALUE=DATE:20270620
@@ -665,6 +728,24 @@ DTEND;VALUE=DATE:20270621
 SUMMARY:Kanu-/Kajak-Fahrt auf Potsdamer Seen
 URL:https://www.nuthetal.de/veranstaltungen/3002630/2027/06/20/kanu-kajak
  -fahrt-auf-potsdamer-seen
+END:VEVENT
+BEGIN:VEVENT
+UID:nuthetal-event-3025682@amtsfeed.de
+DTSTAMP:20261209T165654Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:Seniorentreff: Gedächtnistraining
+URL:https://www.nuthetal.de/veranstaltungen/3025682/2027/06/24/seniorentr
+ eff-gedaechtnistraining
+END:VEVENT
+BEGIN:VEVENT
+UID:nuthetal-event-3025683@amtsfeed.de
+DTSTAMP:20261209T165654Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+SUMMARY:Seniorentreff: Grillfest
+URL:https://www.nuthetal.de/veranstaltungen/3025683/2027/07/02/seniorentr
+ eff-grillfest
 END:VEVENT
 BEGIN:VEVENT
 UID:nuthetal-event-3019903@amtsfeed.de
@@ -685,6 +766,15 @@ URL:https://www.nuthetal.de/veranstaltungen/3019907/2027/08/22/fahrradtou
  r-zum-luftfahrtmuseum-gatow
 END:VEVENT
 BEGIN:VEVENT
+UID:nuthetal-event-3025684@amtsfeed.de
+DTSTAMP:20261209T165654Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:Seniorentreff: Polizeiprävention
+URL:https://www.nuthetal.de/veranstaltungen/3025684/2027/09/09/seniorentr
+ eff-polizeipraevention
+END:VEVENT
+BEGIN:VEVENT
 UID:nuthetal-event-3019911@amtsfeed.de
 DTSTAMP:20261203T023134Z
 DTSTART;VALUE=DATE:20270919
@@ -692,6 +782,43 @@ DTEND;VALUE=DATE:20270920
 SUMMARY:Fahrradtour zur Museumsscheune Diedersdorf
 URL:https://www.nuthetal.de/veranstaltungen/3019911/2027/09/19/fahrradtou
  r-zur-museumsscheune-diedersdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:nuthetal-event-3025679@amtsfeed.de
+DTSTAMP:20261209T165654Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Seniorentreff: Modenschau und Verkauf
+URL:https://www.nuthetal.de/veranstaltungen/3025679/2027/09/30/seniorentr
+ eff-modenschau-und-verkauf
+END:VEVENT
+BEGIN:VEVENT
+UID:nuthetal-event-3025685@amtsfeed.de
+DTSTAMP:20261209T165654Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Seniorentreff: Kleidertausch alles muß raus
+URL:https://www.nuthetal.de/veranstaltungen/3025685/2027/10/07/seniorentr
+ eff-kleidertausch-alles-muss-raus
+END:VEVENT
+BEGIN:VEVENT
+UID:nuthetal-event-3025688@amtsfeed.de
+DTSTAMP:20261209T165654Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:Seniorentreff: Information zur Patientenverfügung - ( Info zum V
+ erein DGHS)
+URL:https://www.nuthetal.de/veranstaltungen/3025688/2027/10/21/seniorentr
+ eff-information-zur-patientenverfuegung--info-zum-verein-dghs
+END:VEVENT
+BEGIN:VEVENT
+UID:nuthetal-event-3025689@amtsfeed.de
+DTSTAMP:20261209T165654Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Seniorentreff: Weihnachtsbasteln
+URL:https://www.nuthetal.de/veranstaltungen/3025689/2027/11/11/seniorentr
+ eff-weihnachtsbasteln
 END:VEVENT
 BEGIN:VEVENT
 UID:nuthetal-event-3019912@amtsfeed.de

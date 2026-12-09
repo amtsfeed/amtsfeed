@@ -796,12 +796,15 @@ URL:https://www.herzberg-elster.de/veranstaltungen/2999189/2027/01/03/org
  elmusik-im-kerzenschein
 END:VEVENT
 BEGIN:VEVENT
-UID:2331049@amtsfeed.de
-DTSTAMP:20261203T022544Z
-DTSTART:20271202T060000Z
-SUMMARY:Wochenmarkt
-URL:https://www.herzberg-elster.de/veranstaltungen/2331049/2027/12/02/woc
- henmarkt
+UID:3025387@amtsfeed.de
+DTSTAMP:20261209T165144Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Live-Reportage "Abenteuer Südamerika - Mit dem Fahrrad von Boliv
+ ien nach Feuerland"
+URL:https://www.herzberg-elster.de/veranstaltungen/3025387/2027/02/12/liv
+ e-reportage-quotabenteuer-suedamerika-mit-dem-fahrrad-von-bolivien-nach-f
+ euerland-quot
 END:VEVENT
 BEGIN:VEVENT
 UID:2331050@amtsfeed.de
@@ -826,5 +829,13 @@ DTSTART:20271208T160000Z
 SUMMARY:Sprach-Caf&egrave\;
 URL:https://www.herzberg-elster.de/veranstaltungen/2439631/2027/12/08/spr
  ach-cafè
+END:VEVENT
+BEGIN:VEVENT
+UID:2331049@amtsfeed.de
+DTSTAMP:20261209T165144Z
+DTSTART:20271209T060000Z
+SUMMARY:Wochenmarkt
+URL:https://www.herzberg-elster.de/veranstaltungen/2331049/2027/12/09/woc
+ henmarkt
 END:VEVENT
 END:VCALENDAR

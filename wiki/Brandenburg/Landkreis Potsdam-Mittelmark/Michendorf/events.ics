@@ -1949,24 +1949,6 @@ URL:https://www.michendorf.de/veranstaltungen/3009200/2026/12/06/und-es-g
  ibt-ihn-doch
 END:VEVENT
 BEGIN:VEVENT
-UID:michendorf-event-2959538@amtsfeed.de
-DTSTAMP:20261203T023132Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Jugendclub "MICHECK" geöffnet
-URL:https://www.michendorf.de/veranstaltungen/2959538/2026/12/08/jugendcl
- ub-micheck-geoeffnet
-END:VEVENT
-BEGIN:VEVENT
-UID:michendorf-event-2798288@amtsfeed.de
-DTSTAMP:20261125T130621Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Trauercaf&eacute\;
-URL:https://www.michendorf.de/veranstaltungen/2798288/2026/12/08/trauerca
- fé
-END:VEVENT
-BEGIN:VEVENT
 UID:michendorf-event-3024123@amtsfeed.de
 DTSTAMP:20261208T143600Z
 DTSTART;VALUE=DATE:20261208
@@ -2093,6 +2075,15 @@ URL:https://www.michendorf.de/veranstaltungen/2976778/2026/12/14/kinderfi
  lmfest-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:michendorf-event-2959538@amtsfeed.de
+DTSTAMP:20261209T165652Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Jugendclub "MICHECK" geöffnet
+URL:https://www.michendorf.de/veranstaltungen/2959538/2026/12/15/jugendcl
+ ub-micheck-geoeffnet
+END:VEVENT
+BEGIN:VEVENT
 UID:michendorf-event-2959134@amtsfeed.de
 DTSTAMP:20261102T112126Z
 DTSTART;VALUE=DATE:20261215
@@ -2127,6 +2118,15 @@ DTEND;VALUE=DATE:20261220
 SUMMARY:Und es gibt ihn doch
 URL:https://www.michendorf.de/veranstaltungen/3009215/2026/12/19/und-es-g
  ibt-ihn-doch
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-2798288@amtsfeed.de
+DTSTAMP:20261209T165652Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Trauercaf&eacute\;
+URL:https://www.michendorf.de/veranstaltungen/2798288/2026/12/22/trauerca
+ fé
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-3004541@amtsfeed.de

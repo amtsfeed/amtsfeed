@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:34:47.840Z",
+  "updatedAt": "2026-12-09T16:55:42.640Z",
   "items": [
     {
       "id": "lk-osl-event-3005612-20260101",
@@ -10358,6 +10358,16 @@
       "updatedAt": "2026-11-16T11:30:56.439Z"
     },
     {
+      "id": "lk-osl-event-3024812-20261212",
+      "title": "Workshop: Entspannen mit Klangschalen",
+      "url": "https://www.osl-online.de/veranstaltungen/3024812/2026/12/12/workshop-entspannen-mit-klangschalen",
+      "startDate": "2026-12-12T12:00:00.000Z",
+      "endDate": "2026-12-12T18:00:00.000Z",
+      "location": "Wohlfühlstudio Yogihorn",
+      "fetchedAt": "2026-12-09T16:55:42.676Z",
+      "updatedAt": "2026-12-09T16:55:42.676Z"
+    },
+    {
       "id": "lk-osl-event-2982986-20261212",
       "title": "Weihnachtstreiben Annahütte",
       "url": "https://www.osl-online.de/veranstaltungen/2982986/2026/12/12/weihnachtstreiben-annahütte.html",
@@ -12457,6 +12467,16 @@
       "location": "Saalhausen",
       "fetchedAt": "2026-09-29T10:00:01.852Z",
       "updatedAt": "2026-10-28T09:50:01.013Z"
+    },
+    {
+      "id": "lk-osl-event-3025868-20270313",
+      "title": "Lizenzverlängerung 2027 - 01",
+      "url": "https://www.osl-online.de/veranstaltungen/3025868/2027/03/13/lizenzverlaengerung-2027-01",
+      "startDate": "2027-03-13T09:00:00.000Z",
+      "endDate": "2027-03-13T17:00:00.000Z",
+      "location": "Schwarzheide, Sano Gesundheitsstudio",
+      "fetchedAt": "2026-12-09T16:55:42.676Z",
+      "updatedAt": "2026-12-09T16:55:42.676Z"
     },
     {
       "id": "lk-osl-event-2124462-20270315",
@@ -16431,6 +16451,24 @@
       "location": "Haus der Heimatgeschichte",
       "fetchedAt": "2026-12-08T14:34:47.881Z",
       "updatedAt": "2026-12-08T14:34:47.881Z"
+    },
+    {
+      "id": "lk-osl-event-2290342-20271209",
+      "title": "Calauer Wochenmarkt",
+      "url": "https://www.osl-online.de/veranstaltungen/2290342/2027/12/09/calauer-wochenmarkt",
+      "startDate": "2027-12-09T08:00:00.000Z",
+      "location": "Marktplatz Calau",
+      "fetchedAt": "2026-12-09T16:55:42.676Z",
+      "updatedAt": "2026-12-09T16:55:42.676Z"
+    },
+    {
+      "id": "lk-osl-event-2124494-20271209",
+      "title": "Behinderten- und Seniorenberatung",
+      "url": "https://www.osl-online.de/veranstaltungen/2124494/2027/12/09/behinderten-und-seniorenberatung",
+      "startDate": "2027-12-09T10:00:00.000Z",
+      "location": "Mehrgenerationenhaus",
+      "fetchedAt": "2026-12-09T16:55:42.676Z",
+      "updatedAt": "2026-12-09T16:55:42.676Z"
     }
   ]
 }

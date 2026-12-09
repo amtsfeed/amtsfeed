@@ -1,5 +1,80 @@
 # Updates
 
+## 2026-12-09 16:57
+
+Insgesamt **921 neu**, **333 aktualisiert**, **4 entfernt** in 68 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Ahrensfelde | — | ~1 | — | — |
+| Altlandsberg | — | ~1 | — | — |
+| Amt Barnim-Oderbruch | +2 | — | — | — |
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Lebus | — | ~2 | — | — |
+| Amt Niemegk | +1 | +1 / ~1 | +1 | — |
+| Amt Ortrand | ~3 | — | — | — |
+| Amt Plessa | — | — | +2 | — |
+| Amt Rhinow | +1 | — | — | — |
+| Amt Scharmützelsee | — | +1 | — | — |
+| Amt Scharmützelsee / Bad Saarow | — | +5 | — | — |
+| Amt Schenkenländchen | — | +2 | — | — |
+| Amt Ziesar | — | — | — | ~25 |
+| Bad Belzig | +1 | +1 | — | — |
+| Bad Liebenwerda | ~1 | — | — | — |
+| Beeskow | +1 | +12 | — | — |
+| Bernau bei Berlin | +3 | +1 / ~29 | — | — |
+| Brieselang | +2 | +1 / ~1 | +1 | — |
+| Calau | +1 | ~5 | — | — |
+| Dallgow-Döberitz | +1 | — | — | — |
+| Eberswalde | — | +3 | — | — |
+| Eichwalde | ~4 | — | — | — |
+| Eisenhüttenstadt | — | +1 / ~1 | — | — |
+| Erkner | +1 | — | — | — |
+| Falkensee | — | +1 | — | — |
+| Fredersdorf-Vogelsdorf | ~1 | +1 | — | — |
+| Fürstenberg-Havel | — | — | — | ~2 |
+| Glienicke-Nordbahn | +2 | — | — | — |
+| Gransee | — | +7 | — | — |
+| Groß Kreutz | — | ~42 | — | — |
+| Großräschen | +1 | — | — | — |
+| Grünheide (Mark) | +1 | — | — | — |
+| Heideblick | +1 | — | — | — |
+| Hennigsdorf | +2 | +1 | — | — |
+| Herzberg (Elster) | — | +1 / ~1 | — | — |
+| Hohen Neuendorf | +3 | — | — | — |
+| Hoppegarten | +1 / -1 | — | — | — |
+| Ketzin Havel | — | +2 | — | — |
+| Kleinmachnow | +2 | +2 / ~1 | — | — |
+| Landkreis Elbe-Elster (LK-Ebene) | +1 | — | — | — |
+| Landkreis Oberspreewald-Lausitz (LK-Ebene) | +1 | +4 | — | — |
+| Lauchhammer | +1 | ~1 | — | — |
+| Lübbenau Spreewald | — | +673 / ~158 | — | — |
+| Luckau | +1 | — | — | — |
+| Michendorf | — | ~2 | — | — |
+| Mühlenbecker Land | ~1 | +6 | — | — |
+| Neuenhagen bei Berlin | +2 / -2 | — | — | — |
+| Nuthetal | — | +14 / ~1 | — | — |
+| Oberkrämer | — | ~1 | — | — |
+| Oranienburg | — | +2 | — | — |
+| Premnitz | +1 | +10 | — | — |
+| Rathenow | — | +3 / ~1 | — | — |
+| Rietz-Neuendorf | +1 | — | ~1 | — |
+| Schönefeld | +1 | ~30 | — | — |
+| Schorfheide | — | +1 | — | — |
+| Schwielowsee | +2 | — | — | — |
+| Senftenberg | — | +3 | — | — |
+| Storkow (Mark) | +2 | — | — | — |
+| Strausberg | +5 | — | — | — |
+| Teltow | — | +96 / ~1 | — | — |
+| Velten | +1 | +1 | — | — |
+| Wandlitz | +1 | — | — | — |
+| Werder (Havel) | +1 | ~3 | — | +3 |
+| Werneuchen | +1 / -1 | +1 | — | — |
+| Wiesenburg-Mark | +3 | ~4 | — | — |
+| Wildau | +2 / ~1 | — | — | — |
+| Wustermark | ~1 | +1 | +1 | — |
+| Zeuthen | — | — | +1 | — |
+
 ## 2026-12-08 14:36
 
 Insgesamt **868 neu**, **829 aktualisiert**, **1 entfernt** in 64 Quellen.

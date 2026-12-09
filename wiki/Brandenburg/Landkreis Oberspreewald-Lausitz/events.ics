@@ -10632,6 +10632,16 @@ URL:https://www.osl-online.de/veranstaltungen/3006503/2026/12/12/erdgastr
 LOCATION:eastFOTOgallery
 END:VEVENT
 BEGIN:VEVENT
+UID:lk-osl-event-3024812-20261212@amtsfeed.de
+DTSTAMP:20261209T165542Z
+DTSTART:20261212T120000Z
+DTEND:20261212T180000Z
+SUMMARY:Workshop: Entspannen mit Klangschalen
+URL:https://www.osl-online.de/veranstaltungen/3024812/2026/12/12/workshop
+ -entspannen-mit-klangschalen
+LOCATION:Wohlfühlstudio Yogihorn
+END:VEVENT
+BEGIN:VEVENT
 UID:lk-osl-event-2982986-20261212@amtsfeed.de
 DTSTAMP:20261012T110701Z
 DTSTART:20261212T140000Z
@@ -12769,6 +12779,16 @@ SUMMARY:Dorfdisco Saalhausen
 URL:https://www.osl-online.de/veranstaltungen/2799797/2027/03/13/dorfdisc
  o-saalhausen
 LOCATION:Saalhausen
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-3025868-20270313@amtsfeed.de
+DTSTAMP:20261209T165542Z
+DTSTART:20270313T090000Z
+DTEND:20270313T170000Z
+SUMMARY:Lizenzverlängerung 2027 - 01
+URL:https://www.osl-online.de/veranstaltungen/3025868/2027/03/13/lizenzve
+ rlaengerung-2027-01
+LOCATION:Schwarzheide\, Sano Gesundheitsstudio
 END:VEVENT
 BEGIN:VEVENT
 UID:lk-osl-event-2124462-20270315@amtsfeed.de
@@ -16820,5 +16840,23 @@ SUMMARY:Calauer Museen öffnen
 URL:https://www.osl-online.de/veranstaltungen/2315266/2027/12/08/calauer-
  museen-oeffnen
 LOCATION:Haus der Heimatgeschichte
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-2290342-20271209@amtsfeed.de
+DTSTAMP:20261209T165542Z
+DTSTART:20271209T080000Z
+SUMMARY:Calauer Wochenmarkt
+URL:https://www.osl-online.de/veranstaltungen/2290342/2027/12/09/calauer-
+ wochenmarkt
+LOCATION:Marktplatz Calau
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-2124494-20271209@amtsfeed.de
+DTSTAMP:20261209T165542Z
+DTSTART:20271209T100000Z
+SUMMARY:Behinderten- und Seniorenberatung
+URL:https://www.osl-online.de/veranstaltungen/2124494/2027/12/09/behinder
+ ten-und-seniorenberatung
+LOCATION:Mehrgenerationenhaus
 END:VEVENT
 END:VCALENDAR

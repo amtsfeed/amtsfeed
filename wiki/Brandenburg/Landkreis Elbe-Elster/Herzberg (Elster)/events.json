@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:31:26.163Z",
+  "updatedAt": "2026-12-09T16:51:44.202Z",
   "items": [
     {
       "id": "2849506",
@@ -778,12 +778,12 @@
       "updatedAt": "2026-11-06T10:58:04.080Z"
     },
     {
-      "id": "2331049",
-      "title": "Wochenmarkt",
-      "url": "https://www.herzberg-elster.de/veranstaltungen/2331049/2027/12/02/wochenmarkt",
-      "startDate": "2027-12-02T06:00:00.000Z",
-      "fetchedAt": "2026-05-08T18:34:29.680Z",
-      "updatedAt": "2026-12-03T02:25:44.134Z"
+      "id": "3025387",
+      "title": "Live-Reportage \"Abenteuer Südamerika - Mit dem Fahrrad von Bolivien nach Feuerland\"",
+      "url": "https://www.herzberg-elster.de/veranstaltungen/3025387/2027/02/12/live-reportage-quotabenteuer-suedamerika-mit-dem-fahrrad-von-bolivien-nach-feuerland-quot",
+      "startDate": "2027-02-12T00:00:00.000Z",
+      "fetchedAt": "2026-12-09T16:51:44.193Z",
+      "updatedAt": "2026-12-09T16:51:44.193Z"
     },
     {
       "id": "2331050",
@@ -808,6 +808,14 @@
       "startDate": "2027-12-08T16:00:00.000Z",
       "fetchedAt": "2026-05-08T18:34:29.680Z",
       "updatedAt": "2026-12-08T14:31:26.154Z"
+    },
+    {
+      "id": "2331049",
+      "title": "Wochenmarkt",
+      "url": "https://www.herzberg-elster.de/veranstaltungen/2331049/2027/12/09/wochenmarkt",
+      "startDate": "2027-12-09T06:00:00.000Z",
+      "fetchedAt": "2026-05-08T18:34:29.680Z",
+      "updatedAt": "2026-12-09T16:51:44.193Z"
     }
   ]
 }

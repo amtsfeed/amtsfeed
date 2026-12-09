@@ -994,13 +994,12 @@ LOCATION:Turnhalle Niemegk
 END:VEVENT
 BEGIN:VEVENT
 UID:amt-niemegk-event-2026-12-09-2026-12-09@amtsfeed.de
-DTSTAMP:20261201T211642Z
-DTSTART:20261209T093000Z
-DTEND:20261209T110000Z
-SUMMARY:Entdeckungsraum mit Anita
-URL:https://amt-niemegk.de/events/entdeckungsraum-mit-anita-und-daniela-2
- -138-336-851-428-980-903-718-896-424-566-392/?occurrence=2026-12-09&#038\
- ;time=1796808600
+DTSTAMP:20261209T165633Z
+DTSTART:20261209T183000Z
+DTEND:20261209T210000Z
+SUMMARY:Schneiderwerkstatt mit Anita
+URL:https://amt-niemegk.de/events/schneiderwerkstatt-mit-anita-858-696-53
+ 4-108-474-350-920/?occurrence=2026-12-09&#038\;time=1796841000
 LOCATION:Familienzentrum Niemegk
 END:VEVENT
 BEGIN:VEVENT
@@ -1067,6 +1066,16 @@ DTEND:20261216T110000Z
 SUMMARY:Willkommen- Baby- Frühstück
 URL:https://amt-niemegk.de/events/willkommen-baby-fruehstueck-3-911-925-7
  86-401-808-698-320-746-273/?occurrence=2026-12-16&#038\;time=1797413400
+LOCATION:Familienzentrum Niemegk
+END:VEVENT
+BEGIN:VEVENT
+UID:amt-niemegk-event-2026-12-17-2026-12-17@amtsfeed.de
+DTSTAMP:20261209T165633Z
+DTSTART:20261217T090000Z
+DTEND:20261217T103000Z
+SUMMARY:Bewegter Morgen
+URL:https://amt-niemegk.de/events/bewegter-morgen/?occurrence=2026-12-17&
+ #038\;time=1797498000
 LOCATION:Familienzentrum Niemegk
 END:VEVENT
 END:VCALENDAR

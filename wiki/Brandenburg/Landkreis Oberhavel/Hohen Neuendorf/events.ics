@@ -1368,4 +1368,22 @@ SUMMARY:Weihnachtsmärktchen bei Cavaísimo!
 URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
  weihnachtsmarktchen-bei-cavaisimo
 END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-lucy-van-kuhl-auf-den-zweiten-blick@amtsfeed.de
+DTSTAMP:20261210T182255Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:LUCY VAN KUHL Auf den zweiten Blick
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ lucy-van-kuhl-auf-den-zweiten-blick
+END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-cross-over-weihnachtskonzert-2026@amtsfeed.de
+DTSTAMP:20261210T182255Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Cross Over - Weihnachtskonzert 2026
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ cross-over-weihnachtskonzert-2026
+END:VEVENT
 END:VCALENDAR

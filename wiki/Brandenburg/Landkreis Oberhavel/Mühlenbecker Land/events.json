@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T16:54:57.707Z",
+  "updatedAt": "2026-12-10T18:23:04.344Z",
   "items": [
     {
       "id": "muehlenbecker-land-event-58800972",
@@ -5691,6 +5691,15 @@
       "updatedAt": "2026-12-08T14:34:13.240Z"
     },
     {
+      "id": "muehlenbecker-land-event-59063335",
+      "title": "Ausschuss für Soziales, Bildung, Kultur, Sicherheit und Ordnung (SOA)",
+      "url": "https://exchange.cmcitymedia.de/muehlenbeckerland/veranstaltungenIcal.php?id=59063335",
+      "startDate": "2027-01-27T18:30:00.000Z",
+      "location": "Bürgersaal Schildow, Franz-Schmidt-Straße 3, OT Schildow",
+      "fetchedAt": "2026-12-10T18:23:04.344Z",
+      "updatedAt": "2026-12-10T18:23:04.344Z"
+    },
+    {
       "id": "muehlenbecker-land-event-58900956",
       "title": "Trauergruppe",
       "url": "https://exchange.cmcitymedia.de/muehlenbeckerland/veranstaltungenIcal.php?id=58900956",
@@ -5698,6 +5707,33 @@
       "location": "Mühlenbecker Wohnzimmer / Mönchmühlenallee 3 / 16567 Mühlenbeck",
       "fetchedAt": "2026-12-08T14:34:13.240Z",
       "updatedAt": "2026-12-08T14:34:13.240Z"
+    },
+    {
+      "id": "muehlenbecker-land-event-58900674",
+      "title": "Wohncafé",
+      "url": "https://exchange.cmcitymedia.de/muehlenbeckerland/veranstaltungenIcal.php?id=58900674",
+      "startDate": "2027-02-02T15:00:00.000Z",
+      "location": "Mühlenbecker Wohnzimmer / Mönchmühlenallee 3 / 16567 Mühlenbeck",
+      "fetchedAt": "2026-12-10T18:23:04.344Z",
+      "updatedAt": "2026-12-10T18:23:04.344Z"
+    },
+    {
+      "id": "muehlenbecker-land-event-58900675",
+      "title": "Wohncafé",
+      "url": "https://exchange.cmcitymedia.de/muehlenbeckerland/veranstaltungenIcal.php?id=58900675",
+      "startDate": "2027-02-09T15:00:00.000Z",
+      "location": "Mühlenbecker Wohnzimmer / Mönchmühlenallee 3 / 16567 Mühlenbeck",
+      "fetchedAt": "2026-12-10T18:23:04.344Z",
+      "updatedAt": "2026-12-10T18:23:04.344Z"
+    },
+    {
+      "id": "muehlenbecker-land-event-59063290",
+      "title": "Hauptausschuss (HA)",
+      "url": "https://exchange.cmcitymedia.de/muehlenbeckerland/veranstaltungenIcal.php?id=59063290",
+      "startDate": "2027-02-09T18:00:00.000Z",
+      "location": "Bürgersaal Schildow, Franz-Schmidt-Straße 3",
+      "fetchedAt": "2026-12-10T18:23:04.344Z",
+      "updatedAt": "2026-12-10T18:23:04.344Z"
     }
   ]
 }

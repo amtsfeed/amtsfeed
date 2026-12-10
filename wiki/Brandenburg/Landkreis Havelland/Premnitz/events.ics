@@ -20471,6 +20471,15 @@ URL:https://www.premnitz.de/veranstaltungen/3021373/2026/12/13/aschenbroe
  del-weihnacht
 END:VEVENT
 BEGIN:VEVENT
+UID:premnitz-event-3026584-20261213@amtsfeed.de
+DTSTAMP:20261210T182042Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Grillen am 3. Advent in Mögelin
+URL:https://www.premnitz.de/veranstaltungen/3026584/2026/12/13/grillen-am
+ -3.-advent-in-moegelin
+END:VEVENT
+BEGIN:VEVENT
 UID:premnitz-event-2999023-20261214@amtsfeed.de
 DTSTAMP:20261114T103159Z
 DTSTART;VALUE=DATE:20261214
@@ -21228,6 +21237,15 @@ URL:https://www.premnitz.de/veranstaltungen/3018147/2026/12/22/bilderbuch
  -falkensee-fotografien-und-postkarten
 END:VEVENT
 BEGIN:VEVENT
+UID:premnitz-event-3026124-20261222@amtsfeed.de
+DTSTAMP:20261210T182042Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Christgeburtspiel - Stimmungsvolles Krippenspiel
+URL:https://www.premnitz.de/veranstaltungen/3026124/2026/12/22/christgebu
+ rtspiel-stimmungsvolles-krippenspiel
+END:VEVENT
+BEGIN:VEVENT
 UID:premnitz-event-2985543-20261223@amtsfeed.de
 DTSTAMP:20261123T125242Z
 DTSTART;VALUE=DATE:20261223
@@ -21566,6 +21584,15 @@ DTEND;VALUE=DATE:20261228
 SUMMARY:&raquo\;Bilderbuch Falkensee&laquo\; - Fotografien und Postkarten
 URL:https://www.premnitz.de/veranstaltungen/3018152/2026/12/27/bilderbuch
  -falkensee-fotografien-und-postkarten
+END:VEVENT
+BEGIN:VEVENT
+UID:premnitz-event-3026125-20261227@amtsfeed.de
+DTSTAMP:20261210T182042Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Die Schneekönigin
+URL:https://www.premnitz.de/veranstaltungen/3026125/2026/12/27/die-schnee
+ koenigin
 END:VEVENT
 BEGIN:VEVENT
 UID:premnitz-event-3009838-20261228@amtsfeed.de
@@ -22154,5 +22181,42 @@ SUMMARY:Ruwe & Valenske präsentieren: 2026 &ndash\; es war ja nicht alle
  s gut
 URL:https://www.premnitz.de/veranstaltungen/2944467/2027/01/09/ruwe-valen
  ske-praesentieren-2026--es-war-ja-nicht-alles-gut
+END:VEVENT
+BEGIN:VEVENT
+UID:premnitz-event-2985557-20270110@amtsfeed.de
+DTSTAMP:20261210T182042Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:"Viel Schießen und Scharmützel..." 30jähriger Krieg an Havel u
+ nd Elbe
+URL:https://www.premnitz.de/veranstaltungen/2985557/2027/01/10/viel-schie
+ ssen-und-scharmuetzel.-30jaehriger-krieg-an-havel-und-elbe
+END:VEVENT
+BEGIN:VEVENT
+UID:premnitz-event-2872849-20270110@amtsfeed.de
+DTSTAMP:20261210T182042Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Künstlerkolonie Heikendorf zu Gast in Ferch
+URL:https://www.premnitz.de/veranstaltungen/2872849/2027/01/10/kuenstlerk
+ olonie-heikendorf-zu-gast-in-ferch
+END:VEVENT
+BEGIN:VEVENT
+UID:premnitz-event-2996084-20270110@amtsfeed.de
+DTSTAMP:20261210T182042Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Nikolai Kraneis - Malerei und Anette Weber - Skulptur
+URL:https://www.premnitz.de/veranstaltungen/2996084/2027/01/10/nikolai-kr
+ aneis-malerei-und-anette-weber-skulptur
+END:VEVENT
+BEGIN:VEVENT
+UID:premnitz-event-3018163-20270110@amtsfeed.de
+DTSTAMP:20261210T182042Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:&raquo\;Bilderbuch Falkensee&laquo\; - Fotografien und Postkarten
+URL:https://www.premnitz.de/veranstaltungen/3018163/2027/01/10/bilderbuch
+ -falkensee-fotografien-und-postkarten
 END:VEVENT
 END:VCALENDAR

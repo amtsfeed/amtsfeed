@@ -696,4 +696,30 @@ SUMMARY:31.12.2026   Silvesterparty im DGH
 URL:https://www.plessa.de/veranstaltungen/2986164/2026/12/31/silvesterpar
  ty-im-dgh
 END:VEVENT
+BEGIN:VEVENT
+UID:plessa-event-3026666-20270108@amtsfeed.de
+DTSTAMP:20261210T181943Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:08.01.2027   Schließtag (interne Weiterbildung)
+URL:https://www.plessa.de/veranstaltungen/3026666/2027/01/08/schliesstag-
+ interne-weiterbildung
+END:VEVENT
+BEGIN:VEVENT
+UID:plessa-event-3026642-20270507@amtsfeed.de
+DTSTAMP:20261210T181943Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:07.05.2027   Brückentag
+URL:https://www.plessa.de/veranstaltungen/3026642/2027/05/07/brueckentag
+END:VEVENT
+BEGIN:VEVENT
+UID:plessa-event-3026669-20270604@amtsfeed.de
+DTSTAMP:20261210T181943Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Schließtag (interne Weiterbildung)
+URL:https://www.plessa.de/veranstaltungen/3026669/2027/06/04/schliesstag-
+ interne-weiterbildung
+END:VEVENT
 END:VCALENDAR

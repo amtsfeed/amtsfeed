@@ -2686,6 +2686,16 @@ LOCATION:16356 Ahrensfelde\, Orts- und Gemeindezentrum Ahrensfelde\, Lind
  enberger Straße 1 B\, OT Ahrensfelde (Zugang über den Rathausplatz)
 END:VEVENT
 BEGIN:VEVENT
+UID:ahrensfelde-event-900004840@amtsfeed.de
+DTSTAMP:20261210T181835Z
+DTSTART:20261216T230000Z
+SUMMARY:Ausfall der öffentlichen Sitzung des Ortsbeirates Blumberg
+URL:https://www.ahrensfelde.de/regional/veranstaltungen/ausfall-der-oeffe
+ ntlichen-sitzung-des-ortsbeirates-blumberg-900004840-30601.html
+LOCATION:16356 Ahrensfelde\, ehem. Stufensaal\, Schloßstraße 7\, OT B
+ lumberg
+END:VEVENT
+BEGIN:VEVENT
 UID:ahrensfelde-event-900005025@amtsfeed.de
 DTSTAMP:20260926T083832Z
 DTSTART:20261217T140000Z
@@ -2709,16 +2719,6 @@ DESCRIPTION:Die Grundschule und der Hort Lindenberg laden zum Weihnachtsm
  nem gemeinsamen Schulprojekt zugute.\n\nBesonderer Programmpunkt: Gemeins
  ames Weihnachtssingen um 17:45 Uhr in der Mensa.
 LOCATION:Grundschule und Hort Lindenberg
-END:VEVENT
-BEGIN:VEVENT
-UID:ahrensfelde-event-900004840@amtsfeed.de
-DTSTAMP:20260927T091759Z
-DTSTART:20261217T170000Z
-SUMMARY:öffentliche Sitzung des Ortsbeirates Blumberg
-URL:https://www.ahrensfelde.de/regional/veranstaltungen/oeffentliche-sitz
- ung-des-ortsbeirates-blumberg-900004840-30601.html
-LOCATION:16356 Ahrensfelde\, ehem. Stufensaal\, Schloßstraße 7\, OT B
- lumberg
 END:VEVENT
 BEGIN:VEVENT
 UID:ahrensfelde-event-900005085@amtsfeed.de

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T16:52:59.493Z",
+  "updatedAt": "2026-12-10T18:20:58.007Z",
   "items": [
     {
       "id": "wustermark-event-109",
@@ -917,6 +917,15 @@
       "updatedAt": "2026-10-29T10:04:20.108Z"
     },
     {
+      "id": "wustermark-event-294",
+      "title": "Adventssingen",
+      "url": "https://www.wustermark.de/Verwaltung-Politik/Allgemeines/Veranstaltungen/Adventssingen.php?object=tx,3847.4.1&ModID=11&FID=3847.294.1&NavID=3847.15&sfvort=1&sfort=1&bn=1",
+      "startDate": "2026-12-20T16:00:00.000Z",
+      "endDate": "2026-12-20T17:30:00.000Z",
+      "fetchedAt": "2026-12-10T18:20:58.016Z",
+      "updatedAt": "2026-12-10T18:20:58.016Z"
+    },
+    {
       "id": "wustermark-event-291",
       "title": "Gemeinsam statt einsam - Weihnachtsfeier an Heiligabend in Elstal",
       "url": "https://www.wustermark.de/Verwaltung-Politik/Allgemeines/Veranstaltungen/Gemeinsam-statt-einsam-Weihnachtsfeier-an-Heiligabend-in-Elstal.php?object=tx,3847.4.1&ModID=11&FID=3847.291.1&NavID=3847.15&sfvort=1&sfort=1&bn=1",
@@ -951,6 +960,33 @@
       "endDate": "2027-01-17T17:00:00.000Z",
       "fetchedAt": "2026-11-15T11:00:30.512Z",
       "updatedAt": "2026-11-15T11:00:30.512Z"
+    },
+    {
+      "id": "wustermark-event-292",
+      "title": "Entspannungskurs",
+      "url": "https://www.wustermark.de/Verwaltung-Politik/Allgemeines/Veranstaltungen/Entspannungskurs-.php?object=tx,3847.4.1&ModID=11&FID=3847.292.1&NavID=3847.15&sfvort=1&sfort=1&bn=1",
+      "startDate": "2027-01-19T18:00:00.000Z",
+      "endDate": "2027-01-19T19:30:00.000Z",
+      "fetchedAt": "2026-12-10T18:20:58.016Z",
+      "updatedAt": "2026-12-10T18:20:58.016Z"
+    },
+    {
+      "id": "wustermark-event-237",
+      "title": "Faszientraining",
+      "url": "https://www.wustermark.de/Verwaltung-Politik/Allgemeines/Veranstaltungen/Faszientraining.php?object=tx,3847.4.1&ModID=11&FID=3847.237.1&NavID=3847.15&sfvort=1&sfort=1&bn=1",
+      "startDate": "2027-01-20T18:00:00.000Z",
+      "endDate": "2027-01-20T19:00:00.000Z",
+      "fetchedAt": "2026-12-10T18:20:58.016Z",
+      "updatedAt": "2026-12-10T18:20:58.016Z"
+    },
+    {
+      "id": "wustermark-event-293",
+      "title": "Entspannungskurs",
+      "url": "https://www.wustermark.de/Verwaltung-Politik/Allgemeines/Veranstaltungen/Entspannungskurs-.php?object=tx,3847.4.1&ModID=11&FID=3847.293.1&NavID=3847.15&sfvort=1&sfort=1&bn=1",
+      "startDate": "2027-02-16T18:00:00.000Z",
+      "endDate": "2027-02-16T19:30:00.000Z",
+      "fetchedAt": "2026-12-10T18:20:58.016Z",
+      "updatedAt": "2026-12-10T18:20:58.016Z"
     },
     {
       "id": "wustermark-event-290",

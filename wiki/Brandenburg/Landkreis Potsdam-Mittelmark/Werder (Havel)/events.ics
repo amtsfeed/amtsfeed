@@ -7672,8 +7672,8 @@ LOCATION:Insel Werder H.
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99240688@amtsfeed.de
-DTSTAMP:20261209T165719Z
-DTSTART:20261209T165719Z
+DTSTAMP:20261210T182515Z
+DTSTART:20261210T182515Z
 SUMMARY:Helge Warme - glasklar
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99240688
@@ -7681,12 +7681,22 @@ LOCATION:Stadtgalerie KUNST-GESCHOSS
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99244390@amtsfeed.de
-DTSTAMP:20261204T042852Z
-DTSTART:20261211T153000Z
+DTSTAMP:20261210T182515Z
+DTSTART:20261210T182515Z
 SUMMARY:"Vom Klang der Märchen" Erzählnachmittag
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99244390
 LOCATION:Stadtbibliothek Werder (Havel)
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-havel-event-99241189@amtsfeed.de
+DTSTAMP:20261210T182515Z
+DTSTART:20261210T182515Z
+SUMMARY:Eine etwas andere Weihnachtsgeschichte – Ein Hörspielkonzert m
+ it Berlin Vokal
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99241189
+LOCATION:Katholische Kirche Maria Meeresstern
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99234804@amtsfeed.de
@@ -7696,16 +7706,6 @@ SUMMARY:Ankunft - Hörspielkonzert mit Berlin Vokal und Kreativadventsmar
  kt
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99234804
-LOCATION:Katholische Kirche Maria Meeresstern
-END:VEVENT
-BEGIN:VEVENT
-UID:werder-havel-event-99241189@amtsfeed.de
-DTSTAMP:20261127T123227Z
-DTSTART:20261211T190000Z
-SUMMARY:Eine etwas andere Weihnachtsgeschichte – Ein Hörspielkonzert m
- it Berlin Vokal
-URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
- taltungskalender/veranstaltungsinformationen/?eventid=99241189
 LOCATION:Katholische Kirche Maria Meeresstern
 END:VEVENT
 BEGIN:VEVENT
@@ -7914,6 +7914,15 @@ SUMMARY:Last-Minute-Weihnachtsshopping - Boutique GaheJuwéle
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99240702
 LOCATION:GaheJuwele
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-havel-event-99246584@amtsfeed.de
+DTSTAMP:20261210T182515Z
+DTSTART:20261222T163000Z
+SUMMARY:Christgeburtspiel - Stimmungsvolles Krippenspiel
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99246584
+LOCATION:Freie Waldorfschule Werder (Havel
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99240703@amtsfeed.de

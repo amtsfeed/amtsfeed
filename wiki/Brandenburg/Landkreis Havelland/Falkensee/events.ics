@@ -6087,6 +6087,15 @@ URL:https://www.falkensee.de/veranstaltungen/3014285/2026/12/19/musikalis
  che-andacht-zum-advent
 END:VEVENT
 BEGIN:VEVENT
+UID:falkensee-event-3027030-20261219@amtsfeed.de
+DTSTAMP:20261210T182013Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:DOMA - EIN ZUHAUSE FÜR EINEN PAPIERFLIEGER
+URL:https://www.falkensee.de/veranstaltungen/3027030/2026/12/19/doma-ein-
+ zuhause-fuer-einen-papierflieger
+END:VEVENT
+BEGIN:VEVENT
 UID:falkensee-event-2900966-20261220@amtsfeed.de
 DTSTAMP:20260531T141353Z
 DTSTART;VALUE=DATE:20261220
@@ -10323,5 +10332,14 @@ DTEND;VALUE=DATE:20271209
 SUMMARY:Selbsthilfegruppe Krebs
 URL:https://www.falkensee.de/veranstaltungen/2421154/2027/12/08/selbsthil
  fegruppe-krebs
+END:VEVENT
+BEGIN:VEVENT
+UID:falkensee-event-2983980-20271210@amtsfeed.de
+DTSTAMP:20261210T182013Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:Gut beraten in Rentenfragen - kostenfreies Angebot im Bürgeramt
+URL:https://www.falkensee.de/veranstaltungen/2983980/2027/12/10/gut-berat
+ en-in-rentenfragen-kostenfreies-angebot-im-buergeramt
 END:VEVENT
 END:VCALENDAR

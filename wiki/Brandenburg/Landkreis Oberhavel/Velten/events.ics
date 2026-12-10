@@ -1477,13 +1477,13 @@ URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Tradit
 END:VEVENT
 BEGIN:VEVENT
 UID:velten-event-1261@amtsfeed.de
-DTSTAMP:20261115T110307Z
+DTSTAMP:20261210T182311Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:Familienangebot in der Turnhalle
-URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Famili
- enangebot-in-der-Turnhalle-.php?object=tx\,3631.4.1&amp\;ModID=11&amp\;FI
- D=3631.1261.1&amp\;NavID=3631.15&amp\;sfreg=1&amp\;sfort=1
+SUMMARY:Winternutzung der Turnhallen: Kinderparcours
+URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Winter
+ nutzung-der-Turnhallen-Kinderparcours.php?object=tx\,3631.4.1&amp\;ModID=
+ 11&amp\;FID=3631.1261.1&amp\;NavID=3631.15&amp\;sfreg=1&amp\;sfort=1
 END:VEVENT
 BEGIN:VEVENT
 UID:velten-event-976@amtsfeed.de
@@ -1517,13 +1517,13 @@ URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/-Speku
 END:VEVENT
 BEGIN:VEVENT
 UID:velten-event-1262@amtsfeed.de
-DTSTAMP:20261118T115157Z
+DTSTAMP:20261210T182311Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
-SUMMARY:Familienangebot in der Turnhalle
-URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Famili
- enangebot-in-der-Turnhalle.php?object=tx\,3631.4.1&amp\;ModID=11&amp\;FID
- =3631.1262.1&amp\;NavID=3631.15&amp\;sfreg=1&amp\;sfort=1
+SUMMARY:Winternutzung der Turnhallen: Kinderparcours
+URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Winter
+ nutzung-der-Turnhallen-Kinderparcours.php?object=tx\,3631.4.1&amp\;ModID=
+ 11&amp\;FID=3631.1262.1&amp\;NavID=3631.15&amp\;sfreg=1&amp\;sfort=1
 END:VEVENT
 BEGIN:VEVENT
 UID:velten-event-1264@amtsfeed.de
@@ -1596,6 +1596,16 @@ URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Wochen
  ID=3631.15&amp\;sfreg=1&amp\;sfort=1
 END:VEVENT
 BEGIN:VEVENT
+UID:velten-event-1276@amtsfeed.de
+DTSTAMP:20261210T182311Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Winternutzung der Turnhallen: Kinderparcours
+URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Winter
+ nutzung-der-Turnhallen-Kinderparcours.php?object=tx\,3631.4.1&amp\;ModID=
+ 11&amp\;FID=3631.1276.1&amp\;NavID=3631.15&amp\;sfreg=1&amp\;sfort=1
+END:VEVENT
+BEGIN:VEVENT
 UID:velten-event-1201@amtsfeed.de
 DTSTAMP:20261122T113400Z
 DTSTART;VALUE=DATE:20270112
@@ -1636,6 +1646,16 @@ SUMMARY:Infoveranstaltung zur Gesamtschule Velten
 URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Infove
  ranstaltung-zur-Gesamtschule-Velten.php?object=tx\,3631.4.1&amp\;ModID=11
  &amp\;FID=3631.1268.1&amp\;NavID=3631.15&amp\;sfreg=1&amp\;sfort=1
+END:VEVENT
+BEGIN:VEVENT
+UID:velten-event-1277@amtsfeed.de
+DTSTAMP:20261210T182311Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Winternutzung der Turnhallen: Zwergensport
+URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Winter
+ nutzung-der-Turnhallen-Zwergensport.php?object=tx\,3631.4.1&amp\;ModID=11
+ &amp\;FID=3631.1277.1&amp\;NavID=3631.15&amp\;sfreg=1&amp\;sfort=1
 END:VEVENT
 BEGIN:VEVENT
 UID:velten-event-1199@amtsfeed.de

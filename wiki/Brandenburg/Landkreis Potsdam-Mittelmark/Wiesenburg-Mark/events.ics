@@ -1457,33 +1457,6 @@ URL:https://www.wiesenburgmark.de/veranstaltungen/3015395/2026/12/05/mit-
  der-schmalspurbahn-zum-nikolaus-2026-im-bahnhof-magdeburgerforth
 END:VEVENT
 BEGIN:VEVENT
-UID:wiesenburg-mark-event-2424330@amtsfeed.de
-DTSTAMP:20261209T165721Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Offener Jugendraum "WiBu" - begleitet von Franziska Kottwitz
-URL:https://www.wiesenburgmark.de/veranstaltungen/2424330/2026/12/09/offe
- ner-jugendraum-wibu-begleitet-von-franziska-kottwitz
-END:VEVENT
-BEGIN:VEVENT
-UID:wiesenburg-mark-event-2842616@amtsfeed.de
-DTSTAMP:20261203T023201Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:CODER DOJO - Programmierwerkstatt
-URL:https://www.wiesenburgmark.de/veranstaltungen/2842616/2026/12/09/code
- r-dojo-programmierwerkstatt
-END:VEVENT
-BEGIN:VEVENT
-UID:wiesenburg-mark-event-2907840@amtsfeed.de
-DTSTAMP:20261203T023201Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:DRK-Spielrunde - Kaffee und Kartenspiel für Senior:innen
-URL:https://www.wiesenburgmark.de/veranstaltungen/2907840/2026/12/09/drk-
- spielrunde-kaffee-und-kartenspiel-fuer-senior-innen
-END:VEVENT
-BEGIN:VEVENT
 UID:wiesenburg-mark-event-2424341@amtsfeed.de
 DTSTAMP:20261204T042854Z
 DTSTART;VALUE=DATE:20261210
@@ -1603,6 +1576,15 @@ URL:https://www.wiesenburgmark.de/veranstaltungen/3001851/2026/12/13/weih
  nachtskonzert-quotchor-am-burgwall-quot-goerzke
 END:VEVENT
 BEGIN:VEVENT
+UID:wiesenburg-mark-event-3027168@amtsfeed.de
+DTSTAMP:20261210T182517Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Mantra&Herzenslieder Singen
+URL:https://www.wiesenburgmark.de/veranstaltungen/3027168/2026/12/13/mant
+ ra-herzenslieder-singen
+END:VEVENT
+BEGIN:VEVENT
 UID:wiesenburg-mark-event-2384478@amtsfeed.de
 DTSTAMP:20261208T143631Z
 DTSTART;VALUE=DATE:20261214
@@ -1633,6 +1615,15 @@ URL:https://www.wiesenburgmark.de/veranstaltungen/3018390/2026/12/14/krea
  tivworkshop-fuer-senioren-im-rahmen-des-projekts-pflege-vor-ort
 END:VEVENT
 BEGIN:VEVENT
+UID:wiesenburg-mark-event-2424330@amtsfeed.de
+DTSTAMP:20261210T182517Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Offener Jugendraum "WiBu" - begleitet von Franziska Kottwitz
+URL:https://www.wiesenburgmark.de/veranstaltungen/2424330/2026/12/15/offe
+ ner-jugendraum-wibu-begleitet-von-franziska-kottwitz
+END:VEVENT
+BEGIN:VEVENT
 UID:wiesenburg-mark-event-2384481@amtsfeed.de
 DTSTAMP:20261209T165721Z
 DTSTART;VALUE=DATE:20261215
@@ -1658,6 +1649,24 @@ DTEND;VALUE=DATE:20261216
 SUMMARY:Breakdance-Kurs für Jugendliche (ab 13 J.)
 URL:https://www.wiesenburgmark.de/veranstaltungen/2889798/2026/12/15/brea
  kdance-kurs-fuer-jugendliche-ab-13-j
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-2842616@amtsfeed.de
+DTSTAMP:20261210T182517Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:CODER DOJO - Programmierwerkstatt
+URL:https://www.wiesenburgmark.de/veranstaltungen/2842616/2026/12/16/code
+ r-dojo-programmierwerkstatt
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-2907840@amtsfeed.de
+DTSTAMP:20261210T182517Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DRK-Spielrunde - Kaffee und Kartenspiel für Senior:innen
+URL:https://www.wiesenburgmark.de/veranstaltungen/2907840/2026/12/16/drk-
+ spielrunde-kaffee-und-kartenspiel-fuer-senior-innen
 END:VEVENT
 BEGIN:VEVENT
 UID:wiesenburg-mark-event-2907847@amtsfeed.de

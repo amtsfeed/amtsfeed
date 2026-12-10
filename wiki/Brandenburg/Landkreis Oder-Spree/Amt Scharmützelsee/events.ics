@@ -152,16 +152,6 @@ LOCATION:Bad Saarow Schifffahrts GmbH · Seestraße 40 · 15526 Bad Saaro
  w
 END:VEVENT
 BEGIN:VEVENT
-UID:2835568-2026-12-27-leute-bei-lippert-exklusiv-im-theater-am-see@amtsf
- eed.de
-DTSTAMP:20261028T095010Z
-DTSTART:20261227T170000Z
-SUMMARY:LEUTE BEI LIPPERT exklusiv im Theater am See
-URL:https://www.amt-scharmuetzelsee.de/veranstaltungen/2835568/2026/12/27
- /leute-bei-lippert-exklusiv-im-theater-am-see
-LOCATION:Theater am See · Seestraße 22 · 15526 Bad Saarow
-END:VEVENT
-BEGIN:VEVENT
 UID:2853524-2026-12-28-winterfahrt@amtsfeed.de
 DTSTAMP:20261028T095010Z
 DTSTART:20261228T140000Z
@@ -210,6 +200,15 @@ URL:https://www.amt-scharmuetzelsee.de/veranstaltungen/2871470/2027/01/23
 LOCATION:Theater am See · Seestraße 22 · 15526 Bad Saarow
 END:VEVENT
 BEGIN:VEVENT
+UID:3026529-2027-01-31-tanz-brunch-im-januar@amtsfeed.de
+DTSTAMP:20261210T182352Z
+DTSTART:20270131T110000Z
+SUMMARY:TANZ & BRUNCH IM JANUAR
+URL:https://www.amt-scharmuetzelsee.de/veranstaltungen/3026529/2027/01/31
+ /tanz-brunch-im-januar
+LOCATION:Theater am See · Seestraße 22 · 15526 Bad Saarow
+END:VEVENT
+BEGIN:VEVENT
 UID:2915218-2027-02-05-lisa-fitz-heimleuchten--das-neue-programm@amtsfeed
  .de
 DTSTAMP:20261028T095010Z
@@ -217,6 +216,15 @@ DTSTART:20270205T193000Z
 SUMMARY:LISA FITZ: HEIMLEUCHTEN &ndash\; das neue Programm
 URL:https://www.amt-scharmuetzelsee.de/veranstaltungen/2915218/2027/02/05
  /lisa-fitz-heimleuchten--das-neue-programm
+LOCATION:Theater am See · Seestraße 22 · 15526 Bad Saarow
+END:VEVENT
+BEGIN:VEVENT
+UID:3026581-2027-02-07-leute-bei-lippert@amtsfeed.de
+DTSTAMP:20261210T182352Z
+DTSTART:20270207T170000Z
+SUMMARY:Leute bei Lippert
+URL:https://www.amt-scharmuetzelsee.de/veranstaltungen/3026581/2027/02/07
+ /leute-bei-lippert
 LOCATION:Theater am See · Seestraße 22 · 15526 Bad Saarow
 END:VEVENT
 BEGIN:VEVENT

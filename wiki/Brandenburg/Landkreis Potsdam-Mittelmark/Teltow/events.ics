@@ -2182,15 +2182,6 @@ URL:https://www.teltow.de/veranstaltungen/2973000/2026/12/08/die-entwickl
  ung-der-robotik-und-die-rolle-chinas
 END:VEVENT
 BEGIN:VEVENT
-UID:teltow-event-2930017@amtsfeed.de
-DTSTAMP:20261203T023151Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Offener Lernraum - Lesen\, Schreiben\, Rechnen\, Basis-Englisch
-URL:https://www.teltow.de/veranstaltungen/2930017/2026/12/09/offener-lern
- raum-lesen-schreiben-rechnen-basis-englisch
-END:VEVENT
-BEGIN:VEVENT
 UID:teltow-event-2972342@amtsfeed.de
 DTSTAMP:20261028T095147Z
 DTSTART;VALUE=DATE:20261210
@@ -2301,6 +2292,15 @@ DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Preisskat
 URL:https://www.teltow.de/veranstaltungen/2972350/2026/12/15/preisskat
+END:VEVENT
+BEGIN:VEVENT
+UID:teltow-event-2930017@amtsfeed.de
+DTSTAMP:20261210T182507Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Offener Lernraum - Lesen\, Schreiben\, Rechnen\, Basis-Englisch
+URL:https://www.teltow.de/veranstaltungen/2930017/2026/12/16/offener-lern
+ raum-lesen-schreiben-rechnen-basis-englisch
 END:VEVENT
 BEGIN:VEVENT
 UID:teltow-event-2857825@amtsfeed.de

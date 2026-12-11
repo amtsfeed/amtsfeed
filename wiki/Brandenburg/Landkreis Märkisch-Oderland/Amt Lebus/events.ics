@@ -1739,17 +1739,6 @@ URL:https://www.amt-lebus.de/veranstaltungen/3006850/2026/12/09/weihnacht
 LOCATION:Burgschule Verlässliche Halbtagsgrundschule Lebus
 END:VEVENT
 BEGIN:VEVENT
-UID:2538590@amtsfeed.de
-DTSTAMP:20261204T042527Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Tischtennis
-URL:https://www.amt-lebus.de/veranstaltungen/2538590/2026/12/10/tischtenn
- is
-DESCRIPTION:Mehrzweckhalle Podelzig
-LOCATION:Podelzig
-END:VEVENT
-BEGIN:VEVENT
 UID:2957512@amtsfeed.de
 DTSTAMP:20261028T094801Z
 DTSTART;VALUE=DATE:20261210
@@ -1826,6 +1815,29 @@ DESCRIPTION:Bezaubernde Windlichter\, Lichterbäumchen\, Schneemänner un
  er gemütlichen Töpferwerkstatt\, am 21./22.11. 26 sowie an allen darauf
  folgenden Adventwochenenden\, immer von 11-17.00 ...
 LOCATION:Wiesenkeramik - Reitwein
+END:VEVENT
+BEGIN:VEVENT
+UID:3027740@amtsfeed.de
+DTSTAMP:20261211T194249Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Kleiner Weihnachtsmarkt bei Mehrgenerationstreff Lebus
+URL:https://www.amt-lebus.de/veranstaltungen/3027740/2026/12/12/kleiner-w
+ eihnachtsmarkt-bei-mehrgenerationstreff-lebus
+LOCATION:Vereinscafé "Mehrgenerationstreff Wir für Lebus e.V"
+END:VEVENT
+BEGIN:VEVENT
+UID:3027726@amtsfeed.de
+DTSTAMP:20261211T194249Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Podelziger Krimi-Tour
+URL:https://www.amt-lebus.de/veranstaltungen/3027726/2026/12/12/podelzige
+ r-krimi-tour
+DESCRIPTION:Ein kurzweiliger und unterhaltsamer Abend mit spannenden Krim
+ inalfällen aus und um Podelzig mit Uwe Bräuning. Kontakt: Thomas Mix un
+ d Uwe Bräuning
+LOCATION:Podelzig
 END:VEVENT
 BEGIN:VEVENT
 UID:2957514@amtsfeed.de
@@ -1924,6 +1936,17 @@ DESCRIPTION:am Dorfteich Podelzig
 LOCATION:Podelzig
 END:VEVENT
 BEGIN:VEVENT
+UID:2538590@amtsfeed.de
+DTSTAMP:20261211T194249Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Tischtennis
+URL:https://www.amt-lebus.de/veranstaltungen/2538590/2026/12/17/tischtenn
+ is
+DESCRIPTION:Mehrzweckhalle Podelzig
+LOCATION:Podelzig
+END:VEVENT
+BEGIN:VEVENT
 UID:3011942@amtsfeed.de
 DTSTAMP:20261123T125435Z
 DTSTART;VALUE=DATE:20261219
@@ -1958,6 +1981,16 @@ DESCRIPTION:Bezaubernde Windlichter\, Lichterbäumchen\, Schneemänner un
 LOCATION:Wiesenkeramik - Reitwein
 END:VEVENT
 BEGIN:VEVENT
+UID:3027741@amtsfeed.de
+DTSTAMP:20261211T194249Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Einladung zur gemeinsamen Weihnachtsbäckerei
+URL:https://www.amt-lebus.de/veranstaltungen/3027741/2026/12/19/einladung
+ -zur-gemeinsamen-weihnachtsbaeckerei
+LOCATION:Döbberin
+END:VEVENT
+BEGIN:VEVENT
 UID:2993135@amtsfeed.de
 DTSTAMP:20261030T100902Z
 DTSTART;VALUE=DATE:20261220
@@ -1990,6 +2023,26 @@ SUMMARY:Weihnachtskonzert in Alt Zeschdorf
 URL:https://www.amt-lebus.de/veranstaltungen/3021865/2026/12/22/weihnacht
  skonzert-in-alt-zeschdorf
 LOCATION:Kulturhaus Alt Zeschdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:3027743@amtsfeed.de
+DTSTAMP:20261211T194249Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Offener Adventskalender SPW Reitwein
+URL:https://www.amt-lebus.de/veranstaltungen/3027743/2026/12/22/offener-a
+ dventskalender-spw-reitwein
+LOCATION:Gemeinde Reitwein
+END:VEVENT
+BEGIN:VEVENT
+UID:3027728@amtsfeed.de
+DTSTAMP:20261211T194249Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Weihnachtsfeuer in Podelzig
+URL:https://www.amt-lebus.de/veranstaltungen/3027728/2026/12/23/weihnacht
+ sfeuer-in-podelzig
+LOCATION:Podelzig
 END:VEVENT
 BEGIN:VEVENT
 UID:2993152@amtsfeed.de

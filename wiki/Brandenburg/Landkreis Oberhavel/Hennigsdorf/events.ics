@@ -822,4 +822,25 @@ URL:https://www.hennigsdorf.de/Stadtleben/Veranstaltungen/Familienspielta
  1&amp\;FID=3590.772.1&amp\;NavID=2713.9&amp\;kat%5B0%5D=1%2C2713.5&amp\;s
  tartkat=2713.5&amp\;max=9&amp\;k_sub=1
 END:VEVENT
+BEGIN:VEVENT
+UID:hennigsdorf-event-892@amtsfeed.de
+DTSTAMP:20261211T194344Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:Silvesterparty im Stadtklubhaus
+URL:https://www.hennigsdorf.de/Stadtleben/Veranstaltungen/Silvesterparty-
+ im-Stadtklubhaus-.php?object=tx\,3590.4.1&amp\;ModID=11&amp\;FID=3590.892
+ .1&amp\;NavID=2713.9&amp\;kat%5B0%5D=1%2C2713.5&amp\;startkat=2713.5&amp\
+ ;max=9&amp\;k_sub=1
+END:VEVENT
+BEGIN:VEVENT
+UID:hennigsdorf-event-904@amtsfeed.de
+DTSTAMP:20261211T194344Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Tanztee 2027
+URL:https://www.hennigsdorf.de/Stadtleben/Veranstaltungen/Tanztee-2027-.p
+ hp?object=tx\,3590.4.1&amp\;ModID=11&amp\;FID=3590.904.1&amp\;NavID=2713.
+ 9&amp\;kat%5B0%5D=1%2C2713.5&amp\;startkat=2713.5&amp\;max=9&amp\;k_sub=1
+END:VEVENT
 END:VCALENDAR

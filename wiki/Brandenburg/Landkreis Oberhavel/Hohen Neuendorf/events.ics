@@ -1386,4 +1386,14 @@ SUMMARY:Cross Over - Weihnachtskonzert 2026
 URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
  cross-over-weihnachtskonzert-2026
 END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-finissage-der-ausstellung-gesprachsrunde-mit-ga
+ sten@amtsfeed.de
+DTSTAMP:20261211T194347Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Finissage der Ausstellung - Gesprächsrunde mit Gästen
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ finissage-der-ausstellung-gesprachsrunde-mit-gasten
+END:VEVENT
 END:VCALENDAR

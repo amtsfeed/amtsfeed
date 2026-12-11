@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T18:18:43.091Z",
+  "updatedAt": "2026-12-11T19:39:50.359Z",
   "items": [
     {
       "id": "artikel-elternseminar_trotzende_kleinkinder_sind_wie_kleine_neandertaler",
@@ -2753,15 +2753,6 @@
       "updatedAt": "2026-11-21T11:07:35.927Z"
     },
     {
-      "id": "artikel-klassische_stadtfuehrung",
-      "title": "Klassische Stadtführung",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-klassische_stadtfuehrung-2026-11-21.html",
-      "startDate": "2026-11-21T11:30:00.000Z",
-      "location": "Tourist-Information Bernau",
-      "fetchedAt": "2026-09-18T08:17:33.091Z",
-      "updatedAt": "2026-11-20T11:44:36.249Z"
-    },
-    {
       "id": "artikel-upcycling_von_stoffen",
       "title": "Upcycling von Stoffen",
       "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-upcycling_von_stoffen-2026-11-21.html",
@@ -3561,15 +3552,6 @@
       "updatedAt": "2026-12-04T04:21:51.640Z"
     },
     {
-      "id": "artikel-kinderyoga_in_bernau",
-      "title": "KinderYoga in Bernau",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-kinderyoga_in_bernau-2026-12-04.html",
-      "startDate": "2026-12-04T16:00:00.000Z",
-      "location": "Praxis Wohlklang",
-      "fetchedAt": "2026-09-11T09:53:03.379Z",
-      "updatedAt": "2026-12-04T04:21:51.640Z"
-    },
-    {
       "id": "artikel-reparatur_caf",
       "title": "Reparatur Café",
       "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-reparatur_caf-2026-12-04.html",
@@ -3594,33 +3576,6 @@
       "startDate": "2026-12-04T18:00:00.000Z",
       "location": "Alte Schmiede Lobetal",
       "fetchedAt": "2026-10-02T09:49:13.223Z",
-      "updatedAt": "2026-12-04T04:21:51.640Z"
-    },
-    {
-      "id": "artikel-hatha-yoga_mit_ayurvedischem_einfluss_fortgeschrittene",
-      "title": "Hatha-Yoga mit ayurvedischem Einfluss (Fortgeschrittene)",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-hatha-yoga_mit_ayurvedischem_einfluss_fortgeschrittene-2026-12-04.html",
-      "startDate": "2026-12-04T18:00:00.000Z",
-      "location": "Schule im Nibelungenviertel",
-      "fetchedAt": "2026-09-11T09:53:03.379Z",
-      "updatedAt": "2026-12-04T04:21:51.640Z"
-    },
-    {
-      "id": "artikel-frakimas_bandprobe_cavakord",
-      "title": "FRAKIMAs Bandprobe CavaKord",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-frakimas_bandprobe_cavakord-2026-12-04.html",
-      "startDate": "2026-12-04T18:00:00.000Z",
-      "location": "Frakima Werkstatt",
-      "fetchedAt": "2026-09-11T09:53:03.379Z",
-      "updatedAt": "2026-12-04T04:21:51.640Z"
-    },
-    {
-      "id": "artikel-kindertanz_standard_latein",
-      "title": "Kindertanz „Standard / Latein“",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-kindertanz_standard_latein-2026-12-04.html",
-      "startDate": "2026-12-04T18:00:00.000Z",
-      "location": "Tanzclub Bernau am Ofenhaus",
-      "fetchedAt": "2026-09-11T09:53:03.379Z",
       "updatedAt": "2026-12-04T04:21:51.640Z"
     },
     {
@@ -3765,24 +3720,6 @@
       "startDate": "2026-12-06T11:00:00.000Z",
       "location": "Kinder- und Jugendfreizeithaus YELLOW",
       "fetchedAt": "2026-12-05T12:00:41.524Z",
-      "updatedAt": "2026-12-05T12:00:41.524Z"
-    },
-    {
-      "id": "artikel-fuehrung_durch_das_unesco-welterbe_bauhaus_in_bernau",
-      "title": "Führung durch das UNESCO-Welterbe Bauhaus in Bernau",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-fuehrung_durch_das_unesco-welterbe_bauhaus_in_bernau-2026-12-06.html",
-      "startDate": "2026-12-06T11:30:00.000Z",
-      "location": "UNESCO-Welterbe Bauhaus. Besucherzentrum Bernau",
-      "fetchedAt": "2026-09-11T09:53:03.379Z",
-      "updatedAt": "2026-12-05T12:00:41.524Z"
-    },
-    {
-      "id": "artikel-ausstellung_komm_rein_hier_kann_jeder_sein_eine_kunterbunte_ausstellung_der_robinsonschule",
-      "title": "Ausstellung „Komm rein, hier kann jeder sein – eine kunterbunte Ausstellung der Robinsonschule“",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-ausstellung_komm_rein_hier_kann_jeder_sein_eine_kunterbunte_ausstellung_der_robinsonschule-2026-12-06.html",
-      "startDate": "2026-12-06T12:00:00.000Z",
-      "location": "Galerie aNdereRSeitS",
-      "fetchedAt": "2026-10-16T08:13:53.096Z",
       "updatedAt": "2026-12-05T12:00:41.524Z"
     },
     {
@@ -4604,15 +4541,6 @@
       "updatedAt": "2026-12-10T18:18:43.087Z"
     },
     {
-      "id": "artikel-wolf_kahlen_museum_bernau_-_intermedia_arts_museum",
-      "title": "Wolf Kahlen Museum Bernau - Intermedia Arts Museum",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-wolf_kahlen_museum_bernau_-_intermedia_arts_museum-2026-12-10.html",
-      "startDate": "2026-12-10T15:00:00.000Z",
-      "location": "Wolf Kahlen Museum Bernau - Intermedia Arts Museum",
-      "fetchedAt": "2026-05-05T17:21:19.746Z",
-      "updatedAt": "2026-12-10T18:18:43.087Z"
-    },
-    {
       "id": "artikel-frakimas_filzwerkstatt_i_fuer_erwachsene",
       "title": "FRAKIMAs Filzwerkstatt I für Erwachsene",
       "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-frakimas_filzwerkstatt_i_fuer_erwachsene-2026-12-10.html",
@@ -4638,15 +4566,6 @@
       "location": "Kneipp-Zentrum Bernau",
       "fetchedAt": "2026-09-17T08:41:56.111Z",
       "updatedAt": "2026-12-10T18:18:43.087Z"
-    },
-    {
-      "id": "artikel-fuehrung_im_glanz_der_geschichte",
-      "title": "Führung „Im Glanz der Geschichte“",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-fuehrung_im_glanz_der_geschichte-2026-12-10.html",
-      "startDate": "2026-12-10T17:00:00.000Z",
-      "location": "Treffpunkt: Am Henkerhaus",
-      "fetchedAt": "2026-11-30T13:46:24.188Z",
-      "updatedAt": "2026-12-09T16:50:18.742Z"
     },
     {
       "id": "artikel-frakimas_filzwerkstatt_ii_fuer_erwachsene",
@@ -4748,15 +4667,6 @@
       "updatedAt": "2026-12-10T18:18:43.087Z"
     },
     {
-      "id": "artikel-museum_im_henkerhaus",
-      "title": "Museum im Henkerhaus",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-museum_im_henkerhaus-2026-12-11.html",
-      "startDate": "2026-12-11T09:00:00.000Z",
-      "location": "Museum im Henkerhaus",
-      "fetchedAt": "2026-05-05T17:21:19.746Z",
-      "updatedAt": "2026-12-10T18:18:43.087Z"
-    },
-    {
       "id": "artikel-bewegung_im_einklang_aktiv_entspannt_im_pflegealltag",
       "title": "Bewegung im Einklang – Aktiv & Entspannt im Pflegealltag",
       "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-bewegung_im_einklang_aktiv_entspannt_im_pflegealltag-2026-12-11.html",
@@ -4766,48 +4676,12 @@
       "updatedAt": "2026-12-10T18:18:43.087Z"
     },
     {
-      "id": "artikel-bernau_liest_ein_buch_ausstellung_schlaf_gut",
-      "title": "„Bernau liest ein Buch\" | Ausstellung „Schlaf gut“",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-bernau_liest_ein_buch_ausstellung_schlaf_gut-2026-12-11.html",
-      "startDate": "2026-12-11T10:00:00.000Z",
-      "location": "Treff 23, Saal 1",
-      "fetchedAt": "2026-11-20T11:44:36.249Z",
-      "updatedAt": "2026-12-10T18:18:43.087Z"
-    },
-    {
-      "id": "artikel-ausstellung_grenzverschiebungen",
-      "title": "Ausstellung „Grenzverschiebungen\"",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-ausstellung_grenzverschiebungen-2026-12-11.html",
-      "startDate": "2026-12-11T10:00:00.000Z",
-      "location": "Galerie Bernau",
-      "fetchedAt": "2026-10-16T08:13:53.096Z",
-      "updatedAt": "2026-12-10T18:18:43.087Z"
-    },
-    {
-      "id": "artikel-atelier-ausstellung_grosse_petersburger_haengung",
-      "title": "Atelier-Ausstellung „Große Petersburger Hängung\"",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-atelier-ausstellung_grosse_petersburger_haengung-2026-12-11.html",
-      "startDate": "2026-12-11T10:00:00.000Z",
-      "location": "Atelier der Galerie Bernau",
-      "fetchedAt": "2026-12-10T18:18:43.087Z",
-      "updatedAt": "2026-12-10T18:18:43.087Z"
-    },
-    {
       "id": "artikel-von_eisenbahn_und_puppenstube_spielen_in_der_vergangenheit_eine_zeitreise_durch_das_kinderzimmer",
       "title": "Von Eisenbahn und Puppenstube, Spielen in der Vergangenheit, eine Zeitreise durch das Kinderzimmer",
       "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-von_eisenbahn_und_puppenstube_spielen_in_der_vergangenheit_eine_zeitreise_durch_das_kinderzimmer-2026-12-11.html",
       "startDate": "2026-12-11T11:00:00.000Z",
       "location": "Museum im Kantorhaus",
       "fetchedAt": "2026-11-28T11:51:24.279Z",
-      "updatedAt": "2026-12-10T18:18:43.087Z"
-    },
-    {
-      "id": "artikel-dauerausstellung_im_besucherzentrum_bernau",
-      "title": "Dauerausstellung im Besucherzentrum Bernau",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-dauerausstellung_im_besucherzentrum_bernau-2026-12-11.html",
-      "startDate": "2026-12-11T11:00:00.000Z",
-      "location": "UNESCO-Welterbe Bauhaus. Besucherzentrum Bernau",
-      "fetchedAt": "2026-05-05T17:21:19.746Z",
       "updatedAt": "2026-12-10T18:18:43.087Z"
     },
     {
@@ -4829,22 +4703,13 @@
       "updatedAt": "2026-12-10T18:18:43.087Z"
     },
     {
-      "id": "artikel-eisbahn_zum_bernauer_weihnachtsmarkt",
-      "title": "Eisbahn zum Bernauer Weihnachtsmarkt",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-eisbahn_zum_bernauer_weihnachtsmarkt-2026-12-11.html",
-      "startDate": "2026-12-11T14:00:00.000Z",
-      "location": "Marktplatz Bernau",
-      "fetchedAt": "2026-11-23T12:50:33.270Z",
-      "updatedAt": "2026-12-10T18:18:43.087Z"
-    },
-    {
-      "id": "artikel-bernauer_weihnachtsmarkt_2026",
-      "title": "Bernauer Weihnachtsmarkt 2026",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-bernauer_weihnachtsmarkt_2026-2026-12-11.html",
-      "startDate": "2026-12-11T14:00:00.000Z",
-      "location": "Bernauer Innenstadt",
-      "fetchedAt": "2026-12-05T12:00:41.524Z",
-      "updatedAt": "2026-12-10T18:18:43.087Z"
+      "id": "artikel-wolf_kahlen_museum_bernau_-_intermedia_arts_museum",
+      "title": "Wolf Kahlen Museum Bernau - Intermedia Arts Museum",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-wolf_kahlen_museum_bernau_-_intermedia_arts_museum-2026-12-11.html",
+      "startDate": "2026-12-11T15:00:00.000Z",
+      "location": "Wolf Kahlen Museum Bernau - Intermedia Arts Museum",
+      "fetchedAt": "2026-05-05T17:21:19.746Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
     },
     {
       "id": "artikel-jahresausklang_im_yellow",
@@ -4856,13 +4721,67 @@
       "updatedAt": "2026-12-10T18:18:43.087Z"
     },
     {
-      "id": "artikel-bernauer_lichterglanz",
-      "title": "Bernauer Lichterglanz",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-bernauer_lichterglanz-2026-12-11.html",
+      "id": "artikel-abgesagt_eine_rote_zipfelmuetze_cattu",
+      "title": "ABGESAGT: Eine rote Zipfelmütze – Cattu",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-abgesagt_eine_rote_zipfelmuetze_cattu-2026-12-11.html",
+      "startDate": "2026-12-11T15:30:00.000Z",
+      "location": "Neues Rathaus Bernau / Foyer",
+      "fetchedAt": "2026-12-11T19:39:50.356Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-weihnachtliche_gruesse_aus_arendelle",
+      "title": "Weihnachtliche Grüße aus Arendelle",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-weihnachtliche_gruesse_aus_arendelle-2026-12-11.html",
+      "startDate": "2026-12-11T15:30:00.000Z",
+      "location": "Neues Rathaus Bernau / Foyer",
+      "fetchedAt": "2026-12-11T19:39:50.356Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-kinderyoga_in_bernau",
+      "title": "KinderYoga in Bernau",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-kinderyoga_in_bernau-2026-12-11.html",
       "startDate": "2026-12-11T16:00:00.000Z",
-      "location": "Bernauer Innenstadt",
-      "fetchedAt": "2026-12-04T04:21:51.640Z",
-      "updatedAt": "2026-12-10T18:18:43.087Z"
+      "location": "Praxis Wohlklang",
+      "fetchedAt": "2026-09-11T09:53:03.379Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-hatha-yoga_mit_ayurvedischem_einfluss_fortgeschrittene",
+      "title": "Hatha-Yoga mit ayurvedischem Einfluss (Fortgeschrittene)",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-hatha-yoga_mit_ayurvedischem_einfluss_fortgeschrittene-2026-12-11.html",
+      "startDate": "2026-12-11T18:00:00.000Z",
+      "location": "Schule im Nibelungenviertel",
+      "fetchedAt": "2026-09-11T09:53:03.379Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-frakimas_bandprobe_cavakord",
+      "title": "FRAKIMAs Bandprobe CavaKord",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-frakimas_bandprobe_cavakord-2026-12-11.html",
+      "startDate": "2026-12-11T18:00:00.000Z",
+      "location": "Frakima Werkstatt",
+      "fetchedAt": "2026-09-11T09:53:03.379Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-kindertanz_standard_latein",
+      "title": "Kindertanz „Standard / Latein“",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-kindertanz_standard_latein-2026-12-11.html",
+      "startDate": "2026-12-11T18:00:00.000Z",
+      "location": "Tanzclub Bernau am Ofenhaus",
+      "fetchedAt": "2026-09-11T09:53:03.379Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-folksong-winterreisen_tobias_panwitz",
+      "title": "Folksong-Winterreisen – Tobias Panwitz",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-folksong-winterreisen_tobias_panwitz-2026-12-11.html",
+      "startDate": "2026-12-11T18:00:00.000Z",
+      "location": "Neues Rathaus Bernau / Foyer",
+      "fetchedAt": "2026-12-11T19:39:50.356Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
     },
     {
       "id": "artikel-weihnachtskonzert_mit_blue_lake_orchestra",
@@ -4872,6 +4791,186 @@
       "location": "Herz-Jesu-Kirche Bernau",
       "fetchedAt": "2026-12-10T18:18:43.087Z",
       "updatedAt": "2026-12-10T18:18:43.087Z"
+    },
+    {
+      "id": "artikel-weihnachtsbaumschlagen_im_bernauer_stadtforst",
+      "title": "Weihnachtsbaumschlagen im Bernauer Stadtforst",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-weihnachtsbaumschlagen_im_bernauer_stadtforst-2026-12-12.html",
+      "startDate": "2026-12-12T09:00:00.000Z",
+      "location": "Bernauer Stadtwald",
+      "fetchedAt": "2026-12-11T19:39:50.356Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-museum_im_henkerhaus",
+      "title": "Museum im Henkerhaus",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-museum_im_henkerhaus-2026-12-12.html",
+      "startDate": "2026-12-12T10:00:00.000Z",
+      "location": "Museum im Henkerhaus",
+      "fetchedAt": "2026-05-05T17:21:19.746Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-bernau_liest_ein_buch_ausstellung_schlaf_gut",
+      "title": "„Bernau liest ein Buch\" | Ausstellung „Schlaf gut“",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-bernau_liest_ein_buch_ausstellung_schlaf_gut-2026-12-12.html",
+      "startDate": "2026-12-12T10:00:00.000Z",
+      "location": "Treff 23, Saal 1",
+      "fetchedAt": "2026-11-20T11:44:36.249Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-ausstellung_grenzverschiebungen",
+      "title": "Ausstellung „Grenzverschiebungen\"",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-ausstellung_grenzverschiebungen-2026-12-12.html",
+      "startDate": "2026-12-12T10:00:00.000Z",
+      "location": "Galerie Bernau",
+      "fetchedAt": "2026-10-16T08:13:53.096Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-atelier-ausstellung_grosse_petersburger_haengung",
+      "title": "Atelier-Ausstellung „Große Petersburger Hängung\"",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-atelier-ausstellung_grosse_petersburger_haengung-2026-12-12.html",
+      "startDate": "2026-12-12T10:00:00.000Z",
+      "location": "Atelier der Galerie Bernau",
+      "fetchedAt": "2026-12-10T18:18:43.087Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-11_heimspieltag_des_hsv_bernauer_baeren_e_v",
+      "title": "11. Heimspieltag des HSV Bernauer Bären e.V.",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-11_heimspieltag_des_hsv_bernauer_baeren_e_v-2026-12-12.html",
+      "startDate": "2026-12-12T10:15:00.000Z",
+      "location": "Erich-Wünsch-Halle",
+      "fetchedAt": "2026-12-11T19:39:50.356Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-ausstellung_komm_rein_hier_kann_jeder_sein_eine_kunterbunte_ausstellung_der_robinsonschule",
+      "title": "Ausstellung „Komm rein, hier kann jeder sein – eine kunterbunte Ausstellung der Robinsonschule“",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-ausstellung_komm_rein_hier_kann_jeder_sein_eine_kunterbunte_ausstellung_der_robinsonschule-2026-12-12.html",
+      "startDate": "2026-12-12T11:00:00.000Z",
+      "location": "Galerie aNdereRSeitS",
+      "fetchedAt": "2026-10-16T08:13:53.096Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-dauerausstellung_im_besucherzentrum_bernau",
+      "title": "Dauerausstellung im Besucherzentrum Bernau",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-dauerausstellung_im_besucherzentrum_bernau-2026-12-12.html",
+      "startDate": "2026-12-12T11:00:00.000Z",
+      "location": "UNESCO-Welterbe Bauhaus. Besucherzentrum Bernau",
+      "fetchedAt": "2026-05-05T17:21:19.746Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-klassische_stadtfuehrung",
+      "title": "Klassische Stadtführung",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-klassische_stadtfuehrung-2026-12-12.html",
+      "startDate": "2026-12-12T11:30:00.000Z",
+      "location": "Tourist-Information Bernau",
+      "fetchedAt": "2026-09-18T08:17:33.091Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-fuehrung_durch_das_unesco-welterbe_bauhaus_in_bernau",
+      "title": "Führung durch das UNESCO-Welterbe Bauhaus in Bernau",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-fuehrung_durch_das_unesco-welterbe_bauhaus_in_bernau-2026-12-12.html",
+      "startDate": "2026-12-12T11:30:00.000Z",
+      "location": "UNESCO-Welterbe Bauhaus. Besucherzentrum Bernau",
+      "fetchedAt": "2026-09-11T09:53:03.379Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-jahresabschlussgala_2026_-_kids_show",
+      "title": "Jahresabschlussgala 2026 - KIDS Show",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-jahresabschlussgala_2026_-_kids_show-2026-12-12.html",
+      "startDate": "2026-12-12T13:00:00.000Z",
+      "location": "S-Arena Bernau",
+      "fetchedAt": "2026-12-11T19:39:50.356Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-eisbahn_zum_bernauer_weihnachtsmarkt",
+      "title": "Eisbahn zum Bernauer Weihnachtsmarkt",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-eisbahn_zum_bernauer_weihnachtsmarkt-2026-12-12.html",
+      "startDate": "2026-12-12T14:00:00.000Z",
+      "location": "Marktplatz Bernau",
+      "fetchedAt": "2026-11-23T12:50:33.270Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-bernauer_weihnachtsmarkt_2026",
+      "title": "Bernauer Weihnachtsmarkt 2026",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-bernauer_weihnachtsmarkt_2026-2026-12-12.html",
+      "startDate": "2026-12-12T14:00:00.000Z",
+      "location": "Bernauer Innenstadt",
+      "fetchedAt": "2026-12-05T12:00:41.524Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-seniorenweihnachtsfeier_in_birkenhoehe",
+      "title": "Seniorenweihnachtsfeier in Birkenhöhe",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-seniorenweihnachtsfeier_in_birkenhoehe-2026-12-12.html",
+      "startDate": "2026-12-12T15:00:00.000Z",
+      "location": "Gemeinschaftshaus Birkenhöhe",
+      "fetchedAt": "2026-12-11T19:39:50.356Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-bernauer_lichterglanz",
+      "title": "Bernauer Lichterglanz",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-bernauer_lichterglanz-2026-12-12.html",
+      "startDate": "2026-12-12T16:00:00.000Z",
+      "location": "Bernauer Innenstadt",
+      "fetchedAt": "2026-12-04T04:21:51.640Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-begleitveranstaltung_grenzverschiebungen",
+      "title": "Begleitveranstaltung „Grenzverschiebungen\"",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-begleitveranstaltung_grenzverschiebungen-2026-12-12.html",
+      "startDate": "2026-12-12T16:00:00.000Z",
+      "location": "Galerie Bernau",
+      "fetchedAt": "2026-12-11T19:39:50.356Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-nussknacker_und_maeusekoenig",
+      "title": "„Nussknacker und Mäusekönig\"",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-nussknacker_und_maeusekoenig-2026-12-12.html",
+      "startDate": "2026-12-12T16:00:00.000Z",
+      "location": "Feuerwehrhaustheater Börnicke",
+      "fetchedAt": "2026-12-11T19:39:50.356Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-fuehrung_im_glanz_der_geschichte",
+      "title": "Führung „Im Glanz der Geschichte\"",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-fuehrung_im_glanz_der_geschichte-2026-12-12.html",
+      "startDate": "2026-12-12T17:00:00.000Z",
+      "location": "Treffpunkt: Am Henkerhaus",
+      "fetchedAt": "2026-11-30T13:46:24.188Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-bernauer_beat_basar_2",
+      "title": "Bernauer Beat Basar #2",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-bernauer_beat_basar_2-2026-12-12.html",
+      "startDate": "2026-12-12T17:30:00.000Z",
+      "location": "Dosto",
+      "fetchedAt": "2026-12-11T19:39:50.356Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
+    },
+    {
+      "id": "artikel-jahresabschlussgala_2026_-_grand_show",
+      "title": "Jahresabschlussgala 2026 - GRAND Show",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-jahresabschlussgala_2026_-_grand_show-2026-12-12.html",
+      "startDate": "2026-12-12T17:30:00.000Z",
+      "location": "S-Arena Bernau",
+      "fetchedAt": "2026-12-11T19:39:50.356Z",
+      "updatedAt": "2026-12-11T19:39:50.356Z"
     }
   ]
 }

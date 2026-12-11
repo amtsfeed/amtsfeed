@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T18:24:07.783Z",
+  "updatedAt": "2026-12-11T19:44:44.682Z",
   "items": [
     {
       "id": "eisenhuettenstadt-event-2852-1820-1",
@@ -1441,14 +1441,6 @@
       "updatedAt": "2026-12-01T21:16:16.846Z"
     },
     {
-      "id": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
-      "title": "Veranstaltungen",
-      "url": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
-      "startDate": "2026-12-10T18:24:07.769Z",
-      "fetchedAt": "2026-05-06T08:35:22.874Z",
-      "updatedAt": "2026-12-10T18:24:07.769Z"
-    },
-    {
       "id": "eisenhuettenstadt-event-2852-1985-1",
       "title": "Weihnachtsmarkt",
       "url": "https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/Weihnachtsmarkt.php?ModID=11&amp;FID=2852.1985.1",
@@ -1456,6 +1448,14 @@
       "location": "Weihnachtsmarkt",
       "fetchedAt": "2026-11-15T11:04:07.786Z",
       "updatedAt": "2026-11-15T11:04:07.786Z"
+    },
+    {
+      "id": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
+      "title": "Veranstaltungen",
+      "url": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
+      "startDate": "2026-12-11T19:44:44.674Z",
+      "fetchedAt": "2026-05-06T08:35:22.874Z",
+      "updatedAt": "2026-12-11T19:44:44.674Z"
     },
     {
       "id": "eisenhuettenstadt-event-2852-1745-1",
@@ -1638,6 +1638,15 @@
       "startDate": "2026-12-26T00:00:00.000Z",
       "fetchedAt": "2026-12-10T18:24:07.769Z",
       "updatedAt": "2026-12-10T18:24:07.769Z"
+    },
+    {
+      "id": "eisenhuettenstadt-event-2852-2031-1",
+      "title": "Snowy und die Pinguin-Bande",
+      "url": "https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/Snowy-und-die-Pinguin-Bande.php?ModID=11&amp;FID=2852.2031.1",
+      "startDate": "2026-12-27T00:00:00.000Z",
+      "location": "Friedrich-Wolf-Theater",
+      "fetchedAt": "2026-12-11T19:44:44.674Z",
+      "updatedAt": "2026-12-11T19:44:44.674Z"
     }
   ]
 }

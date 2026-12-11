@@ -1407,16 +1407,6 @@ URL:https://www.scharmuetzelsee.de/event/melodien-unterm-tannenbaum-in-de
  r-alten-schulscheune
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-advents-maerchen-lunch-mit-film-im-freilich-am-see@am
- tsfeed.de
-DTSTAMP:20261116T113101Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Advents-Märchen-Lunch mit Film im Freilich am See
-URL:https://www.scharmuetzelsee.de/event/advents-maerchen-lunch-mit-film-
- im-freilich-am-see
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-advents-maerchen-lunch-mit-film-im-freilich-am-see-1@
  amtsfeed.de
 DTSTAMP:20261118T115223Z
@@ -1669,15 +1659,6 @@ URL:https://www.scharmuetzelsee.de/event/anna-mateur-feinde-im-theater-am
  -see
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
-DTSTAMP:20261210T182351Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
-URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
- ad-saarow
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-kaffeeverkostung-von-der-plantage-in-die-tasse@amtsfe
  ed.de
 DTSTAMP:20261207T133758Z
@@ -1705,6 +1686,15 @@ SUMMARY:Buchvorstellung - " Wendisch Rietz - Die Wiege des Tourismus am S
  charmützelsee"
 URL:https://www.scharmuetzelsee.de/event/buchvorstellung-wendisch-rietz-d
  ie-wiege-des-tourismus-am-scharmuetzelsee
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
+DTSTAMP:20261211T194431Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
+URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
+ ad-saarow
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-besuch-bei-muemmel-quieki-zur-adventszeit@amtsfeed.de
@@ -1753,6 +1743,24 @@ URL:https://www.scharmuetzelsee.de/event/zauberhafte-maerchenfuehrung-mit
  -den-gefaehrten-der-nacht
 END:VEVENT
 BEGIN:VEVENT
+UID:scharmuetzelsee-wein-trifft-kaese@amtsfeed.de
+DTSTAMP:20261211T194431Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Wein trifft Käse
+URL:https://www.scharmuetzelsee.de/event/wein-trifft-kaese
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-advents-maerchen-lunch-mit-film-im-freilich-am-see@am
+ tsfeed.de
+DTSTAMP:20261211T194431Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Advents-Märchen-Lunch mit Film im Freilich am See
+URL:https://www.scharmuetzelsee.de/event/advents-maerchen-lunch-mit-film-
+ im-freilich-am-see
+END:VEVENT
+BEGIN:VEVENT
 UID:scharmuetzelsee-eine-weihnachtsgeschichte-im-theater-am-see-bad-saaro
  w@amtsfeed.de
 DTSTAMP:20261124T135406Z
@@ -1761,6 +1769,16 @@ DTEND;VALUE=DATE:20261214
 SUMMARY:"Eine Weihnachtsgeschichte" - im Theater am See Bad Saarow
 URL:https://www.scharmuetzelsee.de/event/eine-weihnachtsgeschichte-im-the
  ater-am-see-bad-saarow
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-entdecke-bad-saarow-fuehrung-durch-den-kurort-am-sonn
+ tag@amtsfeed.de
+DTSTAMP:20261211T194431Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Entdecke Bad Saarow - Führung durch den Kurort am Sonntag
+URL:https://www.scharmuetzelsee.de/event/entdecke-bad-saarow-fuehrung-dur
+ ch-den-kurort-am-sonntag
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-klein-aber-fein-open-air-winter-edition-mit-thomas-li

@@ -2,7 +2,7 @@
   {
     "domain": "www.bernau.de",
     "baseUrl": "https://www.bernau.de",
-    "updatedAt": "2026-12-10T18:18:41.851Z",
+    "updatedAt": "2026-12-11T19:39:49.190Z",
     "content": "# www.robotstxt.org/\n\n# Allow crawling of all content\nUser-agent: *\nDisallow: /visioncontent/\n\n# D2\nUser-agent: SurveyBot\nDisallow: /\n\nUser-agent: WebsiteWiki\nDisallow: /\n\nUser-agent: ShopWiki\nDisallow: /\n\nUser-agent: Jakarta Commons-HttpClient\nDisallow: /\n\nUser-Agent: AboutUsBot \nDisallow: /\n\nUser-agent: Semager\nDisallow: /"
   }
 ]

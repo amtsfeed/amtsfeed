@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T18:18:31.458Z",
+  "updatedAt": "2026-12-11T19:39:40.171Z",
   "items": [
     {
       "id": "ahrensfelde-event-900004756",
@@ -1891,8 +1891,9 @@
       "url": "https://www.ahrensfelde.de/regional/veranstaltungen/ausfall-der-oeffentlichen-sitzung-des-ortsbeirates-blumberg-900004840-30601.html",
       "startDate": "2026-12-16T23:00:00Z",
       "location": "16356 Ahrensfelde, ehem. Stufensaal, Schloßstraße 7, OT Blumberg",
+      "description": "Zur Tagesordnung",
       "fetchedAt": "2026-05-06T13:00:21.959Z",
-      "updatedAt": "2026-12-10T18:18:35.376Z"
+      "updatedAt": "2026-12-11T19:39:43.802Z"
     },
     {
       "id": "ahrensfelde-event-900005025",
@@ -1954,8 +1955,9 @@
       "url": "https://www.ahrensfelde.de/regional/veranstaltungen/oeffentliche-sitzung-der-gemeindevertretung-ahrensfelde-900004841-30601.html",
       "startDate": "2026-12-21T16:00:00Z",
       "location": "16356 Ahrensfelde, Orts- und Gemeindezentrum Ahrensfelde, Lindenberger Straße 1 B, OT Ahrensfelde (Zugang über den Rathausplatz)",
+      "description": "Zur Tagesordnung",
       "fetchedAt": "2026-05-06T13:00:21.959Z",
-      "updatedAt": "2026-11-11T11:01:51.864Z"
+      "updatedAt": "2026-12-11T19:39:43.802Z"
     },
     {
       "id": "ahrensfelde-event-900005056",
@@ -1985,6 +1987,15 @@
       "location": "16356 Ahrensfelde, Orts- und Gemeindezentrum Ahrensfelde, Lindenberger Straße 1 B, OT Ahrensfelde (Zugang über den Rathausplatz)",
       "fetchedAt": "2026-11-11T11:01:51.864Z",
       "updatedAt": "2026-11-11T11:01:51.864Z"
+    },
+    {
+      "id": "ahrensfelde-event-900005154",
+      "title": "öffentliche Sitzung des Ortsbeirates Eiche",
+      "url": "https://www.ahrensfelde.de/regional/veranstaltungen/oeffentliche-sitzung-des-ortsbeirates-eiche-900005154-30601.html",
+      "startDate": "2027-01-13T18:00:00Z",
+      "location": "16356 Ahrensfelde, Gemeindezentrum Eiche, Ahrensfelder Chaussee 35, OT Eiche",
+      "fetchedAt": "2026-12-11T19:39:43.802Z",
+      "updatedAt": "2026-12-11T19:39:43.802Z"
     },
     {
       "id": "ahrensfelde-event-900005087",
@@ -2062,17 +2073,6 @@
       "description": "Beim Preisskat-Turnier können sich Freunde dieses Kartenspiels in fröhlicher Runde messen.",
       "fetchedAt": "2026-11-25T12:59:41.500Z",
       "updatedAt": "2026-11-25T12:59:41.500Z"
-    },
-    {
-      "id": "ahrensfelde-event-900005084",
-      "title": "Spaßbad Schwapp - Mit Anmeldung (ab 10)",
-      "url": "https://www.ahrensfelde.de/regional/veranstaltungen/spassbad-schwapp-mit-anmeldung-ab-10--900005084-30601.html",
-      "startDate": "2027-02-01T07:00:00Z",
-      "endDate": "2027-02-01T16:00:00Z",
-      "location": "Jugendclub Ahrensfelde, Lindenberger Straße 9, 16356 Ahrensfelde",
-      "description": "Wir starten unsere Winterferien mit einem actionreichen Tag im SCHWAPP Fürstenwalde. Dort erwarten uns jede Menge Wasser, Spaß und spannende Aktivitäten. Gemeinsam können wir schwimmen, rutschen und einen tollen Ferientag genießen.\nWebseite: https://www.schwapp.de/spassbad-erlebnisbad",
-      "fetchedAt": "2026-11-18T11:47:03.266Z",
-      "updatedAt": "2026-11-27T12:26:46.521Z"
     }
   ]
 }

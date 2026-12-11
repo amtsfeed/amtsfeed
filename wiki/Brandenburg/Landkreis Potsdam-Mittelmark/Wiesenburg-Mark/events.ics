@@ -1457,24 +1457,6 @@ URL:https://www.wiesenburgmark.de/veranstaltungen/3015395/2026/12/05/mit-
  der-schmalspurbahn-zum-nikolaus-2026-im-bahnhof-magdeburgerforth
 END:VEVENT
 BEGIN:VEVENT
-UID:wiesenburg-mark-event-2424341@amtsfeed.de
-DTSTAMP:20261204T042854Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Familiensprechzeiten / Elternberatung im Familienzentrum
-URL:https://www.wiesenburgmark.de/veranstaltungen/2424341/2026/12/10/fami
- liensprechzeiten-elternberatung-im-familienzentrum
-END:VEVENT
-BEGIN:VEVENT
-UID:wiesenburg-mark-event-2907844@amtsfeed.de
-DTSTAMP:20261204T042854Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Migrationsberatung im Familienzentrum
-URL:https://www.wiesenburgmark.de/veranstaltungen/2907844/2026/12/10/migr
- ationsberatung-im-familienzentrum
-END:VEVENT
-BEGIN:VEVENT
 UID:wiesenburg-mark-event-2384489@amtsfeed.de
 DTSTAMP:20261205T120735Z
 DTSTART;VALUE=DATE:20261211
@@ -1667,6 +1649,24 @@ DTEND;VALUE=DATE:20261217
 SUMMARY:DRK-Spielrunde - Kaffee und Kartenspiel für Senior:innen
 URL:https://www.wiesenburgmark.de/veranstaltungen/2907840/2026/12/16/drk-
  spielrunde-kaffee-und-kartenspiel-fuer-senior-innen
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-2424341@amtsfeed.de
+DTSTAMP:20261211T194552Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Familiensprechzeiten / Elternberatung im Familienzentrum
+URL:https://www.wiesenburgmark.de/veranstaltungen/2424341/2026/12/17/fami
+ liensprechzeiten-elternberatung-im-familienzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-2907844@amtsfeed.de
+DTSTAMP:20261211T194552Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Migrationsberatung im Familienzentrum
+URL:https://www.wiesenburgmark.de/veranstaltungen/2907844/2026/12/17/migr
+ ationsberatung-im-familienzentrum
 END:VEVENT
 BEGIN:VEVENT
 UID:wiesenburg-mark-event-2907847@amtsfeed.de

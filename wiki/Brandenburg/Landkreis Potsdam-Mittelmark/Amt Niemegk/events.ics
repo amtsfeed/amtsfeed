@@ -1078,4 +1078,14 @@ URL:https://amt-niemegk.de/events/bewegter-morgen/?occurrence=2026-12-17&
  #038\;time=1797498000
 LOCATION:Familienzentrum Niemegk
 END:VEVENT
+BEGIN:VEVENT
+UID:amt-niemegk-event-2026-12-19-2026-12-19@amtsfeed.de
+DTSTAMP:20261211T194512Z
+DTSTART:20261219T110000Z
+DTEND:20261220T000000Z
+SUMMARY:Gesundheitsvortrag – Der Darm\, die Sonne im Bauch
+URL:https://amt-niemegk.de/events/gesundheitsvortrag-der-darm-die-sonne-i
+ m-bauch/?occurrence=2026-12-19
+LOCATION:Naturpark Raben
+END:VEVENT
 END:VCALENDAR

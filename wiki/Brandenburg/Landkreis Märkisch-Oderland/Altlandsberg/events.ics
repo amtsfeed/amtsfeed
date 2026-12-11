@@ -727,21 +727,6 @@ DESCRIPTION:Parallel zum Altlandsberger Weihnachtsmarkt öffnet Ute Hein
 LOCATION:Atelier Ute Hein
 END:VEVENT
 BEGIN:VEVENT
-UID:2@amtsfeed.de
-DTSTAMP:20261207T133523Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Handpan Schnupper-Workshop für Anfänger
-URL:https://www.altlandsberg.de/leben-wohnen/kultur-freizeit/veranstaltun
- gen/handpan-schnupper-workshop-fuer-anfaenger-2/
-DESCRIPTION:Handpan entdecken – Klang erleben – selbst ausprobieren!D
- u hast die faszinierenden Klänge der Handpan gehört und möchtest das I
- nstrument selbst einmal ausprobieren? Dann ist dieser Schnupperworkshop g
- enau das Richtige für dich!In entspannter Atmosphäre bekommst du die M
- öglichkeit\, die Handpan ganz unverbindlich...
-LOCATION:Katja Baumheier
-END:VEVENT
-BEGIN:VEVENT
 UID:5@amtsfeed.de
 DTSTAMP:20261207T133536Z
 DTSTART;VALUE=DATE:20261212
@@ -791,6 +776,18 @@ DESCRIPTION:Der Freundeskreis Stadtkirche Altlandsberg veranstaltet auch
  u Gast. Ab 15 Uhr erwartet duie Gäste Kaffee\, Kuchen und Schmalzstullen
  .
 LOCATION:Stadtkirche Altlandsberg
+END:VEVENT
+BEGIN:VEVENT
+UID:2@amtsfeed.de
+DTSTAMP:20261211T194232Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Adventssingen bei der SG 47 Bruchmühle
+URL:https://www.altlandsberg.de/leben-wohnen/kultur-freizeit/veranstaltun
+ gen/adventssingen-bei-der-sg-47-bruchmuehle-2/
+DESCRIPTION:Singt mit uns Weihnachtslieder auf dem Sportplatz Bruchmühle
+ .Bitte Plakate beachten.
+LOCATION:Sportplatz Bruchmühle
 END:VEVENT
 BEGIN:VEVENT
 UID:3@amtsfeed.de

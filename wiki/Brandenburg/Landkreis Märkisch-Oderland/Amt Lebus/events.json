@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T18:21:52.472Z",
+  "updatedAt": "2026-12-11T19:42:49.847Z",
   "items": [
     {
       "id": "2846347",
@@ -1473,16 +1473,6 @@
       "updatedAt": "2026-11-27T12:29:59.687Z"
     },
     {
-      "id": "2538590",
-      "title": "Tischtennis",
-      "url": "https://www.amt-lebus.de/veranstaltungen/2538590/2026/12/10/tischtennis",
-      "startDate": "2026-12-10T00:00:00.000Z",
-      "location": "Podelzig",
-      "description": "Mehrzweckhalle Podelzig",
-      "fetchedAt": "2026-05-05T14:58:26.635Z",
-      "updatedAt": "2026-12-04T04:25:27.801Z"
-    },
-    {
       "id": "2957512",
       "title": "Seniorennachmittag - Gedanken zum Advent",
       "url": "https://www.amt-lebus.de/veranstaltungen/2957512/2026/12/10/seniorennachmittag-gedanken-zum-advent",
@@ -1547,6 +1537,25 @@
       "description": "Bezaubernde Windlichter, Lichterbäumchen, Schneemänner und noch viel Schönes mehr... Genießen Sie die Vorweihnachtszeit in unserer gemütlichen Töpferwerkstatt, am 21./22.11. 26 sowie an allen darauffolgenden Adventwochenenden, immer von 11-17.00 ...",
       "fetchedAt": "2026-11-26T12:43:41.643Z",
       "updatedAt": "2026-11-26T12:43:41.643Z"
+    },
+    {
+      "id": "3027740",
+      "title": "Kleiner Weihnachtsmarkt bei Mehrgenerationstreff Lebus",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3027740/2026/12/12/kleiner-weihnachtsmarkt-bei-mehrgenerationstreff-lebus",
+      "startDate": "2026-12-12T00:00:00.000Z",
+      "location": "Vereinscafé \"Mehrgenerationstreff Wir für Lebus e.V\"",
+      "fetchedAt": "2026-12-11T19:42:49.835Z",
+      "updatedAt": "2026-12-11T19:42:49.835Z"
+    },
+    {
+      "id": "3027726",
+      "title": "Podelziger Krimi-Tour",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3027726/2026/12/12/podelziger-krimi-tour",
+      "startDate": "2026-12-12T00:00:00.000Z",
+      "location": "Podelzig",
+      "description": "Ein kurzweiliger und unterhaltsamer Abend mit spannenden Kriminalfällen aus und um Podelzig mit Uwe Bräuning. Kontakt: Thomas Mix und Uwe Bräuning",
+      "fetchedAt": "2026-12-11T19:42:49.835Z",
+      "updatedAt": "2026-12-11T19:42:49.835Z"
     },
     {
       "id": "2957514",
@@ -1636,6 +1645,16 @@
       "updatedAt": "2026-12-10T18:21:52.457Z"
     },
     {
+      "id": "2538590",
+      "title": "Tischtennis",
+      "url": "https://www.amt-lebus.de/veranstaltungen/2538590/2026/12/17/tischtennis",
+      "startDate": "2026-12-17T00:00:00.000Z",
+      "location": "Podelzig",
+      "description": "Mehrzweckhalle Podelzig",
+      "fetchedAt": "2026-05-05T14:58:26.635Z",
+      "updatedAt": "2026-12-11T19:42:49.835Z"
+    },
+    {
       "id": "3011942",
       "title": "Weihnachtszauber für unsere Tiere im Haustiergarten",
       "url": "https://www.amt-lebus.de/veranstaltungen/3011942/2026/12/19/weihnachtszauber-fuer-unsere-tiere-im-haustiergarten",
@@ -1664,6 +1683,15 @@
       "updatedAt": "2026-11-26T12:43:41.643Z"
     },
     {
+      "id": "3027741",
+      "title": "Einladung zur gemeinsamen Weihnachtsbäckerei",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3027741/2026/12/19/einladung-zur-gemeinsamen-weihnachtsbaeckerei",
+      "startDate": "2026-12-19T00:00:00.000Z",
+      "location": "Döbberin",
+      "fetchedAt": "2026-12-11T19:42:49.835Z",
+      "updatedAt": "2026-12-11T19:42:49.835Z"
+    },
+    {
       "id": "2993135",
       "title": "Weihnachtsmarkt in Wulkow",
       "url": "https://www.amt-lebus.de/veranstaltungen/2993135/2026/12/20/weihnachtsmarkt-in-wulkow",
@@ -1690,6 +1718,24 @@
       "location": "Kulturhaus Alt Zeschdorf",
       "fetchedAt": "2026-12-05T12:04:28.341Z",
       "updatedAt": "2026-12-05T12:04:28.341Z"
+    },
+    {
+      "id": "3027743",
+      "title": "Offener Adventskalender SPW Reitwein",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3027743/2026/12/22/offener-adventskalender-spw-reitwein",
+      "startDate": "2026-12-22T00:00:00.000Z",
+      "location": "Gemeinde Reitwein",
+      "fetchedAt": "2026-12-11T19:42:49.835Z",
+      "updatedAt": "2026-12-11T19:42:49.835Z"
+    },
+    {
+      "id": "3027728",
+      "title": "Weihnachtsfeuer in Podelzig",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3027728/2026/12/23/weihnachtsfeuer-in-podelzig",
+      "startDate": "2026-12-23T00:00:00.000Z",
+      "location": "Podelzig",
+      "fetchedAt": "2026-12-11T19:42:49.835Z",
+      "updatedAt": "2026-12-11T19:42:49.835Z"
     },
     {
       "id": "2993152",

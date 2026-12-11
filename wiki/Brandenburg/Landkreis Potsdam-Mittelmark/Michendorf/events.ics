@@ -1958,24 +1958,6 @@ URL:https://www.michendorf.de/veranstaltungen/3024123/2026/12/08/rathaus-
  unterwegs-in-stuecken
 END:VEVENT
 BEGIN:VEVENT
-UID:michendorf-event-2959533@amtsfeed.de
-DTSTAMP:20261204T042826Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Jugendclub "MICHECK" geöffnet
-URL:https://www.michendorf.de/veranstaltungen/2959533/2026/12/10/jugendcl
- ub-micheck-geoeffnet
-END:VEVENT
-BEGIN:VEVENT
-UID:michendorf-event-2986753@amtsfeed.de
-DTSTAMP:20261204T042826Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Einkaufshilfe - gemeinsam Lieferapp einrichten
-URL:https://www.michendorf.de/veranstaltungen/2986753/2026/12/10/einkaufs
- hilfe-gemeinsam-lieferapp-einrichten
-END:VEVENT
-BEGIN:VEVENT
 UID:michendorf-event-3001697@amtsfeed.de
 DTSTAMP:20261110T112405Z
 DTSTART;VALUE=DATE:20261210
@@ -2100,6 +2082,24 @@ DTEND;VALUE=DATE:20261217
 SUMMARY:Filmclub: Der Buchspazierer
 URL:https://www.michendorf.de/veranstaltungen/3006919/2026/12/16/filmclub
  -der-buchspazierer
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-2959533@amtsfeed.de
+DTSTAMP:20261211T194526Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Jugendclub "MICHECK" geöffnet
+URL:https://www.michendorf.de/veranstaltungen/2959533/2026/12/17/jugendcl
+ ub-micheck-geoeffnet
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-2986753@amtsfeed.de
+DTSTAMP:20261211T194526Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Einkaufshilfe - gemeinsam Lieferapp einrichten
+URL:https://www.michendorf.de/veranstaltungen/2986753/2026/12/17/einkaufs
+ hilfe-gemeinsam-lieferapp-einrichten
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-3009213@amtsfeed.de

@@ -1321,15 +1321,6 @@ URL:https://www.amt-schradenland.de/veranstaltungen/3021634/2026/12/09/se
  niorennachmittag-gemeinsam-statt-einsam-in-grossthiemig
 END:VEVENT
 BEGIN:VEVENT
-UID:2897451@amtsfeed.de
-DTSTAMP:20261204T042253Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Krabbelgruppe Kita Gröden
-URL:https://www.amt-schradenland.de/veranstaltungen/2897451/2026/12/10/kr
- abbelgruppe-kita-groeden
-END:VEVENT
-BEGIN:VEVENT
 UID:3021638@amtsfeed.de
 DTSTAMP:20261205T120142Z
 DTSTART;VALUE=DATE:20261212
@@ -1391,6 +1382,15 @@ DTEND;VALUE=DATE:20261217
 SUMMARY:Vorlese-Nachmittag für Kinder
 URL:https://www.amt-schradenland.de/veranstaltungen/3021640/2026/12/16/vo
  rlese-nachmittag-fuer-kinder
+END:VEVENT
+BEGIN:VEVENT
+UID:2897451@amtsfeed.de
+DTSTAMP:20261211T194051Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Krabbelgruppe Kita Gröden
+URL:https://www.amt-schradenland.de/veranstaltungen/2897451/2026/12/17/kr
+ abbelgruppe-kita-groeden
 END:VEVENT
 BEGIN:VEVENT
 UID:3015131@amtsfeed.de

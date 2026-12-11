@@ -1789,15 +1789,6 @@ URL:https://www.calau.de/veranstaltungen/3011992/2026/12/09/infoveranstal
  tung-weiterbildung-zum-w³lotsen-online
 END:VEVENT
 BEGIN:VEVENT
-UID:calau-event-2290342@amtsfeed.de
-DTSTAMP:20261209T165523Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:10.12.2026   Calauer Wochenmarkt
-URL:https://www.calau.de/veranstaltungen/2290342/2026/12/10/calauer-woche
- nmarkt
-END:VEVENT
-BEGIN:VEVENT
 UID:calau-event-2885237@amtsfeed.de
 DTSTAMP:20260531T184201Z
 DTSTART;VALUE=DATE:20261210
@@ -1842,22 +1833,49 @@ SUMMARY:11.12.2026   SpieleABEND
 URL:https://www.calau.de/veranstaltungen/2858230/2026/12/11/spieleabend
 END:VEVENT
 BEGIN:VEVENT
+UID:calau-event-3027476@amtsfeed.de
+DTSTAMP:20261211T194412Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:12.12.2026   Kochzauber für Kids / Wir machen Pizza
+URL:https://www.calau.de/veranstaltungen/3027476/2026/12/12/kochzauber-fu
+ er-kids-wir-machen-pizza
+END:VEVENT
+BEGIN:VEVENT
 UID:calau-event-2837183@amtsfeed.de
-DTSTAMP:20261028T094941Z
+DTSTAMP:20261211T194412Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:Weihnachtsmarkt
+SUMMARY:13.12.2026   Weihnachtsmarkt
 URL:https://www.calau.de/veranstaltungen/2837183/2026/12/13/weihnachtsmar
  kt
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-3023467@amtsfeed.de
-DTSTAMP:20261207T133737Z
+DTSTAMP:20261211T194412Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:Adventsmarkt in Reuden bei Calau
+SUMMARY:13.12.2026   Adventsmarkt in Reuden bei Calau
 URL:https://www.calau.de/veranstaltungen/3023467/2026/12/13/adventsmarkt-
  in-reuden-bei-calau
+END:VEVENT
+BEGIN:VEVENT
+UID:calau-event-3027477@amtsfeed.de
+DTSTAMP:20261211T194412Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:14.12.2026   Workshop für Mamas: "Zurück in Deine Kraft"
+URL:https://www.calau.de/veranstaltungen/3027477/2026/12/14/workshop-fuer
+ -mamas-zurueck-in-deine-kraft
+END:VEVENT
+BEGIN:VEVENT
+UID:calau-event-2290342@amtsfeed.de
+DTSTAMP:20261211T194412Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Calauer Wochenmarkt
+URL:https://www.calau.de/veranstaltungen/2290342/2026/12/15/calauer-woche
+ nmarkt
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-3011753@amtsfeed.de
@@ -1895,6 +1913,15 @@ URL:https://www.calau.de/veranstaltungen/3011754/2026/12/17/adventshuette
  -calau-handballverein-calau-e.v
 END:VEVENT
 BEGIN:VEVENT
+UID:calau-event-3027479@amtsfeed.de
+DTSTAMP:20261211T194412Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:"Gemeinsam statt einsam" Mittagessen kochen für Senioren
+URL:https://www.calau.de/veranstaltungen/3027479/2026/12/18/gemeinsam-sta
+ tt-einsam-mittagessen-kochen-fuer-senioren
+END:VEVENT
+BEGIN:VEVENT
 UID:calau-event-2982873@amtsfeed.de
 DTSTAMP:20261028T094941Z
 DTSTART;VALUE=DATE:20261220
@@ -1903,6 +1930,15 @@ SUMMARY:Das Amateurtheater "Die Calauer" präsentiert "Das tapfere Schnei
  derlein"
 URL:https://www.calau.de/veranstaltungen/2982873/2026/12/20/das-amateurth
  eater-die-calauer-praesentiert-das-tapfere-schneiderlein
+END:VEVENT
+BEGIN:VEVENT
+UID:calau-event-3027480@amtsfeed.de
+DTSTAMP:20261211T194412Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Weihnachtsfrühstück für Seniorinnen und Senioren
+URL:https://www.calau.de/veranstaltungen/3027480/2026/12/22/weihnachtsfru
+ ehstueck-fuer-seniorinnen-und-senioren
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-2851882@amtsfeed.de

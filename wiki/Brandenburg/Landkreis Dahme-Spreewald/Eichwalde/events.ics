@@ -507,6 +507,14 @@ SUMMARY:Eichwalder Adventsmarkt
 URL:https://www.eichwalde.de/kalender/eichwalder-adventsmarkt-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:eichwalde-event-20022@amtsfeed.de
+DTSTAMP:20261211T194014Z
+DTSTART:20261212T140000Z
+DTEND:20261212T153000Z
+SUMMARY:Adventskonzert in St. Antonius
+URL:https://www.eichwalde.de/kalender/adventskonzert-in-st-antonius/
+END:VEVENT
+BEGIN:VEVENT
 UID:eichwalde-event-19738@amtsfeed.de
 DTSTAMP:20261104T105926Z
 DTSTART:20261213T130000Z
@@ -514,6 +522,14 @@ DTEND:20261213T180000Z
 SUMMARY:Weihnachtsmarkt in der Sportkirche
 URL:https://www.eichwalde.de/kalender/weihnachtsmarkt-in-der-sportkirche-
  2/
+END:VEVENT
+BEGIN:VEVENT
+UID:eichwalde-event-20019@amtsfeed.de
+DTSTAMP:20261211T194014Z
+DTSTART:20261219T180000Z
+DTEND:20261219T193000Z
+SUMMARY:vorweihnachtliches Orgelkonzert
+URL:https://www.eichwalde.de/kalender/vorweihnachtliches-orgelkonzert/
 END:VEVENT
 BEGIN:VEVENT
 UID:eichwalde-event-18312@amtsfeed.de

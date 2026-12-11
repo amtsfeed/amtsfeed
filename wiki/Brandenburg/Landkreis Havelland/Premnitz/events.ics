@@ -20480,6 +20480,15 @@ URL:https://www.premnitz.de/veranstaltungen/3026584/2026/12/13/grillen-am
  -3.-advent-in-moegelin
 END:VEVENT
 BEGIN:VEVENT
+UID:premnitz-event-3027561-20261213@amtsfeed.de
+DTSTAMP:20261211T194146Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Besinnliche Musik zur Advents- und Weihnachtszeit
+URL:https://www.premnitz.de/veranstaltungen/3027561/2026/12/13/besinnlich
+ e-musik-zur-advents-und-weihnachtszeit
+END:VEVENT
+BEGIN:VEVENT
 UID:premnitz-event-2999023-20261214@amtsfeed.de
 DTSTAMP:20261114T103159Z
 DTSTART;VALUE=DATE:20261214
@@ -22218,5 +22227,14 @@ DTEND;VALUE=DATE:20270111
 SUMMARY:&raquo\;Bilderbuch Falkensee&laquo\; - Fotografien und Postkarten
 URL:https://www.premnitz.de/veranstaltungen/3018163/2027/01/10/bilderbuch
  -falkensee-fotografien-und-postkarten
+END:VEVENT
+BEGIN:VEVENT
+UID:premnitz-event-3012908-20270111@amtsfeed.de
+DTSTAMP:20261211T194146Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Pilates im Capuvita - Kraft\, Beweglichkeit und Wohlbefinden
+URL:https://www.premnitz.de/veranstaltungen/3012908/2027/01/11/pilates-im
+ -capuvita-kraft-beweglichkeit-und-wohlbefinden
 END:VEVENT
 END:VCALENDAR

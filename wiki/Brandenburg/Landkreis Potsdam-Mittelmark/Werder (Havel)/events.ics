@@ -7680,25 +7680,6 @@ URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
 LOCATION:Stadtgalerie KUNST-GESCHOSS
 END:VEVENT
 BEGIN:VEVENT
-UID:werder-havel-event-99244390@amtsfeed.de
-DTSTAMP:20261210T182515Z
-DTSTART:20261210T182515Z
-SUMMARY:"Vom Klang der Märchen" Erzählnachmittag
-URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
- taltungskalender/veranstaltungsinformationen/?eventid=99244390
-LOCATION:Stadtbibliothek Werder (Havel)
-END:VEVENT
-BEGIN:VEVENT
-UID:werder-havel-event-99241189@amtsfeed.de
-DTSTAMP:20261210T182515Z
-DTSTART:20261210T182515Z
-SUMMARY:Eine etwas andere Weihnachtsgeschichte – Ein Hörspielkonzert m
- it Berlin Vokal
-URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
- taltungskalender/veranstaltungsinformationen/?eventid=99241189
-LOCATION:Katholische Kirche Maria Meeresstern
-END:VEVENT
-BEGIN:VEVENT
 UID:werder-havel-event-99234804@amtsfeed.de
 DTSTAMP:20261105T110844Z
 DTSTART:20261211T190000Z
@@ -7709,9 +7690,28 @@ URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
 LOCATION:Katholische Kirche Maria Meeresstern
 END:VEVENT
 BEGIN:VEVENT
+UID:werder-havel-event-99244390@amtsfeed.de
+DTSTAMP:20261211T194551Z
+DTSTART:20261211T194551Z
+SUMMARY:"Vom Klang der Märchen" Erzählnachmittag
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99244390
+LOCATION:Stadtbibliothek Werder (Havel)
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-havel-event-99241189@amtsfeed.de
+DTSTAMP:20261211T194551Z
+DTSTART:20261211T194551Z
+SUMMARY:Eine etwas andere Weihnachtsgeschichte – Ein Hörspielkonzert m
+ it Berlin Vokal
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99241189
+LOCATION:Katholische Kirche Maria Meeresstern
+END:VEVENT
+BEGIN:VEVENT
 UID:werder-havel-event-99116401@amtsfeed.de
-DTSTAMP:20260911T111348Z
-DTSTART:20261212T130000Z
+DTSTAMP:20261211T194551Z
+DTSTART:20261211T194551Z
 SUMMARY:Weihnachtsfeier & Markt auf dem Reiterhof Leest
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99116401
@@ -7719,8 +7719,8 @@ LOCATION:Pferdesportverein Töplitz e.V. - Reiterhof Leest
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99240689@amtsfeed.de
-DTSTAMP:20261126T124656Z
-DTSTART:20261212T130000Z
+DTSTAMP:20261211T194551Z
+DTSTART:20261211T194551Z
 SUMMARY:Helge Warme - glasklar
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99240689
@@ -7728,12 +7728,21 @@ LOCATION:Stadtgalerie KUNST-GESCHOSS
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99945472@amtsfeed.de
-DTSTAMP:20261125T130645Z
-DTSTART:20261212T150000Z
+DTSTAMP:20261211T194551Z
+DTSTART:20261211T194551Z
 SUMMARY:Plauderei zur Weihnachts- und Winterzeit im alten Werder
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99945472
 LOCATION:Café & Brasserie Hagemeister
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-havel-event-99228350@amtsfeed.de
+DTSTAMP:20261211T194551Z
+DTSTART:20261211T194551Z
+SUMMARY:Charles Dickens' Weihnachtsgeschichte
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99228350
+LOCATION:Theater Comedie Soleil
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99234775@amtsfeed.de
@@ -7743,15 +7752,6 @@ SUMMARY:Friendsmas Dinner and Dance
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99234775
 LOCATION:Restaurant Filterhaus
-END:VEVENT
-BEGIN:VEVENT
-UID:werder-havel-event-99228350@amtsfeed.de
-DTSTAMP:20261007T103009Z
-DTSTART:20261212T193000Z
-SUMMARY:Charles Dickens' Weihnachtsgeschichte
-URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
- taltungskalender/veranstaltungsinformationen/?eventid=99228350
-LOCATION:Theater Comedie Soleil
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99127917@amtsfeed.de

@@ -6568,6 +6568,15 @@ URL:https://www.falkensee.de/veranstaltungen/3020700/2027/01/23/konzert-m
  it-dave-goodman
 END:VEVENT
 BEGIN:VEVENT
+UID:falkensee-event-3027617-20270124@amtsfeed.de
+DTSTAMP:20261211T194116Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Musikalisch-literarische Veranstaltung
+URL:https://www.falkensee.de/veranstaltungen/3027617/2027/01/24/musikalis
+ ch-literarische-veranstaltung
+END:VEVENT
+BEGIN:VEVENT
 UID:falkensee-event-2526982-20270125@amtsfeed.de
 DTSTAMP:20261028T094512Z
 DTSTART;VALUE=DATE:20270125
@@ -7385,12 +7394,13 @@ URL:https://www.falkensee.de/veranstaltungen/3014982/2027/03/20/fuehrung-
 END:VEVENT
 BEGIN:VEVENT
 UID:falkensee-event-3014983-20270320@amtsfeed.de
-DTSTAMP:20261126T124120Z
+DTSTAMP:20261211T194116Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-SUMMARY:Bilderschau &bdquo\;Bilderbuch Falkensee &ndash\; digital&ldquo\;
+SUMMARY:Bilderschau &bdquo\;Bilderbuch Falkensee&ldquo\; - Fotografien un
+ d Postkarten
 URL:https://www.falkensee.de/veranstaltungen/3014983/2027/03/20/bildersch
- au-bilderbuch-falkensee--digital
+ au-bilderbuch-falkensee-fotografien-und-postkarten
 END:VEVENT
 BEGIN:VEVENT
 UID:falkensee-event-2188424-20270323@amtsfeed.de

@@ -651,15 +651,6 @@ URL:https://www.lauchhammer.de/veranstaltungen/3015357/2026/12/09/blutspe
  nde-aktion-im-dezember
 END:VEVENT
 BEGIN:VEVENT
-UID:lauchhammer-event-2124494@amtsfeed.de
-DTSTAMP:20261204T042659Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Behinderten- und Seniorenberatung
-URL:https://www.lauchhammer.de/veranstaltungen/2124494/2026/12/10/behinde
- rten-und-seniorenberatung
-END:VEVENT
-BEGIN:VEVENT
 UID:lauchhammer-event-2873286@amtsfeed.de
 DTSTAMP:20261028T094944Z
 DTSTART;VALUE=DATE:20261210
@@ -730,6 +721,15 @@ DTEND;VALUE=DATE:20261217
 SUMMARY:Gruppentreffen Selbsthilfegruppe Long - Post - Covid Lauchhammer
 URL:https://www.lauchhammer.de/veranstaltungen/2558944/2026/12/16/gruppen
  treffen-selbsthilfegruppe-long-post-covid-lauchhammer
+END:VEVENT
+BEGIN:VEVENT
+UID:lauchhammer-event-2124494@amtsfeed.de
+DTSTAMP:20261211T194415Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Behinderten- und Seniorenberatung
+URL:https://www.lauchhammer.de/veranstaltungen/2124494/2026/12/17/behinde
+ rten-und-seniorenberatung
 END:VEVENT
 BEGIN:VEVENT
 UID:lauchhammer-event-2398220@amtsfeed.de

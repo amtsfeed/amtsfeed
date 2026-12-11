@@ -5907,6 +5907,15 @@ URL:https://www.gransee.de/event/stadtverordnetenversammlung-der-stadt-gr
 LOCATION:Saal der Amtsverwaltung\, Gransee
 END:VEVENT
 BEGIN:VEVENT
+UID:gransee-event-27284@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART:20270320T090000Z
+DTEND:20270320T120000Z
+SUMMARY:Dorfputz Menz
+URL:https://www.gransee.de/event/dorfputz-menz-2/
+LOCATION:Friedensplatz Menz
+END:VEVENT
+BEGIN:VEVENT
 UID:gransee-event-27242@amtsfeed.de
 DTSTAMP:20261210T182229Z
 DTSTART:20270320T193000Z
@@ -6005,6 +6014,15 @@ LOCATION:Umweltbahnhof Dannenwalde e. V. (UBD e. V.)\, Gransee\, OT Danne
  nwalde
 END:VEVENT
 BEGIN:VEVENT
+UID:gransee-event-27245@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART:20270412T100000Z
+DTEND:20270412T120000Z
+SUMMARY:Demenz Angehörigengruppe Gransee
+URL:https://www.gransee.de/event/demenz-angehoerigengruppe-gransee/
+LOCATION:Bahnhofsgebäude Gransee Bahnhofstraße 3\, 16775 Gransee
+END:VEVENT
+BEGIN:VEVENT
 UID:gransee-event-27009@amtsfeed.de
 DTSTAMP:20261123T125530Z
 DTSTART:20270412T154500Z
@@ -6098,6 +6116,15 @@ LOCATION:Umweltbahnhof Dannenwalde e. V. (UBD e. V.)\, Gransee\, OT Danne
  nwalde
 END:VEVENT
 BEGIN:VEVENT
+UID:gransee-event-27247@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART:20270426T100000Z
+DTEND:20270426T120000Z
+SUMMARY:Demenz Angehörigengruppe Gransee
+URL:https://www.gransee.de/event/demenz-angehoerigengruppe-gransee-2/
+LOCATION:Bahnhofsgebäude Gransee Bahnhofstraße 3\, 16775 Gransee
+END:VEVENT
+BEGIN:VEVENT
 UID:gransee-event-27013@amtsfeed.de
 DTSTAMP:20261123T125530Z
 DTSTART:20270426T154500Z
@@ -6156,6 +6183,16 @@ DTEND:20270503T180000Z
 SUMMARY:Volleyball
 URL:https://www.gransee.de/event/volleyball-23/
 LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27249@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART:20270510T100000Z
+DTEND:20270510T120000Z
+SUMMARY:Demenz Angehörigengruppe Gransee / JEDEN 2. MONTAG IM MONAT
+URL:https://www.gransee.de/event/demenz-angehoerigengruppe-gransee-jeden-
+ 2-montag-im-monat-7/
+LOCATION:Bahnhofsgebäude Gransee Bahnhofstraße 3\, 16775 Gransee
 END:VEVENT
 BEGIN:VEVENT
 UID:gransee-event-27025@amtsfeed.de
@@ -6239,6 +6276,16 @@ SUMMARY:„Festgottesdienst am Globsow-See anlässlich 275 Jahre Wiederbe
 URL:https://www.gransee.de/event/festgottesdienst-am-globsow-see-anlaessl
  ich-275-jahre-wiederbesiedlung-von-altglobsow/
 LOCATION:Altglobsow\, OT Altglobsow
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27251@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART:20270524T100000Z
+DTEND:20270524T120000Z
+SUMMARY:Demenz Angehörigengruppe Gransee / JEDEN 2. MONTAG IM MONAT
+URL:https://www.gransee.de/event/demenz-angehoerigengruppe-gransee-jeden-
+ 2-montag-im-monat-8/
+LOCATION:Bahnhofsgebäude Gransee Bahnhofstraße 3\, 16775 Gransee
 END:VEVENT
 BEGIN:VEVENT
 UID:gransee-event-27029@amtsfeed.de
@@ -6444,6 +6491,16 @@ LOCATION:Umweltbahnhof Dannenwalde e. V. (UBD e. V.)\, Gransee\, OT Danne
  nwalde
 END:VEVENT
 BEGIN:VEVENT
+UID:gransee-event-27253@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART:20270614T100000Z
+DTEND:20270614T120000Z
+SUMMARY:Demenz Angehörigengruppe Gransee / JEDEN 2. MONTAG IM MONAT
+URL:https://www.gransee.de/event/demenz-angehoerigengruppe-gransee-jeden-
+ 2-montag-im-monat-9/
+LOCATION:Bahnhofsgebäude Gransee Bahnhofstraße 3\, 16775 Gransee
+END:VEVENT
+BEGIN:VEVENT
 UID:gransee-event-27045@amtsfeed.de
 DTSTAMP:20261123T125530Z
 DTSTART:20270614T154500Z
@@ -6518,6 +6575,43 @@ URL:https://www.gransee.de/event/volleyball-29/
 LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
 END:VEVENT
 BEGIN:VEVENT
+UID:gransee-event-27286@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Waldfest Menz
+URL:https://www.gransee.de/event/waldfest-menz-2/
+LOCATION:Menz
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27288@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Waldfest Menz
+URL:https://www.gransee.de/event/waldfest-menz-3/
+LOCATION:Menz
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27290@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:Waldfest Menz
+URL:https://www.gransee.de/event/waldfest-menz-4/
+LOCATION:Menz
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27255@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART:20270628T100000Z
+DTEND:20270628T120000Z
+SUMMARY:Demenz Angehörigengruppe Gransee / JEDEN 2. MONTAG IM MONAT
+URL:https://www.gransee.de/event/demenz-angehoerigengruppe-gransee-jeden-
+ 2-montag-im-monat-10/
+LOCATION:Bahnhofsgebäude Gransee Bahnhofstraße 3\, 16775 Gransee
+END:VEVENT
+BEGIN:VEVENT
 UID:gransee-event-27065@amtsfeed.de
 DTSTAMP:20261123T125530Z
 DTSTART:20270628T154500Z
@@ -6563,6 +6657,16 @@ URL:https://www.gransee.de/event/150-jahre-nordbahn-berlin-neubrandenburg
  /
 LOCATION:Umweltbahnhof Dannenwalde e. V. (UBD e. V.)\, Gransee\, OT Danne
  nwalde
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27257@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART:20270712T100000Z
+DTEND:20270712T120000Z
+SUMMARY:Demenz Angehörigengruppe Gransee / JEDEN 2. MONTAG IM MONAT
+URL:https://www.gransee.de/event/demenz-angehoerigengruppe-gransee-jeden-
+ 2-montag-im-monat-11/
+LOCATION:Bahnhofsgebäude Gransee Bahnhofstraße 3\, 16775 Gransee
 END:VEVENT
 BEGIN:VEVENT
 UID:gransee-event-27067@amtsfeed.de
@@ -6620,6 +6724,16 @@ URL:https://www.gransee.de/event/volleyball-31/
 LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
 END:VEVENT
 BEGIN:VEVENT
+UID:gransee-event-27259@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART:20270726T100000Z
+DTEND:20270726T120000Z
+SUMMARY:Demenz Angehörigengruppe Gransee / JEDEN 2. MONTAG IM MONAT
+URL:https://www.gransee.de/event/demenz-angehoerigengruppe-gransee-jeden-
+ 2-montag-im-monat-12/
+LOCATION:Bahnhofsgebäude Gransee Bahnhofstraße 3\, 16775 Gransee
+END:VEVENT
+BEGIN:VEVENT
 UID:gransee-event-27073@amtsfeed.de
 DTSTAMP:20261123T125530Z
 DTSTART:20270726T154500Z
@@ -6662,6 +6776,16 @@ DTSTART:20270807T140000Z
 SUMMARY:Promenadenfest
 URL:https://www.gransee.de/event/promenadenfest-4/
 LOCATION:Badewiese Seilershof
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27261@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART:20270809T100000Z
+DTEND:20270809T120000Z
+SUMMARY:Demenz Angehörigengruppe Gransee / JEDEN 2. MONTAG IM MONAT
+URL:https://www.gransee.de/event/demenz-angehoerigengruppe-gransee-jeden-
+ 2-montag-im-monat-13/
+LOCATION:Bahnhofsgebäude Gransee Bahnhofstraße 3\, 16775 Gransee
 END:VEVENT
 BEGIN:VEVENT
 UID:gransee-event-27086@amtsfeed.de
@@ -6715,6 +6839,16 @@ DTEND:20270816T180000Z
 SUMMARY:Volleyball
 URL:https://www.gransee.de/event/volleyball-39/
 LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27263@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART:20270823T100000Z
+DTEND:20270823T120000Z
+SUMMARY:Demenz Angehörigengruppe Gransee / JEDEN 2. MONTAG IM MONAT
+URL:https://www.gransee.de/event/demenz-angehoerigengruppe-gransee-jeden-
+ 2-montag-im-monat-14/
+LOCATION:Bahnhofsgebäude Gransee Bahnhofstraße 3\, 16775 Gransee
 END:VEVENT
 BEGIN:VEVENT
 UID:gransee-event-27091@amtsfeed.de
@@ -6864,6 +6998,16 @@ LOCATION:Umweltbahnhof Dannenwalde e. V. (UBD e. V.)\, Gransee\, OT Danne
  nwalde
 END:VEVENT
 BEGIN:VEVENT
+UID:gransee-event-27266@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART:20270913T100000Z
+DTEND:20270913T120000Z
+SUMMARY:Demenz Angehörigengruppe Gransee / JEDEN 2. MONTAG IM MONAT
+URL:https://www.gransee.de/event/demenz-angehoerigengruppe-gransee-jeden-
+ 2-montag-im-monat-15/
+LOCATION:Bahnhofsgebäude Gransee Bahnhofstraße 3\, 16775 Gransee
+END:VEVENT
+BEGIN:VEVENT
 UID:gransee-event-27182@amtsfeed.de
 DTSTAMP:20261205T120502Z
 DTSTART:20270913T154500Z
@@ -6937,6 +7081,16 @@ URL:https://www.gransee.de/event/volleyball-43/
 LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
 END:VEVENT
 BEGIN:VEVENT
+UID:gransee-event-27268@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART:20270927T100000Z
+DTEND:20270927T120000Z
+SUMMARY:Demenz Angehörigengruppe Gransee / JEDEN 2. MONTAG IM MONAT
+URL:https://www.gransee.de/event/demenz-angehoerigengruppe-gransee-jeden-
+ 2-montag-im-monat-16/
+LOCATION:Bahnhofsgebäude Gransee Bahnhofstraße 3\, 16775 Gransee
+END:VEVENT
+BEGIN:VEVENT
 UID:gransee-event-27186@amtsfeed.de
 DTSTAMP:20261205T120502Z
 DTSTART:20270927T154500Z
@@ -6981,6 +7135,16 @@ DTEND:20271004T180000Z
 SUMMARY:Volleyball
 URL:https://www.gransee.de/event/volleyball-45/
 LOCATION:Dreifelder-Sporthalle Gransee\, Gransee
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27270@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART:20271011T100000Z
+DTEND:20271011T120000Z
+SUMMARY:Demenz Angehörigengruppe Gransee / JEDEN 2. MONTAG IM MONAT
+URL:https://www.gransee.de/event/demenz-angehoerigengruppe-gransee-jeden-
+ 2-montag-im-monat-17/
+LOCATION:Bahnhofsgebäude Gransee Bahnhofstraße 3\, 16775 Gransee
 END:VEVENT
 BEGIN:VEVENT
 UID:gransee-event-27200@amtsfeed.de
@@ -7056,6 +7220,16 @@ SUMMARY:Volleyball
 URL:https://www.gransee.de/event/volleyball-47/
 END:VEVENT
 BEGIN:VEVENT
+UID:gransee-event-27272@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART:20271025T100000Z
+DTEND:20271025T120000Z
+SUMMARY:Demenz Angehörigengruppe Gransee / JEDEN 2. MONTAG IM MONAT
+URL:https://www.gransee.de/event/demenz-angehoerigengruppe-gransee-jeden-
+ 2-montag-im-monat-18/
+LOCATION:Bahnhofsgebäude Gransee Bahnhofstraße 3\, 16775 Gransee
+END:VEVENT
+BEGIN:VEVENT
 UID:gransee-event-27204@amtsfeed.de
 DTSTAMP:20261205T120502Z
 DTSTART:20271025T154500Z
@@ -7082,6 +7256,16 @@ URL:https://www.gransee.de/event/halloweenfest-2/
 LOCATION:Gemeindehaus Seilershof\, Seilershof
 END:VEVENT
 BEGIN:VEVENT
+UID:gransee-event-27275@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART:20271108T100000Z
+DTEND:20271108T120000Z
+SUMMARY:Demenz Angehörigengruppe Gransee / JEDEN 2. MONTAG IM MONAT
+URL:https://www.gransee.de/event/demenz-angehoerigengruppe-gransee-jeden-
+ 2-montag-im-monat-19/
+LOCATION:Bahnhofsgebäude Gransee Bahnhofstraße 3\, 16775 Gransee
+END:VEVENT
+BEGIN:VEVENT
 UID:gransee-event-27144@amtsfeed.de
 DTSTAMP:20261204T042610Z
 DTSTART:20271116T180000Z
@@ -7097,6 +7281,16 @@ DTSTART:20271120T130000Z
 SUMMARY:Friedhof-/Herbstputz
 URL:https://www.gransee.de/event/friedhof-herbstputz/
 LOCATION:Seilershof\, Seilershof
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27277@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART:20271122T100000Z
+DTEND:20271122T120000Z
+SUMMARY:Demenz Angehörigengruppe Gransee / JEDEN 2. MONTAG IM MONAT
+URL:https://www.gransee.de/event/demenz-angehoerigengruppe-gransee-jeden-
+ 2-montag-im-monat-20/
+LOCATION:Bahnhofsgebäude Gransee Bahnhofstraße 3\, 16775 Gransee
 END:VEVENT
 BEGIN:VEVENT
 UID:gransee-event-26859@amtsfeed.de
@@ -7168,6 +7362,16 @@ URL:https://www.gransee.de/event/gemeindevertretersitzung-grosswoltersdor
 LOCATION:Großwoltersdorf\, Großwoltersdorf
 END:VEVENT
 BEGIN:VEVENT
+UID:gransee-event-27279@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART:20271213T100000Z
+DTEND:20271213T120000Z
+SUMMARY:Demenz Angehörigengruppe Gransee / JEDEN 2. MONTAG IM MONAT
+URL:https://www.gransee.de/event/demenz-angehoerigengruppe-gransee-jeden-
+ 2-montag-im-monat-21/
+LOCATION:Bahnhofsgebäude Gransee Bahnhofstraße 3\, 16775 Gransee
+END:VEVENT
+BEGIN:VEVENT
 UID:gransee-event-26915@amtsfeed.de
 DTSTAMP:20261118T115123Z
 DTSTART;VALUE=DATE:20271214
@@ -7231,5 +7435,15 @@ URL:https://www.gransee.de/event/jahresabschlusstreffen-mit-der-teilnahme
  -am-nationalen-kurzfilmtag/
 LOCATION:Umweltbahnhof Dannenwalde e. V. (UBD e. V.)\, Gransee\, OT Danne
  nwalde
+END:VEVENT
+BEGIN:VEVENT
+UID:gransee-event-27281@amtsfeed.de
+DTSTAMP:20261211T194323Z
+DTSTART:20271227T100000Z
+DTEND:20271227T120000Z
+SUMMARY:Demenz Angehörigengruppe Gransee / JEDEN 2. MONTAG IM MONAT
+URL:https://www.gransee.de/event/demenz-angehoerigengruppe-gransee-jeden-
+ 2-montag-im-monat-22/
+LOCATION:Bahnhofsgebäude Gransee Bahnhofstraße 3\, 16775 Gransee
 END:VEVENT
 END:VCALENDAR

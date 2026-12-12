@@ -1,5 +1,36 @@
 # Updates
 
+## 2026-12-12 18:25
+
+Insgesamt **49 neu**, **87 aktualisiert**, **0 entfernt** in 24 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Lebus | — | ~2 | — | — |
+| Amt Niemegk | — | +1 | — | — |
+| Amt Wusterwitz | — | +1 | — | — |
+| Bernau bei Berlin | — | +11 / ~16 | — | — |
+| Calau | — | ~1 | — | — |
+| Eisenhüttenstadt | — | +1 / ~1 | — | — |
+| Falkensee | — | +1 | — | — |
+| Fürstenberg-Havel | — | — | — | ~2 |
+| Glienicke-Nordbahn | — | +11 | — | — |
+| Groß Kreutz | — | ~41 | — | — |
+| Hohen Neuendorf | — | +1 | — | — |
+| Kleinmachnow | — | +4 | — | — |
+| Landkreis Elbe-Elster (LK-Ebene) | — | +2 | — | — |
+| Michendorf | — | ~1 | — | — |
+| Nuthetal | — | — | +1 | — |
+| Oberkrämer | — | ~2 | — | — |
+| Oranienburg | — | +3 | — | — |
+| Premnitz | — | +6 | — | — |
+| Rietz-Neuendorf | — | — | ~2 | — |
+| Senftenberg | — | +5 | — | — |
+| Velten | — | +1 | — | — |
+| Werder (Havel) | — | ~10 | — | — |
+| Wiesenburg-Mark | — | ~3 | — | — |
+
 ## 2026-12-11 19:46
 
 Insgesamt **661 neu**, **901 aktualisiert**, **4 entfernt** in 69 Quellen.

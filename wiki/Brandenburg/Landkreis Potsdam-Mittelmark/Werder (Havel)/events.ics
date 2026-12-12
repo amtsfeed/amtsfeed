@@ -7709,42 +7709,6 @@ URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
 LOCATION:Katholische Kirche Maria Meeresstern
 END:VEVENT
 BEGIN:VEVENT
-UID:werder-havel-event-99116401@amtsfeed.de
-DTSTAMP:20261211T194551Z
-DTSTART:20261211T194551Z
-SUMMARY:Weihnachtsfeier & Markt auf dem Reiterhof Leest
-URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
- taltungskalender/veranstaltungsinformationen/?eventid=99116401
-LOCATION:Pferdesportverein Töplitz e.V. - Reiterhof Leest
-END:VEVENT
-BEGIN:VEVENT
-UID:werder-havel-event-99240689@amtsfeed.de
-DTSTAMP:20261211T194551Z
-DTSTART:20261211T194551Z
-SUMMARY:Helge Warme - glasklar
-URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
- taltungskalender/veranstaltungsinformationen/?eventid=99240689
-LOCATION:Stadtgalerie KUNST-GESCHOSS
-END:VEVENT
-BEGIN:VEVENT
-UID:werder-havel-event-99945472@amtsfeed.de
-DTSTAMP:20261211T194551Z
-DTSTART:20261211T194551Z
-SUMMARY:Plauderei zur Weihnachts- und Winterzeit im alten Werder
-URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
- taltungskalender/veranstaltungsinformationen/?eventid=99945472
-LOCATION:Café & Brasserie Hagemeister
-END:VEVENT
-BEGIN:VEVENT
-UID:werder-havel-event-99228350@amtsfeed.de
-DTSTAMP:20261211T194551Z
-DTSTART:20261211T194551Z
-SUMMARY:Charles Dickens' Weihnachtsgeschichte
-URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
- taltungskalender/veranstaltungsinformationen/?eventid=99228350
-LOCATION:Theater Comedie Soleil
-END:VEVENT
-BEGIN:VEVENT
 UID:werder-havel-event-99234775@amtsfeed.de
 DTSTAMP:20261105T110844Z
 DTSTART:20261212T180000Z
@@ -7754,9 +7718,45 @@ URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
 LOCATION:Restaurant Filterhaus
 END:VEVENT
 BEGIN:VEVENT
+UID:werder-havel-event-99116401@amtsfeed.de
+DTSTAMP:20261212T182546Z
+DTSTART:20261212T182546Z
+SUMMARY:Weihnachtsfeier & Markt auf dem Reiterhof Leest
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99116401
+LOCATION:Pferdesportverein Töplitz e.V. - Reiterhof Leest
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-havel-event-99240689@amtsfeed.de
+DTSTAMP:20261212T182546Z
+DTSTART:20261212T182546Z
+SUMMARY:Helge Warme - glasklar
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99240689
+LOCATION:Stadtgalerie KUNST-GESCHOSS
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-havel-event-99945472@amtsfeed.de
+DTSTAMP:20261212T182546Z
+DTSTART:20261212T182546Z
+SUMMARY:Plauderei zur Weihnachts- und Winterzeit im alten Werder
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99945472
+LOCATION:Café & Brasserie Hagemeister
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-havel-event-99228350@amtsfeed.de
+DTSTAMP:20261212T182546Z
+DTSTART:20261212T182546Z
+SUMMARY:Charles Dickens' Weihnachtsgeschichte
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99228350
+LOCATION:Theater Comedie Soleil
+END:VEVENT
+BEGIN:VEVENT
 UID:werder-havel-event-99127917@amtsfeed.de
-DTSTAMP:20260911T111348Z
-DTSTART:20261213T120000Z
+DTSTAMP:20261212T182546Z
+DTSTART:20261212T182546Z
 SUMMARY:Winzerglühwein und Traubenpunsch auf dem Weinberg
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99127917
@@ -7764,8 +7764,8 @@ LOCATION:Werderaner Wachtelberg
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99240690@amtsfeed.de
-DTSTAMP:20261126T124656Z
-DTSTART:20261213T130000Z
+DTSTAMP:20261212T182546Z
+DTSTART:20261212T182546Z
 SUMMARY:Helge Warme - glasklar
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99240690
@@ -7773,8 +7773,8 @@ LOCATION:Stadtgalerie KUNST-GESCHOSS
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99227917@amtsfeed.de
-DTSTAMP:20261006T103015Z
-DTSTART:20261213T150000Z
+DTSTAMP:20261212T182546Z
+DTSTART:20261212T182546Z
 SUMMARY:Weihnachtskonzert Glindow - Gemischter Chor Glindow e.V.
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99227917
@@ -7782,8 +7782,8 @@ LOCATION:Kunsthof Glindow
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99242911@amtsfeed.de
-DTSTAMP:20261203T023159Z
-DTSTART:20261213T150000Z
+DTSTAMP:20261212T182546Z
+DTSTART:20261212T182546Z
 SUMMARY:Weihnachtsmarkt Phöben
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99242911
@@ -7791,8 +7791,8 @@ LOCATION:Alte Schule Phöben
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99228354@amtsfeed.de
-DTSTAMP:20261007T103009Z
-DTSTART:20261213T160000Z
+DTSTAMP:20261212T182546Z
+DTSTART:20261212T182546Z
 SUMMARY:Charles Dickens' Weihnachtsgeschichte
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99228354
@@ -7800,8 +7800,8 @@ LOCATION:Theater Comedie Soleil
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99234803@amtsfeed.de
-DTSTAMP:20261105T110844Z
-DTSTART:20261213T160000Z
+DTSTAMP:20261212T182546Z
+DTSTART:20261212T182546Z
 SUMMARY:Ein Leuchten durch die Herzen geht - Weihnacht international
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99234803

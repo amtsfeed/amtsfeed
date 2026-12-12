@@ -1246,4 +1246,24 @@ SUMMARY:Offenes Singen
 URL:https://www.lkee.de/Soziales-Kultur/Veranstaltungen/Offenes-Singen.ph
  p?object=tx\,2112.2.1&ModID=11&FID=2112.4693.1&NavID=2112.265&kat=2112.71
 END:VEVENT
+BEGIN:VEVENT
+UID:lkee-event-4955@amtsfeed.de
+DTSTAMP:20261212T182030Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Bläserweihnacht
+URL:https://www.lkee.de/Soziales-Kultur/Veranstaltungen/Bl%C3%A4serweihna
+ cht.php?object=tx\,2112.2.1&ModID=11&FID=2112.4955.1&NavID=2112.265&kat=2
+ 112.71
+END:VEVENT
+BEGIN:VEVENT
+UID:lkee-event-4958@amtsfeed.de
+DTSTAMP:20261212T182030Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Sam und der Weihnachtsmann
+URL:https://www.lkee.de/Soziales-Kultur/Veranstaltungen/Sam-und-der-Weihn
+ achtsmann.php?object=tx\,2112.2.1&ModID=11&FID=2112.4958.1&NavID=2112.265
+ &kat=2112.71
+END:VEVENT
 END:VCALENDAR

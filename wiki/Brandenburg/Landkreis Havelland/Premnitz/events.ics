@@ -22100,6 +22100,15 @@ URL:https://www.premnitz.de/veranstaltungen/2272404/2027/01/08/einladung-
  suchtselbsthilfegruppe
 END:VEVENT
 BEGIN:VEVENT
+UID:premnitz-event-3027977-20270108@amtsfeed.de
+DTSTAMP:20261212T182116Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Neujahrskonzert
+URL:https://www.premnitz.de/veranstaltungen/3027977/2027/01/08/neujahrsko
+ nzert
+END:VEVENT
+BEGIN:VEVENT
 UID:premnitz-event-3012633-20270109@amtsfeed.de
 DTSTAMP:20261209T165240Z
 DTSTART;VALUE=DATE:20270109
@@ -22192,6 +22201,24 @@ URL:https://www.premnitz.de/veranstaltungen/2944467/2027/01/09/ruwe-valen
  ske-praesentieren-2026--es-war-ja-nicht-alles-gut
 END:VEVENT
 BEGIN:VEVENT
+UID:premnitz-event-3027978-20270109@amtsfeed.de
+DTSTAMP:20261212T182116Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Neujahrskonzert
+URL:https://www.premnitz.de/veranstaltungen/3027978/2027/01/09/neujahrsko
+ nzert
+END:VEVENT
+BEGIN:VEVENT
+UID:premnitz-event-3027979-20270109@amtsfeed.de
+DTSTAMP:20261212T182116Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Neujahrskonzert
+URL:https://www.premnitz.de/veranstaltungen/3027979/2027/01/09/neujahrsko
+ nzert
+END:VEVENT
+BEGIN:VEVENT
 UID:premnitz-event-2985557-20270110@amtsfeed.de
 DTSTAMP:20261210T182042Z
 DTSTART;VALUE=DATE:20270110
@@ -22229,6 +22256,15 @@ URL:https://www.premnitz.de/veranstaltungen/3018163/2027/01/10/bilderbuch
  -falkensee-fotografien-und-postkarten
 END:VEVENT
 BEGIN:VEVENT
+UID:premnitz-event-3027980-20270110@amtsfeed.de
+DTSTAMP:20261212T182116Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Neujahrskonzert
+URL:https://www.premnitz.de/veranstaltungen/3027980/2027/01/10/neujahrsko
+ nzert
+END:VEVENT
+BEGIN:VEVENT
 UID:premnitz-event-3012908-20270111@amtsfeed.de
 DTSTAMP:20261211T194146Z
 DTSTART;VALUE=DATE:20270111
@@ -22236,5 +22272,24 @@ DTEND;VALUE=DATE:20270112
 SUMMARY:Pilates im Capuvita - Kraft\, Beweglichkeit und Wohlbefinden
 URL:https://www.premnitz.de/veranstaltungen/3012908/2027/01/11/pilates-im
  -capuvita-kraft-beweglichkeit-und-wohlbefinden
+END:VEVENT
+BEGIN:VEVENT
+UID:premnitz-event-2985558-20270112@amtsfeed.de
+DTSTAMP:20261212T182116Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:"Viel Schießen und Scharmützel..." 30jähriger Krieg an Havel u
+ nd Elbe
+URL:https://www.premnitz.de/veranstaltungen/2985558/2027/01/12/viel-schie
+ ssen-und-scharmuetzel.-30jaehriger-krieg-an-havel-und-elbe
+END:VEVENT
+BEGIN:VEVENT
+UID:premnitz-event-3018164-20270112@amtsfeed.de
+DTSTAMP:20261212T182116Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:&raquo\;Bilderbuch Falkensee&laquo\; - Fotografien und Postkarten
+URL:https://www.premnitz.de/veranstaltungen/3018164/2027/01/12/bilderbuch
+ -falkensee-fotografien-und-postkarten
 END:VEVENT
 END:VCALENDAR

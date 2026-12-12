@@ -1663,23 +1663,6 @@ URL:https://www.oberkraemer.de/veranstaltungen/2977679/2026/12/10/traditi
  onelles-weihnachtslieder-singen-beim-letzten-klönkaffee-im-jahr.html
 END:VEVENT
 BEGIN:VEVENT
-UID:oberkraemer-event-2855745@amtsfeed.de
-DTSTAMP:20261205T120535Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Schach
-URL:https://www.oberkraemer.de/veranstaltungen/2855745/2026/12/11/schach
-END:VEVENT
-BEGIN:VEVENT
-UID:oberkraemer-event-2991606@amtsfeed.de
-DTSTAMP:20261205T120535Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:WIR.PUNKT
-URL:https://www.oberkraemer.de/veranstaltungen/2991606/2026/12/11/wir.pun
- kt
-END:VEVENT
-BEGIN:VEVENT
 UID:oberkraemer-event-2891499@amtsfeed.de
 DTSTAMP:20261127T123102Z
 DTSTART;VALUE=DATE:20261211
@@ -1813,6 +1796,23 @@ DTEND;VALUE=DATE:20261218
 SUMMARY:Adventsfest!
 URL:https://www.oberkraemer.de/veranstaltungen/2855669/2026/12/17/advents
  fest
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-2855745@amtsfeed.de
+DTSTAMP:20261212T182308Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Schach
+URL:https://www.oberkraemer.de/veranstaltungen/2855745/2026/12/18/schach
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-2991606@amtsfeed.de
+DTSTAMP:20261212T182308Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:WIR.PUNKT
+URL:https://www.oberkraemer.de/veranstaltungen/2991606/2026/12/18/wir.pun
+ kt
 END:VEVENT
 BEGIN:VEVENT
 UID:oberkraemer-event-2988867@amtsfeed.de

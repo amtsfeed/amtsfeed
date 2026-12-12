@@ -1457,33 +1457,6 @@ URL:https://www.wiesenburgmark.de/veranstaltungen/3015395/2026/12/05/mit-
  der-schmalspurbahn-zum-nikolaus-2026-im-bahnhof-magdeburgerforth
 END:VEVENT
 BEGIN:VEVENT
-UID:wiesenburg-mark-event-2384489@amtsfeed.de
-DTSTAMP:20261205T120735Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Öffnung des Schenkraums
-URL:https://www.wiesenburgmark.de/veranstaltungen/2384489/2026/12/11/oeff
- nung-des-schenkraums
-END:VEVENT
-BEGIN:VEVENT
-UID:wiesenburg-mark-event-2860448@amtsfeed.de
-DTSTAMP:20261205T120735Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Yoga für Schwangere
-URL:https://www.wiesenburgmark.de/veranstaltungen/2860448/2026/12/11/yoga
- -fuer-schwangere
-END:VEVENT
-BEGIN:VEVENT
-UID:wiesenburg-mark-event-2384491@amtsfeed.de
-DTSTAMP:20261205T120735Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Zwergenturnen - Bewegung für Kinder zwischen 1 - 3 Jahren
-URL:https://www.wiesenburgmark.de/veranstaltungen/2384491/2026/12/11/zwer
- genturnen-bewegung-fuer-kinder-zwischen-1-3-jahren
-END:VEVENT
-BEGIN:VEVENT
 UID:wiesenburg-mark-event-2928758@amtsfeed.de
 DTSTAMP:20261028T095155Z
 DTSTART;VALUE=DATE:20261211
@@ -1685,6 +1658,33 @@ DTEND;VALUE=DATE:20261218
 SUMMARY:Vokü
 URL:https://www.wiesenburgmark.de/veranstaltungen/3024556/2026/12/17/voku
  e
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-2384489@amtsfeed.de
+DTSTAMP:20261212T182548Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Öffnung des Schenkraums
+URL:https://www.wiesenburgmark.de/veranstaltungen/2384489/2026/12/18/oeff
+ nung-des-schenkraums
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-2860448@amtsfeed.de
+DTSTAMP:20261212T182548Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Yoga für Schwangere
+URL:https://www.wiesenburgmark.de/veranstaltungen/2860448/2026/12/18/yoga
+ -fuer-schwangere
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-2384491@amtsfeed.de
+DTSTAMP:20261212T182548Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Zwergenturnen - Bewegung für Kinder zwischen 1 - 3 Jahren
+URL:https://www.wiesenburgmark.de/veranstaltungen/2384491/2026/12/18/zwer
+ genturnen-bewegung-fuer-kinder-zwischen-1-3-jahren
 END:VEVENT
 BEGIN:VEVENT
 UID:wiesenburg-mark-event-2973376@amtsfeed.de

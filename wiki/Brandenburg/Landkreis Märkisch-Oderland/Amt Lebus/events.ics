@@ -1771,42 +1771,6 @@ DESCRIPTION:Weihnachtssingen für Groß und Klein - Die SV-Bande und Geme
 LOCATION:Podelzig
 END:VEVENT
 BEGIN:VEVENT
-UID:2464910@amtsfeed.de
-DTSTAMP:20261206T120158Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Bäckerwagen in Podelzig
-URL:https://www.amt-lebus.de/veranstaltungen/2464910/2026/12/12/baeckerwa
- gen-in-podelzig
-DESCRIPTION:Bäckerwagen\, im Unterdorf\, am Neubau\, Wuhdener Weg nur am
-  Dorfteich
-LOCATION:Podelzig
-END:VEVENT
-BEGIN:VEVENT
-UID:3014588@amtsfeed.de
-DTSTAMP:20261126T124341Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:"15. Hofadvent bei der Reitweiner Wiesenkeramik
-URL:https://www.amt-lebus.de/veranstaltungen/3014588/2026/12/12/15.-hofad
- vent-bei-der-reitweiner-wiesenkeramik
-DESCRIPTION:Bezaubernde Windlichter\, Lichterbäumchen\, Schneemänner un
- d noch viel Schönes mehr... Genießen Sie die Vorweihnachtszeit in unser
- er gemütlichen Töpferwerkstatt\, am 21./22.11. 26 sowie an allen darauf
- folgenden Adventwochenenden\, immer von 11-17.00 ...
-LOCATION:Wiesenkeramik - Reitwein
-END:VEVENT
-BEGIN:VEVENT
-UID:3027740@amtsfeed.de
-DTSTAMP:20261211T194249Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Kleiner Weihnachtsmarkt bei Mehrgenerationstreff Lebus
-URL:https://www.amt-lebus.de/veranstaltungen/3027740/2026/12/12/kleiner-w
- eihnachtsmarkt-bei-mehrgenerationstreff-lebus
-LOCATION:Vereinscafé "Mehrgenerationstreff Wir für Lebus e.V"
-END:VEVENT
-BEGIN:VEVENT
 UID:3027726@amtsfeed.de
 DTSTAMP:20261211T194249Z
 DTSTART;VALUE=DATE:20261212
@@ -1818,6 +1782,30 @@ DESCRIPTION:Ein kurzweiliger und unterhaltsamer Abend mit spannenden Krim
  inalfällen aus und um Podelzig mit Uwe Bräuning. Kontakt: Thomas Mix un
  d Uwe Bräuning
 LOCATION:Podelzig
+END:VEVENT
+BEGIN:VEVENT
+UID:3014588@amtsfeed.de
+DTSTAMP:20261213T175258Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:"15. Hofadvent bei der Reitweiner Wiesenkeramik
+URL:https://www.amt-lebus.de/veranstaltungen/3014588/2026/12/13/15.-hofad
+ vent-bei-der-reitweiner-wiesenkeramik
+DESCRIPTION:Bezaubernde Windlichter\, Lichterbäumchen\, Schneemänner un
+ d noch viel Schönes mehr... Genießen Sie die Vorweihnachtszeit in unser
+ er gemütlichen Töpferwerkstatt\, am 21./22.11. 26 sowie an allen darauf
+ folgenden Adventwochenenden\, immer von 11-17.00 ...
+LOCATION:Wiesenkeramik - Reitwein
+END:VEVENT
+BEGIN:VEVENT
+UID:3027740@amtsfeed.de
+DTSTAMP:20261213T175258Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Kleiner Weihnachtsmarkt bei Mehrgenerationstreff Lebus
+URL:https://www.amt-lebus.de/veranstaltungen/3027740/2026/12/13/kleiner-w
+ eihnachtsmarkt-bei-mehrgenerationstreff-lebus
+LOCATION:Vereinscafé "Mehrgenerationstreff Wir für Lebus e.V"
 END:VEVENT
 BEGIN:VEVENT
 UID:2957514@amtsfeed.de
@@ -1944,6 +1932,18 @@ DTEND;VALUE=DATE:20261219
 SUMMARY:Selbstverteidigung für Jugendliche ab 13 Jahren
 URL:https://www.amt-lebus.de/veranstaltungen/2464907/2026/12/18/selbstver
  teidigung-fuer-jugendliche-ab-13-jahren
+LOCATION:Podelzig
+END:VEVENT
+BEGIN:VEVENT
+UID:2464910@amtsfeed.de
+DTSTAMP:20261213T175258Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Bäckerwagen in Podelzig
+URL:https://www.amt-lebus.de/veranstaltungen/2464910/2026/12/19/baeckerwa
+ gen-in-podelzig
+DESCRIPTION:Bäckerwagen\, im Unterdorf\, am Neubau\, Wuhdener Weg nur am
+  Dorfteich
 LOCATION:Podelzig
 END:VEVENT
 BEGIN:VEVENT

@@ -361,4 +361,20 @@ SUMMARY:Weihnachtssingen
 URL:https://www.schoeneiche.de/freizeit/kultur/veranstaltung/weihnachtssi
  ngen
 END:VEVENT
+BEGIN:VEVENT
+UID:schoeneiche-event-schoeneicher-chorgemeinschaft-e-v-4@amtsfeed.de
+DTSTAMP:20261213T175503Z
+DTSTART:20261219T180000Z
+SUMMARY:Schöneicher Chorgemeinschaft e.V.
+URL:https://www.schoeneiche.de/freizeit/kultur/veranstaltung/schoeneicher
+ -chorgemeinschaft-e-v-4
+END:VEVENT
+BEGIN:VEVENT
+UID:schoeneiche-event-schoeneicher-chorgem@amtsfeed.de
+DTSTAMP:20261213T175503Z
+DTSTART:20261220T160000Z
+SUMMARY:Schöneicher Chorgem.
+URL:https://www.schoeneiche.de/freizeit/kultur/veranstaltung/schoeneicher
+ -chorgem
+END:VEVENT
 END:VCALENDAR

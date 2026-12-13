@@ -1951,19 +1951,6 @@ URL:https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/
 LOCATION:Tourismusinformation
 END:VEVENT
 BEGIN:VEVENT
-UID:https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp\;object=t
- x%2C2852.4&amp\;ModID=11&amp\;kat=&amp\;kuo=1&amp\;ort=0&amp\;vo=0&amp\;v
- a=0&amp\;call=0&amp\;bn=0&amp\;sfodddrt=0&amp\;sfvort=0&amp\;sfreg=0&amp\
- ;sfort=0&amp\;k_sub=0&amp\;La=1@amtsfeed.de
-DTSTAMP:20261212T182427Z
-DTSTART:20261212T182427Z
-SUMMARY:Veranstaltungen
-URL:https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp\;object=t
- x%2C2852.4&amp\;ModID=11&amp\;kat=&amp\;kuo=1&amp\;ort=0&amp\;vo=0&amp\;v
- a=0&amp\;call=0&amp\;bn=0&amp\;sfodddrt=0&amp\;sfvort=0&amp\;sfreg=0&amp\
- ;sfort=0&amp\;k_sub=0&amp\;La=1
-END:VEVENT
-BEGIN:VEVENT
 UID:eisenhuettenstadt-event-2852-2019-1@amtsfeed.de
 DTSTAMP:20261203T023040Z
 DTSTART;VALUE=DATE:20261213
@@ -1993,6 +1980,19 @@ SUMMARY:Tannenduft & Lichterglanz
 URL:https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/
  Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/Tannenduft-Lichterglan
  z.php?ModID=11&amp\;FID=2852.1877.1
+END:VEVENT
+BEGIN:VEVENT
+UID:https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp\;object=t
+ x%2C2852.4&amp\;ModID=11&amp\;kat=&amp\;kuo=1&amp\;ort=0&amp\;vo=0&amp\;v
+ a=0&amp\;call=0&amp\;bn=0&amp\;sfodddrt=0&amp\;sfvort=0&amp\;sfreg=0&amp\
+ ;sfort=0&amp\;k_sub=0&amp\;La=1@amtsfeed.de
+DTSTAMP:20261213T175451Z
+DTSTART:20261213T175451Z
+SUMMARY:Veranstaltungen
+URL:https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp\;object=t
+ x%2C2852.4&amp\;ModID=11&amp\;kat=&amp\;kuo=1&amp\;ort=0&amp\;vo=0&amp\;v
+ a=0&amp\;call=0&amp\;bn=0&amp\;sfodddrt=0&amp\;sfvort=0&amp\;sfreg=0&amp\
+ ;sfort=0&amp\;k_sub=0&amp\;La=1
 END:VEVENT
 BEGIN:VEVENT
 UID:eisenhuettenstadt-event-2852-2003-1@amtsfeed.de
@@ -2176,5 +2176,55 @@ SUMMARY:Die Planstadt im Winter.
 URL:https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/
  Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/Die-Planstadt-im-Winte
  r-.php?ModID=11&amp\;FID=2852.1976.1
+END:VEVENT
+BEGIN:VEVENT
+UID:eisenhuettenstadt-event-2852-1876-1@amtsfeed.de
+DTSTAMP:20261213T175451Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Neujahrskonzert
+URL:https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/
+ Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/Neujahrskonzert.php?Mo
+ dID=11&amp\;FID=2852.1876.1
+END:VEVENT
+BEGIN:VEVENT
+UID:eisenhuettenstadt-event-2852-1875-1@amtsfeed.de
+DTSTAMP:20261213T175451Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:EIN ABEND MIT ANGELIKA MILSTER
+URL:https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/
+ Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/EIN-ABEND-MIT-ANGELIKA
+ -MILSTER.php?ModID=11&amp\;FID=2852.1875.1
+LOCATION:der deutschsprachigen Erstaufführung von Cats machte sie über 
+ Nacht zum Star und etablierte sie als eine der markantesten Musicalstimme
+ n des Landes. Seither begeisterte sie in prägnanten Rollen in Produktion
+ en wie Sunset Boulevard\, Cabaret und La Cage aux Folles und zeigte dabei
+  eine beeindruckende Bandbreite zwischen dramatischem Ausdruck und große
+ r Emotionalität.  Neben ihren Bühnenerfolgen ist Milster auch einem bre
+ iten Publikum durch Film- und Fernsehrollen bekannt\; zu ihren bekanntest
+ en Leinwandauftritten zählt die legendäre »Biggi« im Kultfilm Club La
+ s Piranjas. Darüber hinaus veröffentlichte sie zahlreiche Studioalben\,
+  unternahm langjährige Tourneen und gastierte in renommierten Theatern -
+  Konstante in all dem ist ihre besondere Fähigkeit\, Musical\, Chanson u
+ nd Schlager zu verbinden und dabei stets persönliche Nuancen einzubringe
+ n.  »Ein Abend mit Angelika Milster« verbindet die großen Musicalklass
+ iker mit fein ausgewählten Chansons und intimen Balladen. Zwischen emoti
+ onalen Höhepunkten und leisen Momenten erzählt Milster Anekdoten aus ih
+ rem Leben und ihrer Bühnengeschichte und schafft so eine Mischung aus mu
+ sikalischer Meisterschaft und persönlicher Nähe\, die sowohl langjähri
+ ge Fans als auch neue Zuschauer berührt.  Tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:eisenhuettenstadt-event-2852-1664-1@amtsfeed.de
+DTSTAMP:20261213T175451Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Savira´s SHOWPALAST - on Tour - Die bunte Travestie-Varieté-Rev
+ ue
+URL:https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/
+ Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/Savira-s-SHOWPALAST-on
+ -Tour-Die-bunte-Travestie-Variet%C3%A9-Revue.php?ModID=11&amp\;FID=2852.1
+ 664.1
 END:VEVENT
 END:VCALENDAR

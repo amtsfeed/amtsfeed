@@ -1098,4 +1098,14 @@ URL:https://amt-niemegk.de/events/lichterfest-weihnachtshaus-niemegk-am-4
  -advent/?occurrence=2026-12-20
 LOCATION:Weihnachtshaus Niemegk
 END:VEVENT
+BEGIN:VEVENT
+UID:amt-niemegk-event-2026-12-23-2026-12-23@amtsfeed.de
+DTSTAMP:20261213T175519Z
+DTSTART:20261223T150000Z
+DTEND:20261223T180000Z
+SUMMARY:„Fair-Teilen“ – Kleiderkammer
+URL:https://amt-niemegk.de/events/fair-teilen-kleiderkammer/?occurrence=2
+ 026-12-23
+LOCATION:Belziger Str. 4\, 14823 Niemegk
+END:VEVENT
 END:VCALENDAR

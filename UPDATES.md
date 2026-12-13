@@ -1,5 +1,42 @@
 # Updates
 
+## 2026-12-13 17:56
+
+Insgesamt **40 neu**, **146 aktualisiert**, **3 entfernt** in 30 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Lebus | — | ~3 | — | — |
+| Amt Nennhausen | +1 | — | — | — |
+| Amt Niemegk | — | +1 | — | — |
+| Amt Plessa | — | ~1 | — | — |
+| Amt Scharmützelsee | — | -3 | — | — |
+| Amt Scharmützelsee / Bad Saarow | — | +2 / ~5 | — | — |
+| Amt Ziesar | — | — | — | ~26 |
+| Bad Freienwalde (Oder) | +1 | — | — | — |
+| Bernau bei Berlin | — | +1 / ~24 | — | — |
+| Calau | — | ~1 | — | — |
+| Doberlug-Kirchhain | — | +1 | — | — |
+| Eberswalde | — | +3 | — | — |
+| Eisenhüttenstadt | — | +3 / ~1 | — | — |
+| Falkensee | — | +1 | — | — |
+| Fürstenberg-Havel | — | — | — | ~2 |
+| Groß Kreutz | — | ~39 | — | — |
+| Hennigsdorf | — | +1 | — | — |
+| Hohen Neuendorf | — | +3 | — | — |
+| Landkreis Oberspreewald-Lausitz (LK-Ebene) | — | +2 | — | — |
+| Löwenberger Land | — | +1 | — | — |
+| Oranienburg | — | +6 | — | — |
+| Premnitz | — | +4 | — | — |
+| Rietz-Neuendorf | — | — | ~2 | — |
+| Schönefeld | — | ~30 | — | — |
+| Schöneiche bei Berlin | — | +2 | — | — |
+| Seddiner See | +1 | — | — | — |
+| Senftenberg | — | +5 | — | — |
+| Velten | — | +1 | — | — |
+| Werder (Havel) | — | ~6 | — | — |
+
 ## 2026-12-12 18:25
 
 Insgesamt **49 neu**, **87 aktualisiert**, **0 entfernt** in 24 Quellen.

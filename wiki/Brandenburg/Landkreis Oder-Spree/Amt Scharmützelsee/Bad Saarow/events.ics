@@ -1437,16 +1437,6 @@ URL:https://www.scharmuetzelsee.de/event/schwarzblonde-weihnacht-im-theat
  er-am-see
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-ratschen-und-tratschen-handarbeitsnachmittage-mit-syl
- via-musick@amtsfeed.de
-DTSTAMP:20261130T135301Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Ratschen und tratschen - Handarbeitsnachmittage mit Sylvia Musick
-URL:https://www.scharmuetzelsee.de/event/ratschen-und-tratschen-handarbei
- tsnachmittage-mit-sylvia-musick
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-nikolausstiefel-aktion-2026-bad-saarow@amtsfeed.de
 DTSTAMP:20261130T135301Z
 DTSTART;VALUE=DATE:20261202
@@ -1497,16 +1487,6 @@ DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Adventsfahrt
 URL:https://www.scharmuetzelsee.de/event/adventsfahrt
-END:VEVENT
-BEGIN:VEVENT
-UID:scharmuetzelsee-stadtfuehrung-durch-storkow-mit-dem-gruenen-lutz@amts
- feed.de
-DTSTAMP:20261203T023027Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Stadtführung durch Storkow mit dem grünen Lutz
-URL:https://www.scharmuetzelsee.de/event/stadtfuehrung-durch-storkow-mit-
- dem-gruenen-lutz
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-tanztag-am-scharmuetzelsee-mitmachtaenze-aus-aller-we
@@ -1633,14 +1613,6 @@ URL:https://www.scharmuetzelsee.de/event/seniorenkino-im-cinema-bad-saaro
  w
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-offener-meditationsabend@amtsfeed.de
-DTSTAMP:20261207T133758Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Offener Meditationsabend
-URL:https://www.scharmuetzelsee.de/event/offener-meditationsabend
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-saarower-lesen-fuer-saarower-und-gaeste@amtsfeed.de
 DTSTAMP:20261207T133758Z
 DTSTART;VALUE=DATE:20261210
@@ -1688,15 +1660,6 @@ URL:https://www.scharmuetzelsee.de/event/buchvorstellung-wendisch-rietz-d
  ie-wiege-des-tourismus-am-scharmuetzelsee
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
-DTSTAMP:20261211T194431Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
-URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
- ad-saarow
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-besuch-bei-muemmel-quieki-zur-adventszeit@amtsfeed.de
 DTSTAMP:20261210T182351Z
 DTSTART;VALUE=DATE:20261212
@@ -1714,15 +1677,6 @@ DTEND;VALUE=DATE:20261213
 SUMMARY:Kuschelstunde mit Zwergschafen zur Adventszeit
 URL:https://www.scharmuetzelsee.de/event/kuschelstunde-mit-zwergschafen-z
  ur-adventszeit
-END:VEVENT
-BEGIN:VEVENT
-UID:scharmuetzelsee-weihnachtsbaeckerei-im-scharmuntzelland@amtsfeed.de
-DTSTAMP:20261208T143457Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Weihnachtsbäckerei im Scharmuntzelland
-URL:https://www.scharmuetzelsee.de/event/weihnachtsbaeckerei-im-scharmunt
- zelland
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-wendisch-rietzer-weihnachten@amtsfeed.de
@@ -1781,6 +1735,42 @@ URL:https://www.scharmuetzelsee.de/event/entdecke-bad-saarow-fuehrung-dur
  ch-den-kurort-am-sonntag
 END:VEVENT
 BEGIN:VEVENT
+UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
+DTSTAMP:20261213T175438Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
+URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
+ ad-saarow
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-ratschen-und-tratschen-handarbeitsnachmittage-mit-syl
+ via-musick@amtsfeed.de
+DTSTAMP:20261213T175438Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Ratschen und tratschen - Handarbeitsnachmittage mit Sylvia Musick
+URL:https://www.scharmuetzelsee.de/event/ratschen-und-tratschen-handarbei
+ tsnachmittage-mit-sylvia-musick
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-konzertabend-mit-den-tulenz-bruedern@amtsfeed.de
+DTSTAMP:20261213T175438Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Konzertabend mit den Tulenz Brüdern
+URL:https://www.scharmuetzelsee.de/event/konzertabend-mit-den-tulenz-brue
+ dern
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-offener-meditationsabend@amtsfeed.de
+DTSTAMP:20261213T175438Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Offener Meditationsabend
+URL:https://www.scharmuetzelsee.de/event/offener-meditationsabend
+END:VEVENT
+BEGIN:VEVENT
 UID:scharmuetzelsee-klein-aber-fein-open-air-winter-edition-mit-thomas-li
  zzara-uvm@amtsfeed.de
 DTSTAMP:20261209T165548Z
@@ -1789,6 +1779,35 @@ DTEND;VALUE=DATE:20261219
 SUMMARY:Klein aber Fein - Open Air Winter Edition mit Thomas Lizzara uvm.
 URL:https://www.scharmuetzelsee.de/event/klein-aber-fein-open-air-winter-
  edition-mit-thomas-lizzara-uvm
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-kriminal-dinner-der-letzte-joint-der-marie-juana@amts
+ feed.de
+DTSTAMP:20261213T175438Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Kriminal-Dinner - Der letzte Joint der Marie Juana
+URL:https://www.scharmuetzelsee.de/event/kriminal-dinner-der-letzte-joint
+ -der-marie-juana
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-stadtfuehrung-durch-storkow-mit-dem-gruenen-lutz@amts
+ feed.de
+DTSTAMP:20261213T175438Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Stadtführung durch Storkow mit dem grünen Lutz
+URL:https://www.scharmuetzelsee.de/event/stadtfuehrung-durch-storkow-mit-
+ dem-gruenen-lutz
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-weihnachtsbaeckerei-im-scharmuntzelland@amtsfeed.de
+DTSTAMP:20261213T175438Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Weihnachtsbäckerei im Scharmuntzelland
+URL:https://www.scharmuetzelsee.de/event/weihnachtsbaeckerei-im-scharmunt
+ zelland
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-weihnachtskonzert-ronny-heinrich-und-orchester-im-the

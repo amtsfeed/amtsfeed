@@ -1406,4 +1406,32 @@ SUMMARY:Weihnachtsgeschenke - Emaille-Workshop
 URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
  weihnachtsgeschenke-emaille-workshop
 END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-sprachcafe-9@amtsfeed.de
+DTSTAMP:20261213T175355Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Sprachcafé
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ sprachcafe-9
+END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-adventssingen-im-rathaus-gemeinsam-mit-dem-schu
+ lchor@amtsfeed.de
+DTSTAMP:20261213T175355Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Adventssingen im Rathaus (gemeinsam mit dem Schulchor)
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ adventssingen-im-rathaus-gemeinsam-mit-dem-schulchor
+END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-advents-emaillier-workshop@amtsfeed.de
+DTSTAMP:20261213T175355Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Advents Emaillier WorkShop
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ advents-emaillier-workshop
+END:VEVENT
 END:VCALENDAR

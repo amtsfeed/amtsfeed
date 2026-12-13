@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:22:02.042Z",
+  "updatedAt": "2026-12-13T17:52:58.764Z",
   "items": [
     {
       "id": "2846347",
@@ -1501,35 +1501,6 @@
       "updatedAt": "2026-11-27T12:29:59.687Z"
     },
     {
-      "id": "2464910",
-      "title": "Bäckerwagen in Podelzig",
-      "url": "https://www.amt-lebus.de/veranstaltungen/2464910/2026/12/12/baeckerwagen-in-podelzig",
-      "startDate": "2026-12-12T00:00:00.000Z",
-      "location": "Podelzig",
-      "description": "Bäckerwagen, im Unterdorf, am Neubau, Wuhdener Weg nur am Dorfteich",
-      "fetchedAt": "2026-05-05T14:58:26.635Z",
-      "updatedAt": "2026-12-06T12:01:58.295Z"
-    },
-    {
-      "id": "3014588",
-      "title": "\"15. Hofadvent bei der Reitweiner Wiesenkeramik",
-      "url": "https://www.amt-lebus.de/veranstaltungen/3014588/2026/12/12/15.-hofadvent-bei-der-reitweiner-wiesenkeramik",
-      "startDate": "2026-12-12T00:00:00.000Z",
-      "location": "Wiesenkeramik - Reitwein",
-      "description": "Bezaubernde Windlichter, Lichterbäumchen, Schneemänner und noch viel Schönes mehr... Genießen Sie die Vorweihnachtszeit in unserer gemütlichen Töpferwerkstatt, am 21./22.11. 26 sowie an allen darauffolgenden Adventwochenenden, immer von 11-17.00 ...",
-      "fetchedAt": "2026-11-26T12:43:41.643Z",
-      "updatedAt": "2026-11-26T12:43:41.643Z"
-    },
-    {
-      "id": "3027740",
-      "title": "Kleiner Weihnachtsmarkt bei Mehrgenerationstreff Lebus",
-      "url": "https://www.amt-lebus.de/veranstaltungen/3027740/2026/12/12/kleiner-weihnachtsmarkt-bei-mehrgenerationstreff-lebus",
-      "startDate": "2026-12-12T00:00:00.000Z",
-      "location": "Vereinscafé \"Mehrgenerationstreff Wir für Lebus e.V\"",
-      "fetchedAt": "2026-12-11T19:42:49.835Z",
-      "updatedAt": "2026-12-11T19:42:49.835Z"
-    },
-    {
       "id": "3027726",
       "title": "Podelziger Krimi-Tour",
       "url": "https://www.amt-lebus.de/veranstaltungen/3027726/2026/12/12/podelziger-krimi-tour",
@@ -1538,6 +1509,25 @@
       "description": "Ein kurzweiliger und unterhaltsamer Abend mit spannenden Kriminalfällen aus und um Podelzig mit Uwe Bräuning. Kontakt: Thomas Mix und Uwe Bräuning",
       "fetchedAt": "2026-12-11T19:42:49.835Z",
       "updatedAt": "2026-12-11T19:42:49.835Z"
+    },
+    {
+      "id": "3014588",
+      "title": "\"15. Hofadvent bei der Reitweiner Wiesenkeramik",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3014588/2026/12/13/15.-hofadvent-bei-der-reitweiner-wiesenkeramik",
+      "startDate": "2026-12-13T00:00:00.000Z",
+      "location": "Wiesenkeramik - Reitwein",
+      "description": "Bezaubernde Windlichter, Lichterbäumchen, Schneemänner und noch viel Schönes mehr... Genießen Sie die Vorweihnachtszeit in unserer gemütlichen Töpferwerkstatt, am 21./22.11. 26 sowie an allen darauffolgenden Adventwochenenden, immer von 11-17.00 ...",
+      "fetchedAt": "2026-11-26T12:43:41.643Z",
+      "updatedAt": "2026-12-13T17:52:58.754Z"
+    },
+    {
+      "id": "3027740",
+      "title": "Kleiner Weihnachtsmarkt bei Mehrgenerationstreff Lebus",
+      "url": "https://www.amt-lebus.de/veranstaltungen/3027740/2026/12/13/kleiner-weihnachtsmarkt-bei-mehrgenerationstreff-lebus",
+      "startDate": "2026-12-13T00:00:00.000Z",
+      "location": "Vereinscafé \"Mehrgenerationstreff Wir für Lebus e.V\"",
+      "fetchedAt": "2026-12-11T19:42:49.835Z",
+      "updatedAt": "2026-12-13T17:52:58.754Z"
     },
     {
       "id": "2957514",
@@ -1653,6 +1643,16 @@
       "location": "Podelzig",
       "fetchedAt": "2026-05-05T14:58:26.635Z",
       "updatedAt": "2026-12-12T18:22:02.031Z"
+    },
+    {
+      "id": "2464910",
+      "title": "Bäckerwagen in Podelzig",
+      "url": "https://www.amt-lebus.de/veranstaltungen/2464910/2026/12/19/baeckerwagen-in-podelzig",
+      "startDate": "2026-12-19T00:00:00.000Z",
+      "location": "Podelzig",
+      "description": "Bäckerwagen, im Unterdorf, am Neubau, Wuhdener Weg nur am Dorfteich",
+      "fetchedAt": "2026-05-05T14:58:26.635Z",
+      "updatedAt": "2026-12-13T17:52:58.754Z"
     },
     {
       "id": "3011942",

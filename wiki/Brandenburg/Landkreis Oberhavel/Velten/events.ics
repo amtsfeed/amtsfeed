@@ -1711,4 +1711,14 @@ URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Tag-de
  \;ModID=11&amp\;FID=3631.1270.1&amp\;NavID=3631.15&amp\;sfreg=1&amp\;sfor
  t=1
 END:VEVENT
+BEGIN:VEVENT
+UID:velten-event-1278@amtsfeed.de
+DTSTAMP:20261213T175408Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Winternutzung der Turnhallen: Zwergensport
+URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Winter
+ nutzung-der-Turnhallen-Zwergensport.php?object=tx\,3631.4.1&amp\;ModID=11
+ &amp\;FID=3631.1278.1&amp\;NavID=3631.15&amp\;sfreg=1&amp\;sfort=1
+END:VEVENT
 END:VCALENDAR

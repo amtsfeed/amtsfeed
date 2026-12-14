@@ -1721,4 +1721,25 @@ URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Winter
  nutzung-der-Turnhallen-Zwergensport.php?object=tx\,3631.4.1&amp\;ModID=11
  &amp\;FID=3631.1278.1&amp\;NavID=3631.15&amp\;sfreg=1&amp\;sfort=1
 END:VEVENT
+BEGIN:VEVENT
+UID:velten-event-1041@amtsfeed.de
+DTSTAMP:20261214T192653Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Wochenmarkt
+URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Wochen
+ markt.php?object=tx\,3631.4.1&amp\;ModID=11&amp\;FID=3631.1041.1&amp\;Nav
+ ID=3631.15&amp\;sfreg=1&amp\;sfort=1
+END:VEVENT
+BEGIN:VEVENT
+UID:velten-event-1269@amtsfeed.de
+DTSTAMP:20261214T192653Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Tag der offenen Tür: Barbara Zürner Oberschule
+URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Tag-de
+ r-offenen-T%C3%BCr-Barbara-Z%C3%BCrner-Oberschule.php?object=tx\,3631.4.1
+ &amp\;ModID=11&amp\;FID=3631.1269.1&amp\;NavID=3631.15&amp\;sfreg=1&amp\;
+ sfort=1
+END:VEVENT
 END:VCALENDAR

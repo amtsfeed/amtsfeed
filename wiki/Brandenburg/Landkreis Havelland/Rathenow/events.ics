@@ -2458,6 +2458,16 @@ URL:https://www.rathenow.de/kultur-tourismus/veranstaltungskalender/alle-
 LOCATION:Kulturzentrum Rathenow Theatersaal
 END:VEVENT
 BEGIN:VEVENT
+UID:rathenow-event-1874-20261219@amtsfeed.de
+DTSTAMP:20261214T192507Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Ukrainischer Weihnachtsumzug
+URL:https://www.rathenow.de/kultur-tourismus/veranstaltungskalender/alle-
+ events-im-ueberblick/veranstaltung/detail/ukrainischer-weihnachtsumzug/
+LOCATION:Start: LEB\, Fehrbelliner Str. 51 Ziel: Märkischer Platz
+END:VEVENT
+BEGIN:VEVENT
 UID:rathenow-event-1870-20261220@amtsfeed.de
 DTSTAMP:20261209T165243Z
 DTSTART;VALUE=DATE:20261220
@@ -2867,6 +2877,17 @@ URL:https://www.rathenow.de/kultur-tourismus/veranstaltungskalender/alle-
 LOCATION:HavelSalon Rathenow Milower Landstraße 7
 END:VEVENT
 BEGIN:VEVENT
+UID:rathenow-event-1873-20270424@amtsfeed.de
+DTSTAMP:20261214T192507Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Eine für Alle - Jetzt sind die Frauen dran
+URL:https://www.rathenow.de/kultur-tourismus/veranstaltungskalender/alle-
+ events-im-ueberblick/veranstaltung/detail/eine-fuer-alle-jetzt-sind-die-f
+ rauen-dran/
+LOCATION:Kulturzentrum Rathenow
+END:VEVENT
+BEGIN:VEVENT
 UID:rathenow-event-1777-20270430@amtsfeed.de
 DTSTAMP:20261014T084845Z
 DTSTART;VALUE=DATE:20270430
@@ -3014,6 +3035,16 @@ URL:https://www.rathenow.de/kultur-tourismus/veranstaltungskalender/alle-
  events-im-ueberblick/veranstaltung/detail/abschlussveranstaltung-des-bran
  denburger-lesesommers/
 LOCATION:Rathenow\, Stadtbilbliothek\, Am Schleusenplatz
+END:VEVENT
+BEGIN:VEVENT
+UID:rathenow-event-1872-20270924@amtsfeed.de
+DTSTAMP:20261214T192507Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:Liebe\, Lust & Hexenschuß
+URL:https://www.rathenow.de/kultur-tourismus/veranstaltungskalender/alle-
+ events-im-ueberblick/veranstaltung/detail/liebe-lust-hexenschuss/
+LOCATION:Kulturzentrum Rathenow
 END:VEVENT
 BEGIN:VEVENT
 UID:rathenow-event-1811-20270925@amtsfeed.de

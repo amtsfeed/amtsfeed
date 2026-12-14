@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T17:54:08.611Z",
+  "updatedAt": "2026-12-14T19:26:53.590Z",
   "items": [
     {
       "id": "velten-event-932",
@@ -1341,6 +1341,22 @@
       "startDate": "2027-01-24T00:00:00.000Z",
       "fetchedAt": "2026-12-13T17:54:08.618Z",
       "updatedAt": "2026-12-13T17:54:08.618Z"
+    },
+    {
+      "id": "velten-event-1041",
+      "title": "Wochenmarkt",
+      "url": "https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Wochenmarkt.php?object=tx,3631.4.1&amp;ModID=11&amp;FID=3631.1041.1&amp;NavID=3631.15&amp;sfreg=1&amp;sfort=1",
+      "startDate": "2027-01-27T00:00:00.000Z",
+      "fetchedAt": "2026-12-14T19:26:53.597Z",
+      "updatedAt": "2026-12-14T19:26:53.597Z"
+    },
+    {
+      "id": "velten-event-1269",
+      "title": "Tag der offenen Tür: Barbara Zürner Oberschule",
+      "url": "https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Tag-der-offenen-T%C3%BCr-Barbara-Z%C3%BCrner-Oberschule.php?object=tx,3631.4.1&amp;ModID=11&amp;FID=3631.1269.1&amp;NavID=3631.15&amp;sfreg=1&amp;sfort=1",
+      "startDate": "2027-01-28T00:00:00.000Z",
+      "fetchedAt": "2026-12-14T19:26:53.597Z",
+      "updatedAt": "2026-12-14T19:26:53.597Z"
     }
   ]
 }

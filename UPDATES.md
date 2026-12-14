@@ -1,5 +1,76 @@
 # Updates
 
+## 2026-12-14 19:28
+
+Insgesamt **181 neu**, **129 aktualisiert**, **3 entfernt** in 64 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Ahrensfelde | — | — | +1 | — |
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Lebus | +1 | — | +1 | — |
+| Amt Neuzelle | +1 | — | +1 | — |
+| Amt Niemegk | +1 | +1 | — | — |
+| Amt Plessa | — | +1 | — | — |
+| Amt Scharmützelsee | — | +1 / -1 | — | — |
+| Amt Scharmützelsee / Bad Saarow | — | ~2 | — | — |
+| Amt Schenkenländchen | — | +7 | — | — |
+| Amt Schlaubetal | +1 | — | — | — |
+| Amt Ziesar | — | — | — | ~26 |
+| Bad Freienwalde (Oder) | ~1 | — | — | — |
+| Beelitz | — | — | — | +1 |
+| Beeskow | — | +1 | — | — |
+| Bernau bei Berlin | +3 | ~16 | — | — |
+| Birkenwerder | +1 | — | — | +4 / ~1 |
+| Brieselang | +4 | +1 | — | — |
+| Calau | +1 | +1 / ~1 | — | — |
+| Dallgow-Döberitz | +2 | +1 | — | +1 |
+| Eberswalde | — | +2 | — | — |
+| Eisenhüttenstadt | — | +3 / ~1 | — | — |
+| Erkner | +3 | — | — | — |
+| Falkensee | — | +15 | — | — |
+| Finsterwalde | +1 | — | — | — |
+| Fredersdorf-Vogelsdorf | — | +18 | — | — |
+| Fürstenberg-Havel | — | — | — | ~2 |
+| Glienicke-Nordbahn | +1 | — | — | — |
+| Groß Kreutz | — | ~37 | — | — |
+| Hennigsdorf | +1 | +1 | — | — |
+| Hohen Neuendorf | +2 | +2 | — | — |
+| Hoppegarten | — | +2 | — | — |
+| Ketzin Havel | — | +3 | — | — |
+| Kleinmachnow | +1 | +2 | — | — |
+| Landkreis Elbe-Elster (LK-Ebene) | +2 | — | — | — |
+| Landkreis Oberspreewald-Lausitz (LK-Ebene) | +1 | +3 | — | — |
+| Lauchhammer | +1 | — | — | — |
+| Löwenberger Land | ~1 | +1 | — | +2 |
+| Lübbenau Spreewald | — | — | — | +1 |
+| Luckau | +1 | — | — | — |
+| Michendorf | — | +1 | — | — |
+| Mühlenbecker Land | — | +12 | — | — |
+| Nuthetal | +1 | — | — | — |
+| Oberkrämer | — | — | +1 | ~1 |
+| Oderbruch / Amt Seelow-Land / Seelow | — | — | +1 | — |
+| Oranienburg | +1 / ~1 | +3 | — | +2 |
+| Premnitz | +1 | +4 | — | — |
+| Rathenow | +1 | +3 | — | — |
+| Rietz-Neuendorf | +1 | — | ~2 | — |
+| Röderland | — | +1 | — | — |
+| Schönefeld | ~1 | ~30 | — | — |
+| Schöneiche bei Berlin | — | +2 | — | — |
+| Schönwalde-Glien | — | +1 | — | — |
+| Seddiner See | +1 | — | — | — |
+| Senftenberg | — | +10 | — | — |
+| Storkow (Mark) | +4 | — | — | — |
+| Strausberg | +2 | — | — | — |
+| Teltow | +1 | — | — | — |
+| Velten | +1 | +2 | — | — |
+| Verbandsgemeinde Bad Liebenwerda | — | +1 | — | — |
+| Vetschau Spreewald | — | +9 | — | — |
+| Werder (Havel) | +3 | — | — | — |
+| Werneuchen | +2 / -2 | — | — | — |
+| Wildau | +1 | — | — | — |
+| Woltersdorf | — | +1 | — | — |
+
 ## 2026-12-13 17:56
 
 Insgesamt **40 neu**, **146 aktualisiert**, **3 entfernt** in 30 Quellen.

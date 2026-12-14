@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:25:16.768Z",
+  "updatedAt": "2026-12-14T19:28:13.742Z",
   "items": [
     {
       "id": "kleinmachnow-event-2016",
@@ -1720,6 +1720,22 @@
       "startDate": "2027-01-13T15:00:00.000Z",
       "fetchedAt": "2026-12-12T18:25:16.767Z",
       "updatedAt": "2026-12-12T18:25:16.767Z"
+    },
+    {
+      "id": "kleinmachnow-event-2524",
+      "title": "Sprechstunde Seniorenbeirat",
+      "url": "https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/Sprechstunde-Seniorenbeirat.php?object=tx,3692.4.1&amp;ModID=11&amp;FID=3692.2524.1&amp;NavID=3692.15&amp;sfodddrt=1&amp;sfort=1&amp;bn=1",
+      "startDate": "2027-01-14T10:00:00.000Z",
+      "fetchedAt": "2026-12-14T19:28:13.741Z",
+      "updatedAt": "2026-12-14T19:28:13.741Z"
+    },
+    {
+      "id": "kleinmachnow-event-1957",
+      "title": "Digitale Sprechstunde",
+      "url": "https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/Digitale-Sprechstunde.php?object=tx,3692.4.1&amp;ModID=11&amp;FID=3692.1957.1&amp;NavID=3692.15&amp;sfodddrt=1&amp;sfort=1&amp;bn=1",
+      "startDate": "2027-01-14T11:00:00.000Z",
+      "fetchedAt": "2026-12-14T19:28:13.741Z",
+      "updatedAt": "2026-12-14T19:28:13.741Z"
     }
   ]
 }

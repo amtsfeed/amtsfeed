@@ -1888,10 +1888,10 @@ URL:https://www.calau.de/veranstaltungen/3011753/2026/12/15/adventshuette
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-2838484@amtsfeed.de
-DTSTAMP:20261028T094941Z
+DTSTAMP:20261214T192705Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Klöppeltreff
+SUMMARY:16.12.2026   Klöppeltreff
 URL:https://www.calau.de/veranstaltungen/2838484/2026/12/16/kloeppeltreff
 END:VEVENT
 BEGIN:VEVENT
@@ -1911,6 +1911,15 @@ DTEND;VALUE=DATE:20261218
 SUMMARY:Adventshütte Calau: Handballverein Calau e.V.
 URL:https://www.calau.de/veranstaltungen/3011754/2026/12/17/adventshuette
  -calau-handballverein-calau-e.v
+END:VEVENT
+BEGIN:VEVENT
+UID:calau-event-3029266@amtsfeed.de
+DTSTAMP:20261214T192705Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Alexander Knappe: „Weihnachten Forever Tour 2026“
+URL:https://www.calau.de/veranstaltungen/3029266/2026/12/17/alexander-kna
+ ppe-weihnachten-forever-tour-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-3027479@amtsfeed.de

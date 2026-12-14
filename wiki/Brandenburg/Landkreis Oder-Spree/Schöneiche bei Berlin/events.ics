@@ -377,4 +377,20 @@ SUMMARY:Schöneicher Chorgem.
 URL:https://www.schoeneiche.de/freizeit/kultur/veranstaltung/schoeneicher
  -chorgem
 END:VEVENT
+BEGIN:VEVENT
+UID:schoeneiche-event-silvesterkonzert-8@amtsfeed.de
+DTSTAMP:20261214T192747Z
+DTSTART:20261231T180000Z
+SUMMARY:Silvesterkonzert
+URL:https://www.schoeneiche.de/freizeit/kultur/veranstaltung/silvesterkon
+ zert-8
+END:VEVENT
+BEGIN:VEVENT
+UID:schoeneiche-event-silvesterkonzert-9@amtsfeed.de
+DTSTAMP:20261214T192747Z
+DTSTART:20261231T203000Z
+SUMMARY:Silvesterkonzert
+URL:https://www.schoeneiche.de/freizeit/kultur/veranstaltung/silvesterkon
+ zert-9
+END:VEVENT
 END:VCALENDAR

@@ -7,16 +7,6 @@ X-WR-CALNAME:Amt Scharmützelsee
 X-WR-CALDESC:Amtliche Veranstaltungen für Amt Scharmützelsee
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:2877168-2026-12-13-weihnachtsgeschichte-nach-charles-dickens@amtsfeed
- .de
-DTSTAMP:20261028T095010Z
-DTSTART:20261213T150000Z
-SUMMARY:Weihnachtsgeschichte nach Charles Dickens
-URL:https://www.amt-scharmuetzelsee.de/veranstaltungen/2877168/2026/12/13
- /weihnachtsgeschichte-nach-charles-dickens
-LOCATION:Theater am See · Seestraße 22 · 15526 Bad Saarow
-END:VEVENT
-BEGIN:VEVENT
 UID:2835260-2026-12-20-weihnachtskonzert-ronny-heinrich-orchester@amtsfee
  d.de
 DTSTAMP:20261028T095010Z
@@ -141,6 +131,15 @@ URL:https://www.amt-scharmuetzelsee.de/veranstaltungen/2853524/2026/12/30
  /winterfahrt
 LOCATION:Bad Saarow Schifffahrts GmbH · Seestraße 40 · 15526 Bad Saaro
  w
+END:VEVENT
+BEGIN:VEVENT
+UID:3029639-2027-01-09-aktion-naturraum-wir-machen-sauber@amtsfeed.de
+DTSTAMP:20261214T192726Z
+DTSTART:20270109T100000Z
+SUMMARY:AKTION NATURRAUM: Wir machen sauber!
+URL:https://www.amt-scharmuetzelsee.de/veranstaltungen/3029639/2027/01/09
+ /aktion-naturraum-wir-machen-sauber
+LOCATION:Parkplatz am Hafen · Seestraße 51 · 15526 Bad Saarow
 END:VEVENT
 BEGIN:VEVENT
 UID:2871470-2027-01-23-2.-schlagernacht-im-theater-am-see@amtsfeed.de

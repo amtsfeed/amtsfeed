@@ -865,4 +865,15 @@ URL:https://www.hennigsdorf.de/Stadtleben/Veranstaltungen/Neujahrskonzert
  590.888.1&amp\;NavID=2713.9&amp\;kat%5B0%5D=1%2C2713.5&amp\;startkat=2713
  .5&amp\;max=9&amp\;k_sub=1
 END:VEVENT
+BEGIN:VEVENT
+UID:hennigsdorf-event-840@amtsfeed.de
+DTSTAMP:20261215T231643Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:+++AUSVERKAUFT+++ Der Seelenbrecher - Berliner Kriminaltheater
+URL:https://www.hennigsdorf.de/Stadtleben/Veranstaltungen/-AUSVERKAUFT-De
+ r-Seelenbrecher-Berliner-Kriminaltheater.php?object=tx\,3590.4.1&amp\;Mod
+ ID=11&amp\;FID=3590.840.1&amp\;NavID=2713.9&amp\;kat%5B0%5D=1%2C2713.5&am
+ p\;startkat=2713.5&amp\;max=9&amp\;k_sub=1
+END:VEVENT
 END:VCALENDAR

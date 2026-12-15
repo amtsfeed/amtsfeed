@@ -3253,15 +3253,6 @@ URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
 LOCATION:Stadtmauertreff
 END:VEVENT
 BEGIN:VEVENT
-UID:artikel-kuenstler_innentreff_in_der_galerie_bernau@amtsfeed.de
-DTSTAMP:20261124T134711Z
-DTSTART:20261125T180000Z
-SUMMARY:Künstler:innentreff in der Galerie Bernau
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-kuenstler_innentreff_in_der_galerie_bernau-2026-11-25.html
-LOCATION:Galerie Bernau
-END:VEVENT
-BEGIN:VEVENT
 UID:artikel-sybil_volks_liest_zugunsten_des_hospizes_ludwigpark@amtsfeed.
  de
 DTSTAMP:20261124T134711Z
@@ -3676,24 +3667,6 @@ URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
 LOCATION:Treff 23
 END:VEVENT
 BEGIN:VEVENT
-UID:artikel-spielerunde_in_geselligkeit@amtsfeed.de
-DTSTAMP:20261201T211047Z
-DTSTART:20261202T093000Z
-SUMMARY:Spielerunde in Geselligkeit
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-spielerunde_in_geselligkeit-2026-12-02.html
-LOCATION:Aufwind - Begegnung und Beratung
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-tanz_mit_beckenboden_mawiba@amtsfeed.de
-DTSTAMP:20261201T211047Z
-DTSTART:20261202T100000Z
-SUMMARY:Tanz mit Beckenboden (MAWIBA)
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-tanz_mit_beckenboden_mawiba-2026-12-02.html
-LOCATION:Eastside Fun Crew
-END:VEVENT
-BEGIN:VEVENT
 UID:artikel-eine_weihnachtsgeschichte@amtsfeed.de
 DTSTAMP:20261201T211047Z
 DTSTART:20261202T110000Z
@@ -3701,15 +3674,6 @@ SUMMARY:Eine Weihnachtsgeschichte
 URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
  tikel-eine_weihnachtsgeschichte-2026-12-02.html
 LOCATION:Stadthalle am Steintor
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-harmonische_babymassage@amtsfeed.de
-DTSTAMP:20261201T211047Z
-DTSTART:20261202T120000Z
-SUMMARY:Harmonische Babymassage
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-harmonische_babymassage-2026-12-02.html
-LOCATION:Praxis Wohlklang
 END:VEVENT
 BEGIN:VEVENT
 UID:artikel-skat_im_awo-treff@amtsfeed.de
@@ -4367,49 +4331,6 @@ URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
 LOCATION:Schule im Nibelungenviertel
 END:VEVENT
 BEGIN:VEVENT
-UID:artikel-malerei-_und_grafikkurs_1@amtsfeed.de
-DTSTAMP:20261209T165018Z
-DTSTART:20261209T140000Z
-SUMMARY:Malerei- und Grafikkurs 1
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-malerei-_und_grafikkurs_1-2026-12-09.html
-LOCATION:Schule im Nibelungenviertel
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-frakimas_plastik-_und_keramikwerkstatt_am_mittwochnachmittag_
- fuer_erwachsene@amtsfeed.de
-DTSTAMP:20261209T165018Z
-DTSTART:20261209T140000Z
-SUMMARY:FRAKIMAs Plastik- und Keramikwerkstatt | am Mittwochnachmittag f
- ür Erwachsene
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-frakimas_plastik-_und_keramikwerkstatt_am_mittwochnachmittag_fuer_e
- rwachsene-2026-12-09.html
-LOCATION:Frakima Werkstatt
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-gitarrenkurse_fuer_kinder_und_jugendliche_im_jugendzentrum_fr
- ischluft@amtsfeed.de
-DTSTAMP:20261209T165018Z
-DTSTART:20261209T150000Z
-SUMMARY:Gitarrenkurse für Kinder und Jugendliche im Jugendzentrum Frisch
- luft
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-gitarrenkurse_fuer_kinder_und_jugendliche_im_jugendzentrum_frischlu
- ft-2026-12-09.html
-LOCATION:Jugend- und Stadtteilzentrum Frischluft
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-ausgabe_der_tafel_bernau@amtsfeed.de
-DTSTAMP:20261208T143016Z
-DTSTART:20261209T150000Z
-SUMMARY:Ausgabe der Tafel Bernau
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-ausgabe_der_tafel_bernau-2026-12-09.html
-LOCATION:Altenhilfe- und Begegnungszentrum der Volkssolidarität Barnim e
- . V.
-END:VEVENT
-BEGIN:VEVENT
 UID:artikel-kreativkiste_im_yellow@amtsfeed.de
 DTSTAMP:20261208T143016Z
 DTSTART:20261209T150000Z
@@ -4417,17 +4338,6 @@ SUMMARY:„Kreativkiste" im Yellow
 URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
  tikel-kreativkiste_im_yellow-2026-12-09.html
 LOCATION:Freizeithaus Yellow des HVD Nordbrandenburg KdöR
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-frakimas_freie_kunst-werkstatt_fuer_kinder_ab_8_und_jugendlic
- he@amtsfeed.de
-DTSTAMP:20261209T165018Z
-DTSTART:20261209T151500Z
-SUMMARY:FRAKIMAs Freie Kunst-Werkstatt | für Kinder ab 8 und Jugendliche
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-frakimas_freie_kunst-werkstatt_fuer_kinder_ab_8_und_jugendliche-202
- 6-12-09.html
-LOCATION:Frakima Werkstatt
 END:VEVENT
 BEGIN:VEVENT
 UID:artikel-naehen_im_yellow@amtsfeed.de
@@ -4439,73 +4349,6 @@ URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
 LOCATION:Freizeithaus Yellow des HVD Nordbrandenburg KdöR
 END:VEVENT
 BEGIN:VEVENT
-UID:artikel-frakimas_moderner_ausdrucktanz_fuer_kinder_vorschule_bis_1_kl
- asse@amtsfeed.de
-DTSTAMP:20261209T165018Z
-DTSTART:20261209T154500Z
-SUMMARY:FRAKIMAs moderner Ausdrucktanz | für Kinder Vorschule bis 1. Kla
- sse
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-frakimas_moderner_ausdrucktanz_fuer_kinder_vorschule_bis_1_klasse-2
- 026-12-09.html
-LOCATION:Treff 23 / Saal 3
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-frakimas_plastik-_und_keramikwerkstatt_am_mittwochnachmittag_
- fuer_kinder_und_jugendliche@amtsfeed.de
-DTSTAMP:20261209T165018Z
-DTSTART:20261209T160000Z
-SUMMARY:FRAKIMAs Plastik- und Keramikwerkstatt | am Mittwochnachmittag f
- ür Kinder und Jugendliche
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-frakimas_plastik-_und_keramikwerkstatt_am_mittwochnachmittag_fuer_k
- inder_und_jugendliche-2026-12-09.html
-LOCATION:Frakima Werkstatt
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-frakimas_moderner_ausdruckstanz_fuer_kinder_der_2_4_klasse@am
- tsfeed.de
-DTSTAMP:20261209T165018Z
-DTSTART:20261209T163000Z
-SUMMARY:FRAKIMAs moderner Ausdruckstanz | für Kinder der 2.–4.Klasse
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-frakimas_moderner_ausdruckstanz_fuer_kinder_der_2_4_klasse-2026-12-
- 09.html
-LOCATION:Treff 23
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-birthlover_-_schwangeren_yoga_mit_geburtsvorbereitung@amtsfee
- d.de
-DTSTAMP:20261209T165018Z
-DTSTART:20261209T163000Z
-SUMMARY:Birthlover - Schwangeren Yoga mit Geburtsvorbereitung
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-birthlover_-_schwangeren_yoga_mit_geburtsvorbereitung-2026-12-09.ht
- ml
-LOCATION:Zentrum Wohlklang
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-frakimas_freie_kunst-werkstatt_fuer_kinder_ab_8_und_jugendlic
- he_ii@amtsfeed.de
-DTSTAMP:20261209T165018Z
-DTSTART:20261209T164500Z
-SUMMARY:FRAKIMAs Freie Kunst-Werkstatt | für Kinder ab 8 und Jugendliche
-  II
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-frakimas_freie_kunst-werkstatt_fuer_kinder_ab_8_und_jugendliche_ii-
- 2026-12-09.html
-LOCATION:Frakima Werkstatt
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-gemeinsam_aktiv_die_inklusive_sportgruppe@amtsfeed.de
-DTSTAMP:20261209T165018Z
-DTSTART:20261209T170000Z
-SUMMARY:Gemeinsam aktiv – die inklusive Sportgruppe
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-gemeinsam_aktiv_die_inklusive_sportgruppe-2026-12-09.html
-LOCATION:Sporthalle am Freibad Waldfrieden
-END:VEVENT
-BEGIN:VEVENT
 UID:artikel-mbsr_8_wochen_stressbewaeltigungskurs@amtsfeed.de
 DTSTAMP:20261209T165018Z
 DTSTART:20261209T170000Z
@@ -4513,63 +4356,6 @@ SUMMARY:MBSR 8 Wochen Stressbewältigungskurs
 URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
  tikel-mbsr_8_wochen_stressbewaeltigungskurs-2026-12-09.html
 LOCATION:Praxis Wohlklang
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-gitarrenkurse_in_der_grundschule_schoenow@amtsfeed.de
-DTSTAMP:20261209T165018Z
-DTSTART:20261209T170000Z
-SUMMARY:Gitarrenkurse in der Grundschule Schönow
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-gitarrenkurse_in_der_grundschule_schoenow-2026-12-09.html
-LOCATION:Grundschule Schönow
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-frakimas_moderner_ausdrucktanz_fuer_kinder_und_jugendliche_ab
- _5_klasse@amtsfeed.de
-DTSTAMP:20261209T165018Z
-DTSTART:20261209T173000Z
-SUMMARY:FRAKIMAs moderner Ausdrucktanz | für Kinder und Jugendliche ab 5
- . Klasse
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-frakimas_moderner_ausdrucktanz_fuer_kinder_und_jugendliche_ab_5_kla
- sse-2026-12-09.html
-LOCATION:Treff 23
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-vinyasa_yoga_in_lobetal@amtsfeed.de
-DTSTAMP:20261209T165018Z
-DTSTART:20261209T173000Z
-SUMMARY:Vinyasa Yoga in Lobetal
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-vinyasa_yoga_in_lobetal-2026-12-09.html
-LOCATION:Saal Alt-Lobetal
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-outdoor_hiit_mittleres_fitnesslevel@amtsfeed.de
-DTSTAMP:20261209T165018Z
-DTSTART:20261209T173000Z
-SUMMARY:OUTDOOR HIIT (Mittleres Fitnesslevel)
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-outdoor_hiit_mittleres_fitnesslevel-2026-12-09.html
-LOCATION:Panke - Park
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-malerei-_und_grafikkurs_2@amtsfeed.de
-DTSTAMP:20261209T165018Z
-DTSTART:20261209T173000Z
-SUMMARY:Malerei- und Grafikkurs 2
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-malerei-_und_grafikkurs_2-2026-12-09.html
-LOCATION:Schule im Nibelungenviertel
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-yoga_fuer_die_starke_mitte@amtsfeed.de
-DTSTAMP:20261209T165018Z
-DTSTART:20261209T183000Z
-SUMMARY:Yoga für die starke Mitte
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-yoga_fuer_die_starke_mitte-2026-12-09.html
-LOCATION:Zentrum Wohlklang
 END:VEVENT
 BEGIN:VEVENT
 UID:artikel-frakimas_malen_zeichnen_fuer_jugendliche_und_erwachsene@amtsf
@@ -4901,15 +4687,6 @@ URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
 LOCATION:Galerie Bernau
 END:VEVENT
 BEGIN:VEVENT
-UID:artikel-atelier-ausstellung_grosse_petersburger_haengung@amtsfeed.de
-DTSTAMP:20261211T193950Z
-DTSTART:20261212T100000Z
-SUMMARY:Atelier-Ausstellung „Große Petersburger Hängung"
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-atelier-ausstellung_grosse_petersburger_haengung-2026-12-12.html
-LOCATION:Atelier der Galerie Bernau
-END:VEVENT
-BEGIN:VEVENT
 UID:artikel-11_heimspieltag_des_hsv_bernauer_baeren_e_v@amtsfeed.de
 DTSTAMP:20261211T193950Z
 DTSTART:20261212T101500Z
@@ -5018,27 +4795,6 @@ URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
 LOCATION:St. Marien Kirche
 END:VEVENT
 BEGIN:VEVENT
-UID:artikel-von_eisenbahn_und_puppenstube_spielen_in_der_vergangenheit_ei
- ne_zeitreise_durch_das_kinderzimmer@amtsfeed.de
-DTSTAMP:20261212T181906Z
-DTSTART:20261213T110000Z
-SUMMARY:Von Eisenbahn und Puppenstube\, Spielen in der Vergangenheit\, ei
- ne Zeitreise durch das Kinderzimmer
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-von_eisenbahn_und_puppenstube_spielen_in_der_vergangenheit_eine_zei
- treise_durch_das_kinderzimmer-2026-12-13.html
-LOCATION:Museum im Kantorhaus
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-dauerausstellung_im_besucherzentrum_bernau@amtsfeed.de
-DTSTAMP:20261212T181906Z
-DTSTART:20261213T110000Z
-SUMMARY:Dauerausstellung im Besucherzentrum Bernau
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-dauerausstellung_im_besucherzentrum_bernau-2026-12-13.html
-LOCATION:UNESCO-Welterbe Bauhaus. Besucherzentrum Bernau
-END:VEVENT
-BEGIN:VEVENT
 UID:artikel-nussknacker_und_maeusekoenig@amtsfeed.de
 DTSTAMP:20261212T181906Z
 DTSTART:20261213T110000Z
@@ -5127,16 +4883,6 @@ URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
 LOCATION:Begegnungszentrum der Volkssolidarität Bernau-Süd
 END:VEVENT
 BEGIN:VEVENT
-UID:artikel-wolf_kahlen_museum_bernau_-_intermedia_arts_museum@amtsfeed.d
- e
-DTSTAMP:20261213T175020Z
-DTSTART:20261213T150000Z
-SUMMARY:Wolf Kahlen Museum Bernau - Intermedia Arts Museum
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-wolf_kahlen_museum_bernau_-_intermedia_arts_museum-2026-12-13.html
-LOCATION:Wolf Kahlen Museum Bernau - Intermedia Arts Museum
-END:VEVENT
-BEGIN:VEVENT
 UID:artikel-weihnachtliche_gruesse_aus_arendelle@amtsfeed.de
 DTSTAMP:20261212T181906Z
 DTSTART:20261213T150000Z
@@ -5207,15 +4953,6 @@ SUMMARY:FRAKIMAs Gymnastik | am Vormittag II
 URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
  tikel-frakimas_gymnastik_am_vormittag_ii-2026-12-14.html
 LOCATION:Treff 23
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-brett-_und_kartenspiele@amtsfeed.de
-DTSTAMP:20261213T175020Z
-DTSTART:20261214T120000Z
-SUMMARY:Brett- und Kartenspiele
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-brett-_und_kartenspiele-2026-12-14.html
-LOCATION:AWO Treff Bernau (Ortsverein)
 END:VEVENT
 BEGIN:VEVENT
 UID:artikel-frakimas_malereikurs_am_nachmittag_fuer_erwachsene@amtsfeed.d
@@ -5382,19 +5119,6 @@ URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
 LOCATION:Frakima Werkstatt
 END:VEVENT
 BEGIN:VEVENT
-UID:artikel-bernauer_weihnachtslos_2026_-_das_weihnachtslos_fuer_den_gute
- n_zweck@amtsfeed.de
-DTSTAMP:20261214T192255Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Bernauer Weihnachtslos 2026 - Das Weihnachtslos für den guten Zw
- eck
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-bernauer_weihnachtslos_2026_-_das_weihnachtslos_fuer_den_guten_zwec
- k-2026-12-15.html
-LOCATION:Bernau bei Berlin
-END:VEVENT
-BEGIN:VEVENT
 UID:artikel-naehkurs_fuer_anfaengerinnen_und_anfaenger@amtsfeed.de
 DTSTAMP:20261214T192255Z
 DTSTART:20261215T090000Z
@@ -5402,15 +5126,6 @@ SUMMARY:Nähkurs für Anfängerinnen und Anfänger
 URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
  tikel-naehkurs_fuer_anfaengerinnen_und_anfaenger-2026-12-15.html
 LOCATION:KVHS Barnim\, Bürgerhaus Bernau
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-museum_im_henkerhaus@amtsfeed.de
-DTSTAMP:20261214T192255Z
-DTSTART:20261215T090000Z
-SUMMARY:Museum im Henkerhaus
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-museum_im_henkerhaus-2026-12-15.html
-LOCATION:Museum im Henkerhaus
 END:VEVENT
 BEGIN:VEVENT
 UID:artikel-nordic_walking_in_der_probstheide@amtsfeed.de
@@ -5472,15 +5187,6 @@ URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
 LOCATION:AWO-Treff
 END:VEVENT
 BEGIN:VEVENT
-UID:artikel-eisbahn_zum_bernauer_weihnachtsmarkt@amtsfeed.de
-DTSTAMP:20261214T192255Z
-DTSTART:20261215T140000Z
-SUMMARY:Eisbahn zum Bernauer Weihnachtsmarkt
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-eisbahn_zum_bernauer_weihnachtsmarkt-2026-12-15.html
-LOCATION:Marktplatz Bernau
-END:VEVENT
-BEGIN:VEVENT
 UID:artikel-gespraechs-_spiel-_und_basteltreff_spaetlese@amtsfeed.de
 DTSTAMP:20261214T192255Z
 DTSTART:20261215T150000Z
@@ -5490,15 +5196,6 @@ URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
 LOCATION:Kneipp-Zentrum Bernau
 END:VEVENT
 BEGIN:VEVENT
-UID:artikel-bernauer_lichterglanz@amtsfeed.de
-DTSTAMP:20261214T192255Z
-DTSTART:20261215T160000Z
-SUMMARY:Bernauer Lichterglanz
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-bernauer_lichterglanz-2026-12-15.html
-LOCATION:Bernauer Innenstadt
-END:VEVENT
-BEGIN:VEVENT
 UID:artikel-fuehrung_im_glanz_der_geschichte@amtsfeed.de
 DTSTAMP:20261214T192255Z
 DTSTART:20261215T170000Z
@@ -5506,5 +5203,308 @@ SUMMARY:Führung „Im Glanz der Geschichte“
 URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
  tikel-fuehrung_im_glanz_der_geschichte-2026-12-15.html
 LOCATION:Treffpunkt: Am Henkerhaus
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-bernauer_weihnachtslos_2026_-_das_weihnachtslos_fuer_den_gute
+ n_zweck@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Bernauer Weihnachtslos 2026 - Das Weihnachtslos für den guten Zw
+ eck
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-bernauer_weihnachtslos_2026_-_das_weihnachtslos_fuer_den_guten_zwec
+ k-2026-12-16.html
+LOCATION:Bernau bei Berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-museum_im_henkerhaus@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T090000Z
+SUMMARY:Museum im Henkerhaus
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-museum_im_henkerhaus-2026-12-16.html
+LOCATION:Museum im Henkerhaus
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-spielerunde_in_geselligkeit@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T093000Z
+SUMMARY:Spielerunde in Geselligkeit
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-spielerunde_in_geselligkeit-2026-12-16.html
+LOCATION:Aufwind - Begegnung und Beratung
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-tanz_mit_beckenboden_mawiba@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T100000Z
+SUMMARY:Tanz mit Beckenboden (MAWIBA)
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-tanz_mit_beckenboden_mawiba-2026-12-16.html
+LOCATION:Eastside Fun Crew
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-atelier-ausstellung_grosse_petersburger_haengung@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T100000Z
+SUMMARY:Atelier-Ausstellung „Große Petersburger Hängung"
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-atelier-ausstellung_grosse_petersburger_haengung-2026-12-16.html
+LOCATION:Atelier der Galerie Bernau
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-von_eisenbahn_und_puppenstube_spielen_in_der_vergangenheit_ei
+ ne_zeitreise_durch_das_kinderzimmer@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T110000Z
+SUMMARY:Von Eisenbahn und Puppenstube\, Spielen in der Vergangenheit\, ei
+ ne Zeitreise durch das Kinderzimmer
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-von_eisenbahn_und_puppenstube_spielen_in_der_vergangenheit_eine_zei
+ treise_durch_das_kinderzimmer-2026-12-16.html
+LOCATION:Museum im Kantorhaus
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-dauerausstellung_im_besucherzentrum_bernau@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T110000Z
+SUMMARY:Dauerausstellung im Besucherzentrum Bernau
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-dauerausstellung_im_besucherzentrum_bernau-2026-12-16.html
+LOCATION:UNESCO-Welterbe Bauhaus. Besucherzentrum Bernau
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-harmonische_babymassage@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T120000Z
+SUMMARY:Harmonische Babymassage
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-harmonische_babymassage-2026-12-16.html
+LOCATION:Praxis Wohlklang
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-brett-_und_kartenspiele@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T120000Z
+SUMMARY:Brett- und Kartenspiele
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-brett-_und_kartenspiele-2026-12-16.html
+LOCATION:AWO Treff Bernau (Ortsverein)
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-malerei-_und_grafikkurs_1@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T140000Z
+SUMMARY:Malerei- und Grafikkurs 1
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-malerei-_und_grafikkurs_1-2026-12-16.html
+LOCATION:Schule im Nibelungenviertel
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-frakimas_plastik-_und_keramikwerkstatt_am_mittwochnachmittag_
+ fuer_erwachsene@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T140000Z
+SUMMARY:FRAKIMAs Plastik- und Keramikwerkstatt | am Mittwochnachmittag f
+ ür Erwachsene
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-frakimas_plastik-_und_keramikwerkstatt_am_mittwochnachmittag_fuer_e
+ rwachsene-2026-12-16.html
+LOCATION:Frakima Werkstatt
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-eisbahn_zum_bernauer_weihnachtsmarkt@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T140000Z
+SUMMARY:Eisbahn zum Bernauer Weihnachtsmarkt
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-eisbahn_zum_bernauer_weihnachtsmarkt-2026-12-16.html
+LOCATION:Marktplatz Bernau
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-gitarrenkurse_fuer_kinder_und_jugendliche_im_jugendzentrum_fr
+ ischluft@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T150000Z
+SUMMARY:Gitarrenkurse für Kinder und Jugendliche im Jugendzentrum Frisch
+ luft
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-gitarrenkurse_fuer_kinder_und_jugendliche_im_jugendzentrum_frischlu
+ ft-2026-12-16.html
+LOCATION:Jugend- und Stadtteilzentrum Frischluft
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-ausgabe_der_tafel_bernau@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T150000Z
+SUMMARY:Ausgabe der Tafel Bernau
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-ausgabe_der_tafel_bernau-2026-12-16.html
+LOCATION:Altenhilfe- und Begegnungszentrum der Volkssolidarität Barnim e
+ . V.
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-wolf_kahlen_museum_bernau_-_intermedia_arts_museum@amtsfeed.d
+ e
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T150000Z
+SUMMARY:Wolf Kahlen Museum Bernau - Intermedia Arts Museum
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-wolf_kahlen_museum_bernau_-_intermedia_arts_museum-2026-12-16.html
+LOCATION:Wolf Kahlen Museum Bernau - Intermedia Arts Museum
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-frakimas_freie_kunst-werkstatt_fuer_kinder_ab_8_und_jugendlic
+ he@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T151500Z
+SUMMARY:FRAKIMAs Freie Kunst-Werkstatt | für Kinder ab 8 und Jugendliche
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-frakimas_freie_kunst-werkstatt_fuer_kinder_ab_8_und_jugendliche-202
+ 6-12-16.html
+LOCATION:Frakima Werkstatt
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-frakimas_moderner_ausdrucktanz_fuer_kinder_vorschule_bis_1_kl
+ asse@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T154500Z
+SUMMARY:FRAKIMAs moderner Ausdrucktanz | für Kinder Vorschule bis 1. Kla
+ sse
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-frakimas_moderner_ausdrucktanz_fuer_kinder_vorschule_bis_1_klasse-2
+ 026-12-16.html
+LOCATION:Treff 23 / Saal 3
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-frakimas_plastik-_und_keramikwerkstatt_am_mittwochnachmittag_
+ fuer_kinder_und_jugendliche@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T160000Z
+SUMMARY:FRAKIMAs Plastik- und Keramikwerkstatt | am Mittwochnachmittag f
+ ür Kinder und Jugendliche
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-frakimas_plastik-_und_keramikwerkstatt_am_mittwochnachmittag_fuer_k
+ inder_und_jugendliche-2026-12-16.html
+LOCATION:Frakima Werkstatt
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-bernauer_lichterglanz@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T160000Z
+SUMMARY:Bernauer Lichterglanz
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-bernauer_lichterglanz-2026-12-16.html
+LOCATION:Bernauer Innenstadt
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-frakimas_moderner_ausdruckstanz_fuer_kinder_der_2_4_klasse@am
+ tsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T163000Z
+SUMMARY:FRAKIMAs moderner Ausdruckstanz | für Kinder der 2.–4.Klasse
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-frakimas_moderner_ausdruckstanz_fuer_kinder_der_2_4_klasse-2026-12-
+ 16.html
+LOCATION:Treff 23
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-birthlover_-_schwangeren_yoga_mit_geburtsvorbereitung@amtsfee
+ d.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T163000Z
+SUMMARY:Birthlover - Schwangeren Yoga mit Geburtsvorbereitung
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-birthlover_-_schwangeren_yoga_mit_geburtsvorbereitung-2026-12-16.ht
+ ml
+LOCATION:Zentrum Wohlklang
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-frakimas_freie_kunst-werkstatt_fuer_kinder_ab_8_und_jugendlic
+ he_ii@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T164500Z
+SUMMARY:FRAKIMAs Freie Kunst-Werkstatt | für Kinder ab 8 und Jugendliche
+  II
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-frakimas_freie_kunst-werkstatt_fuer_kinder_ab_8_und_jugendliche_ii-
+ 2026-12-16.html
+LOCATION:Frakima Werkstatt
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-gemeinsam_aktiv_die_inklusive_sportgruppe@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T170000Z
+SUMMARY:Gemeinsam aktiv – die inklusive Sportgruppe
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-gemeinsam_aktiv_die_inklusive_sportgruppe-2026-12-16.html
+LOCATION:Sporthalle am Freibad Waldfrieden
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-gitarrenkurse_in_der_grundschule_schoenow@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T170000Z
+SUMMARY:Gitarrenkurse in der Grundschule Schönow
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-gitarrenkurse_in_der_grundschule_schoenow-2026-12-16.html
+LOCATION:Grundschule Schönow
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-frakimas_moderner_ausdrucktanz_fuer_kinder_und_jugendliche_ab
+ _5_klasse@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T173000Z
+SUMMARY:FRAKIMAs moderner Ausdrucktanz | für Kinder und Jugendliche ab 5
+ . Klasse
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-frakimas_moderner_ausdrucktanz_fuer_kinder_und_jugendliche_ab_5_kla
+ sse-2026-12-16.html
+LOCATION:Treff 23
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-vinyasa_yoga_in_lobetal@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T173000Z
+SUMMARY:Vinyasa Yoga in Lobetal
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-vinyasa_yoga_in_lobetal-2026-12-16.html
+LOCATION:Saal Alt-Lobetal
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-outdoor_hiit_mittleres_fitnesslevel@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T173000Z
+SUMMARY:OUTDOOR HIIT (Mittleres Fitnesslevel)
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-outdoor_hiit_mittleres_fitnesslevel-2026-12-16.html
+LOCATION:Panke - Park
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-malerei-_und_grafikkurs_2@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T173000Z
+SUMMARY:Malerei- und Grafikkurs 2
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-malerei-_und_grafikkurs_2-2026-12-16.html
+LOCATION:Schule im Nibelungenviertel
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-kuenstler_innentreff_in_der_galerie_bernau@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T180000Z
+SUMMARY:Künstler:innentreff in der Galerie Bernau
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-kuenstler_innentreff_in_der_galerie_bernau-2026-12-16.html
+LOCATION:Galerie Bernau
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-yoga_fuer_die_starke_mitte@amtsfeed.de
+DTSTAMP:20261215T231243Z
+DTSTART:20261216T183000Z
+SUMMARY:Yoga für die starke Mitte
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-yoga_fuer_die_starke_mitte-2026-12-16.html
+LOCATION:Zentrum Wohlklang
 END:VEVENT
 END:VCALENDAR

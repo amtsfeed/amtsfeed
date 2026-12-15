@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:05:50.901Z",
+  "updatedAt": "2026-12-15T23:17:13.661Z",
   "items": [
     {
       "id": "ruhland-event-5053",
@@ -973,6 +973,17 @@
       "updatedAt": "2026-10-29T10:08:18.105Z"
     },
     {
+      "id": "ruhland-event-7720",
+      "title": "Weihnachtsmarkt Hohenbocka",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2026-11-27T15:00:00.000Z",
+      "endDate": "2026-11-27T16:00:00.000Z",
+      "location": "Auf der \"Lade\"",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
       "id": "ruhland-event-7393",
       "title": "Lesestube zum Weihnachtsmarkt",
       "url": "/site-wurzel/startseite/amtsgemeinden/ruhland/bibliothek/",
@@ -1154,6 +1165,28 @@
       "updatedAt": "2026-12-05T12:05:50.894Z"
     },
     {
+      "id": "ruhland-event-7678",
+      "title": "Weihnachtsbaumverbrennen Hohenbocka",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-01-16T00:00:00.000Z",
+      "endDate": "2027-01-17T00:00:00.000Z",
+      "location": "Auf der \"Lade\"",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7714",
+      "title": "Neujahrsfeuer Guteborn",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-01-16T16:00:00.000Z",
+      "endDate": "2027-01-16T17:00:00.000Z",
+      "location": "Feuerwehr Guteborn",
+      "description": "Schlagworte: Guteborn",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
       "id": "ruhland-event-7429",
       "title": "10. Ruhlander Knutfest",
       "url": "https://www.amt-ruhland.de/veranstaltungen/",
@@ -1162,6 +1195,104 @@
       "location": "Gerätehaus der Freiwilligen Feuerwehr Ruhland",
       "fetchedAt": "2026-11-12T11:23:49.194Z",
       "updatedAt": "2026-11-12T11:23:49.194Z"
+    },
+    {
+      "id": "ruhland-event-7660",
+      "title": "Zampern Guteborn",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-01-30T09:00:00.000Z",
+      "endDate": "2027-01-30T10:00:00.000Z",
+      "location": "Gasthaus \"Jähnchen\"",
+      "description": "Schlagworte: Guteborn",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7666",
+      "title": "Weiberfastnacht Guteborn",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-02-05T19:11:00.000Z",
+      "endDate": "2027-02-05T20:11:00.000Z",
+      "location": "Gasthaus \"Jähnchen\"",
+      "description": "Schlagworte: Guteborn",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7681",
+      "title": "Karneval Hohenbocka",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-02-06T20:11:00.000Z",
+      "endDate": "2027-02-07T20:10:00.000Z",
+      "location": "Gaststätte \"Zur Linde\"",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7684",
+      "title": "Karneval Hohenbocka",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-02-13T20:11:00.000Z",
+      "endDate": "2027-02-14T20:10:00.000Z",
+      "location": "Gaststätte \"Zur Linde\"",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7687",
+      "title": "Kinderkarneval Hohenbocka",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-02-14T14:30:00.000Z",
+      "endDate": "2027-02-15T14:29:00.000Z",
+      "location": "Gaststätte \"Zur Linde\"",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7690",
+      "title": "Karneval Hohenbocka",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-02-20T20:11:00.000Z",
+      "endDate": "2027-02-20T21:11:00.000Z",
+      "location": "Gaststätte \"Zur Linde\"",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7693",
+      "title": "Seniorenkarneval Hohenbocka",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-02-21T14:30:00.000Z",
+      "endDate": "2027-02-21T15:30:00.000Z",
+      "location": "Gaststätte \"Zur Linde\"",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7696",
+      "title": "Zampern Hohenbocka",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-02-27T00:00:00.000Z",
+      "endDate": "2027-02-28T00:00:00.000Z",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7726",
+      "title": "Treff der Seniorengruppe des HKC",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-03-03T15:00:00.000Z",
+      "endDate": "2027-03-03T16:00:00.000Z",
+      "location": "Vereinsheim des HKC",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
     },
     {
       "id": "ruhland-event-6847",
@@ -1175,6 +1306,38 @@
       "updatedAt": "2026-09-30T09:52:07.878Z"
     },
     {
+      "id": "ruhland-event-7699",
+      "title": "Osterfeuer Hohenbocka",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-03-27T00:00:00.000Z",
+      "endDate": "2027-03-28T00:00:00.000Z",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7729",
+      "title": "Treff der Seniorengruppe des HKC",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-04-07T15:00:00.000Z",
+      "endDate": "2027-04-07T16:00:00.000Z",
+      "location": "Vereinsheim des HKC",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7702",
+      "title": "Hexenfeuer Hohenbocka",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-04-30T00:00:00.000Z",
+      "endDate": "2027-05-01T00:00:00.000Z",
+      "location": "Auf der \"Lade\"",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
       "id": "ruhland-event-7324",
       "title": "Maibaumstellen in Hermsdorf",
       "url": "https://www.amt-ruhland.de/veranstaltungen/",
@@ -1186,6 +1349,61 @@
       "updatedAt": "2026-10-20T08:41:16.055Z"
     },
     {
+      "id": "ruhland-event-7669",
+      "title": "Maifeuer Guteborn",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-04-30T19:00:00.000Z",
+      "endDate": "2027-04-30T20:00:00.000Z",
+      "location": "Feuerwehr Guteborn",
+      "description": "Schlagworte: Guteborn",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7732",
+      "title": "Treff der Seniorengruppe des HKC",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-05-05T15:00:00.000Z",
+      "endDate": "2027-05-05T16:00:00.000Z",
+      "location": "Vereinsheim des HKC",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7705",
+      "title": "Männertag Hohenbocka",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-05-06T00:00:00.000Z",
+      "endDate": "2027-05-07T00:00:00.000Z",
+      "location": "Sportplatz Hohenbocka",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7672",
+      "title": "Kinder- und Fischerfest Guteborn",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-05-15T10:00:00.000Z",
+      "endDate": "2027-05-15T11:00:00.000Z",
+      "location": "Schlossteich Guteborn",
+      "description": "Schlagworte: Guteborn",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7675",
+      "title": "Kinder- und Fischerfest Guteborn",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-05-16T11:00:00.000Z",
+      "endDate": "2027-05-16T12:00:00.000Z",
+      "location": "Schlossteich Guteborn",
+      "description": "Schlagworte: Guteborn",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
       "id": "ruhland-event-7555",
       "title": "Rockkonzert Mit der \"Stern-Combo-Meissen\"",
       "url": "https://www.amt-ruhland.de/veranstaltungen/",
@@ -1194,6 +1412,28 @@
       "location": "Schützenhaus Ruhland",
       "fetchedAt": "2026-11-25T13:05:05.255Z",
       "updatedAt": "2026-11-25T13:05:05.255Z"
+    },
+    {
+      "id": "ruhland-event-7735",
+      "title": "Treff der Seniorengruppe des HKC",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-06-02T15:00:00.000Z",
+      "endDate": "2027-06-02T16:00:00.000Z",
+      "location": "Vereinsheim des HKC",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7711",
+      "title": "Sportfest Hohenbocka",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-06-12T00:00:00.000Z",
+      "endDate": "2027-06-13T00:00:00.000Z",
+      "location": "Sportplatz Hohenbocka",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
     },
     {
       "id": "ruhland-event-7327",
@@ -1207,6 +1447,61 @@
       "updatedAt": "2026-10-20T08:41:16.055Z"
     },
     {
+      "id": "ruhland-event-7738",
+      "title": "Treff der Seniorengruppe des HKC",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-07-07T15:00:00.000Z",
+      "endDate": "2027-07-07T16:00:00.000Z",
+      "location": "Vereinsheim des HKC",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7741",
+      "title": "Treff der Seniorengruppe des HKC",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-08-04T15:00:00.000Z",
+      "endDate": "2027-08-04T16:00:00.000Z",
+      "location": "Vereinsheim des HKC",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7744",
+      "title": "Treff der Seniorengruppe des HKC",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-09-01T15:00:00.000Z",
+      "endDate": "2027-09-01T16:00:00.000Z",
+      "location": "Vereinsheim des HKC",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7717",
+      "title": "Oktoberfest Guteborn",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-10-02T17:00:00.000Z",
+      "endDate": "2027-10-02T18:00:00.000Z",
+      "location": "Sportplatz Guteborn",
+      "description": "Schlagworte: Guteborn",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7747",
+      "title": "Treff der Seniorengruppe des HKC",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-10-06T15:00:00.000Z",
+      "endDate": "2027-10-06T16:00:00.000Z",
+      "location": "Vereinsheim des HKC",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
       "id": "ruhland-event-7330",
       "title": "Halloween/Kürbisschnitzen in Hermsdorf",
       "url": "https://www.amt-ruhland.de/veranstaltungen/",
@@ -1216,6 +1511,39 @@
       "description": "Schlagworte: Hermsdorf",
       "fetchedAt": "2026-10-23T08:43:03.543Z",
       "updatedAt": "2026-10-23T08:43:03.543Z"
+    },
+    {
+      "id": "ruhland-event-7750",
+      "title": "Treff der Seniorengruppe des HKC",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-11-03T15:00:00.000Z",
+      "endDate": "2027-11-03T16:00:00.000Z",
+      "location": "Vereinsheim des HKC",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7753",
+      "title": "Treff der Seniorengruppe des HKC",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-12-01T15:00:00.000Z",
+      "endDate": "2027-12-01T16:00:00.000Z",
+      "location": "Vereinsheim des HKC",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
+    },
+    {
+      "id": "ruhland-event-7723",
+      "title": "Adventskonzert Hohenbocka",
+      "url": "https://www.amt-ruhland.de/veranstaltungen/",
+      "startDate": "2027-12-11T15:00:00.000Z",
+      "endDate": "2027-12-11T16:00:00.000Z",
+      "location": "Gaststätte \"Zur Linde\"",
+      "description": "Schlagworte: Hohenbocka",
+      "fetchedAt": "2026-12-15T23:17:13.652Z",
+      "updatedAt": "2026-12-15T23:17:13.652Z"
     }
   ]
 }

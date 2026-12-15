@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:25:13.411Z",
+  "updatedAt": "2026-12-15T23:14:57.775Z",
   "items": [
     {
       "id": "schoenwalde-glien-event-46912-0",
@@ -2866,16 +2866,6 @@
       "updatedAt": "2026-09-12T08:00:47.517Z"
     },
     {
-      "id": "schoenwalde-glien-event-29407-0",
-      "title": "Blutspende Bürgerbegegnungsstätte Wustermark",
-      "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
-      "startDate": "2026-06-26T15:00:00.000Z",
-      "endDate": "2026-06-26T19:00:00.000Z",
-      "location": "Bürgerbegegnungsstätte Wustermark",
-      "fetchedAt": "2026-05-31T13:50:37.153Z",
-      "updatedAt": "2026-09-12T08:00:47.517Z"
-    },
-    {
       "id": "schoenwalde-glien-event-50326-0",
       "title": "5. Grünefelder KRANICHPOKAL „Löschangriff Nass“",
       "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
@@ -3121,16 +3111,6 @@
       "endDate": "2026-08-02T18:00:00.000Z",
       "location": "Waldschule",
       "fetchedAt": "2026-09-11T09:54:45.959Z",
-      "updatedAt": "2026-09-12T08:00:47.517Z"
-    },
-    {
-      "id": "schoenwalde-glien-event-48598-0",
-      "title": "Blutspendetermin Pflegewohnstift Falkensee",
-      "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
-      "startDate": "2026-08-04T15:00:00.000Z",
-      "endDate": "2026-08-04T19:00:00.000Z",
-      "location": "Pflegewohnstift Falkensee",
-      "fetchedAt": "2026-05-31T13:50:37.153Z",
       "updatedAt": "2026-09-12T08:00:47.517Z"
     },
     {
@@ -3512,16 +3492,6 @@
       "updatedAt": "2026-09-12T08:00:47.517Z"
     },
     {
-      "id": "schoenwalde-glien-event-29902-0",
-      "title": "Blutspendetermin OSZ Nauen",
-      "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
-      "startDate": "2026-09-29T16:00:00.000Z",
-      "endDate": "2026-09-29T19:45:00.000Z",
-      "location": "Oberstufenzentrum Nauen",
-      "fetchedAt": "2026-05-31T13:50:37.153Z",
-      "updatedAt": "2026-09-12T08:00:47.517Z"
-    },
-    {
       "id": "schoenwalde-glien-event-54382-0",
       "title": "Herbstfeuer",
       "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
@@ -3761,16 +3731,6 @@
       "updatedAt": "2026-10-14T08:48:50.979Z"
     },
     {
-      "id": "schoenwalde-glien-event-36523-0",
-      "title": "Blutspende Europaschule Ketzin",
-      "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
-      "startDate": "2026-11-10T15:00:00.000Z",
-      "endDate": "2026-11-10T19:00:00.000Z",
-      "location": "Europaschule Ketzin",
-      "fetchedAt": "2026-05-31T13:50:37.153Z",
-      "updatedAt": "2026-09-24T08:32:29.644Z"
-    },
-    {
       "id": "schoenwalde-glien-event-54682-0",
       "title": "Bali, Java, Sumatra | Multivisionsshow",
       "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
@@ -3819,36 +3779,6 @@
       "location": "Gemeindesaal Schönwalde-Siedlung",
       "fetchedAt": "2026-05-31T13:50:37.153Z",
       "updatedAt": "2026-09-12T08:00:47.517Z"
-    },
-    {
-      "id": "schoenwalde-glien-event-29401-0",
-      "title": "Blutspende Gemeindesaal Schönwalde",
-      "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
-      "startDate": "2026-11-18T14:30:00.000Z",
-      "endDate": "2026-11-18T19:00:00.000Z",
-      "location": "Gemeindesaal Schönwalde-Siedlung",
-      "fetchedAt": "2026-05-31T13:50:37.153Z",
-      "updatedAt": "2026-09-24T08:32:29.644Z"
-    },
-    {
-      "id": "schoenwalde-glien-event-36955-0",
-      "title": "Blutspende Ev. Waldkrankenhaus",
-      "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
-      "startDate": "2026-11-19T14:00:00.000Z",
-      "endDate": "2026-11-19T18:30:00.000Z",
-      "location": "Ev. Waldkrankenhaus",
-      "fetchedAt": "2026-05-31T13:50:37.153Z",
-      "updatedAt": "2026-09-24T08:32:29.644Z"
-    },
-    {
-      "id": "schoenwalde-glien-event-29413-0",
-      "title": "Blutspende Marie-Curie-Gymnasium",
-      "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
-      "startDate": "2026-11-20T16:00:00.000Z",
-      "endDate": "2026-11-20T19:45:00.000Z",
-      "location": "Marie-Curie-Gymnasium",
-      "fetchedAt": "2026-05-31T13:50:37.153Z",
-      "updatedAt": "2026-09-24T08:32:29.644Z"
     },
     {
       "id": "schoenwalde-glien-event-54793-0",
@@ -4079,6 +4009,76 @@
       "location": "Evangelische Kirche Schönwalde-Dorf",
       "fetchedAt": "2026-12-14T19:25:13.420Z",
       "updatedAt": "2026-12-14T19:25:13.420Z"
+    },
+    {
+      "id": "schoenwalde-glien-event-36523-0",
+      "title": "Blutspende Europaschule Ketzin",
+      "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
+      "startDate": "2027-01-05T15:00:00.000Z",
+      "endDate": "2027-01-05T19:00:00.000Z",
+      "location": "Europaschule Ketzin",
+      "fetchedAt": "2026-05-31T13:50:37.153Z",
+      "updatedAt": "2026-12-15T23:14:57.787Z"
+    },
+    {
+      "id": "schoenwalde-glien-event-48598-0",
+      "title": "Blutspendetermin Pflegewohnstift Falkensee",
+      "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
+      "startDate": "2027-01-08T15:00:00.000Z",
+      "endDate": "2027-01-08T19:00:00.000Z",
+      "location": "Pflegewohnstift Falkensee",
+      "fetchedAt": "2026-05-31T13:50:37.153Z",
+      "updatedAt": "2026-12-15T23:14:57.787Z"
+    },
+    {
+      "id": "schoenwalde-glien-event-29407-0",
+      "title": "Blutspende Bürgerbegegnungsstätte Wustermark",
+      "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
+      "startDate": "2027-01-11T15:00:00.000Z",
+      "endDate": "2027-01-11T18:30:00.000Z",
+      "location": "Bürgerbegegnungsstätte Wustermark",
+      "fetchedAt": "2026-05-31T13:50:37.153Z",
+      "updatedAt": "2026-12-15T23:14:57.787Z"
+    },
+    {
+      "id": "schoenwalde-glien-event-29902-0",
+      "title": "Blutspendetermin OSZ Nauen",
+      "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
+      "startDate": "2027-01-11T15:30:00.000Z",
+      "endDate": "2027-01-11T19:30:00.000Z",
+      "location": "Oberstufenzentrum Nauen",
+      "fetchedAt": "2026-05-31T13:50:37.153Z",
+      "updatedAt": "2026-12-15T23:14:57.787Z"
+    },
+    {
+      "id": "schoenwalde-glien-event-29401-0",
+      "title": "Blutspende Gemeindesaal Schönwalde",
+      "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
+      "startDate": "2027-01-20T14:30:00.000Z",
+      "endDate": "2027-01-20T18:30:00.000Z",
+      "location": "Gemeindesaal Schönwalde-Siedlung",
+      "fetchedAt": "2026-05-31T13:50:37.153Z",
+      "updatedAt": "2026-12-15T23:14:57.787Z"
+    },
+    {
+      "id": "schoenwalde-glien-event-29413-0",
+      "title": "Blutspende Marie-Curie-Gymnasium",
+      "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
+      "startDate": "2027-01-22T16:00:00.000Z",
+      "endDate": "2027-01-22T19:45:00.000Z",
+      "location": "Marie-Curie-Gymnasium",
+      "fetchedAt": "2026-05-31T13:50:37.153Z",
+      "updatedAt": "2026-12-15T23:14:57.787Z"
+    },
+    {
+      "id": "schoenwalde-glien-event-36955-0",
+      "title": "Blutspende Ev. Waldkrankenhaus",
+      "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
+      "startDate": "2027-01-29T14:00:00.000Z",
+      "endDate": "2027-01-29T18:30:00.000Z",
+      "location": "Ev. Waldkrankenhaus",
+      "fetchedAt": "2026-05-31T13:50:37.153Z",
+      "updatedAt": "2026-12-15T23:14:57.787Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:27:20.233Z",
+  "updatedAt": "2026-12-15T23:17:30.949Z",
   "items": [
     {
       "id": "lk-osl-event-3005612-20260101",
@@ -10699,6 +10699,26 @@
       "updatedAt": "2026-11-16T11:30:56.439Z"
     },
     {
+      "id": "lk-osl-event-3029952-20261217",
+      "title": "Adventsgestaltung",
+      "url": "https://www.osl-online.de/veranstaltungen/3029952/2026/12/17/adventsgestaltung",
+      "startDate": "2026-12-17T10:00:00.000Z",
+      "endDate": "2026-12-17T11:30:00.000Z",
+      "location": "Quartierstreff",
+      "fetchedAt": "2026-12-15T23:17:30.993Z",
+      "updatedAt": "2026-12-15T23:17:30.993Z"
+    },
+    {
+      "id": "lk-osl-event-3030902-20261217",
+      "title": "Außenberatung Senftenberg erst wieder im Februar 2027 oder auf Anfrage!",
+      "url": "https://www.osl-online.de/veranstaltungen/3030902/2026/12/17/aussenberatung-senftenberg-erst-wieder-im-februar-2027-oder-auf-anfrage",
+      "startDate": "2026-12-17T10:00:00.000Z",
+      "endDate": "2026-12-17T12:00:00.000Z",
+      "location": "Außenberatung Senftenberg",
+      "fetchedAt": "2026-12-15T23:17:30.993Z",
+      "updatedAt": "2026-12-15T23:17:30.993Z"
+    },
+    {
       "id": "lk-osl-event-3003012-20261217",
       "title": "Des Kaisers neue Kleider",
       "url": "https://www.osl-online.de/veranstaltungen/3003012/2026/12/17/des-kaisers-neue-kleider",
@@ -11251,6 +11271,16 @@
       "updatedAt": "2026-11-11T11:08:42.915Z"
     },
     {
+      "id": "lk-osl-event-3030808-20270108",
+      "title": "Barrierefreie Bürgersprechstunde des Einwohnermeldeamtes Calau",
+      "url": "https://www.osl-online.de/veranstaltungen/3030808/2027/01/08/barrierefreie-buergersprechstunde-des-einwohnermeldeamtes-calau",
+      "startDate": "2027-01-08T09:00:00.000Z",
+      "endDate": "2027-01-08T12:00:00.000Z",
+      "location": "Familienzentrum Kleeblatt",
+      "fetchedAt": "2026-12-15T23:17:30.993Z",
+      "updatedAt": "2026-12-15T23:17:30.993Z"
+    },
+    {
       "id": "lk-osl-event-2975867-20270109",
       "title": "Puppen-Mitmach-Show",
       "url": "https://www.osl-online.de/veranstaltungen/2975867/2027/01/09/puppen-mitmach-show.html",
@@ -11378,6 +11408,15 @@
       "location": "Jenaplanhaus Lübbenau",
       "fetchedAt": "2026-09-11T09:58:58.151Z",
       "updatedAt": "2026-10-28T09:50:01.013Z"
+    },
+    {
+      "id": "lk-osl-event-3030898-20270116",
+      "title": "Neujahrsmusik",
+      "url": "https://www.osl-online.de/veranstaltungen/3030898/2027/01/16/neujahrsmusik",
+      "startDate": "2027-01-16T15:00:00.000Z",
+      "location": "Dorfkirche, Calau / OT Groß Mehßow",
+      "fetchedAt": "2026-12-15T23:17:30.993Z",
+      "updatedAt": "2026-12-15T23:17:30.993Z"
     },
     {
       "id": "lk-osl-event-3023083-20270118",
@@ -16561,6 +16600,73 @@
       "location": "Calauer Info - Punkt",
       "fetchedAt": "2026-12-14T19:27:20.269Z",
       "updatedAt": "2026-12-14T19:27:20.269Z"
+    },
+    {
+      "id": "lk-osl-event-3023097-20271215",
+      "title": "Kita - Kinderweihnachtsfeier der Weihnachtsmann kommt",
+      "url": "https://www.osl-online.de/veranstaltungen/3023097/2027/12/15/kita-kinderweihnachtsfeier-der-weihnachtsmann-kommt",
+      "startDate": "2027-12-15T00:00:00.000Z",
+      "location": "FamilienCampus LAUSITZ",
+      "fetchedAt": "2026-12-15T23:17:30.993Z",
+      "updatedAt": "2026-12-15T23:17:30.993Z"
+    },
+    {
+      "id": "lk-osl-event-2315266-20271215",
+      "title": "Calauer Museen öffnen",
+      "url": "https://www.osl-online.de/veranstaltungen/2315266/2027/12/15/calauer-museen-oeffnen",
+      "startDate": "2027-12-15T10:00:00.000Z",
+      "endDate": "2027-12-15T12:00:00.000Z",
+      "location": "Haus der Heimatgeschichte",
+      "fetchedAt": "2026-12-15T23:17:30.993Z",
+      "updatedAt": "2026-12-15T23:17:30.993Z"
+    },
+    {
+      "id": "lk-osl-event-2558944-20271215",
+      "title": "Gruppentreffen Selbsthilfegruppe Long - Post - Covid Lauchhammer",
+      "url": "https://www.osl-online.de/veranstaltungen/2558944/2027/12/15/gruppentreffen-selbsthilfegruppe-long-post-covid-lauchhammer",
+      "startDate": "2027-12-15T17:00:00.000Z",
+      "endDate": "2027-12-15T19:00:00.000Z",
+      "location": "REKOSI",
+      "fetchedAt": "2026-12-15T23:17:30.993Z",
+      "updatedAt": "2026-12-15T23:17:30.993Z"
+    },
+    {
+      "id": "lk-osl-event-2290342-20271216",
+      "title": "Calauer Wochenmarkt",
+      "url": "https://www.osl-online.de/veranstaltungen/2290342/2027/12/16/calauer-wochenmarkt",
+      "startDate": "2027-12-16T08:00:00.000Z",
+      "location": "Marktplatz Calau",
+      "fetchedAt": "2026-12-15T23:17:30.993Z",
+      "updatedAt": "2026-12-15T23:17:30.993Z"
+    },
+    {
+      "id": "lk-osl-event-2398220-20271216",
+      "title": "Außenberatung Senftenberg",
+      "url": "https://www.osl-online.de/veranstaltungen/2398220/2027/12/16/aussenberatung-senftenberg",
+      "startDate": "2027-12-16T10:00:00.000Z",
+      "endDate": "2027-12-16T12:00:00.000Z",
+      "location": "Außenberatung Senftenberg",
+      "fetchedAt": "2026-12-15T23:17:30.993Z",
+      "updatedAt": "2026-12-15T23:17:30.993Z"
+    },
+    {
+      "id": "lk-osl-event-2124494-20271216",
+      "title": "Behinderten- und Seniorenberatung",
+      "url": "https://www.osl-online.de/veranstaltungen/2124494/2027/12/16/behinderten-und-seniorenberatung",
+      "startDate": "2027-12-16T10:00:00.000Z",
+      "location": "Mehrgenerationenhaus",
+      "fetchedAt": "2026-12-15T23:17:30.993Z",
+      "updatedAt": "2026-12-15T23:17:30.993Z"
+    },
+    {
+      "id": "lk-osl-event-2918316-20271216",
+      "title": "Gruppentreffen Selbsthilfegruppe Depressionen in Lauchhammer",
+      "url": "https://www.osl-online.de/veranstaltungen/2918316/2027/12/16/gruppentreffen-selbsthilfegruppe-depressionen-in-lauchhammer",
+      "startDate": "2027-12-16T16:00:00.000Z",
+      "endDate": "2027-12-16T18:00:00.000Z",
+      "location": "REKOSI",
+      "fetchedAt": "2026-12-15T23:17:30.993Z",
+      "updatedAt": "2026-12-15T23:17:30.993Z"
     }
   ]
 }

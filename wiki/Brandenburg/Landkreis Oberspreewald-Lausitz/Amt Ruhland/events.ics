@@ -895,6 +895,16 @@ URL:https://www.amt-ruhland.de/veranstaltungen/
 LOCATION:Bibliothek Ruhland
 END:VEVENT
 BEGIN:VEVENT
+UID:ruhland-event-7720@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20261127T150000Z
+DTEND:20261127T160000Z
+SUMMARY:Weihnachtsmarkt Hohenbocka
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Auf der "Lade"
+END:VEVENT
+BEGIN:VEVENT
 UID:ruhland-event-7393@amtsfeed.de
 DTSTAMP:20261029T100818Z
 DTSTART;VALUE=DATE:20261128
@@ -1059,6 +1069,26 @@ DESCRIPTION:Schlagworte: Ruhland
 LOCATION:Geschwister-Scholle-Oberschule Ruhland
 END:VEVENT
 BEGIN:VEVENT
+UID:ruhland-event-7678@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:Weihnachtsbaumverbrennen Hohenbocka
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Auf der "Lade"
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7714@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20270116T160000Z
+DTEND:20270116T170000Z
+SUMMARY:Neujahrsfeuer Guteborn
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Guteborn
+LOCATION:Feuerwehr Guteborn
+END:VEVENT
+BEGIN:VEVENT
 UID:ruhland-event-7429@amtsfeed.de
 DTSTAMP:20261112T112349Z
 DTSTART:20270117T150000Z
@@ -1066,6 +1096,95 @@ DTEND:20270117T160000Z
 SUMMARY:10. Ruhlander Knutfest
 URL:https://www.amt-ruhland.de/veranstaltungen/
 LOCATION:Gerätehaus der Freiwilligen Feuerwehr Ruhland
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7660@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20270130T090000Z
+DTEND:20270130T100000Z
+SUMMARY:Zampern Guteborn
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Guteborn
+LOCATION:Gasthaus "Jähnchen"
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7666@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20270205T191100Z
+DTEND:20270205T201100Z
+SUMMARY:Weiberfastnacht Guteborn
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Guteborn
+LOCATION:Gasthaus "Jähnchen"
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7681@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20270206T201100Z
+DTEND:20270207T201000Z
+SUMMARY:Karneval Hohenbocka
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Gaststätte "Zur Linde"
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7684@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20270213T201100Z
+DTEND:20270214T201000Z
+SUMMARY:Karneval Hohenbocka
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Gaststätte "Zur Linde"
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7687@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20270214T143000Z
+DTEND:20270215T142900Z
+SUMMARY:Kinderkarneval Hohenbocka
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Gaststätte "Zur Linde"
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7690@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20270220T201100Z
+DTEND:20270220T211100Z
+SUMMARY:Karneval Hohenbocka
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Gaststätte "Zur Linde"
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7693@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20270221T143000Z
+DTEND:20270221T153000Z
+SUMMARY:Seniorenkarneval Hohenbocka
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Gaststätte "Zur Linde"
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7696@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:Zampern Hohenbocka
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7726@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20270303T150000Z
+DTEND:20270303T160000Z
+SUMMARY:Treff der Seniorengruppe des HKC
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Vereinsheim des HKC
 END:VEVENT
 BEGIN:VEVENT
 UID:ruhland-event-6847@amtsfeed.de
@@ -1078,6 +1197,35 @@ DESCRIPTION:Schlagworte: Ruhland
 LOCATION:Schützenhaus Ruhland
 END:VEVENT
 BEGIN:VEVENT
+UID:ruhland-event-7699@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270329
+SUMMARY:Osterfeuer Hohenbocka
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7729@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20270407T150000Z
+DTEND:20270407T160000Z
+SUMMARY:Treff der Seniorengruppe des HKC
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Vereinsheim des HKC
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7702@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270502
+SUMMARY:Hexenfeuer Hohenbocka
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Auf der "Lade"
+END:VEVENT
+BEGIN:VEVENT
 UID:ruhland-event-7324@amtsfeed.de
 DTSTAMP:20261020T084116Z
 DTSTART:20270430T180000Z
@@ -1088,6 +1236,56 @@ DESCRIPTION:Schlagworte: Hermsdorf
 LOCATION:Sportplatz Hermsdorf
 END:VEVENT
 BEGIN:VEVENT
+UID:ruhland-event-7669@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20270430T190000Z
+DTEND:20270430T200000Z
+SUMMARY:Maifeuer Guteborn
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Guteborn
+LOCATION:Feuerwehr Guteborn
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7732@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20270505T150000Z
+DTEND:20270505T160000Z
+SUMMARY:Treff der Seniorengruppe des HKC
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Vereinsheim des HKC
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7705@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270508
+SUMMARY:Männertag Hohenbocka
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Sportplatz Hohenbocka
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7672@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20270515T100000Z
+DTEND:20270515T110000Z
+SUMMARY:Kinder- und Fischerfest Guteborn
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Guteborn
+LOCATION:Schlossteich Guteborn
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7675@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20270516T110000Z
+DTEND:20270516T120000Z
+SUMMARY:Kinder- und Fischerfest Guteborn
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Guteborn
+LOCATION:Schlossteich Guteborn
+END:VEVENT
+BEGIN:VEVENT
 UID:ruhland-event-7555@amtsfeed.de
 DTSTAMP:20261125T130505Z
 DTSTART:20270522T193000Z
@@ -1095,6 +1293,26 @@ DTEND:20270522T223000Z
 SUMMARY:Rockkonzert Mit der "Stern-Combo-Meissen"
 URL:https://www.amt-ruhland.de/veranstaltungen/
 LOCATION:Schützenhaus Ruhland
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7735@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20270602T150000Z
+DTEND:20270602T160000Z
+SUMMARY:Treff der Seniorengruppe des HKC
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Vereinsheim des HKC
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7711@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270614
+SUMMARY:Sportfest Hohenbocka
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Sportplatz Hohenbocka
 END:VEVENT
 BEGIN:VEVENT
 UID:ruhland-event-7327@amtsfeed.de
@@ -1107,6 +1325,56 @@ DESCRIPTION:Schlagworte: Hermsdorf
 LOCATION:Sportplatz in Hermsdorf
 END:VEVENT
 BEGIN:VEVENT
+UID:ruhland-event-7738@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20270707T150000Z
+DTEND:20270707T160000Z
+SUMMARY:Treff der Seniorengruppe des HKC
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Vereinsheim des HKC
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7741@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20270804T150000Z
+DTEND:20270804T160000Z
+SUMMARY:Treff der Seniorengruppe des HKC
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Vereinsheim des HKC
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7744@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20270901T150000Z
+DTEND:20270901T160000Z
+SUMMARY:Treff der Seniorengruppe des HKC
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Vereinsheim des HKC
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7717@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20271002T170000Z
+DTEND:20271002T180000Z
+SUMMARY:Oktoberfest Guteborn
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Guteborn
+LOCATION:Sportplatz Guteborn
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7747@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20271006T150000Z
+DTEND:20271006T160000Z
+SUMMARY:Treff der Seniorengruppe des HKC
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Vereinsheim des HKC
+END:VEVENT
+BEGIN:VEVENT
 UID:ruhland-event-7330@amtsfeed.de
 DTSTAMP:20261023T084303Z
 DTSTART:20271023T160000Z
@@ -1115,5 +1383,35 @@ SUMMARY:Halloween/Kürbisschnitzen in Hermsdorf
 URL:https://www.amt-ruhland.de/veranstaltungen/
 DESCRIPTION:Schlagworte: Hermsdorf
 LOCATION:Parkplatz FFw Hermsdorf
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7750@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20271103T150000Z
+DTEND:20271103T160000Z
+SUMMARY:Treff der Seniorengruppe des HKC
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Vereinsheim des HKC
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7753@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20271201T150000Z
+DTEND:20271201T160000Z
+SUMMARY:Treff der Seniorengruppe des HKC
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Vereinsheim des HKC
+END:VEVENT
+BEGIN:VEVENT
+UID:ruhland-event-7723@amtsfeed.de
+DTSTAMP:20261215T231713Z
+DTSTART:20271211T150000Z
+DTEND:20271211T160000Z
+SUMMARY:Adventskonzert Hohenbocka
+URL:https://www.amt-ruhland.de/veranstaltungen/
+DESCRIPTION:Schlagworte: Hohenbocka
+LOCATION:Gaststätte "Zur Linde"
 END:VEVENT
 END:VCALENDAR

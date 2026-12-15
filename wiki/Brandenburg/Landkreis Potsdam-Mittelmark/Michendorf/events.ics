@@ -2048,15 +2048,6 @@ URL:https://www.michendorf.de/veranstaltungen/2976778/2026/12/14/kinderfi
  lmfest-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:michendorf-event-2959538@amtsfeed.de
-DTSTAMP:20261209T165652Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Jugendclub "MICHECK" geöffnet
-URL:https://www.michendorf.de/veranstaltungen/2959538/2026/12/15/jugendcl
- ub-micheck-geoeffnet
-END:VEVENT
-BEGIN:VEVENT
 UID:michendorf-event-2959134@amtsfeed.de
 DTSTAMP:20261102T112126Z
 DTSTART;VALUE=DATE:20261215
@@ -2118,6 +2109,15 @@ DTEND;VALUE=DATE:20261220
 SUMMARY:Und es gibt ihn doch
 URL:https://www.michendorf.de/veranstaltungen/3009215/2026/12/19/und-es-g
  ibt-ihn-doch
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-2959538@amtsfeed.de
+DTSTAMP:20261215T231836Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Jugendclub "MICHECK" geöffnet
+URL:https://www.michendorf.de/veranstaltungen/2959538/2026/12/22/jugendcl
+ ub-micheck-geoeffnet
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-2798288@amtsfeed.de
@@ -2226,6 +2226,15 @@ URL:https://www.michendorf.de/veranstaltungen/3002093/2027/02/06/fastnach
  tstanz-mit-baerenschlachten
 END:VEVENT
 BEGIN:VEVENT
+UID:michendorf-event-3030186@amtsfeed.de
+DTSTAMP:20261215T231836Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Bunte Narrenstunde: AWO Fasching mit Musik und Tanz
+URL:https://www.michendorf.de/veranstaltungen/3030186/2027/02/10/bunte-na
+ rrenstunde-awo-fasching-mit-musik-und-tanz
+END:VEVENT
+BEGIN:VEVENT
 UID:michendorf-event-3002105@amtsfeed.de
 DTSTAMP:20261111T111006Z
 DTSTART;VALUE=DATE:20270214
@@ -2260,6 +2269,15 @@ DTEND;VALUE=DATE:20270222
 SUMMARY:Hochzeitsmesse in Stücken
 URL:https://www.michendorf.de/veranstaltungen/3020219/2027/02/21/hochzeit
  smesse-in-stuecken
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-3030192@amtsfeed.de
+DTSTAMP:20261215T231836Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Ein Saal voll Musik: Freitagstanzabend der AWO
+URL:https://www.michendorf.de/veranstaltungen/3030192/2027/02/26/ein-saal
+ -voll-musik-freitagstanzabend-der-awo
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-2785341@amtsfeed.de
@@ -2381,6 +2399,15 @@ URL:https://www.michendorf.de/veranstaltungen/2979856/2027/04/24/tag-der-
  offenen-tueren-aller-vereine-und-initiativen
 END:VEVENT
 BEGIN:VEVENT
+UID:michendorf-event-3030197@amtsfeed.de
+DTSTAMP:20261215T231836Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Ein Saal voll Musik: Tanz in den Mai der AWO
+URL:https://www.michendorf.de/veranstaltungen/3030197/2027/04/30/ein-saal
+ -voll-musik-tanz-in-den-mai-der-awo
+END:VEVENT
+BEGIN:VEVENT
 UID:michendorf-event-3017486@amtsfeed.de
 DTSTAMP:20261130T135407Z
 DTSTART;VALUE=DATE:20270501
@@ -2435,6 +2462,15 @@ URL:https://www.michendorf.de/veranstaltungen/3007430/2027/05/23/internat
  ionaler-museumstag
 END:VEVENT
 BEGIN:VEVENT
+UID:michendorf-event-3030201@amtsfeed.de
+DTSTAMP:20261215T231836Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Ein Saal voll Musik: Freitagstanzabend der AWO
+URL:https://www.michendorf.de/veranstaltungen/3030201/2027/05/28/ein-saal
+ -voll-musik-freitagstanzabend-der-awo
+END:VEVENT
+BEGIN:VEVENT
 UID:michendorf-event-3002110@amtsfeed.de
 DTSTAMP:20261111T111006Z
 DTSTART;VALUE=DATE:20270529
@@ -2478,6 +2514,15 @@ DTEND;VALUE=DATE:20270620
 SUMMARY:2. Simson-Treffen in Stücken
 URL:https://www.michendorf.de/veranstaltungen/3002188/2027/06/19/2.-simso
  n-treffen-in-stuecken
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-3030089@amtsfeed.de
+DTSTAMP:20261215T231836Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:120 Jahre Wilhelmshorst
+URL:https://www.michendorf.de/veranstaltungen/3030089/2027/06/19/120-jahr
+ e-wilhelmshorst
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-3002121@amtsfeed.de

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:44:15.322Z",
+  "updatedAt": "2026-12-15T23:17:17.710Z",
   "items": [
     {
       "id": "lauchhammer-event-3005612",
@@ -594,30 +594,6 @@
       "updatedAt": "2026-12-01T21:15:51.170Z"
     },
     {
-      "id": "lauchhammer-event-2124462",
-      "title": "Treffpunkt Bürgertheater",
-      "url": "https://www.lauchhammer.de/veranstaltungen/2124462/2026/12/14/treffpunkt-buergertheater",
-      "startDate": "2026-12-14T00:00:00.000Z",
-      "fetchedAt": "2026-05-31T17:26:33.167Z",
-      "updatedAt": "2026-12-08T14:34:35.649Z"
-    },
-    {
-      "id": "lauchhammer-event-2124466",
-      "title": "Treffpunkt Bürgertheater",
-      "url": "https://www.lauchhammer.de/veranstaltungen/2124466/2026/12/14/treffpunkt-buergertheater",
-      "startDate": "2026-12-14T00:00:00.000Z",
-      "fetchedAt": "2026-05-31T17:26:33.167Z",
-      "updatedAt": "2026-12-08T14:34:35.649Z"
-    },
-    {
-      "id": "lauchhammer-event-2124475",
-      "title": "Chorprobe mit dem Stadtchor Lauchhammer",
-      "url": "https://www.lauchhammer.de/veranstaltungen/2124475/2026/12/15/chorprobe-mit-dem-stadtchor-lauchhammer",
-      "startDate": "2026-12-15T00:00:00.000Z",
-      "fetchedAt": "2026-05-31T17:26:33.167Z",
-      "updatedAt": "2026-12-09T16:55:26.809Z"
-    },
-    {
       "id": "lauchhammer-event-2558944",
       "title": "Gruppentreffen Selbsthilfegruppe Long - Post - Covid Lauchhammer",
       "url": "https://www.lauchhammer.de/veranstaltungen/2558944/2026/12/16/gruppentreffen-selbsthilfegruppe-long-post-covid-lauchhammer",
@@ -634,20 +610,52 @@
       "updatedAt": "2026-12-11T19:44:15.313Z"
     },
     {
-      "id": "lauchhammer-event-2398220",
-      "title": "Außenberatung Senftenberg",
-      "url": "https://www.lauchhammer.de/veranstaltungen/2398220/2026/12/17/aussenberatung-senftenberg",
-      "startDate": "2026-12-17T00:00:00.000Z",
-      "fetchedAt": "2026-05-31T17:26:33.167Z",
-      "updatedAt": "2026-11-20T11:47:59.197Z"
-    },
-    {
       "id": "lauchhammer-event-2918316",
       "title": "Gruppentreffen Selbsthilfegruppe Depressionen in Lauchhammer",
       "url": "https://www.lauchhammer.de/veranstaltungen/2918316/2026/12/17/gruppentreffen-selbsthilfegruppe-depressionen-in-lauchhammer",
       "startDate": "2026-12-17T00:00:00.000Z",
       "fetchedAt": "2026-09-11T09:58:46.810Z",
       "updatedAt": "2026-11-20T11:47:59.197Z"
+    },
+    {
+      "id": "lauchhammer-event-3030902",
+      "title": "Außenberatung Senftenberg erst wieder im Februar 2027 oder auf Anfrage!",
+      "url": "https://www.lauchhammer.de/veranstaltungen/3030902/2026/12/17/aussenberatung-senftenberg-erst-wieder-im-februar-2027-oder-auf-anfrage",
+      "startDate": "2026-12-17T00:00:00.000Z",
+      "fetchedAt": "2026-12-15T23:17:17.699Z",
+      "updatedAt": "2026-12-15T23:17:17.699Z"
+    },
+    {
+      "id": "lauchhammer-event-3029913",
+      "title": "Weihnachtssingen an und in der Schlosskirche",
+      "url": "https://www.lauchhammer.de/veranstaltungen/3029913/2026/12/19/weihnachtssingen-an-und-in-der-schlosskirche",
+      "startDate": "2026-12-19T00:00:00.000Z",
+      "fetchedAt": "2026-12-15T23:17:17.699Z",
+      "updatedAt": "2026-12-15T23:17:17.699Z"
+    },
+    {
+      "id": "lauchhammer-event-2124462",
+      "title": "Treffpunkt Bürgertheater",
+      "url": "https://www.lauchhammer.de/veranstaltungen/2124462/2026/12/21/treffpunkt-buergertheater",
+      "startDate": "2026-12-21T00:00:00.000Z",
+      "fetchedAt": "2026-05-31T17:26:33.167Z",
+      "updatedAt": "2026-12-15T23:17:17.699Z"
+    },
+    {
+      "id": "lauchhammer-event-2124466",
+      "title": "Treffpunkt Bürgertheater",
+      "url": "https://www.lauchhammer.de/veranstaltungen/2124466/2026/12/21/treffpunkt-buergertheater",
+      "startDate": "2026-12-21T00:00:00.000Z",
+      "fetchedAt": "2026-05-31T17:26:33.167Z",
+      "updatedAt": "2026-12-15T23:17:17.699Z"
+    },
+    {
+      "id": "lauchhammer-event-2124475",
+      "title": "Chorprobe mit dem Stadtchor Lauchhammer",
+      "url": "https://www.lauchhammer.de/veranstaltungen/2124475/2026/12/22/chorprobe-mit-dem-stadtchor-lauchhammer",
+      "startDate": "2026-12-22T00:00:00.000Z",
+      "fetchedAt": "2026-05-31T17:26:33.167Z",
+      "updatedAt": "2026-12-15T23:17:17.699Z"
     },
     {
       "id": "lauchhammer-event-2918359",
@@ -712,6 +720,14 @@
       "startDate": "2027-01-19T00:00:00.000Z",
       "fetchedAt": "2026-10-22T08:45:22.240Z",
       "updatedAt": "2026-10-28T09:49:44.378Z"
+    },
+    {
+      "id": "lauchhammer-event-2398220",
+      "title": "Außenberatung Senftenberg",
+      "url": "https://www.lauchhammer.de/veranstaltungen/2398220/2027/01/21/aussenberatung-senftenberg",
+      "startDate": "2027-01-21T00:00:00.000Z",
+      "fetchedAt": "2026-05-31T17:26:33.167Z",
+      "updatedAt": "2026-12-15T23:17:17.699Z"
     },
     {
       "id": "lauchhammer-event-2989081",

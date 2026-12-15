@@ -687,33 +687,6 @@ URL:https://www.lauchhammer.de/veranstaltungen/3018399/2026/12/12/begehba
  rer-adventskalender-in-der-lie-a-son-apotheke
 END:VEVENT
 BEGIN:VEVENT
-UID:lauchhammer-event-2124462@amtsfeed.de
-DTSTAMP:20261208T143435Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Treffpunkt Bürgertheater
-URL:https://www.lauchhammer.de/veranstaltungen/2124462/2026/12/14/treffpu
- nkt-buergertheater
-END:VEVENT
-BEGIN:VEVENT
-UID:lauchhammer-event-2124466@amtsfeed.de
-DTSTAMP:20261208T143435Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Treffpunkt Bürgertheater
-URL:https://www.lauchhammer.de/veranstaltungen/2124466/2026/12/14/treffpu
- nkt-buergertheater
-END:VEVENT
-BEGIN:VEVENT
-UID:lauchhammer-event-2124475@amtsfeed.de
-DTSTAMP:20261209T165526Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Chorprobe mit dem Stadtchor Lauchhammer
-URL:https://www.lauchhammer.de/veranstaltungen/2124475/2026/12/15/chorpro
- be-mit-dem-stadtchor-lauchhammer
-END:VEVENT
-BEGIN:VEVENT
 UID:lauchhammer-event-2558944@amtsfeed.de
 DTSTAMP:20261119T114929Z
 DTSTART;VALUE=DATE:20261216
@@ -732,15 +705,6 @@ URL:https://www.lauchhammer.de/veranstaltungen/2124494/2026/12/17/behinde
  rten-und-seniorenberatung
 END:VEVENT
 BEGIN:VEVENT
-UID:lauchhammer-event-2398220@amtsfeed.de
-DTSTAMP:20261120T114759Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Außenberatung Senftenberg
-URL:https://www.lauchhammer.de/veranstaltungen/2398220/2026/12/17/aussenb
- eratung-senftenberg
-END:VEVENT
-BEGIN:VEVENT
 UID:lauchhammer-event-2918316@amtsfeed.de
 DTSTAMP:20261120T114759Z
 DTSTART;VALUE=DATE:20261217
@@ -748,6 +712,52 @@ DTEND;VALUE=DATE:20261218
 SUMMARY:Gruppentreffen Selbsthilfegruppe Depressionen in Lauchhammer
 URL:https://www.lauchhammer.de/veranstaltungen/2918316/2026/12/17/gruppen
  treffen-selbsthilfegruppe-depressionen-in-lauchhammer
+END:VEVENT
+BEGIN:VEVENT
+UID:lauchhammer-event-3030902@amtsfeed.de
+DTSTAMP:20261215T231717Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Außenberatung Senftenberg erst wieder im Februar 2027 oder auf A
+ nfrage!
+URL:https://www.lauchhammer.de/veranstaltungen/3030902/2026/12/17/aussenb
+ eratung-senftenberg-erst-wieder-im-februar-2027-oder-auf-anfrage
+END:VEVENT
+BEGIN:VEVENT
+UID:lauchhammer-event-3029913@amtsfeed.de
+DTSTAMP:20261215T231717Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Weihnachtssingen an und in der Schlosskirche
+URL:https://www.lauchhammer.de/veranstaltungen/3029913/2026/12/19/weihnac
+ htssingen-an-und-in-der-schlosskirche
+END:VEVENT
+BEGIN:VEVENT
+UID:lauchhammer-event-2124462@amtsfeed.de
+DTSTAMP:20261215T231717Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Treffpunkt Bürgertheater
+URL:https://www.lauchhammer.de/veranstaltungen/2124462/2026/12/21/treffpu
+ nkt-buergertheater
+END:VEVENT
+BEGIN:VEVENT
+UID:lauchhammer-event-2124466@amtsfeed.de
+DTSTAMP:20261215T231717Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Treffpunkt Bürgertheater
+URL:https://www.lauchhammer.de/veranstaltungen/2124466/2026/12/21/treffpu
+ nkt-buergertheater
+END:VEVENT
+BEGIN:VEVENT
+UID:lauchhammer-event-2124475@amtsfeed.de
+DTSTAMP:20261215T231717Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Chorprobe mit dem Stadtchor Lauchhammer
+URL:https://www.lauchhammer.de/veranstaltungen/2124475/2026/12/22/chorpro
+ be-mit-dem-stadtchor-lauchhammer
 END:VEVENT
 BEGIN:VEVENT
 UID:lauchhammer-event-2918359@amtsfeed.de
@@ -820,6 +830,15 @@ DTEND;VALUE=DATE:20270120
 SUMMARY:Beratung und Begleitung für von Gewalt betroffene Frauen
 URL:https://www.lauchhammer.de/veranstaltungen/2989089/2027/01/19/beratun
  g-und-begleitung-fuer-von-gewalt-betroffene-frauen
+END:VEVENT
+BEGIN:VEVENT
+UID:lauchhammer-event-2398220@amtsfeed.de
+DTSTAMP:20261215T231717Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Außenberatung Senftenberg
+URL:https://www.lauchhammer.de/veranstaltungen/2398220/2027/01/21/aussenb
+ eratung-senftenberg
 END:VEVENT
 BEGIN:VEVENT
 UID:lauchhammer-event-2989081@amtsfeed.de

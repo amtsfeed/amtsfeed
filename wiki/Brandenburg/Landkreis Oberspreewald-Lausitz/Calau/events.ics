@@ -1869,20 +1869,10 @@ URL:https://www.calau.de/veranstaltungen/3027477/2026/12/14/workshop-fuer
  -mamas-zurueck-in-deine-kraft
 END:VEVENT
 BEGIN:VEVENT
-UID:calau-event-2290342@amtsfeed.de
-DTSTAMP:20261212T182331Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:15.12.2026   Calauer Wochenmarkt
-URL:https://www.calau.de/veranstaltungen/2290342/2026/12/15/calauer-woche
- nmarkt
-END:VEVENT
-BEGIN:VEVENT
 UID:calau-event-3011753@amtsfeed.de
-DTSTAMP:20261213T175418Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:15.12.2026   Adventshütte Calau: Body and Dance Calau e.V.
+DTSTAMP:20261215T231714Z
+DTSTART:20261215T160000Z
+SUMMARY:Adventshütte Calau: Body and Dance Calau e.V.
 URL:https://www.calau.de/veranstaltungen/3011753/2026/12/15/adventshuette
  -calau-body-and-dance-calau-e.v
 END:VEVENT
@@ -1895,6 +1885,15 @@ SUMMARY:16.12.2026   Klöppeltreff
 URL:https://www.calau.de/veranstaltungen/2838484/2026/12/16/kloeppeltreff
 END:VEVENT
 BEGIN:VEVENT
+UID:calau-event-2290342@amtsfeed.de
+DTSTAMP:20261215T231714Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:17.12.2026   Calauer Wochenmarkt
+URL:https://www.calau.de/veranstaltungen/2290342/2026/12/17/calauer-woche
+ nmarkt
+END:VEVENT
+BEGIN:VEVENT
 UID:calau-event-2960240@amtsfeed.de
 DTSTAMP:20261028T094941Z
 DTSTART;VALUE=DATE:20261217
@@ -1905,28 +1904,30 @@ URL:https://www.calau.de/veranstaltungen/2960240/2026/12/17/krabbelgruppe
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-3011754@amtsfeed.de
-DTSTAMP:20261123T125625Z
+DTSTAMP:20261215T231714Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:Adventshütte Calau: Handballverein Calau e.V.
+SUMMARY:17.12.2026   Adventshütte Calau: Handballverein Calau e.V.
 URL:https://www.calau.de/veranstaltungen/3011754/2026/12/17/adventshuette
  -calau-handballverein-calau-e.v
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-3029266@amtsfeed.de
-DTSTAMP:20261214T192705Z
+DTSTAMP:20261215T231714Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:Alexander Knappe: „Weihnachten Forever Tour 2026“
+SUMMARY:17.12.2026   Alexander Knappe: „Weihnachten Forever Tour 2026
+ “
 URL:https://www.calau.de/veranstaltungen/3029266/2026/12/17/alexander-kna
  ppe-weihnachten-forever-tour-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-3027479@amtsfeed.de
-DTSTAMP:20261211T194412Z
+DTSTAMP:20261215T231714Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:"Gemeinsam statt einsam" Mittagessen kochen für Senioren
+SUMMARY:18.12.2026   "Gemeinsam statt einsam" Mittagessen kochen für Sen
+ ioren
 URL:https://www.calau.de/veranstaltungen/3027479/2026/12/18/gemeinsam-sta
  tt-einsam-mittagessen-kochen-fuer-senioren
 END:VEVENT
@@ -1997,6 +1998,15 @@ URL:https://www.calau.de/veranstaltungen/2315266/2027/01/06/calauer-musee
  n-oeffnen
 END:VEVENT
 BEGIN:VEVENT
+UID:calau-event-3030808@amtsfeed.de
+DTSTAMP:20261215T231714Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Barrierefreie Bürgersprechstunde des Einwohnermeldeamtes Calau
+URL:https://www.calau.de/veranstaltungen/3030808/2027/01/08/barrierefreie
+ -buergersprechstunde-des-einwohnermeldeamtes-calau
+END:VEVENT
+BEGIN:VEVENT
 UID:calau-event-2975867@amtsfeed.de
 DTSTAMP:20261028T094941Z
 DTSTART;VALUE=DATE:20270109
@@ -2031,6 +2041,14 @@ DTEND;VALUE=DATE:20270113
 SUMMARY:IHK-Sprechtag in Calau
 URL:https://www.calau.de/veranstaltungen/2024997/2027/01/12/ihk-sprechtag
  -in-calau
+END:VEVENT
+BEGIN:VEVENT
+UID:calau-event-3030898@amtsfeed.de
+DTSTAMP:20261215T231714Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Neujahrsmusik
+URL:https://www.calau.de/veranstaltungen/3030898/2027/01/16/neujahrsmusik
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-2922158@amtsfeed.de

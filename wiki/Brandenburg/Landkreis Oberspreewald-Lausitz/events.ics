@@ -10977,6 +10977,27 @@ URL:https://www.osl-online.de/veranstaltungen/3006503/2026/12/17/erdgastr
 LOCATION:eastFOTOgallery
 END:VEVENT
 BEGIN:VEVENT
+UID:lk-osl-event-3029952-20261217@amtsfeed.de
+DTSTAMP:20261215T231730Z
+DTSTART:20261217T100000Z
+DTEND:20261217T113000Z
+SUMMARY:Adventsgestaltung
+URL:https://www.osl-online.de/veranstaltungen/3029952/2026/12/17/adventsg
+ estaltung
+LOCATION:Quartierstreff
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-3030902-20261217@amtsfeed.de
+DTSTAMP:20261215T231730Z
+DTSTART:20261217T100000Z
+DTEND:20261217T120000Z
+SUMMARY:Außenberatung Senftenberg erst wieder im Februar 2027 oder auf A
+ nfrage!
+URL:https://www.osl-online.de/veranstaltungen/3030902/2026/12/17/aussenbe
+ ratung-senftenberg-erst-wieder-im-februar-2027-oder-auf-anfrage
+LOCATION:Außenberatung Senftenberg
+END:VEVENT
+BEGIN:VEVENT
 UID:lk-osl-event-3003012-20261217@amtsfeed.de
 DTSTAMP:20261112T112417Z
 DTSTART:20261217T110000Z
@@ -11542,6 +11563,16 @@ URL:https://www.osl-online.de/veranstaltungen/3002164/2027/01/07/senioren
 LOCATION:KooperationsAnstiftung e.V.
 END:VEVENT
 BEGIN:VEVENT
+UID:lk-osl-event-3030808-20270108@amtsfeed.de
+DTSTAMP:20261215T231730Z
+DTSTART:20270108T090000Z
+DTEND:20270108T120000Z
+SUMMARY:Barrierefreie Bürgersprechstunde des Einwohnermeldeamtes Calau
+URL:https://www.osl-online.de/veranstaltungen/3030808/2027/01/08/barriere
+ freie-buergersprechstunde-des-einwohnermeldeamtes-calau
+LOCATION:Familienzentrum Kleeblatt
+END:VEVENT
+BEGIN:VEVENT
 UID:lk-osl-event-2975867-20270109@amtsfeed.de
 DTSTAMP:20260929T100001Z
 DTSTART:20270109T100000Z
@@ -11671,6 +11702,15 @@ SUMMARY:Wochenendfeier
 URL:https://www.osl-online.de/veranstaltungen/2947766/2027/01/15/wochenen
  dfeier
 LOCATION:Jenaplanhaus Lübbenau
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-3030898-20270116@amtsfeed.de
+DTSTAMP:20261215T231730Z
+DTSTART:20270116T150000Z
+SUMMARY:Neujahrsmusik
+URL:https://www.osl-online.de/veranstaltungen/3030898/2027/01/16/neujahrs
+ musik
+LOCATION:Dorfkirche\, Calau / OT Groß Mehßow
 END:VEVENT
 BEGIN:VEVENT
 UID:lk-osl-event-3023083-20270118@amtsfeed.de
@@ -16950,5 +16990,73 @@ SUMMARY:IHK-Sprechtag in Calau
 URL:https://www.osl-online.de/veranstaltungen/2024997/2027/12/14/ihk-spre
  chtag-in-calau
 LOCATION:Calauer Info - Punkt
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-3023097-20271215@amtsfeed.de
+DTSTAMP:20261215T231730Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Kita - Kinderweihnachtsfeier der Weihnachtsmann kommt
+URL:https://www.osl-online.de/veranstaltungen/3023097/2027/12/15/kita-kin
+ derweihnachtsfeier-der-weihnachtsmann-kommt
+LOCATION:FamilienCampus LAUSITZ
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-2315266-20271215@amtsfeed.de
+DTSTAMP:20261215T231730Z
+DTSTART:20271215T100000Z
+DTEND:20271215T120000Z
+SUMMARY:Calauer Museen öffnen
+URL:https://www.osl-online.de/veranstaltungen/2315266/2027/12/15/calauer-
+ museen-oeffnen
+LOCATION:Haus der Heimatgeschichte
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-2558944-20271215@amtsfeed.de
+DTSTAMP:20261215T231730Z
+DTSTART:20271215T170000Z
+DTEND:20271215T190000Z
+SUMMARY:Gruppentreffen Selbsthilfegruppe Long - Post - Covid Lauchhammer
+URL:https://www.osl-online.de/veranstaltungen/2558944/2027/12/15/gruppent
+ reffen-selbsthilfegruppe-long-post-covid-lauchhammer
+LOCATION:REKOSI
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-2290342-20271216@amtsfeed.de
+DTSTAMP:20261215T231730Z
+DTSTART:20271216T080000Z
+SUMMARY:Calauer Wochenmarkt
+URL:https://www.osl-online.de/veranstaltungen/2290342/2027/12/16/calauer-
+ wochenmarkt
+LOCATION:Marktplatz Calau
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-2398220-20271216@amtsfeed.de
+DTSTAMP:20261215T231730Z
+DTSTART:20271216T100000Z
+DTEND:20271216T120000Z
+SUMMARY:Außenberatung Senftenberg
+URL:https://www.osl-online.de/veranstaltungen/2398220/2027/12/16/aussenbe
+ ratung-senftenberg
+LOCATION:Außenberatung Senftenberg
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-2124494-20271216@amtsfeed.de
+DTSTAMP:20261215T231730Z
+DTSTART:20271216T100000Z
+SUMMARY:Behinderten- und Seniorenberatung
+URL:https://www.osl-online.de/veranstaltungen/2124494/2027/12/16/behinder
+ ten-und-seniorenberatung
+LOCATION:Mehrgenerationenhaus
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-2918316-20271216@amtsfeed.de
+DTSTAMP:20261215T231730Z
+DTSTART:20271216T160000Z
+DTEND:20271216T180000Z
+SUMMARY:Gruppentreffen Selbsthilfegruppe Depressionen in Lauchhammer
+URL:https://www.osl-online.de/veranstaltungen/2918316/2027/12/16/gruppent
+ reffen-selbsthilfegruppe-depressionen-in-lauchhammer
+LOCATION:REKOSI
 END:VEVENT
 END:VCALENDAR

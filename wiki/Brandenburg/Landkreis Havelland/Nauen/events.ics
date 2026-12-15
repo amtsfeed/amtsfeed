@@ -2628,6 +2628,24 @@ URL:https://www.nauen.de/leben-arbeiten/kultur/veranstaltungskalender/140
 LOCATION:Richart-Hof
 END:VEVENT
 BEGIN:VEVENT
+UID:nauen-event-20012027-vortrag-skandinavien-1600-20270120@amtsfeed.de
+DTSTAMP:20261215T231438Z
+DTSTART:20270120T150000Z
+SUMMARY:“Skandinavien – eine Radreise in die Arktis"
+URL:https://www.nauen.de/leben-arbeiten/kultur/veranstaltungskalender/200
+ 12027-vortrag-skandinavien-1600/
+LOCATION:Gaststätte "Am Ritterfeld"
+END:VEVENT
+BEGIN:VEVENT
+UID:nauen-event-20012027-vortrag-skandinavien-1930-20270120@amtsfeed.de
+DTSTAMP:20261215T231438Z
+DTSTART:20270120T183000Z
+SUMMARY:“Skandinavien – eine Radreise in die Arktis"
+URL:https://www.nauen.de/leben-arbeiten/kultur/veranstaltungskalender/200
+ 12027-vortrag-skandinavien-1930/
+LOCATION:Gaststätte "Am Ritterfeld"
+END:VEVENT
+BEGIN:VEVENT
 UID:nauen-event-21012027-kaffeeklatsch-mit-gerda-jeden-ersten-und-dritten
  -donnerstag-im-monat-20270121@amtsfeed.de
 DTSTAMP:20261123T125240Z
@@ -2708,6 +2726,26 @@ SUMMARY:Kochgruppe für Senioren
 URL:https://www.nauen.de/leben-arbeiten/kultur/veranstaltungskalender/260
  22027-kochgruppe-fuer-senioren-jeden-zweiten-und-letzten-freitag/
 LOCATION:Ambulantes Pflegeteam Denny Schulz GmbH
+END:VEVENT
+BEGIN:VEVENT
+UID:nauen-event-08032027-comedy-zum-frauentag-mit-marie-rose-16-uhr-20270
+ 308@amtsfeed.de
+DTSTAMP:20261215T231438Z
+DTSTART:20270308T150000Z
+SUMMARY:Comedy zum Frauentag mit Marie Rose
+URL:https://www.nauen.de/leben-arbeiten/kultur/veranstaltungskalender/080
+ 32027-comedy-zum-frauentag-mit-marie-rose-16-uhr/
+LOCATION:Casa Toro Negro Nauen
+END:VEVENT
+BEGIN:VEVENT
+UID:nauen-event-08032027-comedy-zum-frauentag-mit-marie-rose-18-uhr-20270
+ 308@amtsfeed.de
+DTSTAMP:20261215T231438Z
+DTSTART:20270308T170000Z
+SUMMARY:Comedy zum Frauentag mit Marie Rose
+URL:https://www.nauen.de/leben-arbeiten/kultur/veranstaltungskalender/080
+ 32027-comedy-zum-frauentag-mit-marie-rose-18-uhr/
+LOCATION:Casa Toro Negro Nauen
 END:VEVENT
 BEGIN:VEVENT
 UID:nauen-event-12032027-kochgruppe-fuer-senioren-jeden-zweiten-und-letzt
@@ -2799,5 +2837,23 @@ SUMMARY:Tag des offenen Denkmals - "Gemeinschaftsräume: Kirchen in Gefah
 URL:https://www.nauen.de/leben-arbeiten/kultur/veranstaltungskalender/120
  92027-tag-des-offenen-denkmals/
 LOCATION:Richart-Hof
+END:VEVENT
+BEGIN:VEVENT
+UID:nauen-event-weihnachten-im-schuhkarton-2027-20271114@amtsfeed.de
+DTSTAMP:20261215T231438Z
+DTSTART:20271114T230000Z
+SUMMARY:Weihnachten im Schuhkarton 2026 - Abgabe bis 23.11.26
+URL:https://www.nauen.de/leben-arbeiten/kultur/veranstaltungskalender/wei
+ hnachten-im-schuhkarton-2027/
+LOCATION:Richart-Hof
+END:VEVENT
+BEGIN:VEVENT
+UID:nauen-event-11-12122027-hofweihnacht-nauen-20271211@amtsfeed.de
+DTSTAMP:20261215T231438Z
+DTSTART:20271211T140000Z
+SUMMARY:19. Hofweihnacht Nauen
+URL:https://www.nauen.de/leben-arbeiten/kultur/veranstaltungskalender/11-
+ 12122027-hofweihnacht-nauen/
+LOCATION:Altstadt Nauen
 END:VEVENT
 END:VCALENDAR

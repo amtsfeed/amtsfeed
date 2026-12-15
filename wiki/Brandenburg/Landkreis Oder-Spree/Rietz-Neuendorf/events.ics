@@ -714,6 +714,16 @@ URL:https://www.rietz-neuendorf.de/Leben-Freizeit/Veranstaltungen/Mitglie
  .4.1&ModID=11&FID=3728.910.1&NavID=3728.15&sfreg=1
 END:VEVENT
 BEGIN:VEVENT
+UID:rietz-neuendorf-event-3728-913-1@amtsfeed.de
+DTSTAMP:20261215T231805Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Sitzung der Gemeindevertretung
+URL:https://www.rietz-neuendorf.de/Leben-Freizeit/Veranstaltungen/Sitzung
+ -der-Gemeindevertretung.php?object=tx\,3728.4.1&ModID=11&FID=3728.913.1&N
+ avID=3728.15&sfreg=1
+END:VEVENT
+BEGIN:VEVENT
 UID:rietz-neuendorf-event-3728-890-1@amtsfeed.de
 DTSTAMP:20261107T102302Z
 DTSTART;VALUE=DATE:20270201

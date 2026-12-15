@@ -1726,24 +1726,6 @@ URL:https://www.oberkraemer.de/veranstaltungen/3014484/2026/12/13/weihnac
  htssingen-in-vehlefanz
 END:VEVENT
 BEGIN:VEVENT
-UID:oberkraemer-event-2855689@amtsfeed.de
-DTSTAMP:20261208T143414Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Die Montagshelden - Gymnastik & Bewegung
-URL:https://www.oberkraemer.de/veranstaltungen/2855689/2026/12/14/die-mon
- tagshelden-gymnastik-bewegung
-END:VEVENT
-BEGIN:VEVENT
-UID:oberkraemer-event-2855686@amtsfeed.de
-DTSTAMP:20261209T165459Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Seniorentanzgruppe "Spätlese"
-URL:https://www.oberkraemer.de/veranstaltungen/2855686/2026/12/15/seniore
- ntanzgruppe-spaetlese
-END:VEVENT
-BEGIN:VEVENT
 UID:oberkraemer-event-2986448@amtsfeed.de
 DTSTAMP:20261019T090315Z
 DTSTART;VALUE=DATE:20261215
@@ -1824,6 +1806,15 @@ URL:https://www.oberkraemer.de/veranstaltungen/2988867/2026/12/20/advents
  brunch
 END:VEVENT
 BEGIN:VEVENT
+UID:oberkraemer-event-2855689@amtsfeed.de
+DTSTAMP:20261215T231657Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Die Montagshelden - Gymnastik & Bewegung
+URL:https://www.oberkraemer.de/veranstaltungen/2855689/2026/12/21/die-mon
+ tagshelden-gymnastik-bewegung
+END:VEVENT
+BEGIN:VEVENT
 UID:oberkraemer-event-2962226@amtsfeed.de
 DTSTAMP:20261028T094920Z
 DTSTART;VALUE=DATE:20261221
@@ -1831,6 +1822,15 @@ DTEND;VALUE=DATE:20261222
 SUMMARY:Kinotag in der Grundschule Bötzow
 URL:https://www.oberkraemer.de/veranstaltungen/2962226/2026/12/21/kinotag
  -in-der-grundschule-boetzow
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-2855686@amtsfeed.de
+DTSTAMP:20261215T231657Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Seniorentanzgruppe "Spätlese"
+URL:https://www.oberkraemer.de/veranstaltungen/2855686/2026/12/22/seniore
+ ntanzgruppe-spaetlese
 END:VEVENT
 BEGIN:VEVENT
 UID:oberkraemer-event-2855781@amtsfeed.de
@@ -2299,5 +2299,14 @@ DTEND;VALUE=DATE:20270701
 SUMMARY:Zeugnisse und Verabschiedung der Sechstklässler
 URL:https://www.oberkraemer.de/veranstaltungen/2962261/2027/06/30/zeugnis
  se-und-verabschiedung-der-sechstklaessler
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-3021577@amtsfeed.de
+DTSTAMP:20261215T231657Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Caf&eacute\; Kaffeeduft
+URL:https://www.oberkraemer.de/veranstaltungen/3021577/2027/12/15/café-k
+ affeeduft
 END:VEVENT
 END:VCALENDAR

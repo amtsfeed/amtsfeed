@@ -6123,6 +6123,15 @@ URL:https://www.falkensee.de/veranstaltungen/3015213/2026/12/20/kunstbasa
  r-an-den-adventssonntagen
 END:VEVENT
 BEGIN:VEVENT
+UID:falkensee-event-3030258-20261220@amtsfeed.de
+DTSTAMP:20261215T231411Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Friedenslicht aus Bethlehem
+URL:https://www.falkensee.de/veranstaltungen/3030258/2026/12/20/friedensl
+ icht-aus-bethlehem
+END:VEVENT
+BEGIN:VEVENT
 UID:falkensee-event-2483646-20261221@amtsfeed.de
 DTSTAMP:20261028T094512Z
 DTSTART;VALUE=DATE:20261221
@@ -6401,6 +6410,15 @@ DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Singkreis
 URL:https://www.falkensee.de/veranstaltungen/2405552/2027/01/13/singkreis
+END:VEVENT
+BEGIN:VEVENT
+UID:falkensee-event-3030268-20270113@amtsfeed.de
+DTSTAMP:20261215T231411Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Tag der offenen Tür an der Oberschule Falkensee
+URL:https://www.falkensee.de/veranstaltungen/3030268/2027/01/13/tag-der-o
+ ffenen-tuer-an-der-oberschule-falkensee
 END:VEVENT
 BEGIN:VEVENT
 UID:falkensee-event-3014117-20270114@amtsfeed.de
@@ -7093,6 +7111,16 @@ URL:https://www.falkensee.de/veranstaltungen/3029475/2027/02/25/dance-and
  -relax
 END:VEVENT
 BEGIN:VEVENT
+UID:falkensee-event-3030239-20270228@amtsfeed.de
+DTSTAMP:20261215T231411Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Das HerzenStark&reg\; ElternStarkMach-Training: STARKE KINDER. ST
+ ARKE ELTERN. STARKES WIR!
+URL:https://www.falkensee.de/veranstaltungen/3030239/2027/02/28/das-herze
+ nstark-elternstarkmach-training-starke-kinder.-starke-eltern.-starkes-wir
+END:VEVENT
+BEGIN:VEVENT
 UID:falkensee-event-2715010-20270301@amtsfeed.de
 DTSTAMP:20261028T094512Z
 DTSTART;VALUE=DATE:20270301
@@ -7539,6 +7567,15 @@ URL:https://www.falkensee.de/veranstaltungen/3001340/2027/03/30/offene-sp
  rechstunde
 END:VEVENT
 BEGIN:VEVENT
+UID:falkensee-event-3030245-20270330@amtsfeed.de
+DTSTAMP:20261215T231411Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Cool Kids Camp - Cool bleiben\, stark handeln (von 7-12 Jahren)
+URL:https://www.falkensee.de/veranstaltungen/3030245/2027/03/30/cool-kids
+ -camp-cool-bleiben-stark-handeln-von-7-12-jahren
+END:VEVENT
+BEGIN:VEVENT
 UID:falkensee-event-2321277-20270331@amtsfeed.de
 DTSTAMP:20261028T094512Z
 DTSTART;VALUE=DATE:20270331
@@ -7626,6 +7663,15 @@ DTEND;VALUE=DATE:20270412
 SUMMARY:Regenbogencaf&eacute\; lädt ein
 URL:https://www.falkensee.de/veranstaltungen/2478387/2027/04/11/regenboge
  ncafé-laedt-ein
+END:VEVENT
+BEGIN:VEVENT
+UID:falkensee-event-3030249-20270411@amtsfeed.de
+DTSTAMP:20261215T231411Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Beethoven & Frelon - Klaviertrio und Gesang
+URL:https://www.falkensee.de/veranstaltungen/3030249/2027/04/11/beethoven
+ -frelon-klaviertrio-und-gesang
 END:VEVENT
 BEGIN:VEVENT
 UID:falkensee-event-2263659-20270412@amtsfeed.de
@@ -10504,5 +10550,69 @@ DTEND;VALUE=DATE:20271215
 SUMMARY:Offene Sprechstunde
 URL:https://www.falkensee.de/veranstaltungen/3001340/2027/12/14/offene-sp
  rechstunde
+END:VEVENT
+BEGIN:VEVENT
+UID:falkensee-event-2217406-20271215@amtsfeed.de
+DTSTAMP:20261215T231411Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Beratertag Lotsendienst
+URL:https://www.falkensee.de/veranstaltungen/2217406/2027/12/15/beraterta
+ g-lotsendienst
+END:VEVENT
+BEGIN:VEVENT
+UID:falkensee-event-2221593-20271215@amtsfeed.de
+DTSTAMP:20261215T231411Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Beratungstag der Industrie- und Handelskammer (IHK) Potsdam und d
+ er Investitionsbank des Landes Brandenburg (ILB)
+URL:https://www.falkensee.de/veranstaltungen/2221593/2027/12/15/beratungs
+ tag-der-industrie-und-handelskammer-ihk-potsdam-und-der-investitionsbank-
+ des-landes-brandenburg-ilb
+END:VEVENT
+BEGIN:VEVENT
+UID:falkensee-event-2321277-20271215@amtsfeed.de
+DTSTAMP:20261215T231411Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Elternfrühstück im Weltladen
+URL:https://www.falkensee.de/veranstaltungen/2321277/2027/12/15/elternfru
+ ehstueck-im-weltladen
+END:VEVENT
+BEGIN:VEVENT
+UID:falkensee-event-2520726-20271215@amtsfeed.de
+DTSTAMP:20261215T231411Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:RepairCaf&eacute\; - Nachhaltig und sozial
+URL:https://www.falkensee.de/veranstaltungen/2520726/2027/12/15/repaircaf
+ é-nachhaltig-und-sozial
+END:VEVENT
+BEGIN:VEVENT
+UID:falkensee-event-2405552-20271215@amtsfeed.de
+DTSTAMP:20261215T231411Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Singkreis
+URL:https://www.falkensee.de/veranstaltungen/2405552/2027/12/15/singkreis
+END:VEVENT
+BEGIN:VEVENT
+UID:falkensee-event-1959129-20271216@amtsfeed.de
+DTSTAMP:20261215T231411Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Psychosoziale Beratung bei häuslicher Gewalt
+URL:https://www.falkensee.de/veranstaltungen/1959129/2027/12/16/psychosoz
+ iale-beratung-bei-haeuslicher-gewalt
+END:VEVENT
+BEGIN:VEVENT
+UID:falkensee-event-3029480-20271216@amtsfeed.de
+DTSTAMP:20261215T231411Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Dance and Relax
+URL:https://www.falkensee.de/veranstaltungen/3029480/2027/12/16/dance-and
+ -relax
 END:VEVENT
 END:VCALENDAR

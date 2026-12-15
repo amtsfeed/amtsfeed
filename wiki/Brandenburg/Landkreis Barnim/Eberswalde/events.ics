@@ -2084,9 +2084,9 @@ URL:https://www.eberswalde.de/termine/beirat-fuer-menschen-mit-behinderun
 END:VEVENT
 BEGIN:VEVENT
 UID:kopfkino-mit-home-entertainment-kopie@amtsfeed.de
-DTSTAMP:20261209T165023Z
+DTSTAMP:20261215T231246Z
 DTSTART:20261216T150000Z
-SUMMARY:KOPFKINO  mit "HOME ENTERTAINMENT" (Kopie)
+SUMMARY:KOPFKINO  mit "HOME ENTERTAINMENT"
 URL:https://www.eberswalde.de/termine/kopfkino-mit-home-entertainment-kop
  ie
 END:VEVENT
@@ -2100,9 +2100,9 @@ URL:https://www.eberswalde.de/termine/weihnachtskonzert-der-musikschule-b
 END:VEVENT
 BEGIN:VEVENT
 UID:kopfkino-mit-home-entertainment-kopie-2@amtsfeed.de
-DTSTAMP:20261209T165023Z
+DTSTAMP:20261215T231246Z
 DTSTART:20261216T180000Z
-SUMMARY:KOPFKINO  mit "HOME ENTERTAINMENT" (Kopie)
+SUMMARY:KOPFKINO  mit "HOME ENTERTAINMENT"
 URL:https://www.eberswalde.de/termine/kopfkino-mit-home-entertainment-kop
  ie-2
 END:VEVENT
@@ -2152,5 +2152,12 @@ SUMMARY:Guten-Morgen-Eberswalde - Theater Maskotte „Ladislaus & Annabel
  la“
 URL:https://www.eberswalde.de/termine/guten-morgen-eberswalde-theater-mas
  kotte-ladislaus-annabella
+END:VEVENT
+BEGIN:VEVENT
+UID:weihnachten-am-flugplatz-edav-finow@amtsfeed.de
+DTSTAMP:20261215T231246Z
+DTSTART:20261219T130000Z
+SUMMARY:Weihnachten am Flugplatz EDAV Finow
+URL:https://www.eberswalde.de/termine/weihnachten-am-flugplatz-edav-finow
 END:VEVENT
 END:VCALENDAR

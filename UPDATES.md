@@ -1,5 +1,67 @@
 # Updates
 
+## 2026-12-16 14:33
+
+Insgesamt **161 neu**, **132 aktualisiert**, **5 entfernt** in 55 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Altlandsberg | +1 | — | — | — |
+| Amt Altdöbern | +1 | — | — | — |
+| Amt Barnim-Oderbruch | — | — | — | +7 |
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Britz-Chorin-Oderberg | — | +1 | +1 | — |
+| Amt Friesack | +1 | — | — | — |
+| Amt Golzow | — | +3 | — | — |
+| Amt Lebus | +1 | — | — | — |
+| Amt Niemegk | — | ~1 | — | — |
+| Amt Schradenland | — | +34 | — | — |
+| Amt Ziesar | — | — | — | ~26 |
+| Bernau bei Berlin | +3 | +3 / ~10 | — | — |
+| Brieselang | +1 | — | — | — |
+| Calau | +1 | — | — | — |
+| Dallgow-Döberitz | +1 | — | — | — |
+| Eberswalde | +2 | — | — | — |
+| Eisenhüttenstadt | — | ~1 | — | — |
+| Erkner | ~1 | — | — | — |
+| Falkensee | — | +1 | — | — |
+| Finsterwalde | +1 | — | — | — |
+| Fürstenberg-Havel | — | — | — | ~2 |
+| Fürstenwalde-Spree | +1 | — | — | — |
+| Glienicke-Nordbahn | — | +1 / ~1 | — | — |
+| Gransee | — | +15 | — | — |
+| Groß Kreutz | — | ~37 | +1 | — |
+| Großräschen | +1 | +5 | — | — |
+| Hennigsdorf | +1 | — | — | — |
+| Hohen Neuendorf | +1 | — | — | +1 |
+| Landkreis Havelland (LK-Ebene) | — | — | +1 | — |
+| Landkreis Oberspreewald-Lausitz (LK-Ebene) | — | +5 | — | — |
+| Lauchhammer | +2 | — | — | — |
+| Lübbenau Spreewald | — | — | — | +2 |
+| Michendorf | — | +4 | — | — |
+| Milower Land | +1 | — | — | — |
+| Müncheberg | +1 / ~1 | — | — | — |
+| Nauen | +1 | — | — | — |
+| Neuenhagen bei Berlin | +3 / ~8 / -3 | — | — | — |
+| Oberkrämer | — | +3 | — | — |
+| Oderbruch / Amt Seelow-Land | +1 | — | — | — |
+| Premnitz | — | +6 | — | +1 |
+| Rathenow | — | — | — | +1 |
+| Rietz-Neuendorf | +1 | +6 | ~1 | — |
+| Schönefeld | ~3 | ~30 | — | — |
+| Schönwalde-Glien | +1 | — | +1 | +2 / ~1 |
+| Senftenberg | — | +4 | — | +2 |
+| Stahnsdorf | — | +6 / ~1 | — | — |
+| Strausberg | +2 | — | — | — |
+| Teltow | +1 | — | — | — |
+| Verbandsgemeinde Bad Liebenwerda | — | +1 | — | — |
+| Werder (Havel) | +1 | ~2 | — | +3 |
+| Werneuchen | +2 / -2 | — | — | — |
+| Wiesenburg-Mark | +2 | — | — | — |
+| Wildau | +1 | — | — | — |
+| Wustermark | +1 | — | — | — |
+| Zehdenick | +2 | — | — | — |
+
 ## 2026-12-15 23:19
 
 Insgesamt **196 neu**, **185 aktualisiert**, **2 entfernt** in 65 Quellen.

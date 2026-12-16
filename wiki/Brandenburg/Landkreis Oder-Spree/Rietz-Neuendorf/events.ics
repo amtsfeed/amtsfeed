@@ -754,6 +754,16 @@ URL:https://www.rietz-neuendorf.de/Leben-Freizeit/Veranstaltungen/Sorglos
  freg=1
 END:VEVENT
 BEGIN:VEVENT
+UID:rietz-neuendorf-event-3728-914-1@amtsfeed.de
+DTSTAMP:20261216T143206Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Sitzung der Gemeindevertretung
+URL:https://www.rietz-neuendorf.de/Leben-Freizeit/Veranstaltungen/Sitzung
+ -der-Gemeindevertretung.php?object=tx\,3728.4.1&ModID=11&FID=3728.914.1&N
+ avID=3728.15&sfreg=1
+END:VEVENT
+BEGIN:VEVENT
 UID:rietz-neuendorf-event-3728-899-1@amtsfeed.de
 DTSTAMP:20261111T110925Z
 DTSTART;VALUE=DATE:20270315
@@ -772,6 +782,16 @@ SUMMARY:Sorglos im Alter
 URL:https://www.rietz-neuendorf.de/Leben-Freizeit/Veranstaltungen/Sorglos
  -im-Alter.php?object=tx\,3728.4.1&ModID=11&FID=3728.902.1&NavID=3728.15&s
  freg=1
+END:VEVENT
+BEGIN:VEVENT
+UID:rietz-neuendorf-event-3728-915-1@amtsfeed.de
+DTSTAMP:20261216T143206Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Sitzung der Gemeindevertretung
+URL:https://www.rietz-neuendorf.de/Leben-Freizeit/Veranstaltungen/Sitzung
+ -der-Gemeindevertretung.php?object=tx\,3728.4.1&ModID=11&FID=3728.915.1&N
+ avID=3728.15&sfreg=1
 END:VEVENT
 BEGIN:VEVENT
 UID:rietz-neuendorf-event-3728-891-1@amtsfeed.de
@@ -812,6 +832,16 @@ SUMMARY:Sorglos im Alter
 URL:https://www.rietz-neuendorf.de/Leben-Freizeit/Veranstaltungen/Sorglos
  -im-Alter.php?object=tx\,3728.4.1&ModID=11&FID=3728.896.1&NavID=3728.15&s
  freg=1
+END:VEVENT
+BEGIN:VEVENT
+UID:rietz-neuendorf-event-3728-916-1@amtsfeed.de
+DTSTAMP:20261216T143206Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Sitzung der Gemeindevertretung
+URL:https://www.rietz-neuendorf.de/Leben-Freizeit/Veranstaltungen/Sitzung
+ -der-Gemeindevertretung.php?object=tx\,3728.4.1&ModID=11&FID=3728.916.1&N
+ avID=3728.15&sfreg=1
 END:VEVENT
 BEGIN:VEVENT
 UID:rietz-neuendorf-event-3728-901-1@amtsfeed.de
@@ -874,6 +904,26 @@ URL:https://www.rietz-neuendorf.de/Leben-Freizeit/Veranstaltungen/Sorglos
  freg=1
 END:VEVENT
 BEGIN:VEVENT
+UID:rietz-neuendorf-event-3728-917-1@amtsfeed.de
+DTSTAMP:20261216T143206Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Sitzung der Gemeindevertretung
+URL:https://www.rietz-neuendorf.de/Leben-Freizeit/Veranstaltungen/Sitzung
+ -der-Gemeindevertretung.php?object=tx\,3728.4.1&ModID=11&FID=3728.917.1&N
+ avID=3728.15&sfreg=1
+END:VEVENT
+BEGIN:VEVENT
+UID:rietz-neuendorf-event-3728-918-1@amtsfeed.de
+DTSTAMP:20261216T143206Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Sitzung der Gemeindevertretung
+URL:https://www.rietz-neuendorf.de/Leben-Freizeit/Veranstaltungen/Sitzung
+ -der-Gemeindevertretung.php?object=tx\,3728.4.1&ModID=11&FID=3728.918.1&N
+ avID=3728.15&sfreg=1
+END:VEVENT
+BEGIN:VEVENT
 UID:rietz-neuendorf-event-3728-904-1@amtsfeed.de
 DTSTAMP:20261111T110925Z
 DTSTART;VALUE=DATE:20271011
@@ -882,5 +932,15 @@ SUMMARY:Sorglos im Alter
 URL:https://www.rietz-neuendorf.de/Leben-Freizeit/Veranstaltungen/Sorglos
  -im-Alter.php?object=tx\,3728.4.1&ModID=11&FID=3728.904.1&NavID=3728.15&s
  freg=1
+END:VEVENT
+BEGIN:VEVENT
+UID:rietz-neuendorf-event-3728-919-1@amtsfeed.de
+DTSTAMP:20261216T143206Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Sitzung der Gemeindevertretung
+URL:https://www.rietz-neuendorf.de/Leben-Freizeit/Veranstaltungen/Sitzung
+ -der-Gemeindevertretung.php?object=tx\,3728.4.1&ModID=11&FID=3728.919.1&N
+ avID=3728.15&sfreg=1
 END:VEVENT
 END:VCALENDAR

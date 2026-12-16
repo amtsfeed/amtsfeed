@@ -1905,6 +1905,15 @@ URL:https://www.oberkraemer.de/veranstaltungen/3021616/2026/12/29/atemrei
  se
 END:VEVENT
 BEGIN:VEVENT
+UID:oberkraemer-event-3031901@amtsfeed.de
+DTSTAMP:20261216T143101Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Bewusst leben
+URL:https://www.oberkraemer.de/veranstaltungen/3031901/2026/12/30/bewusst
+ -leben
+END:VEVENT
+BEGIN:VEVENT
 UID:oberkraemer-event-2825881@amtsfeed.de
 DTSTAMP:20260922T084022Z
 DTSTART;VALUE=DATE:20261231
@@ -1921,6 +1930,15 @@ DTEND;VALUE=DATE:20270101
 SUMMARY:Silvester im Forsthaus
 URL:https://www.oberkraemer.de/veranstaltungen/2988870/2026/12/31/silvest
  er-im-forsthaus
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-3031904@amtsfeed.de
+DTSTAMP:20261216T143101Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Brotzeit - Männer unter sich
+URL:https://www.oberkraemer.de/veranstaltungen/3031904/2027/01/02/brotzei
+ t-maenner-unter-sich
 END:VEVENT
 BEGIN:VEVENT
 UID:oberkraemer-event-2962229@amtsfeed.de
@@ -1994,6 +2012,15 @@ DTEND;VALUE=DATE:20270123
 SUMMARY:Konzert - Neuköllner Laternenquartett
 URL:https://www.oberkraemer.de/veranstaltungen/2986116/2027/01/22/konzert
  -neukoellner-laternenquartett
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-3031894@amtsfeed.de
+DTSTAMP:20261216T143101Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Systemische Familienaufstellung in Oberkrämer
+URL:https://www.oberkraemer.de/veranstaltungen/3031894/2027/01/23/systemi
+ sche-familienaufstellung-in-oberkraemer
 END:VEVENT
 BEGIN:VEVENT
 UID:oberkraemer-event-3021585@amtsfeed.de

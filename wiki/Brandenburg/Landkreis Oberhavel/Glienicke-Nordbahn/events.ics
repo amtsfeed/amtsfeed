@@ -1141,6 +1141,14 @@ LOCATION:Nachbarschaftstreff Glienicke\, Eichenallee 10\, 16548 Glienicke
  -Nordbahn
 END:VEVENT
 BEGIN:VEVENT
+UID:glienicke-event-904006033@amtsfeed.de
+DTSTAMP:20261216T143030Z
+DTSTART:20270215T150000Z
+SUMMARY:Sitzung des Seniorenbeirates
+URL:https://www.glienicke.eu/veranstaltungen/904006033-22451.html
+LOCATION:Märkische Allee 72\, 16548 Glienicke/Nordbahn\, Seniorenclub
+END:VEVENT
+BEGIN:VEVENT
 UID:glienicke-event-904005991@amtsfeed.de
 DTSTAMP:20261130T135142Z
 DTSTART:20270216T130000Z
@@ -1464,19 +1472,19 @@ URL:https://www.glienicke.eu/veranstaltungen/904006031-22451.html
 LOCATION:Konferenzraum Neues Rathaus
 END:VEVENT
 BEGIN:VEVENT
-UID:glienicke-event-904006021@amtsfeed.de
-DTSTAMP:20261211T194321Z
-DTSTART:20271208T150000Z
-SUMMARY:Sitzung des Seniorenbeirates
-URL:https://www.glienicke.eu/veranstaltungen/904006021-22451.html
-LOCATION:Märkische Allee 72\, 16548 Glienicke/Nordbahn\, Seniorenclub
-END:VEVENT
-BEGIN:VEVENT
 UID:glienicke-event-904006032@amtsfeed.de
 DTSTAMP:20261212T182242Z
 DTSTART:20271209T180000Z
 SUMMARY:Sitzung des Klimabeirates
 URL:https://www.glienicke.eu/veranstaltungen/904006032-22451.html
 LOCATION:Konferenzraum Neues Rathaus
+END:VEVENT
+BEGIN:VEVENT
+UID:glienicke-event-904006021@amtsfeed.de
+DTSTAMP:20261216T143030Z
+DTSTART:20271213T150000Z
+SUMMARY:Sitzung des Seniorenbeirates
+URL:https://www.glienicke.eu/veranstaltungen/904006021-22451.html
+LOCATION:Märkische Allee 72\, 16548 Glienicke/Nordbahn\, Seniorenclub
 END:VEVENT
 END:VCALENDAR

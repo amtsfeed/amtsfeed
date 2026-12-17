@@ -1527,15 +1527,6 @@ SUMMARY:Küchenparty im Hotel Esplanade
 URL:https://www.scharmuetzelsee.de/event/kuechenparty-im-hotel-esplanade
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-alpakaspaziergang-zur-adventszeit@amtsfeed.de
-DTSTAMP:20261206T120337Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Alpakaspaziergang zur Adventszeit
-URL:https://www.scharmuetzelsee.de/event/alpakaspaziergang-zur-adventszei
- t
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-treffe-den-weihnachtswichtel-zur-adventszeit@amtsfeed
  .de
 DTSTAMP:20261206T120337Z
@@ -1660,16 +1651,6 @@ URL:https://www.scharmuetzelsee.de/event/buchvorstellung-wendisch-rietz-d
  ie-wiege-des-tourismus-am-scharmuetzelsee
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-kuschelstunde-mit-zwergschafen-zur-adventszeit@amtsfe
- ed.de
-DTSTAMP:20261210T182351Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Kuschelstunde mit Zwergschafen zur Adventszeit
-URL:https://www.scharmuetzelsee.de/event/kuschelstunde-mit-zwergschafen-z
- ur-adventszeit
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-wendisch-rietzer-weihnachten@amtsfeed.de
 DTSTAMP:20261028T095007Z
 DTSTART;VALUE=DATE:20261212
@@ -1716,16 +1697,6 @@ URL:https://www.scharmuetzelsee.de/event/eine-weihnachtsgeschichte-im-the
  ater-am-see-bad-saarow
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-entdecke-bad-saarow-fuehrung-durch-den-kurort-am-sonn
- tag@amtsfeed.de
-DTSTAMP:20261211T194431Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Entdecke Bad Saarow - Führung durch den Kurort am Sonntag
-URL:https://www.scharmuetzelsee.de/event/entdecke-bad-saarow-fuehrung-dur
- ch-den-kurort-am-sonntag
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-ratschen-und-tratschen-handarbeitsnachmittage-mit-syl
  via-musick@amtsfeed.de
 DTSTAMP:20261213T175438Z
@@ -1746,9 +1717,9 @@ URL:https://www.scharmuetzelsee.de/event/konzertabend-mit-den-tulenz-brue
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
-DTSTAMP:20261215T231736Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+DTSTAMP:20261217T100032Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
 SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
 URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
  ad-saarow
@@ -1782,6 +1753,16 @@ URL:https://www.scharmuetzelsee.de/event/kriminal-dinner-der-letzte-joint
  -der-marie-juana
 END:VEVENT
 BEGIN:VEVENT
+UID:scharmuetzelsee-kuschelstunde-mit-zwergschafen-zur-adventszeit@amtsfe
+ ed.de
+DTSTAMP:20261217T100032Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Kuschelstunde mit Zwergschafen zur Adventszeit
+URL:https://www.scharmuetzelsee.de/event/kuschelstunde-mit-zwergschafen-z
+ ur-adventszeit
+END:VEVENT
+BEGIN:VEVENT
 UID:scharmuetzelsee-besuch-bei-muemmel-quieki-zur-adventszeit@amtsfeed.de
 DTSTAMP:20261214T192724Z
 DTSTART;VALUE=DATE:20261219
@@ -1808,6 +1789,25 @@ DTEND;VALUE=DATE:20261220
 SUMMARY:Weihnachtsbäckerei im Scharmuntzelland
 URL:https://www.scharmuetzelsee.de/event/weihnachtsbaeckerei-im-scharmunt
  zelland
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-alpakaspaziergang-zur-adventszeit@amtsfeed.de
+DTSTAMP:20261217T100032Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Alpakaspaziergang zur Adventszeit
+URL:https://www.scharmuetzelsee.de/event/alpakaspaziergang-zur-adventszei
+ t
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-entdecke-bad-saarow-fuehrung-durch-den-kurort-am-sonn
+ tag@amtsfeed.de
+DTSTAMP:20261217T100032Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Entdecke Bad Saarow - Führung durch den Kurort am Sonntag
+URL:https://www.scharmuetzelsee.de/event/entdecke-bad-saarow-fuehrung-dur
+ ch-den-kurort-am-sonntag
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-weihnachtskonzert-ronny-heinrich-und-orchester-im-the

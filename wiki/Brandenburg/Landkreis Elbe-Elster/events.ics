@@ -1266,4 +1266,13 @@ URL:https://www.lkee.de/Soziales-Kultur/Veranstaltungen/Sam-und-der-Weihn
  achtsmann.php?object=tx\,2112.2.1&ModID=11&FID=2112.4958.1&NavID=2112.265
  &kat=2112.71
 END:VEVENT
+BEGIN:VEVENT
+UID:lkee-event-4959@amtsfeed.de
+DTSTAMP:20261217T095705Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Adventszauber
+URL:https://www.lkee.de/Soziales-Kultur/Veranstaltungen/Adventszauber.php
+ ?object=tx\,2112.2.1&ModID=11&FID=2112.4959.1&NavID=2112.265&kat=2112.71
+END:VEVENT
 END:VCALENDAR

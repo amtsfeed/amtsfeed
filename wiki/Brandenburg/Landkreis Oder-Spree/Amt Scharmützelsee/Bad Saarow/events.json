@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:17:36.499Z",
+  "updatedAt": "2026-12-17T10:00:32.097Z",
   "items": [
     {
       "id": "scharmuetzelsee-unruhestand-kultur-am-nachmittag-bebbo-kuester-mein-leben-ein-kessel-buntes",
@@ -1293,14 +1293,6 @@
       "updatedAt": "2026-12-05T12:06:17.186Z"
     },
     {
-      "id": "scharmuetzelsee-alpakaspaziergang-zur-adventszeit",
-      "title": "Alpakaspaziergang zur Adventszeit",
-      "url": "https://www.scharmuetzelsee.de/event/alpakaspaziergang-zur-adventszeit",
-      "startDate": "2026-12-06T00:00:00.000Z",
-      "fetchedAt": "2026-11-29T12:05:49.003Z",
-      "updatedAt": "2026-12-06T12:03:37.080Z"
-    },
-    {
       "id": "scharmuetzelsee-treffe-den-weihnachtswichtel-zur-adventszeit",
       "title": "Treffe den Weihnachtswichtel zur Adventszeit",
       "url": "https://www.scharmuetzelsee.de/event/treffe-den-weihnachtswichtel-zur-adventszeit",
@@ -1405,14 +1397,6 @@
       "updatedAt": "2026-12-07T13:37:58.366Z"
     },
     {
-      "id": "scharmuetzelsee-kuschelstunde-mit-zwergschafen-zur-adventszeit",
-      "title": "Kuschelstunde mit Zwergschafen zur Adventszeit",
-      "url": "https://www.scharmuetzelsee.de/event/kuschelstunde-mit-zwergschafen-zur-adventszeit",
-      "startDate": "2026-12-12T00:00:00.000Z",
-      "fetchedAt": "2026-11-26T12:45:42.131Z",
-      "updatedAt": "2026-12-10T18:23:51.510Z"
-    },
-    {
       "id": "scharmuetzelsee-wendisch-rietzer-weihnachten",
       "title": "Wendisch Rietzer Weihnachten",
       "url": "https://www.scharmuetzelsee.de/event/wendisch-rietzer-weihnachten",
@@ -1453,14 +1437,6 @@
       "updatedAt": "2026-11-24T13:54:06.151Z"
     },
     {
-      "id": "scharmuetzelsee-entdecke-bad-saarow-fuehrung-durch-den-kurort-am-sonntag",
-      "title": "Entdecke Bad Saarow - Führung durch den Kurort am Sonntag",
-      "url": "https://www.scharmuetzelsee.de/event/entdecke-bad-saarow-fuehrung-durch-den-kurort-am-sonntag",
-      "startDate": "2026-12-13T00:00:00.000Z",
-      "fetchedAt": "2026-12-11T19:44:31.746Z",
-      "updatedAt": "2026-12-11T19:44:31.746Z"
-    },
-    {
       "id": "scharmuetzelsee-ratschen-und-tratschen-handarbeitsnachmittage-mit-sylvia-musick",
       "title": "Ratschen und tratschen - Handarbeitsnachmittage mit Sylvia Musick",
       "url": "https://www.scharmuetzelsee.de/event/ratschen-und-tratschen-handarbeitsnachmittage-mit-sylvia-musick",
@@ -1480,9 +1456,9 @@
       "id": "scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow",
       "title": "Glühweinsegeln mit Skipper ab Bad Saarow",
       "url": "https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-bad-saarow",
-      "startDate": "2026-12-16T00:00:00.000Z",
+      "startDate": "2026-12-17T00:00:00.000Z",
       "fetchedAt": "2026-11-01T10:37:50.801Z",
-      "updatedAt": "2026-12-15T23:17:36.496Z"
+      "updatedAt": "2026-12-17T10:00:32.095Z"
     },
     {
       "id": "scharmuetzelsee-offener-meditationsabend",
@@ -1509,6 +1485,14 @@
       "updatedAt": "2026-12-13T17:54:38.996Z"
     },
     {
+      "id": "scharmuetzelsee-kuschelstunde-mit-zwergschafen-zur-adventszeit",
+      "title": "Kuschelstunde mit Zwergschafen zur Adventszeit",
+      "url": "https://www.scharmuetzelsee.de/event/kuschelstunde-mit-zwergschafen-zur-adventszeit",
+      "startDate": "2026-12-19T00:00:00.000Z",
+      "fetchedAt": "2026-11-26T12:45:42.131Z",
+      "updatedAt": "2026-12-17T10:00:32.095Z"
+    },
+    {
       "id": "scharmuetzelsee-besuch-bei-muemmel-quieki-zur-adventszeit",
       "title": "Besuch bei Mümmel & Quieki zur Adventszeit",
       "url": "https://www.scharmuetzelsee.de/event/besuch-bei-muemmel-quieki-zur-adventszeit",
@@ -1531,6 +1515,22 @@
       "startDate": "2026-12-19T00:00:00.000Z",
       "fetchedAt": "2026-11-26T12:45:42.131Z",
       "updatedAt": "2026-12-13T17:54:38.996Z"
+    },
+    {
+      "id": "scharmuetzelsee-alpakaspaziergang-zur-adventszeit",
+      "title": "Alpakaspaziergang zur Adventszeit",
+      "url": "https://www.scharmuetzelsee.de/event/alpakaspaziergang-zur-adventszeit",
+      "startDate": "2026-12-20T00:00:00.000Z",
+      "fetchedAt": "2026-11-29T12:05:49.003Z",
+      "updatedAt": "2026-12-17T10:00:32.095Z"
+    },
+    {
+      "id": "scharmuetzelsee-entdecke-bad-saarow-fuehrung-durch-den-kurort-am-sonntag",
+      "title": "Entdecke Bad Saarow - Führung durch den Kurort am Sonntag",
+      "url": "https://www.scharmuetzelsee.de/event/entdecke-bad-saarow-fuehrung-durch-den-kurort-am-sonntag",
+      "startDate": "2026-12-20T00:00:00.000Z",
+      "fetchedAt": "2026-12-11T19:44:31.746Z",
+      "updatedAt": "2026-12-17T10:00:32.095Z"
     },
     {
       "id": "scharmuetzelsee-weihnachtskonzert-ronny-heinrich-und-orchester-im-theater-am-see",

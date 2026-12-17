@@ -2138,15 +2138,6 @@ URL:https://www.michendorf.de/veranstaltungen/3004541/2026/12/24/benefizk
  onzert-des-chorus-vicanorum-am-heiligen-abend
 END:VEVENT
 BEGIN:VEVENT
-UID:michendorf-event-2646897@amtsfeed.de
-DTSTAMP:20261130T135407Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:Sonntags-Frühstück
-URL:https://www.michendorf.de/veranstaltungen/2646897/2026/12/27/sonntags
- -fruehstueck
-END:VEVENT
-BEGIN:VEVENT
 UID:michendorf-event-3001993@amtsfeed.de
 DTSTAMP:20261111T111006Z
 DTSTART;VALUE=DATE:20261231
@@ -2206,6 +2197,15 @@ DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Vortrag
 URL:https://www.michendorf.de/veranstaltungen/3017785/2027/01/28/vortrag
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-2646897@amtsfeed.de
+DTSTAMP:20261217T100209Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Sonntags-Frühstück
+URL:https://www.michendorf.de/veranstaltungen/2646897/2027/01/31/sonntags
+ -fruehstueck
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-3002085@amtsfeed.de

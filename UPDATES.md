@@ -1,5 +1,60 @@
 # Updates
 
+## 2026-12-17 10:02
+
+Insgesamt **93 neu**, **141 aktualisiert**, **4 entfernt** in 48 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Ahrensfelde | +1 / -1 | ~1 | — | — |
+| Altlandsberg | +1 | — | — | — |
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Lebus | — | ~2 | — | — |
+| Amt Neuzelle | ~1 | — | — | — |
+| Amt Niemegk | — | ~1 | — | — |
+| Amt Rhinow | — | +1 | — | — |
+| Amt Scharmützelsee / Bad Saarow | — | ~4 | — | — |
+| Amt Wusterwitz | — | — | +1 | — |
+| Amt Ziesar | — | — | — | ~26 |
+| Bernau bei Berlin | +2 | +2 / ~18 | — | — |
+| Birkenwerder | — | — | — | +1 |
+| Brieselang | +2 | — | — | — |
+| Calau | +1 | ~1 | — | — |
+| Dallgow-Döberitz | +1 | — | — | — |
+| Doberlug-Kirchhain | — | +5 | — | — |
+| Eberswalde | — | +3 | — | — |
+| Eisenhüttenstadt | — | +1 / ~1 | — | — |
+| Falkensee | +2 | +2 | — | — |
+| Friedland | — | — | +1 | — |
+| Fürstenberg-Havel | — | — | — | ~2 |
+| Fürstenwalde-Spree | +2 | — | — | — |
+| Gransee | — | +4 | — | — |
+| Groß Kreutz | — | ~37 | — | — |
+| Großräschen | +1 | — | — | — |
+| Hohen Neuendorf | — | +2 | — | +1 |
+| Hoppegarten | +1 / -1 | — | — | — |
+| Ketzin Havel | +1 | +2 | — | — |
+| Landkreis Elbe-Elster (LK-Ebene) | +1 | +1 | — | — |
+| Landkreis Oberspreewald-Lausitz (LK-Ebene) | — | +1 | — | — |
+| Lauchhammer | — | ~1 | — | — |
+| Luckau | +1 | — | — | — |
+| Michendorf | — | ~1 | +1 | — |
+| Mühlenbecker Land | ~1 | — | — | — |
+| Müncheberg | +2 | — | — | — |
+| Neuenhagen bei Berlin | +2 / -2 | — | — | — |
+| Oberkrämer | — | ~1 | — | — |
+| Oranienburg | — | — | — | +9 |
+| Premnitz | — | +8 | — | — |
+| Rietz-Neuendorf | — | — | ~1 | — |
+| Schönefeld | +1 / ~1 | ~30 | — | — |
+| Schönwalde-Glien | — | +6 | — | — |
+| Senftenberg | — | +11 | — | — |
+| Uebigau-Wahrenbrück | — | +1 | — | — |
+| Velten | — | +2 | — | — |
+| Werder (Havel) | +2 | ~2 | — | — |
+| Wiesenburg-Mark | — | ~3 | +1 | — |
+| Woltersdorf | — | +2 | — | — |
+
 ## 2026-12-16 14:33
 
 Insgesamt **161 neu**, **132 aktualisiert**, **5 entfernt** in 55 Quellen.

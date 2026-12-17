@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T14:32:38.262Z",
+  "updatedAt": "2026-12-17T10:02:09.180Z",
   "items": [
     {
       "id": "michendorf-event-2884831",
@@ -1882,14 +1882,6 @@
       "updatedAt": "2026-11-13T11:11:36.441Z"
     },
     {
-      "id": "michendorf-event-2646897",
-      "title": "Sonntags-Frühstück",
-      "url": "https://www.michendorf.de/veranstaltungen/2646897/2026/12/27/sonntags-fruehstueck",
-      "startDate": "2026-12-27T00:00:00.000Z",
-      "fetchedAt": "2026-05-06T12:30:01.632Z",
-      "updatedAt": "2026-11-30T13:54:07.632Z"
-    },
-    {
       "id": "michendorf-event-3001993",
       "title": "Silvestertanz",
       "url": "https://www.michendorf.de/veranstaltungen/3001993/2026/12/31/silvestertanz",
@@ -1944,6 +1936,14 @@
       "startDate": "2027-01-28T00:00:00.000Z",
       "fetchedAt": "2026-11-30T13:54:07.632Z",
       "updatedAt": "2026-11-30T13:54:07.632Z"
+    },
+    {
+      "id": "michendorf-event-2646897",
+      "title": "Sonntags-Frühstück",
+      "url": "https://www.michendorf.de/veranstaltungen/2646897/2027/01/31/sonntags-fruehstueck",
+      "startDate": "2027-01-31T00:00:00.000Z",
+      "fetchedAt": "2026-05-06T12:30:01.632Z",
+      "updatedAt": "2026-12-17T10:02:09.171Z"
     },
     {
       "id": "michendorf-event-3002085",

@@ -687,15 +687,6 @@ URL:https://www.lauchhammer.de/veranstaltungen/3018399/2026/12/12/begehba
  rer-adventskalender-in-der-lie-a-son-apotheke
 END:VEVENT
 BEGIN:VEVENT
-UID:lauchhammer-event-2558944@amtsfeed.de
-DTSTAMP:20261119T114929Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Gruppentreffen Selbsthilfegruppe Long - Post - Covid Lauchhammer
-URL:https://www.lauchhammer.de/veranstaltungen/2558944/2026/12/16/gruppen
- treffen-selbsthilfegruppe-long-post-covid-lauchhammer
-END:VEVENT
-BEGIN:VEVENT
 UID:lauchhammer-event-2124494@amtsfeed.de
 DTSTAMP:20261211T194415Z
 DTSTART;VALUE=DATE:20261217
@@ -830,6 +821,15 @@ DTEND;VALUE=DATE:20270120
 SUMMARY:Beratung und Begleitung für von Gewalt betroffene Frauen
 URL:https://www.lauchhammer.de/veranstaltungen/2989089/2027/01/19/beratun
  g-und-begleitung-fuer-von-gewalt-betroffene-frauen
+END:VEVENT
+BEGIN:VEVENT
+UID:lauchhammer-event-2558944@amtsfeed.de
+DTSTAMP:20261217T100011Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Gruppentreffen Selbsthilfegruppe Long - Post - Covid Lauchhammer
+URL:https://www.lauchhammer.de/veranstaltungen/2558944/2027/01/20/gruppen
+ treffen-selbsthilfegruppe-long-post-covid-lauchhammer
 END:VEVENT
 BEGIN:VEVENT
 UID:lauchhammer-event-2398220@amtsfeed.de

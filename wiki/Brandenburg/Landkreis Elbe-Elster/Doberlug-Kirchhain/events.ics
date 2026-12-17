@@ -1374,12 +1374,36 @@ URL:https://www.doberlug-kirchhain.de/veranstaltungen/3028283/2026/12/20/
  4.-advent
 END:VEVENT
 BEGIN:VEVENT
+UID:3032208@amtsfeed.de
+DTSTAMP:20261217T095651Z
+DTSTART:20261224T150000Z
+SUMMARY:Heiliger Abend
+URL:https://www.doberlug-kirchhain.de/veranstaltungen/3032208/2026/12/24/
+ heiliger-abend
+END:VEVENT
+BEGIN:VEVENT
+UID:3032226@amtsfeed.de
+DTSTAMP:20261217T095651Z
+DTSTART:20261226T103000Z
+SUMMARY:2. Weihnachtstag
+URL:https://www.doberlug-kirchhain.de/veranstaltungen/3032226/2026/12/26/
+ 2.-weihnachtstag
+END:VEVENT
+BEGIN:VEVENT
 UID:2876385@amtsfeed.de
 DTSTAMP:20261028T094415Z
 DTSTART:20261227T160000Z
 SUMMARY:Fröhlich soll mein Herze springen  Duo "La Vigna"
 URL:https://www.doberlug-kirchhain.de/veranstaltungen/2876385/2026/12/27/
  froehlich-soll-mein-herze-springen-duo-la-vigna
+END:VEVENT
+BEGIN:VEVENT
+UID:3032230@amtsfeed.de
+DTSTAMP:20261217T095651Z
+DTSTART:20261227T160000Z
+SUMMARY:Weihnachtskonzert zwischen den Jahren
+URL:https://www.doberlug-kirchhain.de/veranstaltungen/3032230/2026/12/27/
+ weihnachtskonzert-zwischen-den-jahren
 END:VEVENT
 BEGIN:VEVENT
 UID:3000815@amtsfeed.de
@@ -1452,6 +1476,14 @@ DTSTART:20270308T180000Z
 SUMMARY:Frauentag im Trattoria Venezia
 URL:https://www.doberlug-kirchhain.de/veranstaltungen/3004549/2027/03/08/
  frauentag-im-trattoria-venezia
+END:VEVENT
+BEGIN:VEVENT
+UID:3032685@amtsfeed.de
+DTSTAMP:20261217T095651Z
+DTSTART:20270311T173000Z
+SUMMARY:Vortrag: Tell me Moor
+URL:https://www.doberlug-kirchhain.de/veranstaltungen/3032685/2027/03/11/
+ vortrag-tell-me-moor
 END:VEVENT
 BEGIN:VEVENT
 UID:2959942@amtsfeed.de
@@ -1716,6 +1748,14 @@ DTEND;VALUE=DATE:20270812
 SUMMARY:Führung mit Kammerzofe Annette
 URL:https://www.doberlug-kirchhain.de/veranstaltungen/2960871/2027/08/11/
  fuehrung-mit-kammerzofe-annette
+END:VEVENT
+BEGIN:VEVENT
+UID:3032688@amtsfeed.de
+DTSTAMP:20261217T095651Z
+DTSTART:20270821T180000Z
+SUMMARY:17. Fledermausnacht Elbe-Elster
+URL:https://www.doberlug-kirchhain.de/veranstaltungen/3032688/2027/08/21/
+ 17.-fledermausnacht-elbe-elster
 END:VEVENT
 BEGIN:VEVENT
 UID:2959935@amtsfeed.de

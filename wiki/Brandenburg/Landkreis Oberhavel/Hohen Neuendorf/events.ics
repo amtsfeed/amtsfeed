@@ -1452,4 +1452,24 @@ SUMMARY:3. KLEINER KUNSTWEIHNACHTSMARKT
 URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
  3-kleiner-kunstweihnachtsmarkt-0
 END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-ganseblumchen-und-co-gluhweihnachtliche-mitsing
+ erei@amtsfeed.de
+DTSTAMP:20261217T095937Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Gänseblümchen und Co : Glühweihnachtliche MitSingerei
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ ganseblumchen-und-co-gluhweihnachtliche-mitsingerei
+END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-kateryna-titova-und-nikolai-medvedev-winterster
+ ne@amtsfeed.de
+DTSTAMP:20261217T095937Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:KATERYNA TITOVA UND NIKOLAI MEDVEDEV - Wintersterne
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ kateryna-titova-und-nikolai-medvedev-wintersterne
+END:VEVENT
 END:VCALENDAR

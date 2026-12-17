@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:15:44.703Z",
+  "updatedAt": "2026-12-17T09:58:31.603Z",
   "items": [
     {
       "id": "2846347",
@@ -1548,25 +1548,6 @@
       "updatedAt": "2026-10-28T09:48:01.755Z"
     },
     {
-      "id": "2486339",
-      "title": "Sport für Senioren in Podelzig",
-      "url": "https://www.amt-lebus.de/veranstaltungen/2486339/2026/12/16/sport-fuer-senioren-in-podelzig",
-      "startDate": "2026-12-16T00:00:00.000Z",
-      "location": "Podelzig",
-      "fetchedAt": "2026-05-05T14:58:26.635Z",
-      "updatedAt": "2026-12-10T18:21:52.457Z"
-    },
-    {
-      "id": "2464908",
-      "title": "Fleischerwagen Fleischerei Höhne",
-      "url": "https://www.amt-lebus.de/veranstaltungen/2464908/2026/12/16/fleischerwagen-fleischerei-hoehne",
-      "startDate": "2026-12-16T00:00:00.000Z",
-      "location": "Podelzig",
-      "description": "am Dorfteich Podelzig",
-      "fetchedAt": "2026-05-05T14:58:26.635Z",
-      "updatedAt": "2026-12-10T18:21:52.457Z"
-    },
-    {
       "id": "2538590",
       "title": "Tischtennis",
       "url": "https://www.amt-lebus.de/veranstaltungen/2538590/2026/12/17/tischtennis",
@@ -1727,6 +1708,25 @@
       "location": "Gemeinde Reitwein",
       "fetchedAt": "2026-12-11T19:42:49.835Z",
       "updatedAt": "2026-12-11T19:42:49.835Z"
+    },
+    {
+      "id": "2486339",
+      "title": "Sport für Senioren in Podelzig",
+      "url": "https://www.amt-lebus.de/veranstaltungen/2486339/2026/12/23/sport-fuer-senioren-in-podelzig",
+      "startDate": "2026-12-23T00:00:00.000Z",
+      "location": "Podelzig",
+      "fetchedAt": "2026-05-05T14:58:26.635Z",
+      "updatedAt": "2026-12-17T09:58:31.594Z"
+    },
+    {
+      "id": "2464908",
+      "title": "Fleischerwagen Fleischerei Höhne",
+      "url": "https://www.amt-lebus.de/veranstaltungen/2464908/2026/12/23/fleischerwagen-fleischerei-hoehne",
+      "startDate": "2026-12-23T00:00:00.000Z",
+      "location": "Podelzig",
+      "description": "am Dorfteich Podelzig",
+      "fetchedAt": "2026-05-05T14:58:26.635Z",
+      "updatedAt": "2026-12-17T09:58:31.594Z"
     },
     {
       "id": "3027728",

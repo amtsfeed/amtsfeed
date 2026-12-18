@@ -1885,15 +1885,6 @@ SUMMARY:16.12.2026   Klöppeltreff
 URL:https://www.calau.de/veranstaltungen/2838484/2026/12/16/kloeppeltreff
 END:VEVENT
 BEGIN:VEVENT
-UID:calau-event-2290342@amtsfeed.de
-DTSTAMP:20261215T231714Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:17.12.2026   Calauer Wochenmarkt
-URL:https://www.calau.de/veranstaltungen/2290342/2026/12/17/calauer-woche
- nmarkt
-END:VEVENT
-BEGIN:VEVENT
 UID:calau-event-2960240@amtsfeed.de
 DTSTAMP:20261028T094941Z
 DTSTART;VALUE=DATE:20261217
@@ -1942,11 +1933,20 @@ URL:https://www.calau.de/veranstaltungen/2982873/2026/12/20/das-amateurth
  eater-die-calauer-praesentiert-das-tapfere-schneiderlein
 END:VEVENT
 BEGIN:VEVENT
-UID:calau-event-3027480@amtsfeed.de
-DTSTAMP:20261211T194412Z
+UID:calau-event-2290342@amtsfeed.de
+DTSTAMP:20261218T094426Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-SUMMARY:Weihnachtsfrühstück für Seniorinnen und Senioren
+SUMMARY:22.12.2026   Calauer Wochenmarkt
+URL:https://www.calau.de/veranstaltungen/2290342/2026/12/22/calauer-woche
+ nmarkt
+END:VEVENT
+BEGIN:VEVENT
+UID:calau-event-3027480@amtsfeed.de
+DTSTAMP:20261218T094426Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:22.12.2026   Weihnachtsfrühstück für Seniorinnen und Senioren
 URL:https://www.calau.de/veranstaltungen/3027480/2026/12/22/weihnachtsfru
  ehstueck-fuer-seniorinnen-und-senioren
 END:VEVENT
@@ -1970,10 +1970,10 @@ URL:https://www.calau.de/veranstaltungen/1608936/2026/12/31/quer-durch-di
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-3014101@amtsfeed.de
-DTSTAMP:20261125T130506Z
+DTSTAMP:20261218T094426Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:53. Silvesterlauf und 20. Winterwanderung in Werchow
+SUMMARY:31.12.2026   53. Silvesterlauf und 20. Winterwanderung in Werchow
 URL:https://www.calau.de/veranstaltungen/3014101/2026/12/31/53.-silvester
  lauf-und-20.-winterwanderung-in-werchow
 END:VEVENT

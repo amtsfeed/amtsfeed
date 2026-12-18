@@ -771,15 +771,6 @@ URL:https://www.amt-beetzsee.de/veranstaltungen/2833420/2026/12/12/weihna
  chtsmarkt
 END:VEVENT
 BEGIN:VEVENT
-UID:amt-beetzsee-event-2496637@amtsfeed.de
-DTSTAMP:20261120T114831Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Beetzseebücherei
-URL:https://www.amt-beetzsee.de/veranstaltungen/2496637/2026/12/17/beetzs
- eebuecherei
-END:VEVENT
-BEGIN:VEVENT
 UID:amt-beetzsee-event-2747617@amtsfeed.de
 DTSTAMP:20261028T095053Z
 DTSTART;VALUE=DATE:20261228
@@ -825,6 +816,15 @@ URL:https://www.amt-beetzsee.de/veranstaltungen/3004151/2027/01/18/zukunf
  t-machen-wir-bildungsurlaub
 END:VEVENT
 BEGIN:VEVENT
+UID:amt-beetzsee-event-2496637@amtsfeed.de
+DTSTAMP:20261218T094520Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Beetzseebücherei
+URL:https://www.amt-beetzsee.de/veranstaltungen/2496637/2027/01/21/beetzs
+ eebuecherei
+END:VEVENT
+BEGIN:VEVENT
 UID:amt-beetzsee-event-2904871@amtsfeed.de
 DTSTAMP:20261028T095053Z
 DTSTART;VALUE=DATE:20270122
@@ -835,12 +835,12 @@ URL:https://www.amt-beetzsee.de/veranstaltungen/2904871/2027/01/22/felden
 END:VEVENT
 BEGIN:VEVENT
 UID:amt-beetzsee-event-3027762@amtsfeed.de
-DTSTAMP:20261211T194504Z
+DTSTAMP:20261218T094520Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:Zaubershow
+SUMMARY:Zaubershow (AUSVERKAUFT)
 URL:https://www.amt-beetzsee.de/veranstaltungen/3027762/2027/02/20/zauber
- show
+ show-ausverkauft
 END:VEVENT
 BEGIN:VEVENT
 UID:amt-beetzsee-event-2915916@amtsfeed.de

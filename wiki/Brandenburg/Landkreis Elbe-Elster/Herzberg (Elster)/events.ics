@@ -807,14 +807,6 @@ URL:https://www.herzberg-elster.de/veranstaltungen/3025387/2027/02/12/liv
  euerland-quot
 END:VEVENT
 BEGIN:VEVENT
-UID:2331050@amtsfeed.de
-DTSTAMP:20261211T194059Z
-DTSTART:20271211T063000Z
-SUMMARY:Wochenmarkt
-URL:https://www.herzberg-elster.de/veranstaltungen/2331050/2027/12/11/woc
- henmarkt
-END:VEVENT
-BEGIN:VEVENT
 UID:2477269@amtsfeed.de
 DTSTAMP:20261215T231355Z
 DTSTART:20271215T100000Z
@@ -836,6 +828,14 @@ DTSTAMP:20261215T231355Z
 DTSTART:20271216T060000Z
 SUMMARY:Wochenmarkt
 URL:https://www.herzberg-elster.de/veranstaltungen/2331049/2027/12/16/woc
+ henmarkt
+END:VEVENT
+BEGIN:VEVENT
+UID:2331050@amtsfeed.de
+DTSTAMP:20261218T094147Z
+DTSTART:20271218T063000Z
+SUMMARY:Wochenmarkt
+URL:https://www.herzberg-elster.de/veranstaltungen/2331050/2027/12/18/woc
  henmarkt
 END:VEVENT
 END:VCALENDAR

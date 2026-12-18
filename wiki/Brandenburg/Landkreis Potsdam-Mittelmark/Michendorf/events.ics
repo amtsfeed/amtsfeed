@@ -2066,24 +2066,6 @@ URL:https://www.michendorf.de/veranstaltungen/3006919/2026/12/16/filmclub
  -der-buchspazierer
 END:VEVENT
 BEGIN:VEVENT
-UID:michendorf-event-2959533@amtsfeed.de
-DTSTAMP:20261211T194526Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Jugendclub "MICHECK" geöffnet
-URL:https://www.michendorf.de/veranstaltungen/2959533/2026/12/17/jugendcl
- ub-micheck-geoeffnet
-END:VEVENT
-BEGIN:VEVENT
-UID:michendorf-event-2986753@amtsfeed.de
-DTSTAMP:20261211T194526Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Einkaufshilfe - gemeinsam Lieferapp einrichten
-URL:https://www.michendorf.de/veranstaltungen/2986753/2026/12/17/einkaufs
- hilfe-gemeinsam-lieferapp-einrichten
-END:VEVENT
-BEGIN:VEVENT
 UID:michendorf-event-2959541@amtsfeed.de
 DTSTAMP:20261212T182520Z
 DTSTART;VALUE=DATE:20261218
@@ -2147,12 +2129,39 @@ URL:https://www.michendorf.de/veranstaltungen/3001993/2026/12/31/silveste
  rtanz
 END:VEVENT
 BEGIN:VEVENT
+UID:michendorf-event-2959533@amtsfeed.de
+DTSTAMP:20261218T094543Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Jugendclub "MICHECK" geöffnet
+URL:https://www.michendorf.de/veranstaltungen/2959533/2027/01/07/jugendcl
+ ub-micheck-geoeffnet
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-2986753@amtsfeed.de
+DTSTAMP:20261218T094543Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Einkaufshilfe - gemeinsam Lieferapp einrichten
+URL:https://www.michendorf.de/veranstaltungen/2986753/2027/01/07/einkaufs
+ hilfe-gemeinsam-lieferapp-einrichten
+END:VEVENT
+BEGIN:VEVENT
 UID:michendorf-event-3023196@amtsfeed.de
 DTSTAMP:20261207T133856Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Knutfest
 URL:https://www.michendorf.de/veranstaltungen/3023196/2027/01/09/knutfest
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-3032165@amtsfeed.de
+DTSTAMP:20261218T094543Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Reparatur-Caf&eacute\;
+URL:https://www.michendorf.de/veranstaltungen/3032165/2027/01/09/reparatu
+ r-café
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-2995887@amtsfeed.de
@@ -2180,6 +2189,17 @@ DTEND;VALUE=DATE:20270115
 SUMMARY:Seniorenfest der Gemeinde
 URL:https://www.michendorf.de/veranstaltungen/3000955/2027/01/14/senioren
  fest-der-gemeinde
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-3032956@amtsfeed.de
+DTSTAMP:20261218T094543Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Personelle Engpässe meistern: Praxisnahes Seminar zur Fachkräft
+ esicherung für Unternehmen
+URL:https://www.michendorf.de/veranstaltungen/3032956/2027/01/14/personel
+ le-engpaesse-meistern-praxisnahes-seminar-zur-fachkraeftesicherung-fuer-u
+ nternehmen
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-3001669@amtsfeed.de

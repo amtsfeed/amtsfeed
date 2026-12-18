@@ -1828,17 +1828,6 @@ URL:https://www.amt-lebus.de/veranstaltungen/2957525/2026/12/15/adventsmu
 LOCATION:Pfarrkirche Lebus
 END:VEVENT
 BEGIN:VEVENT
-UID:2538590@amtsfeed.de
-DTSTAMP:20261211T194249Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Tischtennis
-URL:https://www.amt-lebus.de/veranstaltungen/2538590/2026/12/17/tischtenn
- is
-DESCRIPTION:Mehrzweckhalle Podelzig
-LOCATION:Podelzig
-END:VEVENT
-BEGIN:VEVENT
 UID:2464906@amtsfeed.de
 DTSTAMP:20261212T182202Z
 DTSTART;VALUE=DATE:20261218
@@ -2042,6 +2031,17 @@ DTEND;VALUE=DATE:20261224
 SUMMARY:Weihnachtsfeuer in Podelzig
 URL:https://www.amt-lebus.de/veranstaltungen/3027728/2026/12/23/weihnacht
  sfeuer-in-podelzig
+LOCATION:Podelzig
+END:VEVENT
+BEGIN:VEVENT
+UID:2538590@amtsfeed.de
+DTSTAMP:20261218T094311Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Tischtennis
+URL:https://www.amt-lebus.de/veranstaltungen/2538590/2026/12/24/tischtenn
+ is
+DESCRIPTION:Mehrzweckhalle Podelzig
 LOCATION:Podelzig
 END:VEVENT
 BEGIN:VEVENT

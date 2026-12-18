@@ -754,4 +754,13 @@ SUMMARY:Spielenachmittag
 URL:https://www.gemeinde-roederland.de/veranstaltungen/2968100/2027/12/16
  /spielenachmittag
 END:VEVENT
+BEGIN:VEVENT
+UID:2979443@amtsfeed.de
+DTSTAMP:20261218T094149Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:Wainsdorfer Weihnachtsmarkt
+URL:https://www.gemeinde-roederland.de/veranstaltungen/2979443/2027/12/18
+ /wainsdorfer-weihnachtsmarkt
+END:VEVENT
 END:VCALENDAR

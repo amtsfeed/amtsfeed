@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T10:01:04.499Z",
+  "updatedAt": "2026-12-18T09:45:00.469Z",
   "items": [
     {
       "id": "eisenhuettenstadt-event-2852-1820-1",
@@ -1527,14 +1527,6 @@
       "updatedAt": "2026-12-05T12:06:28.403Z"
     },
     {
-      "id": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
-      "title": "Veranstaltungen",
-      "url": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
-      "startDate": "2026-12-17T10:01:04.493Z",
-      "fetchedAt": "2026-05-06T08:35:22.874Z",
-      "updatedAt": "2026-12-17T10:01:04.493Z"
-    },
-    {
       "id": "eisenhuettenstadt-event-2852-2025-1",
       "title": "Snowy und die Pinguin-Bande",
       "url": "https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/Snowy-und-die-Pinguin-Bande.php?ModID=11&amp;FID=2852.2025.1",
@@ -1550,6 +1542,14 @@
       "startDate": "2026-12-18T00:00:00.000Z",
       "fetchedAt": "2026-12-06T12:03:48.473Z",
       "updatedAt": "2026-12-06T12:03:48.473Z"
+    },
+    {
+      "id": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
+      "title": "Veranstaltungen",
+      "url": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
+      "startDate": "2026-12-18T09:45:00.462Z",
+      "fetchedAt": "2026-05-06T08:35:22.874Z",
+      "updatedAt": "2026-12-18T09:45:00.462Z"
     },
     {
       "id": "eisenhuettenstadt-event-2852-1746-1",
@@ -1714,6 +1714,24 @@
       "location": "einem bunten Mix aus Musik, Gesang, Tanz, Akrobatik sowie Schauspiel.Eintritt",
       "fetchedAt": "2026-12-17T10:01:04.493Z",
       "updatedAt": "2026-12-17T10:01:04.493Z"
+    },
+    {
+      "id": "eisenhuettenstadt-event-2852-1872-1",
+      "title": "Michael Frowin",
+      "url": "https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/Michael-Frowin.php?ModID=11&amp;FID=2852.1872.1",
+      "startDate": "2027-02-11T00:00:00.000Z",
+      "location": "der Wut findet und  den Aberwitz im Alltag. Mit ihm geht man bestens gelaunt aus dem Theater.   Sein neues Solo strotzt vor Pointen, ist politisch auf den Punkt und zeigt Haltung. Seine  Figuren sitzen, beim ewig benebelten Kurt Klawuttke quietscht das Publikum vor  Vergnügen. Und Singen kann Frowin auch - wie wenige seiner Zunft.   Die Presse weiß es längst",
+      "fetchedAt": "2026-12-18T09:45:00.462Z",
+      "updatedAt": "2026-12-18T09:45:00.462Z"
+    },
+    {
+      "id": "eisenhuettenstadt-event-2852-1871-1",
+      "title": "»Ron Williams meets Harry Belafonte«",
+      "url": "https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/-Ron-Williams-meets-Harry-Belafonte-.php?ModID=11&amp;FID=2852.1871.1",
+      "startDate": "2027-02-12T00:00:00.000Z",
+      "location": "seiner Jugend zu Harry Belafonte verspürte, wurde noch verstärkt durch Erzählungen seines Vaters, der Belafonte in New York persönlich kennenlernte.  \"Ron Williams meets Harry Belafonte\" wird somit auch zu einem ganz persönlichen Abend, dessen Intensität bei den Besuchern lange nachhallen wird.   Auf der Bühne",
+      "fetchedAt": "2026-12-18T09:45:00.462Z",
+      "updatedAt": "2026-12-18T09:45:00.462Z"
     }
   ]
 }

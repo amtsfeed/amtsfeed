@@ -1406,12 +1406,44 @@ URL:https://www.doberlug-kirchhain.de/veranstaltungen/3032230/2026/12/27/
  weihnachtskonzert-zwischen-den-jahren
 END:VEVENT
 BEGIN:VEVENT
+UID:3032735@amtsfeed.de
+DTSTAMP:20261218T094142Z
+DTSTART:20261231T150000Z
+SUMMARY:Silvester Altjahresabend
+URL:https://www.doberlug-kirchhain.de/veranstaltungen/3032735/2026/12/31/
+ silvester-altjahresabend
+END:VEVENT
+BEGIN:VEVENT
+UID:3032749@amtsfeed.de
+DTSTAMP:20261218T094142Z
+DTSTART:20270103T110000Z
+SUMMARY:2. Sonntag nach Weihnachten
+URL:https://www.doberlug-kirchhain.de/veranstaltungen/3032749/2027/01/03/
+ 2.-sonntag-nach-weihnachten
+END:VEVENT
+BEGIN:VEVENT
 UID:3000815@amtsfeed.de
 DTSTAMP:20261109T113813Z
 DTSTART:20270108T170000Z
 SUMMARY:Hallenfussballturnier
 URL:https://www.doberlug-kirchhain.de/veranstaltungen/3000815/2027/01/08/
  hallenfussballturnier
+END:VEVENT
+BEGIN:VEVENT
+UID:3032758@amtsfeed.de
+DTSTAMP:20261218T094142Z
+DTSTART:20270114T093000Z
+SUMMARY:Morgenansprache der Kantorei
+URL:https://www.doberlug-kirchhain.de/veranstaltungen/3032758/2027/01/14/
+ morgenansprache-der-kantorei
+END:VEVENT
+BEGIN:VEVENT
+UID:3032761@amtsfeed.de
+DTSTAMP:20261218T094142Z
+DTSTART:20270117T110000Z
+SUMMARY:2. Sonntag nach Epiphanias
+URL:https://www.doberlug-kirchhain.de/veranstaltungen/3032761/2027/01/17/
+ 2.-sonntag-nach-epiphanias
 END:VEVENT
 BEGIN:VEVENT
 UID:3010432@amtsfeed.de
@@ -1432,6 +1464,14 @@ DTEND;VALUE=DATE:20270129
 SUMMARY:Schachturnier
 URL:https://www.doberlug-kirchhain.de/veranstaltungen/2960776/2027/01/28/
  schachturnier
+END:VEVENT
+BEGIN:VEVENT
+UID:3032772@amtsfeed.de
+DTSTAMP:20261218T094142Z
+DTSTART:20270131T110000Z
+SUMMARY:Letzter Sonntag nach Epiphanias
+URL:https://www.doberlug-kirchhain.de/veranstaltungen/3032772/2027/01/31/
+ letzter-sonntag-nach-epiphanias
 END:VEVENT
 BEGIN:VEVENT
 UID:2960784@amtsfeed.de

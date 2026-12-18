@@ -1527,16 +1527,6 @@ SUMMARY:Küchenparty im Hotel Esplanade
 URL:https://www.scharmuetzelsee.de/event/kuechenparty-im-hotel-esplanade
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-treffe-den-weihnachtswichtel-zur-adventszeit@amtsfeed
- .de
-DTSTAMP:20261206T120337Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Treffe den Weihnachtswichtel zur Adventszeit
-URL:https://www.scharmuetzelsee.de/event/treffe-den-weihnachtswichtel-zur
- -adventszeit
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-adventssingen-im-scharmuntzelland@amtsfeed.de
 DTSTAMP:20261206T120337Z
 DTSTART;VALUE=DATE:20261206
@@ -1791,6 +1781,16 @@ URL:https://www.scharmuetzelsee.de/event/weihnachtsbaeckerei-im-scharmunt
  zelland
 END:VEVENT
 BEGIN:VEVENT
+UID:scharmuetzelsee-treffe-den-weihnachtswichtel-zur-adventszeit@amtsfeed
+ .de
+DTSTAMP:20261218T094446Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Treffe den Weihnachtswichtel zur Adventszeit
+URL:https://www.scharmuetzelsee.de/event/treffe-den-weihnachtswichtel-zur
+ -adventszeit
+END:VEVENT
+BEGIN:VEVENT
 UID:scharmuetzelsee-alpakaspaziergang-zur-adventszeit@amtsfeed.de
 DTSTAMP:20261217T100032Z
 DTSTART;VALUE=DATE:20261220
@@ -1838,6 +1838,14 @@ DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:"Wendisch Rietzer Adventskonzert"
 URL:https://www.scharmuetzelsee.de/event/wendisch-rietzer-adventskonzert
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-lichtglanz-im-advent@amtsfeed.de
+DTSTAMP:20261218T094446Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Lichtglanz im Advent
+URL:https://www.scharmuetzelsee.de/event/lichtglanz-im-advent
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-storkower-weihnachtssingen@amtsfeed.de

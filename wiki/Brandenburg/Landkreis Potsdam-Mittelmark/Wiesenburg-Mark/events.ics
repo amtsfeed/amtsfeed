@@ -1550,33 +1550,6 @@ URL:https://www.wiesenburgmark.de/veranstaltungen/3018390/2026/12/14/krea
  tivworkshop-fuer-senioren-im-rahmen-des-projekts-pflege-vor-ort
 END:VEVENT
 BEGIN:VEVENT
-UID:wiesenburg-mark-event-2424341@amtsfeed.de
-DTSTAMP:20261211T194552Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Familiensprechzeiten / Elternberatung im Familienzentrum
-URL:https://www.wiesenburgmark.de/veranstaltungen/2424341/2026/12/17/fami
- liensprechzeiten-elternberatung-im-familienzentrum
-END:VEVENT
-BEGIN:VEVENT
-UID:wiesenburg-mark-event-2907844@amtsfeed.de
-DTSTAMP:20261211T194552Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Migrationsberatung im Familienzentrum
-URL:https://www.wiesenburgmark.de/veranstaltungen/2907844/2026/12/17/migr
- ationsberatung-im-familienzentrum
-END:VEVENT
-BEGIN:VEVENT
-UID:wiesenburg-mark-event-2907847@amtsfeed.de
-DTSTAMP:20261204T042854Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Spielrunde & Mittagessen für Senior:innen
-URL:https://www.wiesenburgmark.de/veranstaltungen/2907847/2026/12/17/spie
- lrunde-mittagessen-fuer-senior-innen
-END:VEVENT
-BEGIN:VEVENT
 UID:wiesenburg-mark-event-3024556@amtsfeed.de
 DTSTAMP:20261208T143631Z
 DTSTART;VALUE=DATE:20261217
@@ -1712,6 +1685,33 @@ DTEND;VALUE=DATE:20261224
 SUMMARY:DRK-Spielrunde - Kaffee und Kartenspiel für Senior:innen
 URL:https://www.wiesenburgmark.de/veranstaltungen/2907840/2026/12/23/drk-
  spielrunde-kaffee-und-kartenspiel-fuer-senior-innen
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-2424341@amtsfeed.de
+DTSTAMP:20261218T094609Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Familiensprechzeiten / Elternberatung im Familienzentrum
+URL:https://www.wiesenburgmark.de/veranstaltungen/2424341/2026/12/24/fami
+ liensprechzeiten-elternberatung-im-familienzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-2907844@amtsfeed.de
+DTSTAMP:20261218T094609Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Migrationsberatung im Familienzentrum
+URL:https://www.wiesenburgmark.de/veranstaltungen/2907844/2026/12/24/migr
+ ationsberatung-im-familienzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-2907847@amtsfeed.de
+DTSTAMP:20261218T094609Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Spielrunde & Mittagessen für Senior:innen
+URL:https://www.wiesenburgmark.de/veranstaltungen/2907847/2026/12/31/spie
+ lrunde-mittagessen-fuer-senior-innen
 END:VEVENT
 BEGIN:VEVENT
 UID:wiesenburg-mark-event-3024553@amtsfeed.de

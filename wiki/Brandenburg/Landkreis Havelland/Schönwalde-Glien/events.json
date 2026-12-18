@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:57:59.637Z",
+  "updatedAt": "2026-12-18T09:42:42.249Z",
   "items": [
     {
       "id": "schoenwalde-glien-event-46912-0",
@@ -4131,6 +4131,26 @@
       "updatedAt": "2026-12-15T23:14:57.787Z"
     },
     {
+      "id": "schoenwalde-glien-event-55135-0",
+      "title": "3. Preisskat-Turnier",
+      "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
+      "startDate": "2027-01-23T14:00:00.000Z",
+      "endDate": "2027-01-23T19:00:00.000Z",
+      "location": "Aula der Grundschule im Glien",
+      "fetchedAt": "2026-12-18T09:42:42.259Z",
+      "updatedAt": "2026-12-18T09:42:42.259Z"
+    },
+    {
+      "id": "schoenwalde-glien-event-55156-0",
+      "title": "Ausstellungseröffnung kreativ",
+      "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
+      "startDate": "2027-01-23T19:00:00.000Z",
+      "endDate": "2027-01-23T22:00:00.000Z",
+      "location": "kreativ e.V.",
+      "fetchedAt": "2026-12-18T09:42:42.259Z",
+      "updatedAt": "2026-12-18T09:42:42.259Z"
+    },
+    {
       "id": "schoenwalde-glien-event-36955-0",
       "title": "Blutspende Ev. Waldkrankenhaus",
       "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
@@ -4139,6 +4159,26 @@
       "location": "Ev. Waldkrankenhaus",
       "fetchedAt": "2026-05-31T13:50:37.153Z",
       "updatedAt": "2026-12-15T23:14:57.787Z"
+    },
+    {
+      "id": "schoenwalde-glien-event-55159-0",
+      "title": "Family Fun Days",
+      "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
+      "startDate": "2027-01-30T00:00:00.000Z",
+      "endDate": "2027-02-08T00:00:00.000Z",
+      "location": "MAFZ Märkische Ausstellungs- und Freizeitzentrum GmbH Paaren",
+      "fetchedAt": "2026-12-18T09:42:42.259Z",
+      "updatedAt": "2026-12-18T09:42:42.259Z"
+    },
+    {
+      "id": "schoenwalde-glien-event-55147-0",
+      "title": "Winterwanderung Spandauer Eiskeller",
+      "url": "https://www.schoenwalde-glien.de/de/kultur-tourismus/veranstaltungen/",
+      "startDate": "2027-01-31T10:00:00.000Z",
+      "endDate": "2027-01-31T14:00:00.000Z",
+      "location": "Gedenkstätte Steinerne Brücke",
+      "fetchedAt": "2026-12-18T09:42:42.259Z",
+      "updatedAt": "2026-12-18T09:42:42.259Z"
     }
   ]
 }

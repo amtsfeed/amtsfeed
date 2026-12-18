@@ -2014,19 +2014,6 @@ URL:https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/
 LOCATION:Kunsthof\, Eisenhüttenstadt OT Fürstenberg
 END:VEVENT
 BEGIN:VEVENT
-UID:https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp\;object=t
- x%2C2852.4&amp\;ModID=11&amp\;kat=&amp\;kuo=1&amp\;ort=0&amp\;vo=0&amp\;v
- a=0&amp\;call=0&amp\;bn=0&amp\;sfodddrt=0&amp\;sfvort=0&amp\;sfreg=0&amp\
- ;sfort=0&amp\;k_sub=0&amp\;La=1@amtsfeed.de
-DTSTAMP:20261217T100104Z
-DTSTART:20261217T100104Z
-SUMMARY:Veranstaltungen
-URL:https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp\;object=t
- x%2C2852.4&amp\;ModID=11&amp\;kat=&amp\;kuo=1&amp\;ort=0&amp\;vo=0&amp\;v
- a=0&amp\;call=0&amp\;bn=0&amp\;sfodddrt=0&amp\;sfvort=0&amp\;sfreg=0&amp\
- ;sfort=0&amp\;k_sub=0&amp\;La=1
-END:VEVENT
-BEGIN:VEVENT
 UID:eisenhuettenstadt-event-2852-2025-1@amtsfeed.de
 DTSTAMP:20261206T120348Z
 DTSTART;VALUE=DATE:20261218
@@ -2046,6 +2033,19 @@ SUMMARY:»Kleine Abendmusik«
 URL:https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/
  Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/-Kleine-Abendmusik-.ph
  p?ModID=11&amp\;FID=2852.2004.1
+END:VEVENT
+BEGIN:VEVENT
+UID:https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp\;object=t
+ x%2C2852.4&amp\;ModID=11&amp\;kat=&amp\;kuo=1&amp\;ort=0&amp\;vo=0&amp\;v
+ a=0&amp\;call=0&amp\;bn=0&amp\;sfodddrt=0&amp\;sfvort=0&amp\;sfreg=0&amp\
+ ;sfort=0&amp\;k_sub=0&amp\;La=1@amtsfeed.de
+DTSTAMP:20261218T094500Z
+DTSTART:20261218T094500Z
+SUMMARY:Veranstaltungen
+URL:https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp\;object=t
+ x%2C2852.4&amp\;ModID=11&amp\;kat=&amp\;kuo=1&amp\;ort=0&amp\;vo=0&amp\;v
+ a=0&amp\;call=0&amp\;bn=0&amp\;sfodddrt=0&amp\;sfvort=0&amp\;sfreg=0&amp\
+ ;sfort=0&amp\;k_sub=0&amp\;La=1
 END:VEVENT
 BEGIN:VEVENT
 UID:eisenhuettenstadt-event-2852-1746-1@amtsfeed.de
@@ -2278,5 +2278,36 @@ URL:https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/
  -Schweitzer-Gymnasiums.php?ModID=11&amp\;FID=2852.2049.1
 LOCATION:einem bunten Mix aus Musik\, Gesang\, Tanz\, Akrobatik sowie Sch
  auspiel.Eintritt
+END:VEVENT
+BEGIN:VEVENT
+UID:eisenhuettenstadt-event-2852-1872-1@amtsfeed.de
+DTSTAMP:20261218T094500Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Michael Frowin
+URL:https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/
+ Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/Michael-Frowin.php?Mod
+ ID=11&amp\;FID=2852.1872.1
+LOCATION:der Wut findet und  den Aberwitz im Alltag. Mit ihm geht man bes
+ tens gelaunt aus dem Theater.   Sein neues Solo strotzt vor Pointen\, ist
+  politisch auf den Punkt und zeigt Haltung. Seine  Figuren sitzen\, beim 
+ ewig benebelten Kurt Klawuttke quietscht das Publikum vor  Vergnügen. Un
+ d Singen kann Frowin auch - wie wenige seiner Zunft.   Die Presse weiß e
+ s längst
+END:VEVENT
+BEGIN:VEVENT
+UID:eisenhuettenstadt-event-2852-1871-1@amtsfeed.de
+DTSTAMP:20261218T094500Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:»Ron Williams meets Harry Belafonte«
+URL:https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/
+ Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/-Ron-Williams-meets-Ha
+ rry-Belafonte-.php?ModID=11&amp\;FID=2852.1871.1
+LOCATION:seiner Jugend zu Harry Belafonte verspürte\, wurde noch verstä
+ rkt durch Erzählungen seines Vaters\, der Belafonte in New York persönl
+ ich kennenlernte.  "Ron Williams meets Harry Belafonte" wird somit auch z
+ u einem ganz persönlichen Abend\, dessen Intensität bei den Besuchern l
+ ange nachhallen wird.   Auf der Bühne
 END:VEVENT
 END:VCALENDAR

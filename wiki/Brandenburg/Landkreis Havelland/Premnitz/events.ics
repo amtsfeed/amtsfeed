@@ -21010,6 +21010,15 @@ URL:https://www.premnitz.de/veranstaltungen/3018144/2026/12/19/lichterfah
  rt-ein-licht-in-dunklen-zeiten--ein-funken-hoffnung
 END:VEVENT
 BEGIN:VEVENT
+UID:premnitz-event-3033215-20261219@amtsfeed.de
+DTSTAMP:20261218T094236Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Festliches Weihnachtskonzert der Musik- und Kunstschule Havelland
+URL:https://www.premnitz.de/veranstaltungen/3033215/2026/12/19/festliches
+ -weihnachtskonzert-der-musik-und-kunstschule-havelland
+END:VEVENT
+BEGIN:VEVENT
 UID:premnitz-event-2985541-20261220@amtsfeed.de
 DTSTAMP:20261120T114610Z
 DTSTART;VALUE=DATE:20261220
@@ -21171,6 +21180,15 @@ DTEND;VALUE=DATE:20261221
 SUMMARY:Aschenbrödel-Weihnacht
 URL:https://www.premnitz.de/veranstaltungen/3021377/2026/12/20/aschenbroe
  del-weihnacht
+END:VEVENT
+BEGIN:VEVENT
+UID:premnitz-event-3033216-20261220@amtsfeed.de
+DTSTAMP:20261218T094236Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Adventskonzert in der Auferstehungskirche
+URL:https://www.premnitz.de/veranstaltungen/3033216/2026/12/20/adventskon
+ zert-in-der-auferstehungskirche
 END:VEVENT
 BEGIN:VEVENT
 UID:premnitz-event-2999030-20261221@amtsfeed.de
@@ -21498,6 +21516,15 @@ DTEND;VALUE=DATE:20261227
 SUMMARY:Jahreswechsel im Prignitz-Museum Havelberg\, Öffnungszeiten
 URL:https://www.premnitz.de/veranstaltungen/3031068/2026/12/26/jahreswech
  sel-im-prignitz-museum-havelberg-oeffnungszeiten
+END:VEVENT
+BEGIN:VEVENT
+UID:premnitz-event-3033217-20261226@amtsfeed.de
+DTSTAMP:20261218T094236Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Weihnachtskonzert "Zauber der Sterne"
+URL:https://www.premnitz.de/veranstaltungen/3033217/2026/12/26/weihnachts
+ konzert-zauber-der-sterne
 END:VEVENT
 BEGIN:VEVENT
 UID:premnitz-event-2985546-20261227@amtsfeed.de
@@ -22274,6 +22301,25 @@ URL:https://www.premnitz.de/veranstaltungen/3027979/2027/01/09/neujahrsko
  nzert
 END:VEVENT
 BEGIN:VEVENT
+UID:premnitz-event-3033218-20270109@amtsfeed.de
+DTSTAMP:20261218T094236Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Nachtwächtertour durch die Nauener Altstadt
+URL:https://www.premnitz.de/veranstaltungen/3033218/2027/01/09/nachtwaech
+ tertour-durch-die-nauener-altstadt
+END:VEVENT
+BEGIN:VEVENT
+UID:premnitz-event-3032962-20270109@amtsfeed.de
+DTSTAMP:20261218T094236Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Neujahrsfeuer am Premnitzer See &ndash\; gemeinsam das neue Jahr 
+ begrüßen
+URL:https://www.premnitz.de/veranstaltungen/3032962/2027/01/09/neujahrsfe
+ uer-am-premnitzer-see--gemeinsam-das-neue-jahr-begruessen
+END:VEVENT
+BEGIN:VEVENT
 UID:premnitz-event-2985557-20270110@amtsfeed.de
 DTSTAMP:20261210T182042Z
 DTSTART;VALUE=DATE:20270110
@@ -22623,5 +22669,14 @@ DTEND;VALUE=DATE:20270118
 SUMMARY:2. Kammerkonzert - Tango d'inverno
 URL:https://www.premnitz.de/veranstaltungen/3031075/2027/01/17/2.-kammerk
  onzert-tango-d-inverno
+END:VEVENT
+BEGIN:VEVENT
+UID:premnitz-event-3012911-20270118@amtsfeed.de
+DTSTAMP:20261218T094236Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Pilates im Capuvita - Kraft\, Beweglichkeit und Wohlbefinden
+URL:https://www.premnitz.de/veranstaltungen/3012911/2027/01/18/pilates-im
+ -capuvita-kraft-beweglichkeit-und-wohlbefinden
 END:VEVENT
 END:VCALENDAR

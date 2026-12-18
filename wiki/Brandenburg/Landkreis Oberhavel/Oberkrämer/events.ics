@@ -1753,15 +1753,6 @@ URL:https://www.oberkraemer.de/veranstaltungen/2855895/2026/12/16/kloen-u
  nd-spielenachmittag
 END:VEVENT
 BEGIN:VEVENT
-UID:oberkraemer-event-2855733@amtsfeed.de
-DTSTAMP:20261211T194357Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Nordic-Walking in Vehlefanz
-URL:https://www.oberkraemer.de/veranstaltungen/2855733/2026/12/17/nordic-
- walking-in-vehlefanz
-END:VEVENT
-BEGIN:VEVENT
 UID:oberkraemer-event-2855669@amtsfeed.de
 DTSTAMP:20261028T094920Z
 DTSTART;VALUE=DATE:20261217
@@ -1858,6 +1849,15 @@ DTEND;VALUE=DATE:20261224
 SUMMARY:WEIHNACHTSFERIEN
 URL:https://www.oberkraemer.de/veranstaltungen/2962228/2026/12/23/weihnac
  htsferien
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-2855733@amtsfeed.de
+DTSTAMP:20261218T094415Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Nordic-Walking in Vehlefanz
+URL:https://www.oberkraemer.de/veranstaltungen/2855733/2026/12/24/nordic-
+ walking-in-vehlefanz
 END:VEVENT
 BEGIN:VEVENT
 UID:oberkraemer-event-2825878@amtsfeed.de
@@ -2003,6 +2003,15 @@ DTEND;VALUE=DATE:20270120
 SUMMARY:Bolyai-Wettbewerb (Mathematik)
 URL:https://www.oberkraemer.de/veranstaltungen/2962231/2027/01/19/bolyai-
  wettbewerb-mathematik
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-3032862@amtsfeed.de
+DTSTAMP:20261218T094415Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Frau Holle – Lass es schneien!
+URL:https://www.oberkraemer.de/veranstaltungen/3032862/2027/01/20/frau-ho
+ lle--lass-es-schneien
 END:VEVENT
 BEGIN:VEVENT
 UID:oberkraemer-event-2986116@amtsfeed.de

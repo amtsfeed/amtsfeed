@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T09:45:00.469Z",
+  "updatedAt": "2026-12-19T09:23:13.432Z",
   "items": [
     {
       "id": "eisenhuettenstadt-event-2852-1820-1",
@@ -1544,14 +1544,6 @@
       "updatedAt": "2026-12-06T12:03:48.473Z"
     },
     {
-      "id": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
-      "title": "Veranstaltungen",
-      "url": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
-      "startDate": "2026-12-18T09:45:00.462Z",
-      "fetchedAt": "2026-05-06T08:35:22.874Z",
-      "updatedAt": "2026-12-18T09:45:00.462Z"
-    },
-    {
       "id": "eisenhuettenstadt-event-2852-1746-1",
       "title": "Öffentliche Stadtführung \"Planstadt Eisenhüttenstadt\"",
       "url": "https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/%C3%96ffentliche-Stadtf%C3%BChrung-Planstadt-Eisenh%C3%BCttenstadt-.php?ModID=11&amp;FID=2852.1746.1",
@@ -1585,6 +1577,14 @@
       "location": "Friedrich-Wolf-Theater",
       "fetchedAt": "2026-12-07T13:38:06.693Z",
       "updatedAt": "2026-12-07T13:38:06.693Z"
+    },
+    {
+      "id": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
+      "title": "Veranstaltungen",
+      "url": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
+      "startDate": "2026-12-19T09:23:13.422Z",
+      "fetchedAt": "2026-05-06T08:35:22.874Z",
+      "updatedAt": "2026-12-19T09:23:13.422Z"
     },
     {
       "id": "eisenhuettenstadt-event-2852-2027-1",
@@ -1732,6 +1732,23 @@
       "location": "seiner Jugend zu Harry Belafonte verspürte, wurde noch verstärkt durch Erzählungen seines Vaters, der Belafonte in New York persönlich kennenlernte.  \"Ron Williams meets Harry Belafonte\" wird somit auch zu einem ganz persönlichen Abend, dessen Intensität bei den Besuchern lange nachhallen wird.   Auf der Bühne",
       "fetchedAt": "2026-12-18T09:45:00.462Z",
       "updatedAt": "2026-12-18T09:45:00.462Z"
+    },
+    {
+      "id": "eisenhuettenstadt-event-2852-1992-1",
+      "title": "PfiFf - Pflege in Familie fördern",
+      "url": "https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/PfiFf-Pflege-in-Familie-f%C3%B6rdern.php?ModID=11&amp;FID=2852.1992.1",
+      "startDate": "2027-02-13T00:00:00.000Z",
+      "location": "Städtisches Krankenhaus Eisenhüttenstadt GmbH",
+      "fetchedAt": "2026-12-19T09:23:13.422Z",
+      "updatedAt": "2026-12-19T09:23:13.422Z"
+    },
+    {
+      "id": "eisenhuettenstadt-event-2852-2050-1",
+      "title": "Du bist nur zweimal jung",
+      "url": "https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/Du-bist-nur-zweimal-jung.php?ModID=11&amp;FID=2852.2050.1",
+      "startDate": "2027-02-18T00:00:00.000Z",
+      "fetchedAt": "2026-12-19T09:23:13.422Z",
+      "updatedAt": "2026-12-19T09:23:13.422Z"
     }
   ]
 }

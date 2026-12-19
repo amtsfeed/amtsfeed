@@ -7835,33 +7835,6 @@ URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
 LOCATION:Bismarckhöhe Werder (Havel)
 END:VEVENT
 BEGIN:VEVENT
-UID:werder-havel-event-99235575@amtsfeed.de
-DTSTAMP:20261218T094608Z
-DTSTART:20261218T094608Z
-SUMMARY:Kreativ- & Antikmarkt
-URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
- taltungskalender/veranstaltungsinformationen/?eventid=99235575
-LOCATION:EKZ Werderpark
-END:VEVENT
-BEGIN:VEVENT
-UID:werder-havel-event-99240692@amtsfeed.de
-DTSTAMP:20261218T094608Z
-DTSTART:20261218T094608Z
-SUMMARY:Helge Warme - glasklar
-URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
- taltungskalender/veranstaltungsinformationen/?eventid=99240692
-LOCATION:Stadtgalerie KUNST-GESCHOSS
-END:VEVENT
-BEGIN:VEVENT
-UID:werder-havel-event-99228351@amtsfeed.de
-DTSTAMP:20261218T094608Z
-DTSTART:20261218T094608Z
-SUMMARY:Charles Dickens' Weihnachtsgeschichte
-URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
- taltungskalender/veranstaltungsinformationen/?eventid=99228351
-LOCATION:Theater Comedie Soleil
-END:VEVENT
-BEGIN:VEVENT
 UID:werder-havel-event-99221846@amtsfeed.de
 DTSTAMP:20260911T111348Z
 DTSTART:20261219T090000Z
@@ -7871,9 +7844,36 @@ URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
 LOCATION:EKZ Werderpark
 END:VEVENT
 BEGIN:VEVENT
+UID:werder-havel-event-99235575@amtsfeed.de
+DTSTAMP:20261219T092434Z
+DTSTART:20261219T092434Z
+SUMMARY:Kreativ- & Antikmarkt
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99235575
+LOCATION:EKZ Werderpark
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-havel-event-99240692@amtsfeed.de
+DTSTAMP:20261219T092434Z
+DTSTART:20261219T092434Z
+SUMMARY:Helge Warme - glasklar
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99240692
+LOCATION:Stadtgalerie KUNST-GESCHOSS
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-havel-event-99228351@amtsfeed.de
+DTSTAMP:20261219T092434Z
+DTSTART:20261219T092434Z
+SUMMARY:Charles Dickens' Weihnachtsgeschichte
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99228351
+LOCATION:Theater Comedie Soleil
+END:VEVENT
+BEGIN:VEVENT
 UID:werder-havel-event-99127918@amtsfeed.de
-DTSTAMP:20260911T111348Z
-DTSTART:20261220T120000Z
+DTSTAMP:20261219T092434Z
+DTSTART:20261219T092434Z
 SUMMARY:Winzerglühwein und Traubenpunsch auf dem Weinberg
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99127918
@@ -7881,8 +7881,8 @@ LOCATION:Werderaner Wachtelberg
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99240693@amtsfeed.de
-DTSTAMP:20261126T124656Z
-DTSTART:20261220T130000Z
+DTSTAMP:20261219T092434Z
+DTSTART:20261219T092434Z
 SUMMARY:Helge Warme - glasklar
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99240693
@@ -7890,8 +7890,8 @@ LOCATION:Stadtgalerie KUNST-GESCHOSS
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99234801@amtsfeed.de
-DTSTAMP:20261105T110844Z
-DTSTART:20261220T150000Z
+DTSTAMP:20261219T092434Z
+DTSTART:20261219T092434Z
 SUMMARY:Adventskonzert der Voices of Werder
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99234801
@@ -7899,8 +7899,8 @@ LOCATION:Katholische Kirche Maria Meeresstern
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99228355@amtsfeed.de
-DTSTAMP:20261007T103009Z
-DTSTART:20261220T160000Z
+DTSTAMP:20261219T092434Z
+DTSTART:20261219T092434Z
 SUMMARY:Charles Dickens' Weihnachtsgeschichte
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99228355

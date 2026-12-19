@@ -843,6 +843,15 @@ URL:https://www.amt-beetzsee.de/veranstaltungen/3027762/2027/02/20/zauber
  show-ausverkauft
 END:VEVENT
 BEGIN:VEVENT
+UID:amt-beetzsee-event-3033750@amtsfeed.de
+DTSTAMP:20261219T092336Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Zaubershow (Zusatzshow)
+URL:https://www.amt-beetzsee.de/veranstaltungen/3033750/2027/02/21/zauber
+ show-zusatzshow
+END:VEVENT
+BEGIN:VEVENT
 UID:amt-beetzsee-event-2915916@amtsfeed.de
 DTSTAMP:20261127T123155Z
 DTSTART;VALUE=DATE:20270222

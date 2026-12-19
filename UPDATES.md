@@ -1,5 +1,51 @@
 # Updates
 
+## 2026-12-19 09:24
+
+Insgesamt **78 neu**, **132 aktualisiert**, **0 entfernt** in 39 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Altlandsberg | — | ~3 | — | — |
+| Amt Beetzsee | — | +1 | — | — |
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Lebus | — | ~2 | — | — |
+| Amt Scharmützelsee / Bad Saarow | — | ~1 | — | — |
+| Amt Wusterwitz | — | — | — | +2 |
+| Amt Ziesar | — | — | — | ~26 |
+| Beelitz | — | — | — | +1 |
+| Beeskow | — | +1 | +1 | — |
+| Bernau bei Berlin | +2 | +5 / ~9 | — | +1 |
+| Brieselang | — | +1 | — | — |
+| Calau | +1 | ~1 | — | — |
+| Doberlug-Kirchhain | — | +7 | — | — |
+| Eberswalde | — | +4 | — | +1 |
+| Eisenhüttenstadt | +1 | +2 / ~1 | — | — |
+| Finsterwalde | +1 | — | — | — |
+| Fürstenberg-Havel | +1 | — | — | ~2 |
+| Groß Kreutz | — | ~37 | — | — |
+| Heideblick | — | — | — | +1 |
+| Hohen Neuendorf | — | +2 | — | — |
+| Kleinmachnow | — | +2 | — | — |
+| Kloster Lehnin | — | — | — | +9 |
+| Landkreis Elbe-Elster (LK-Ebene) | — | +2 | — | — |
+| Michendorf | — | ~1 | — | — |
+| Mühlenbecker Land | — | — | +1 | — |
+| Oberkrämer | +1 | ~2 | — | — |
+| Oderbruch / Amt Seelow-Land | — | — | +1 | — |
+| Oranienburg | +1 | +3 | — | — |
+| Premnitz | — | +2 | — | — |
+| Schönefeld | — | ~30 | — | — |
+| Schöneiche bei Berlin | — | +2 | — | — |
+| Schorfheide | — | +1 | — | ~1 |
+| Schulzendorf | — | — | — | +1 |
+| Senftenberg | +1 | +6 | — | — |
+| Storkow (Mark) | +4 | — | — | — |
+| Velten | +1 | — | — | — |
+| Werder (Havel) | +2 | ~7 | — | — |
+| Werneuchen | — | +1 | — | — |
+| Wiesenburg-Mark | +1 | ~3 | — | — |
+
 ## 2026-12-18 09:46
 
 Insgesamt **156 neu**, **148 aktualisiert**, **2 entfernt** in 68 Quellen.

@@ -394,11 +394,29 @@ URL:https://www.schoeneiche.de/freizeit/kultur/veranstaltung/silvesterkon
  zert-9
 END:VEVENT
 BEGIN:VEVENT
+UID:schoeneiche-event-brandenburgisches-konzertorchester-ausverkauft@amts
+ feed.de
+DTSTAMP:20261219T092329Z
+DTSTART:20270109T160000Z
+SUMMARY:Brandenburgisches Konzertorchester\, ausverkauft
+URL:https://www.schoeneiche.de/freizeit/kultur/veranstaltung/brandenburgi
+ sches-konzertorchester-ausverkauft
+END:VEVENT
+BEGIN:VEVENT
 UID:schoeneiche-event-workshop-zivilcourage-staerken@amtsfeed.de
 DTSTAMP:20261218T094514Z
 DTSTART:20270116T100000Z
 SUMMARY:Workshop Zivilcourage stärken!
 URL:https://www.schoeneiche.de/freizeit/kultur/veranstaltung/workshop-ziv
  ilcourage-staerken
+END:VEVENT
+BEGIN:VEVENT
+UID:schoeneiche-event-ruedersdorfer-bergkapelle-jubilaeumskonzert@amtsfee
+ d.de
+DTSTAMP:20261219T092329Z
+DTSTART:20270116T160000Z
+SUMMARY:Rüdersdorfer Bergkapelle\, Jubiläumskonzert
+URL:https://www.schoeneiche.de/freizeit/kultur/veranstaltung/ruedersdorfe
+ r-bergkapelle-jubilaeumskonzert
 END:VEVENT
 END:VCALENDAR

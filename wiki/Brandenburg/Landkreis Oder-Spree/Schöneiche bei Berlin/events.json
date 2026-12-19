@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T09:45:14.498Z",
+  "updatedAt": "2026-12-19T09:23:29.798Z",
   "items": [
     {
       "id": "schoeneiche-event-schoeneicher-chorgemeinschaft-e-v-2",
@@ -378,12 +378,28 @@
       "updatedAt": "2026-12-14T19:27:47.518Z"
     },
     {
+      "id": "schoeneiche-event-brandenburgisches-konzertorchester-ausverkauft",
+      "title": "Brandenburgisches Konzertorchester, ausverkauft",
+      "url": "https://www.schoeneiche.de/freizeit/kultur/veranstaltung/brandenburgisches-konzertorchester-ausverkauft",
+      "startDate": "2027-01-09T16:00:00.000Z",
+      "fetchedAt": "2026-12-19T09:23:29.788Z",
+      "updatedAt": "2026-12-19T09:23:29.788Z"
+    },
+    {
       "id": "schoeneiche-event-workshop-zivilcourage-staerken",
       "title": "Workshop Zivilcourage stärken!",
       "url": "https://www.schoeneiche.de/freizeit/kultur/veranstaltung/workshop-zivilcourage-staerken",
       "startDate": "2027-01-16T10:00:00.000Z",
       "fetchedAt": "2026-12-18T09:45:14.490Z",
       "updatedAt": "2026-12-18T09:45:14.490Z"
+    },
+    {
+      "id": "schoeneiche-event-ruedersdorfer-bergkapelle-jubilaeumskonzert",
+      "title": "Rüdersdorfer Bergkapelle, Jubiläumskonzert",
+      "url": "https://www.schoeneiche.de/freizeit/kultur/veranstaltung/ruedersdorfer-bergkapelle-jubilaeumskonzert",
+      "startDate": "2027-01-16T16:00:00.000Z",
+      "fetchedAt": "2026-12-19T09:23:29.788Z",
+      "updatedAt": "2026-12-19T09:23:29.788Z"
     }
   ]
 }

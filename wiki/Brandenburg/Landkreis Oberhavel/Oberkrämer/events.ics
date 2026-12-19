@@ -1762,23 +1762,6 @@ URL:https://www.oberkraemer.de/veranstaltungen/2855669/2026/12/17/advents
  fest
 END:VEVENT
 BEGIN:VEVENT
-UID:oberkraemer-event-2855745@amtsfeed.de
-DTSTAMP:20261212T182308Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Schach
-URL:https://www.oberkraemer.de/veranstaltungen/2855745/2026/12/18/schach
-END:VEVENT
-BEGIN:VEVENT
-UID:oberkraemer-event-2991606@amtsfeed.de
-DTSTAMP:20261212T182308Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:WIR.PUNKT
-URL:https://www.oberkraemer.de/veranstaltungen/2991606/2026/12/18/wir.pun
- kt
-END:VEVENT
-BEGIN:VEVENT
 UID:oberkraemer-event-2988867@amtsfeed.de
 DTSTAMP:20261028T094920Z
 DTSTART;VALUE=DATE:20261220
@@ -1876,6 +1859,23 @@ DTEND;VALUE=DATE:20261225
 SUMMARY:Weihnachtskutsche an Heiligabend
 URL:https://www.oberkraemer.de/veranstaltungen/2997507/2026/12/24/weihnac
  htskutsche-an-heiligabend
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-2855745@amtsfeed.de
+DTSTAMP:20261219T092203Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Schach
+URL:https://www.oberkraemer.de/veranstaltungen/2855745/2026/12/25/schach
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-2991606@amtsfeed.de
+DTSTAMP:20261219T092203Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:WIR.PUNKT
+URL:https://www.oberkraemer.de/veranstaltungen/2991606/2026/12/25/wir.pun
+ kt
 END:VEVENT
 BEGIN:VEVENT
 UID:oberkraemer-event-3006584@amtsfeed.de

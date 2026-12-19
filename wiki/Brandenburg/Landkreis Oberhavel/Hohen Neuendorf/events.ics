@@ -1481,4 +1481,23 @@ SUMMARY:Repair-Café
 URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
  repair-cafe-13
 END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-galettes-des-rois-hohen-neuendorf@amtsfeed.de
+DTSTAMP:20261219T092151Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Galettes des Rois in Hohen Neuendorf
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ galettes-des-rois-hohen-neuendorf
+END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-gerald-wolf-na-det-war-wieda-n-jahr-0@amtsfeed.
+ de
+DTSTAMP:20261219T092151Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Gerald Wolf: „Na det war wieda ’n Jahr!“
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ gerald-wolf-na-det-war-wieda-n-jahr-0
+END:VEVENT
 END:VCALENDAR

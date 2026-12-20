@@ -731,18 +731,6 @@ DESCRIPTION:Der Freundeskreis Stadtkirche Altlandsberg veranstaltet auch
 LOCATION:Stadtkirche Altlandsberg
 END:VEVENT
 BEGIN:VEVENT
-UID:2@amtsfeed.de
-DTSTAMP:20261211T194232Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Adventssingen bei der SG 47 Bruchmühle
-URL:https://www.altlandsberg.de/leben-wohnen/kultur-freizeit/veranstaltun
- gen/adventssingen-bei-der-sg-47-bruchmuehle-2/
-DESCRIPTION:Singt mit uns Weihnachtslieder auf dem Sportplatz Bruchmühle
- .Bitte Plakate beachten.
-LOCATION:Sportplatz Bruchmühle
-END:VEVENT
-BEGIN:VEVENT
 UID:3@amtsfeed.de
 DTSTAMP:20261209T165311Z
 DTSTART;VALUE=DATE:20261219
@@ -874,6 +862,21 @@ DESCRIPTION:Premiere mit den Kammersolisten der Staatskapelle Berlin und
  weltberühmte „Vier Jahreszeiten“ einmal ganz anders erleben: Bei die
  ser besonderen Premiere verbinden die Kammersolisten der Staatskapelle Be
  rlin Vivaldis Musik mit kleinen Geschichten\,...
+LOCATION:Schlosskirche Altlandsberg
+END:VEVENT
+BEGIN:VEVENT
+UID:2@amtsfeed.de
+DTSTAMP:20261220T092940Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Solistenkonzert der Musikschule Hugo Distler
+URL:https://www.altlandsberg.de/leben-wohnen/kultur-freizeit/veranstaltun
+ gen/solistenkonzert-der-musikschule-hugo-distler-2/
+DESCRIPTION:Junge Talente\, große Musik und ein besonderer Konzertabend:
+  Beim Solistenkonzert der Musikschule Hugo Distler präsentieren ausgewä
+ hlte Schülerinnen und Schüler ihr musikalisches Können und stehen dabe
+ i gemeinsam mit der Kammerphilharmonie der Musikschule auf der Bühne.Das
+  Konzert gibt besonders begabten...
 LOCATION:Schlosskirche Altlandsberg
 END:VEVENT
 BEGIN:VEVENT

@@ -1500,4 +1500,23 @@ SUMMARY:Gerald Wolf: „Na det war wieda ’n Jahr!“
 URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
  gerald-wolf-na-det-war-wieda-n-jahr-0
 END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-melancolia-spanische-rumba-trifft-flamenco@amts
+ feed.de
+DTSTAMP:20261220T093136Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:MELANCOLIA – Spanische Rumba trifft Flamenco
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ melancolia-spanische-rumba-trifft-flamenco
+END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-repair-cafe-14@amtsfeed.de
+DTSTAMP:20261220T093136Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Repair-Café
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ repair-cafe-14
+END:VEVENT
 END:VCALENDAR

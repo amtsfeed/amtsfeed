@@ -876,4 +876,25 @@ URL:https://www.hennigsdorf.de/Stadtleben/Veranstaltungen/-AUSVERKAUFT-De
  ID=11&amp\;FID=3590.840.1&amp\;NavID=2713.9&amp\;kat%5B0%5D=1%2C2713.5&am
  p\;startkat=2713.5&amp\;max=9&amp\;k_sub=1
 END:VEVENT
+BEGIN:VEVENT
+UID:hennigsdorf-event-905@amtsfeed.de
+DTSTAMP:20261220T093126Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Tanztee 2027
+URL:https://www.hennigsdorf.de/Stadtleben/Veranstaltungen/Tanztee-2027-.p
+ hp?object=tx\,3590.4.1&amp\;ModID=11&amp\;FID=3590.905.1&amp\;NavID=2713.
+ 9&amp\;kat%5B0%5D=1%2C2713.5&amp\;startkat=2713.5&amp\;max=9&amp\;k_sub=1
+END:VEVENT
+BEGIN:VEVENT
+UID:hennigsdorf-event-879@amtsfeed.de
+DTSTAMP:20261220T093126Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Bilderbuchkino für Familien
+URL:https://www.hennigsdorf.de/Stadtleben/Veranstaltungen/Bilderbuchkino-
+ f%C3%BCr-Familien.php?object=tx\,3590.4.1&amp\;ModID=11&amp\;FID=3590.879
+ .1&amp\;NavID=2713.9&amp\;kat%5B0%5D=1%2C2713.5&amp\;startkat=2713.5&amp\
+ ;max=9&amp\;k_sub=1
+END:VEVENT
 END:VCALENDAR

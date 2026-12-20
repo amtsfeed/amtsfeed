@@ -1,5 +1,44 @@
 # Updates
 
+## 2026-12-20 09:34
+
+Insgesamt **52 neu**, **141 aktualisiert**, **0 entfernt** in 32 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Altlandsberg | — | ~1 | — | — |
+| Amt Beetzsee | — | ~1 | — | — |
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Lebus | — | ~2 | — | — |
+| Amt Nennhausen | +1 | — | — | — |
+| Amt Plessa | — | +1 | — | — |
+| Amt Scharmützelsee / Bad Saarow | — | +1 / ~3 | — | — |
+| Amt Schenkenländchen | — | +1 | — | — |
+| Amt Ziesar | — | — | +1 | ~26 |
+| Bernau bei Berlin | — | +1 / ~23 | — | — |
+| Eberswalde | — | +3 | — | — |
+| Eisenhüttenstadt | — | +3 / ~1 | — | — |
+| Falkensee | — | +2 | — | — |
+| Fürstenberg-Havel | — | — | — | ~2 |
+| Fürstenwalde-Spree | +1 | — | — | — |
+| Groß Kreutz | — | ~37 | — | — |
+| Großräschen | +2 | — | — | — |
+| Hennigsdorf | — | +2 | — | — |
+| Hohen Neuendorf | — | +2 | — | — |
+| Kleinmachnow | — | ~1 | — | — |
+| Landkreis Elbe-Elster (LK-Ebene) | — | +2 | — | — |
+| Landkreis Oberspreewald-Lausitz (LK-Ebene) | — | +3 | — | — |
+| Löwenberger Land | — | +1 | — | — |
+| Michendorf | — | +5 | — | — |
+| Oranienburg | — | +1 | — | — |
+| Premnitz | — | +4 | — | — |
+| Schönefeld | ~1 | ~30 | — | — |
+| Schöneiche bei Berlin | — | +3 | — | — |
+| Schorfheide | — | +3 / ~3 | — | — |
+| Senftenberg | — | +8 | — | — |
+| Storkow (Mark) | +1 | — | — | — |
+| Werder (Havel) | — | ~4 | — | — |
+
 ## 2026-12-19 09:24
 
 Insgesamt **78 neu**, **132 aktualisiert**, **0 entfernt** in 39 Quellen.

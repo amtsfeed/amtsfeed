@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:23:13.432Z",
+  "updatedAt": "2026-12-20T09:33:01.893Z",
   "items": [
     {
       "id": "eisenhuettenstadt-event-2852-1820-1",
@@ -1579,14 +1579,6 @@
       "updatedAt": "2026-12-07T13:38:06.693Z"
     },
     {
-      "id": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
-      "title": "Veranstaltungen",
-      "url": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
-      "startDate": "2026-12-19T09:23:13.422Z",
-      "fetchedAt": "2026-05-06T08:35:22.874Z",
-      "updatedAt": "2026-12-19T09:23:13.422Z"
-    },
-    {
       "id": "eisenhuettenstadt-event-2852-2027-1",
       "title": "Snowy und die Pinguin-Bande",
       "url": "https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/Snowy-und-die-Pinguin-Bande.php?ModID=11&amp;FID=2852.2027.1",
@@ -1594,6 +1586,14 @@
       "location": "Friedrich-Wolf-Theater",
       "fetchedAt": "2026-12-07T13:38:06.693Z",
       "updatedAt": "2026-12-07T13:38:06.693Z"
+    },
+    {
+      "id": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
+      "title": "Veranstaltungen",
+      "url": "https://www.eisenhuettenstadt.de/index.php?NavID=2852.1&amp;object=tx%2C2852.4&amp;ModID=11&amp;kat=&amp;kuo=1&amp;ort=0&amp;vo=0&amp;va=0&amp;call=0&amp;bn=0&amp;sfodddrt=0&amp;sfvort=0&amp;sfreg=0&amp;sfort=0&amp;k_sub=0&amp;La=1",
+      "startDate": "2026-12-20T09:33:01.884Z",
+      "fetchedAt": "2026-05-06T08:35:22.874Z",
+      "updatedAt": "2026-12-20T09:33:01.884Z"
     },
     {
       "id": "eisenhuettenstadt-event-2852-2028-1",
@@ -1749,6 +1749,32 @@
       "startDate": "2027-02-18T00:00:00.000Z",
       "fetchedAt": "2026-12-19T09:23:13.422Z",
       "updatedAt": "2026-12-19T09:23:13.422Z"
+    },
+    {
+      "id": "eisenhuettenstadt-event-2852-1870-1",
+      "title": "MEDLZ",
+      "url": "https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/MEDLZ.php?ModID=11&amp;FID=2852.1870.1",
+      "startDate": "2027-02-19T00:00:00.000Z",
+      "fetchedAt": "2026-12-20T09:33:01.884Z",
+      "updatedAt": "2026-12-20T09:33:01.884Z"
+    },
+    {
+      "id": "eisenhuettenstadt-event-2852-1869-1",
+      "title": "THE FIREBIRDS BURLESQUE SHOW!",
+      "url": "https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/THE-FIREBIRDS-BURLESQUE-SHOW-.php?ModID=11&amp;FID=2852.1869.1",
+      "startDate": "2027-04-08T00:00:00.000Z",
+      "location": "der Vergangenheit nicht nur mit großer Begeisterung aufgenommen wurde, sondern das Event in über 300 Aufführungen zum größten und erfolgreichsten seiner Art in Europa gemacht hat. ... das SHOW HIGHLIGHT ... auf Tour 2027!  Foto",
+      "fetchedAt": "2026-12-20T09:33:01.884Z",
+      "updatedAt": "2026-12-20T09:33:01.884Z"
+    },
+    {
+      "id": "eisenhuettenstadt-event-2852-1868-1",
+      "title": "STERN-COMBO MEISSEN",
+      "url": "https://www.eisenhuettenstadt.de/Stadt-Verwaltung/B%C3%BCrgerservice/Advantic-bitte-nicht-l%C3%B6schen-/Veranstaltungen/STERN-COMBO-MEISSEN.php?ModID=11&amp;FID=2852.1868.1",
+      "startDate": "2027-05-14T00:00:00.000Z",
+      "location": "Erscheinung. \"Die Himmelsscheibe von Nebra\" fügt sich nahtlos in das  bisherige künstlerische Schaffen der STERN-COMBO MEISSEN ein. Auch 2025/26 wird die STERN-COMBO MEISSEN wieder auf vielen Bühnen des Landes live von sich  hören lassen. Mit neuen Songs ist zu rechnen, aber auch unvergessene Klassiker wie \"Der Kampf um den Südpol\",  \"Die Sage\", \"Der weite Weg\", \"Stundenschlag\", \"Wir sind die Sonne\", \"Eine Nacht\", \"Nimm die Welt in  die Hand\" oder Ausschnitte aus dem konzeptionell angelegten Werk \"Weißes Gold\" werden auf dieser Tour natürlich nicht fehlen. Über 12 veröffentlichte und erfolgreiche Studio-Alben ermöglichen der  Band, aus ihrem reichen Song-Fundus zu schöpfen und jedes ihrer Konzerte einzigartig zu machen. Für die musikalische Exzellenz sorgen neben Bandgründer, Percussionist und Sänger Martin  Schreier, Sänger und Keyboarder Manuel Schmid, Drummer Frank Schirmer, Bassist Axel Schäfer,  Keyboarder Sebastian Düwelt und Gitarrist Michael Lehrmann auch die über Jahre bestens  eingespielte Technik-Crew, die gemeinsam den markanten \"STERN\"-Sound präsentieren, den das  Publikum erwartet und nach wie vor schätzt. STERN-COMBO MEISSEN - 2027 ein unvergessliches Konzerterlebnis!  Besetzung",
+      "fetchedAt": "2026-12-20T09:33:01.884Z",
+      "updatedAt": "2026-12-20T09:33:01.884Z"
     }
   ]
 }

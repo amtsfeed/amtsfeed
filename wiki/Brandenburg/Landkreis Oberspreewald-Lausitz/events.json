@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T10:00:26.174Z",
+  "updatedAt": "2026-12-20T09:32:25.300Z",
   "items": [
     {
       "id": "lk-osl-event-3005612-20260101",
@@ -16726,6 +16726,34 @@
       "location": "REKOSI",
       "fetchedAt": "2026-12-15T23:17:30.993Z",
       "updatedAt": "2026-12-15T23:17:30.993Z"
+    },
+    {
+      "id": "lk-osl-event-2124462-20271220",
+      "title": "Treffpunkt Bürgertheater",
+      "url": "https://www.osl-online.de/veranstaltungen/2124462/2027/12/20/treffpunkt-buergertheater",
+      "startDate": "2027-12-20T15:30:00.000Z",
+      "location": "Mehrgenerationenhaus",
+      "fetchedAt": "2026-12-20T09:32:25.342Z",
+      "updatedAt": "2026-12-20T09:32:25.342Z"
+    },
+    {
+      "id": "lk-osl-event-2811973-20271220",
+      "title": "Demokratiecaf&eacute;",
+      "url": "https://www.osl-online.de/veranstaltungen/2811973/2027/12/20/demokratiecafé",
+      "startDate": "2027-12-20T17:00:00.000Z",
+      "endDate": "2027-12-20T18:30:00.000Z",
+      "location": "Quartierstreff",
+      "fetchedAt": "2026-12-20T09:32:25.342Z",
+      "updatedAt": "2026-12-20T09:32:25.342Z"
+    },
+    {
+      "id": "lk-osl-event-2124466-20271220",
+      "title": "Treffpunkt Bürgertheater",
+      "url": "https://www.osl-online.de/veranstaltungen/2124466/2027/12/20/treffpunkt-buergertheater",
+      "startDate": "2027-12-20T17:00:00.000Z",
+      "location": "Mehrgenerationenhaus",
+      "fetchedAt": "2026-12-20T09:32:25.342Z",
+      "updatedAt": "2026-12-20T09:32:25.342Z"
     }
   ]
 }

@@ -1527,15 +1527,6 @@ SUMMARY:Küchenparty im Hotel Esplanade
 URL:https://www.scharmuetzelsee.de/event/kuechenparty-im-hotel-esplanade
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-adventssingen-im-scharmuntzelland@amtsfeed.de
-DTSTAMP:20261206T120337Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Adventssingen im Scharmuntzelland
-URL:https://www.scharmuetzelsee.de/event/adventssingen-im-scharmuntzellan
- d
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-weihnachtszauber-burg-storkow-weihnachtsmarkt@amtsfee
  d.de
 DTSTAMP:20261206T120337Z
@@ -1583,15 +1574,6 @@ SUMMARY:Das Escape Dinner - „Passepartouts Weltreise“ im Freilich am
  See
 URL:https://www.scharmuetzelsee.de/event/das-escape-dinner-passepartouts-
  weltreise-im-freilich-am-see
-END:VEVENT
-BEGIN:VEVENT
-UID:scharmuetzelsee-seniorenkino-im-cinema-bad-saarow@amtsfeed.de
-DTSTAMP:20261206T120337Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Seniorenkino im Cinema Bad Saarow
-URL:https://www.scharmuetzelsee.de/event/seniorenkino-im-cinema-bad-saaro
- w
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-saarower-lesen-fuer-saarower-und-gaeste@amtsfeed.de
@@ -1734,15 +1716,6 @@ URL:https://www.scharmuetzelsee.de/event/kriminal-dinner-der-letzte-joint
  -der-marie-juana
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
-DTSTAMP:20261219T092252Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
-URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
- ad-saarow
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-kuschelstunde-mit-zwergschafen-zur-adventszeit@amtsfe
  ed.de
 DTSTAMP:20261217T100032Z
@@ -1779,6 +1752,24 @@ DTEND;VALUE=DATE:20261220
 SUMMARY:Weihnachtsbäckerei im Scharmuntzelland
 URL:https://www.scharmuetzelsee.de/event/weihnachtsbaeckerei-im-scharmunt
  zelland
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-adventssingen-im-scharmuntzelland@amtsfeed.de
+DTSTAMP:20261220T093231Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Adventssingen im Scharmuntzelland
+URL:https://www.scharmuetzelsee.de/event/adventssingen-im-scharmuntzellan
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
+DTSTAMP:20261220T093231Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
+URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
+ ad-saarow
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-treffe-den-weihnachtswichtel-zur-adventszeit@amtsfeed
@@ -1846,6 +1837,25 @@ DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Lichtglanz im Advent
 URL:https://www.scharmuetzelsee.de/event/lichtglanz-im-advent
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-weihnachtsspecial-dr-nice-im-fischhaus-deli@amtsfeed.
+ de
+DTSTAMP:20261220T093231Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Weihnachtsspecial Dr. Nice im Fischhaus Deli
+URL:https://www.scharmuetzelsee.de/event/weihnachtsspecial-dr-nice-im-fis
+ chhaus-deli
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-seniorenkino-im-cinema-bad-saarow@amtsfeed.de
+DTSTAMP:20261220T093231Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Seniorenkino im Cinema Bad Saarow
+URL:https://www.scharmuetzelsee.de/event/seniorenkino-im-cinema-bad-saaro
+ w
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-storkower-weihnachtssingen@amtsfeed.de

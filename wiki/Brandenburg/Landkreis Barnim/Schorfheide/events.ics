@@ -3128,15 +3128,6 @@ URL:https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se
 LOCATION:Joachimsthal - Kulturhaus Heidekrug in Joachimsthal
 END:VEVENT
 BEGIN:VEVENT
-UID:99130428@amtsfeed.de
-DTSTAMP:20260526T084948Z
-DTSTART:20261128T110000Z
-SUMMARY:Adventsmarkt auf Gut Sarnow
-URL:https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se
- =99130428
-LOCATION:Groß Schönebeck - Restaurant & Hotel Gut Sarnow
-END:VEVENT
-BEGIN:VEVENT
 UID:99125140@amtsfeed.de
 DTSTAMP:20261024T081040Z
 DTSTART:20261128T150000Z
@@ -3185,15 +3176,6 @@ URL:https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se
 LOCATION:Joachimsthal - Ringhotel Schorfheide & Jagdschloss Hubertusstock
 END:VEVENT
 BEGIN:VEVENT
-UID:99130429@amtsfeed.de
-DTSTAMP:20260526T084948Z
-DTSTART:20261129T110000Z
-SUMMARY:Adventsmarkt auf Gut Sarnow
-URL:https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se
- =99130429
-LOCATION:Groß Schönebeck - Restaurant & Hotel Gut Sarnow
-END:VEVENT
-BEGIN:VEVENT
 UID:99239559@amtsfeed.de
 DTSTAMP:20261123T125041Z
 DTSTART:20261129T110000Z
@@ -3229,16 +3211,6 @@ SUMMARY:Konzertreihe Klassik auf dem Lande 2026 präsentiert Festliches W
 URL:https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se
  =99228393
 LOCATION:Marienwerder - Kirche Marienwerder
-END:VEVENT
-BEGIN:VEVENT
-UID:99229435@amtsfeed.de
-DTSTAMP:20261015T082100Z
-DTSTART:20261203T180000Z
-SUMMARY:Weihnachtsfeier mit Spannung Krimi-Dinner mit Weihnachtsmenü Tat
- ort Publikum  Mord unter
-URL:https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se
- =99229435
-LOCATION:Groß Schönebeck - Restaurant & Hotel Gut Sarnow
 END:VEVENT
 BEGIN:VEVENT
 UID:99233031@amtsfeed.de
@@ -3670,6 +3642,16 @@ URL:https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se
 LOCATION:Altenhof - Bootssteg Wassersportclub Altenhof e.V.
 END:VEVENT
 BEGIN:VEVENT
+UID:99251419@amtsfeed.de
+DTSTAMP:20261220T092644Z
+DTSTART:20270729T163000Z
+SUMMARY:Italienischer Abend mit Adriano Mottola  Dolce Vita auf Gut Sarno
+ w
+URL:https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se
+ =99251419
+LOCATION:Groß Schönebeck - Restaurant & Hotel Gut Sarnow
+END:VEVENT
+BEGIN:VEVENT
 UID:99234412@amtsfeed.de
 DTSTAMP:20261031T094140Z
 DTSTART:20270730T110000Z
@@ -3789,6 +3771,15 @@ URL:https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se
 LOCATION:Groß Schönebeck - Jagdschloss Schorfheide
 END:VEVENT
 BEGIN:VEVENT
+UID:99130428@amtsfeed.de
+DTSTAMP:20261220T092644Z
+DTSTART:20271127T110000Z
+SUMMARY:Adventsmarkt auf Gut Sarnow
+URL:https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se
+ =99130428
+LOCATION:Groß Schönebeck - Restaurant & Hotel Gut Sarnow
+END:VEVENT
+BEGIN:VEVENT
 UID:99234463@amtsfeed.de
 DTSTAMP:20261101T103045Z
 DTSTART:20271127T150000Z
@@ -3805,5 +3796,43 @@ SUMMARY:Weihnachtskonzert mit dem Brandenburgischen Konzertorchester
 URL:https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se
  =99234464
 LOCATION:Groß Schönebeck - Jagdschloss Schorfheide
+END:VEVENT
+BEGIN:VEVENT
+UID:99130429@amtsfeed.de
+DTSTAMP:20261220T092644Z
+DTSTART:20271128T110000Z
+SUMMARY:Adventsmarkt auf Gut Sarnow
+URL:https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se
+ =99130429
+LOCATION:Groß Schönebeck - Restaurant & Hotel Gut Sarnow
+END:VEVENT
+BEGIN:VEVENT
+UID:99229435@amtsfeed.de
+DTSTAMP:20261220T092644Z
+DTSTART:20271203T180000Z
+SUMMARY:Weihnachtsfeier mit Spannung Krimi-Dinner mit Weihnachtsmenü Tat
+ ort Publikum  Mord unter
+URL:https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se
+ =99229435
+LOCATION:Groß Schönebeck - Restaurant & Hotel Gut Sarnow
+END:VEVENT
+BEGIN:VEVENT
+UID:99251887@amtsfeed.de
+DTSTAMP:20261220T092644Z
+DTSTART:20271210T200000Z
+SUMMARY:Pleiten\, Pech und Tannen Weimarer Kabarett
+URL:https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se
+ =99251887
+LOCATION:Groß Schönebeck - Restaurant & Hotel Gut Sarnow
+END:VEVENT
+BEGIN:VEVENT
+UID:99251888@amtsfeed.de
+DTSTAMP:20261220T092644Z
+DTSTART:20271217T200000Z
+SUMMARY:Die etwas andere Weihnachtslesung  rund um das Fest Lesung und mu
+ sikalische Begleitung
+URL:https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se
+ =99251888
+LOCATION:Groß Schönebeck - Restaurant & Hotel Gut Sarnow
 END:VEVENT
 END:VCALENDAR

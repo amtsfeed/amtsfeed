@@ -1828,18 +1828,6 @@ URL:https://www.amt-lebus.de/veranstaltungen/2957525/2026/12/15/adventsmu
 LOCATION:Pfarrkirche Lebus
 END:VEVENT
 BEGIN:VEVENT
-UID:2464910@amtsfeed.de
-DTSTAMP:20261213T175258Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Bäckerwagen in Podelzig
-URL:https://www.amt-lebus.de/veranstaltungen/2464910/2026/12/19/baeckerwa
- gen-in-podelzig
-DESCRIPTION:Bäckerwagen\, im Unterdorf\, am Neubau\, Wuhdener Weg nur am
-  Dorfteich
-LOCATION:Podelzig
-END:VEVENT
-BEGIN:VEVENT
 UID:3011942@amtsfeed.de
 DTSTAMP:20261123T125435Z
 DTSTART;VALUE=DATE:20261219
@@ -1860,20 +1848,6 @@ URL:https://www.amt-lebus.de/veranstaltungen/3011981/2026/12/19/19.-zesch
 LOCATION:Kulturhaus Alt Zeschdorf
 END:VEVENT
 BEGIN:VEVENT
-UID:3014589@amtsfeed.de
-DTSTAMP:20261126T124341Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:"15. Hofadvent bei der Reitweiner Wiesenkeramik
-URL:https://www.amt-lebus.de/veranstaltungen/3014589/2026/12/19/15.-hofad
- vent-bei-der-reitweiner-wiesenkeramik
-DESCRIPTION:Bezaubernde Windlichter\, Lichterbäumchen\, Schneemänner un
- d noch viel Schönes mehr... Genießen Sie die Vorweihnachtszeit in unser
- er gemütlichen Töpferwerkstatt\, am 21./22.11. 26 sowie an allen darauf
- folgenden Adventwochenenden\, immer von 11-17.00 ...
-LOCATION:Wiesenkeramik - Reitwein
-END:VEVENT
-BEGIN:VEVENT
 UID:3027741@amtsfeed.de
 DTSTAMP:20261211T194249Z
 DTSTART;VALUE=DATE:20261219
@@ -1882,6 +1856,20 @@ SUMMARY:Einladung zur gemeinsamen Weihnachtsbäckerei
 URL:https://www.amt-lebus.de/veranstaltungen/3027741/2026/12/19/einladung
  -zur-gemeinsamen-weihnachtsbaeckerei
 LOCATION:Döbberin
+END:VEVENT
+BEGIN:VEVENT
+UID:3014589@amtsfeed.de
+DTSTAMP:20261220T092957Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:"15. Hofadvent bei der Reitweiner Wiesenkeramik
+URL:https://www.amt-lebus.de/veranstaltungen/3014589/2026/12/20/15.-hofad
+ vent-bei-der-reitweiner-wiesenkeramik
+DESCRIPTION:Bezaubernde Windlichter\, Lichterbäumchen\, Schneemänner un
+ d noch viel Schönes mehr... Genießen Sie die Vorweihnachtszeit in unser
+ er gemütlichen Töpferwerkstatt\, am 21./22.11. 26 sowie an allen darauf
+ folgenden Adventwochenenden\, immer von 11-17.00 ...
+LOCATION:Wiesenkeramik - Reitwein
 END:VEVENT
 BEGIN:VEVENT
 UID:2993135@amtsfeed.de
@@ -2042,6 +2030,18 @@ DTEND;VALUE=DATE:20261226
 SUMMARY:Selbstverteidigung für Jugendliche ab 13 Jahren
 URL:https://www.amt-lebus.de/veranstaltungen/2464907/2026/12/25/selbstver
  teidigung-fuer-jugendliche-ab-13-jahren
+LOCATION:Podelzig
+END:VEVENT
+BEGIN:VEVENT
+UID:2464910@amtsfeed.de
+DTSTAMP:20261220T092957Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Bäckerwagen in Podelzig
+URL:https://www.amt-lebus.de/veranstaltungen/2464910/2026/12/26/baeckerwa
+ gen-in-podelzig
+DESCRIPTION:Bäckerwagen\, im Unterdorf\, am Neubau\, Wuhdener Weg nur am
+  Dorfteich
 LOCATION:Podelzig
 END:VEVENT
 BEGIN:VEVENT

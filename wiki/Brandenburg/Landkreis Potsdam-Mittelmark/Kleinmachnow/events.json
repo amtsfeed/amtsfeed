@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:24:01.222Z",
+  "updatedAt": "2026-12-20T09:33:48.614Z",
   "items": [
     {
       "id": "kleinmachnow-event-2016",
@@ -566,14 +566,6 @@
       "title": "Trio Dolce | Operette, Chanson und Tango",
       "url": "https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/Trio-Dolce-Operette-Chanson-und-Tango.php?object=tx,3692.4.1&amp;ModID=11&amp;FID=3692.2292.1&amp;NavID=3692.15&amp;sfodddrt=1&amp;sfort=1&amp;bn=1",
       "startDate": "2026-09-20T16:00:00.000Z",
-      "fetchedAt": "2026-09-11T10:00:09.073Z",
-      "updatedAt": "2026-09-11T11:13:32.178Z"
-    },
-    {
-      "id": "kleinmachnow-event-2300",
-      "title": "Maker-Mittwoch I Sphero-Bolts",
-      "url": "https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/Maker-Mittwoch-I-Sphero-Bolts.php?object=tx,3692.4.1&amp;ModID=11&amp;FID=3692.2300.1&amp;NavID=3692.15&amp;sfodddrt=1&amp;sfort=1&amp;bn=1",
-      "startDate": "2026-09-23T16:00:00.000Z",
       "fetchedAt": "2026-09-11T10:00:09.073Z",
       "updatedAt": "2026-09-11T11:13:32.178Z"
     },
@@ -1784,6 +1776,14 @@
       "startDate": "2027-01-23T09:00:00.000Z",
       "fetchedAt": "2026-12-19T09:24:01.220Z",
       "updatedAt": "2026-12-19T09:24:01.220Z"
+    },
+    {
+      "id": "kleinmachnow-event-2300",
+      "title": "Maker-Mittwoch I Sphero-Bolts",
+      "url": "https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/Maker-Mittwoch-I-Sphero-Bolts.php?object=tx,3692.4.1&amp;ModID=11&amp;FID=3692.2300.1&amp;NavID=3692.15&amp;sfodddrt=1&amp;sfort=1&amp;bn=1",
+      "startDate": "2027-01-27T16:00:00.000Z",
+      "fetchedAt": "2026-09-11T10:00:09.073Z",
+      "updatedAt": "2026-12-20T09:33:48.612Z"
     }
   ]
 }

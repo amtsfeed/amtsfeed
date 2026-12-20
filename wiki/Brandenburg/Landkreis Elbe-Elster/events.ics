@@ -1295,4 +1295,23 @@ URL:https://www.lkee.de/Soziales-Kultur/Veranstaltungen/Der-Stern-von-Bet
  hlehem.php?object=tx\,2112.2.1&ModID=11&FID=2112.4965.1&NavID=2112.265&ka
  t=2112.71
 END:VEVENT
+BEGIN:VEVENT
+UID:lkee-event-4694@amtsfeed.de
+DTSTAMP:20261220T092828Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Weihnachtliche Orgelmusik
+URL:https://www.lkee.de/Soziales-Kultur/Veranstaltungen/Weihnachtliche-Or
+ gelmusik-.php?object=tx\,2112.2.1&ModID=11&FID=2112.4694.1&NavID=2112.265
+ &kat=2112.71
+END:VEVENT
+BEGIN:VEVENT
+UID:lkee-event-4960@amtsfeed.de
+DTSTAMP:20261220T092828Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Sternenzauber
+URL:https://www.lkee.de/Soziales-Kultur/Veranstaltungen/Sternenzauber.php
+ ?object=tx\,2112.2.1&ModID=11&FID=2112.4960.1&NavID=2112.265&kat=2112.71
+END:VEVENT
 END:VCALENDAR

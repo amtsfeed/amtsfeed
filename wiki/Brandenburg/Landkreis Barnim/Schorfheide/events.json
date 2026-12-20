@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:17:19.757Z",
+  "updatedAt": "2026-12-20T09:26:44.489Z",
   "items": [
     {
       "id": "99172364",
@@ -3062,15 +3062,6 @@
       "updatedAt": "2026-10-27T09:02:55.384Z"
     },
     {
-      "id": "99130428",
-      "title": "Adventsmarkt auf Gut Sarnow",
-      "url": "https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se=99130428",
-      "startDate": "2026-11-28T11:00:00.000Z",
-      "location": "Groß Schönebeck - Restaurant & Hotel Gut Sarnow",
-      "fetchedAt": "2026-05-05T17:21:13.644Z",
-      "updatedAt": "2026-05-26T08:49:48.069Z"
-    },
-    {
       "id": "99125140",
       "title": "Weihnachtskonzert mit dem Brandenburgischen Konzertorchester - ausverkauft -",
       "url": "https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se=99125140",
@@ -3116,15 +3107,6 @@
       "updatedAt": "2026-10-16T08:14:00.908Z"
     },
     {
-      "id": "99130429",
-      "title": "Adventsmarkt auf Gut Sarnow",
-      "url": "https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se=99130429",
-      "startDate": "2026-11-29T11:00:00.000Z",
-      "location": "Groß Schönebeck - Restaurant & Hotel Gut Sarnow",
-      "fetchedAt": "2026-05-05T17:21:13.644Z",
-      "updatedAt": "2026-05-26T08:49:48.069Z"
-    },
-    {
       "id": "99239559",
       "title": "Tag des Offenen Ateliers - Keramikwerkstatt Petra Wessel",
       "url": "https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se=99239559",
@@ -3159,15 +3141,6 @@
       "location": "Marienwerder - Kirche Marienwerder",
       "fetchedAt": "2026-10-07T10:19:08.504Z",
       "updatedAt": "2026-10-07T10:19:08.504Z"
-    },
-    {
-      "id": "99229435",
-      "title": "Weihnachtsfeier mit Spannung Krimi-Dinner mit Weihnachtsmenü Tatort Publikum  Mord unter",
-      "url": "https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se=99229435",
-      "startDate": "2026-12-03T18:00:00.000Z",
-      "location": "Groß Schönebeck - Restaurant & Hotel Gut Sarnow",
-      "fetchedAt": "2026-10-15T08:21:00.349Z",
-      "updatedAt": "2026-10-15T08:21:00.349Z"
     },
     {
       "id": "99233031",
@@ -3584,6 +3557,15 @@
       "updatedAt": "2026-10-31T09:41:40.424Z"
     },
     {
+      "id": "99251419",
+      "title": "Italienischer Abend mit Adriano Mottola  Dolce Vita auf Gut Sarnow",
+      "url": "https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se=99251419",
+      "startDate": "2027-07-29T16:30:00.000Z",
+      "location": "Groß Schönebeck - Restaurant & Hotel Gut Sarnow",
+      "fetchedAt": "2026-12-20T09:26:44.478Z",
+      "updatedAt": "2026-12-20T09:26:44.478Z"
+    },
+    {
       "id": "99234412",
       "title": "Sommerexpeditionen auf der Solar Explorer 2027",
       "url": "https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se=99234412",
@@ -3701,6 +3683,15 @@
       "updatedAt": "2026-10-29T10:01:48.899Z"
     },
     {
+      "id": "99130428",
+      "title": "Adventsmarkt auf Gut Sarnow",
+      "url": "https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se=99130428",
+      "startDate": "2027-11-27T11:00:00.000Z",
+      "location": "Groß Schönebeck - Restaurant & Hotel Gut Sarnow",
+      "fetchedAt": "2026-05-05T17:21:13.644Z",
+      "updatedAt": "2026-12-20T09:26:44.478Z"
+    },
+    {
       "id": "99234463",
       "title": "Weihnachtskonzert mit dem Brandenburgischen Konzertorchester",
       "url": "https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se=99234463",
@@ -3717,6 +3708,42 @@
       "location": "Groß Schönebeck - Jagdschloss Schorfheide",
       "fetchedAt": "2026-11-01T10:30:45.768Z",
       "updatedAt": "2026-11-01T10:30:45.768Z"
+    },
+    {
+      "id": "99130429",
+      "title": "Adventsmarkt auf Gut Sarnow",
+      "url": "https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se=99130429",
+      "startDate": "2027-11-28T11:00:00.000Z",
+      "location": "Groß Schönebeck - Restaurant & Hotel Gut Sarnow",
+      "fetchedAt": "2026-05-05T17:21:13.644Z",
+      "updatedAt": "2026-12-20T09:26:44.478Z"
+    },
+    {
+      "id": "99229435",
+      "title": "Weihnachtsfeier mit Spannung Krimi-Dinner mit Weihnachtsmenü Tatort Publikum  Mord unter",
+      "url": "https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se=99229435",
+      "startDate": "2027-12-03T18:00:00.000Z",
+      "location": "Groß Schönebeck - Restaurant & Hotel Gut Sarnow",
+      "fetchedAt": "2026-10-15T08:21:00.349Z",
+      "updatedAt": "2026-12-20T09:26:44.478Z"
+    },
+    {
+      "id": "99251887",
+      "title": "Pleiten, Pech und Tannen Weimarer Kabarett",
+      "url": "https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se=99251887",
+      "startDate": "2027-12-10T20:00:00.000Z",
+      "location": "Groß Schönebeck - Restaurant & Hotel Gut Sarnow",
+      "fetchedAt": "2026-12-20T09:26:44.478Z",
+      "updatedAt": "2026-12-20T09:26:44.478Z"
+    },
+    {
+      "id": "99251888",
+      "title": "Die etwas andere Weihnachtslesung  rund um das Fest Lesung und musikalische Begleitung",
+      "url": "https://www.schorfheide.de/veranstaltungen/veranstaltungsinfo.html?se=99251888",
+      "startDate": "2027-12-17T20:00:00.000Z",
+      "location": "Groß Schönebeck - Restaurant & Hotel Gut Sarnow",
+      "fetchedAt": "2026-12-20T09:26:44.478Z",
+      "updatedAt": "2026-12-20T09:26:44.478Z"
     }
   ]
 }

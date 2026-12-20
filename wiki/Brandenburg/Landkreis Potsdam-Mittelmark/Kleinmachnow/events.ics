@@ -709,15 +709,6 @@ URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
  mp\;bn=1
 END:VEVENT
 BEGIN:VEVENT
-UID:kleinmachnow-event-2300@amtsfeed.de
-DTSTAMP:20260911T111332Z
-DTSTART:20260923T160000Z
-SUMMARY:Maker-Mittwoch I Sphero-Bolts
-URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
- Maker-Mittwoch-I-Sphero-Bolts.php?object=tx\,3692.4.1&amp\;ModID=11&amp\;
- FID=3692.2300.1&amp\;NavID=3692.15&amp\;sfodddrt=1&amp\;sfort=1&amp\;bn=1
-END:VEVENT
-BEGIN:VEVENT
 UID:kleinmachnow-event-2237@amtsfeed.de
 DTSTAMP:20260911T111332Z
 DTSTART:20260924T150000Z
@@ -2191,5 +2182,14 @@ URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
  Einf%C3%BChrungsveranstaltung-f%C3%BCr-interessierte-Eltern.php?object=tx
  \,3692.4.1&amp\;ModID=11&amp\;FID=3692.2529.1&amp\;NavID=3692.15&amp\;sfo
  dddrt=1&amp\;sfort=1&amp\;bn=1
+END:VEVENT
+BEGIN:VEVENT
+UID:kleinmachnow-event-2300@amtsfeed.de
+DTSTAMP:20261220T093348Z
+DTSTART:20270127T160000Z
+SUMMARY:Maker-Mittwoch I Sphero-Bolts
+URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
+ Maker-Mittwoch-I-Sphero-Bolts.php?object=tx\,3692.4.1&amp\;ModID=11&amp\;
+ FID=3692.2300.1&amp\;NavID=3692.15&amp\;sfodddrt=1&amp\;sfort=1&amp\;bn=1
 END:VEVENT
 END:VCALENDAR

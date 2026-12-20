@@ -731,4 +731,12 @@ SUMMARY:04.06.2027   Schließtag (interne Weiterbildung)
 URL:https://www.plessa.de/veranstaltungen/3026669/2027/06/04/schliesstag-
  interne-weiterbildung
 END:VEVENT
+BEGIN:VEVENT
+UID:plessa-event-3026657-20271223@amtsfeed.de
+DTSTAMP:20261220T092806Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:23.12.2027    bis 02.01.2028   Betriebsruhe
+URL:https://www.plessa.de/veranstaltungen/3026657/2027/12/23/betriebsruhe
+END:VEVENT
 END:VCALENDAR

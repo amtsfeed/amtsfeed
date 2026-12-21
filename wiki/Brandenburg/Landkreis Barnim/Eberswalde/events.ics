@@ -2023,13 +2023,6 @@ URL:https://www.eberswalde.de/termine/silent-reading-in-der-stadtbiblioth
  ek
 END:VEVENT
 BEGIN:VEVENT
-UID:info.php@amtsfeed.de
-DTSTAMP:20261206T115856Z
-DTSTART:20261210T170000Z
-SUMMARY:Stadtverordnetenversammlung
-URL:https://sessionnet.eberswalde.de/sessionnet/bi/info.php
-END:VEVENT
-BEGIN:VEVENT
 UID:guten-morgen-eberswalde-weihnachtsfilm-drei-maenner-im-schnee@amtsfee
  d.de
 DTSTAMP:20261207T133310Z
@@ -2247,5 +2240,13 @@ DTSTAMP:20261220T092641Z
 DTSTART:20270110T160000Z
 SUMMARY:Neujahrs konzert
 URL:https://www.eberswalde.de/termine/neujahrs-konzert
+END:VEVENT
+BEGIN:VEVENT
+UID:info.php@amtsfeed.de
+DTSTAMP:20261221T104027Z
+DTSTART:20270119T181500Z
+SUMMARY:Ausschuss für Wirtschaft\, Finanzen und Bürgerdienste (Fachauss
+ chuss 1 - F1)
+URL:https://sessionnet.eberswalde.de/sessionnet/bi/info.php
 END:VEVENT
 END:VCALENDAR

@@ -1,5 +1,59 @@
 # Updates
 
+## 2026-12-21 10:47
+
+Insgesamt **177 neu**, **124 aktualisiert**, **36 entfernt** in 47 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Nennhausen | +3 | — | — | — |
+| Amt Ruhland | — | +1 | — | — |
+| Amt Scharmützelsee | — | -3 | +1 | — |
+| Amt Scharmützelsee / Bad Saarow | — | +7 / ~5 | — | — |
+| Amt Ziesar | — | — | — | ~26 |
+| Bad Freienwalde (Oder) | +1 | — | — | — |
+| Beeskow | — | +1 | — | — |
+| Bernau bei Berlin | +1 | +2 / ~12 | — | — |
+| Brieselang | +2 | — | — | — |
+| Calau | +1 | — | — | — |
+| Eberswalde | +1 | ~1 | — | — |
+| Eisenhüttenstadt | — | ~1 | — | — |
+| Elsterwerda | — | +1 | — | — |
+| Erkner | — | — | — | +1 |
+| Falkensee | — | +27 | — | — |
+| Fürstenberg-Havel | — | — | — | ~2 |
+| Fürstenwalde-Spree | +1 | — | — | — |
+| Glienicke-Nordbahn | +1 | — | — | — |
+| Gransee | — | +35 | — | — |
+| Groß Kreutz | — | ~37 | — | — |
+| Hennigsdorf | +1 | — | — | — |
+| Hohen Neuendorf | +1 | — | — | — |
+| Ketzin Havel | — | +4 | — | — |
+| Kleinmachnow | — | +2 | — | — |
+| Kloster Lehnin | — | +1 | — | — |
+| Landkreis Elbe-Elster (LK-Ebene) | — | +2 | — | — |
+| Landkreis Oberspreewald-Lausitz (LK-Ebene) | — | +1 | +1 | — |
+| Luckau | +1 | — | — | +1 |
+| Mühlenbecker Land | ~1 | — | — | — |
+| Nauen | +1 | — | — | — |
+| Neuenhagen bei Berlin | +2 / -2 | +31 / -31 | — | — |
+| Nuthetal | — | +1 | — | — |
+| Premnitz | — | +2 | — | — |
+| Rathenow | +1 | — | — | — |
+| Rietz-Neuendorf | +1 | — | — | — |
+| Schönefeld | +1 / ~1 | ~30 | — | — |
+| Schöneiche bei Berlin | — | +2 | — | — |
+| Schorfheide | — | +1 | — | — |
+| Seddiner See | — | — | +1 | — |
+| Senftenberg | — | +8 | — | — |
+| Velten | — | +3 | — | — |
+| Vetschau Spreewald | — | +7 | — | — |
+| Werder (Havel) | — | ~2 | — | +1 |
+| Werneuchen | — | — | +1 | — |
+| Woltersdorf | +3 | +7 | — | — |
+| Zeuthen | +1 | — | — | — |
+
 ## 2026-12-20 09:34
 
 Insgesamt **52 neu**, **141 aktualisiert**, **0 entfernt** in 32 Quellen.

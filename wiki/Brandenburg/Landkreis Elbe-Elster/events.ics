@@ -1314,4 +1314,24 @@ SUMMARY:Sternenzauber
 URL:https://www.lkee.de/Soziales-Kultur/Veranstaltungen/Sternenzauber.php
  ?object=tx\,2112.2.1&ModID=11&FID=2112.4960.1&NavID=2112.265&kat=2112.71
 END:VEVENT
+BEGIN:VEVENT
+UID:lkee-event-4961@amtsfeed.de
+DTSTAMP:20261221T104155Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Ein Sternbild für Flappi
+URL:https://www.lkee.de/Soziales-Kultur/Veranstaltungen/Ein-Sternbild-f%C
+ 3%BCr-Flappi.php?object=tx\,2112.2.1&ModID=11&FID=2112.4961.1&NavID=2112.
+ 265&kat=2112.71
+END:VEVENT
+BEGIN:VEVENT
+UID:lkee-event-4963@amtsfeed.de
+DTSTAMP:20261221T104155Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Beobachtungsabend Herzberger Sternwarte
+URL:https://www.lkee.de/Soziales-Kultur/Veranstaltungen/Beobachtungsabend
+ -Herzberger-Sternwarte.php?object=tx\,2112.2.1&ModID=11&FID=2112.4963.1&N
+ avID=2112.265&kat=2112.71
+END:VEVENT
 END:VCALENDAR

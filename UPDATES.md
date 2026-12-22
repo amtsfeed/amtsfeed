@@ -1,5 +1,65 @@
 # Updates
 
+## 2026-12-22 10:23
+
+Insgesamt **91 neu**, **147 aktualisiert**, **2 entfernt** in 53 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Altlandsberg | — | — | +1 | — |
+| Amt Altdöbern | +1 | — | — | — |
+| Amt Beetzsee | — | ~1 | — | — |
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Brück | +4 | — | — | — |
+| Amt Friesack | ~1 | — | +1 | — |
+| Amt Lebus | — | ~3 | — | — |
+| Amt Nennhausen | +1 | — | — | — |
+| Amt Neuzelle | +1 | — | — | — |
+| Amt Scharmützelsee | — | -1 | — | — |
+| Amt Scharmützelsee / Bad Saarow | — | +1 / ~2 | — | — |
+| Amt Schenkenländchen | — | +1 | +1 | — |
+| Amt Ziesar | — | — | — | ~26 |
+| Bad Freienwalde (Oder) | +1 | — | — | — |
+| Bernau bei Berlin | +3 | ~25 | — | — |
+| Brieselang | +4 | +1 | — | — |
+| Calau | +1 | — | — | — |
+| Dallgow-Döberitz | +1 | — | — | — |
+| Eberswalde | — | +1 | — | — |
+| Eichwalde | +1 | — | — | — |
+| Eisenhüttenstadt | — | ~1 | +1 | — |
+| Erkner | +1 | — | +1 | — |
+| Falkensee | +3 | +3 | — | — |
+| Fredersdorf-Vogelsdorf | — | ~1 | — | — |
+| Fürstenberg-Havel | +2 | — | — | ~2 |
+| Fürstenwalde-Spree | +1 | — | — | — |
+| Glienicke-Nordbahn | +1 | — | — | — |
+| Groß Kreutz | — | +3 / ~37 | — | — |
+| Großräschen | — | +1 / ~1 | — | — |
+| Heidesee | +1 | — | — | — |
+| Hennigsdorf | — | — | +1 | — |
+| Herzberg (Elster) | — | ~2 | — | — |
+| Ketzin Havel | — | — | +1 | — |
+| Landkreis Elbe-Elster (LK-Ebene) | +2 | — | +1 | — |
+| Landkreis Havelland (LK-Ebene) | — | — | +1 | — |
+| Landkreis Oberspreewald-Lausitz (LK-Ebene) | — | +21 | — | — |
+| Lauchhammer | — | ~2 | — | — |
+| Luckau | +2 | — | — | — |
+| Neuenhagen bei Berlin | +1 / -1 | — | — | — |
+| Oberkrämer | — | ~1 | — | — |
+| Oderbruch / Amt Seelow-Land | — | — | +1 | — |
+| Premnitz | — | +4 | — | — |
+| Rathenow | +1 | — | — | — |
+| Rietz-Neuendorf | — | — | ~1 | — |
+| Schönefeld | — | ~30 | +1 | — |
+| Schwielowsee | — | — | +1 | — |
+| Seddiner See | +1 | — | — | — |
+| Senftenberg | — | +3 | — | +1 |
+| Storkow (Mark) | +1 | — | — | — |
+| Treuenbrietzen | +1 | — | — | — |
+| Werder (Havel) | — | +1 / ~3 | — | — |
+| Wiesenburg-Mark | +1 | ~2 | — | — |
+| Wildau | +1 | — | — | — |
+
 ## 2026-12-21 10:47
 
 Insgesamt **177 neu**, **124 aktualisiert**, **36 entfernt** in 47 Quellen.

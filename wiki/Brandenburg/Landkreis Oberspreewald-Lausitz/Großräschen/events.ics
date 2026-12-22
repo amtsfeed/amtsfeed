@@ -1359,15 +1359,6 @@ URL:https://www.grossraeschen.de/veranstaltungen/3020704/2026/12/20/kulin
  arischer-genuss-am-4.-advent-5-gaenge-menue-im-vasunaflair
 END:VEVENT
 BEGIN:VEVENT
-UID:grossraeschen-event-2811973@amtsfeed.de
-DTSTAMP:20261117T120123Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Demokratiecaf&eacute\;
-URL:https://www.grossraeschen.de/veranstaltungen/2811973/2026/12/21/demok
- ratiecafé
-END:VEVENT
-BEGIN:VEVENT
 UID:grossraeschen-event-2799783@amtsfeed.de
 DTSTAMP:20261028T094942Z
 DTSTART;VALUE=DATE:20261221
@@ -1424,6 +1415,15 @@ URL:https://www.grossraeschen.de/veranstaltungen/2980034/2026/12/29/sanko
  -ogon
 END:VEVENT
 BEGIN:VEVENT
+UID:grossraeschen-event-3035478@amtsfeed.de
+DTSTAMP:20261222T102158Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Silvester 2026 im VASUNAflair
+URL:https://www.grossraeschen.de/veranstaltungen/3035478/2026/12/31/silve
+ ster-2026-im-vasunaflair
+END:VEVENT
+BEGIN:VEVENT
 UID:grossraeschen-event-2799803@amtsfeed.de
 DTSTAMP:20261028T094942Z
 DTSTART;VALUE=DATE:20270102
@@ -1458,6 +1458,15 @@ DTEND;VALUE=DATE:20270117
 SUMMARY:SV Nachwuchsturniere Fußball
 URL:https://www.grossraeschen.de/veranstaltungen/3031962/2027/01/16/sv-na
  chwuchsturniere-fussball
+END:VEVENT
+BEGIN:VEVENT
+UID:grossraeschen-event-2811973@amtsfeed.de
+DTSTAMP:20261222T102158Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Demokratiecaf&eacute\;
+URL:https://www.grossraeschen.de/veranstaltungen/2811973/2027/01/18/demok
+ ratiecafé
 END:VEVENT
 BEGIN:VEVENT
 UID:grossraeschen-event-2975895@amtsfeed.de

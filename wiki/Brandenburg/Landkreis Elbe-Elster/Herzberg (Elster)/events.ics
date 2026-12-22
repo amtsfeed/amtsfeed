@@ -807,22 +807,6 @@ URL:https://www.herzberg-elster.de/veranstaltungen/3025387/2027/02/12/liv
  euerland-quot
 END:VEVENT
 BEGIN:VEVENT
-UID:2477269@amtsfeed.de
-DTSTAMP:20261215T231355Z
-DTSTART:20271215T100000Z
-SUMMARY:Seniorencaf&egrave\;
-URL:https://www.herzberg-elster.de/veranstaltungen/2477269/2027/12/15/sen
- iorencafè
-END:VEVENT
-BEGIN:VEVENT
-UID:2439631@amtsfeed.de
-DTSTAMP:20261215T231355Z
-DTSTART:20271215T160000Z
-SUMMARY:Sprach-Caf&egrave\;
-URL:https://www.herzberg-elster.de/veranstaltungen/2439631/2027/12/15/spr
- ach-cafè
-END:VEVENT
-BEGIN:VEVENT
 UID:2331049@amtsfeed.de
 DTSTAMP:20261215T231355Z
 DTSTART:20271216T060000Z
@@ -837,5 +821,21 @@ DTSTART:20271218T063000Z
 SUMMARY:Wochenmarkt
 URL:https://www.herzberg-elster.de/veranstaltungen/2331050/2027/12/18/woc
  henmarkt
+END:VEVENT
+BEGIN:VEVENT
+UID:2477269@amtsfeed.de
+DTSTAMP:20261222T101924Z
+DTSTART:20271222T100000Z
+SUMMARY:Seniorencaf&egrave\;
+URL:https://www.herzberg-elster.de/veranstaltungen/2477269/2027/12/22/sen
+ iorencafè
+END:VEVENT
+BEGIN:VEVENT
+UID:2439631@amtsfeed.de
+DTSTAMP:20261222T101924Z
+DTSTART:20271222T160000Z
+SUMMARY:Sprach-Caf&egrave\;
+URL:https://www.herzberg-elster.de/veranstaltungen/2439631/2027/12/22/spr
+ ach-cafè
 END:VEVENT
 END:VCALENDAR

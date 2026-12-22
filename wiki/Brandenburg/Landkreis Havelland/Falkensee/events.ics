@@ -6270,6 +6270,15 @@ SUMMARY:Singkreis
 URL:https://www.falkensee.de/veranstaltungen/2405552/2026/12/30/singkreis
 END:VEVENT
 BEGIN:VEVENT
+UID:falkensee-event-3035591-20261230@amtsfeed.de
+DTSTAMP:20261222T101936Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Bürgermeister Pokal 2026
+URL:https://www.falkensee.de/veranstaltungen/3035591/2026/12/30/buergerme
+ ister-pokal-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:falkensee-event-2978067-20261231@amtsfeed.de
 DTSTAMP:20261028T094512Z
 DTSTART;VALUE=DATE:20261231
@@ -10915,5 +10924,23 @@ DTEND;VALUE=DATE:20271222
 SUMMARY:Plenum/Offenes Treffen der Willkommensinitiative in der B89
 URL:https://www.falkensee.de/veranstaltungen/2440163/2027/12/21/plenum-of
  fenes-treffen-der-willkommensinitiative-in-der-b89
+END:VEVENT
+BEGIN:VEVENT
+UID:falkensee-event-2321277-20271222@amtsfeed.de
+DTSTAMP:20261222T101936Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Elternfrühstück im Weltladen
+URL:https://www.falkensee.de/veranstaltungen/2321277/2027/12/22/elternfru
+ ehstueck-im-weltladen
+END:VEVENT
+BEGIN:VEVENT
+UID:falkensee-event-1965704-20271222@amtsfeed.de
+DTSTAMP:20261222T101936Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:Monatliches Treffen der ADFC-Falkensee Gruppe
+URL:https://www.falkensee.de/veranstaltungen/1965704/2027/12/22/monatlich
+ es-treffen-der-adfc-falkensee-gruppe
 END:VEVENT
 END:VCALENDAR

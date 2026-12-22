@@ -706,24 +706,6 @@ URL:https://www.lauchhammer.de/veranstaltungen/3029913/2026/12/19/weihnac
  htssingen-an-und-in-der-schlosskirche
 END:VEVENT
 BEGIN:VEVENT
-UID:lauchhammer-event-2124462@amtsfeed.de
-DTSTAMP:20261215T231717Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Treffpunkt Bürgertheater
-URL:https://www.lauchhammer.de/veranstaltungen/2124462/2026/12/21/treffpu
- nkt-buergertheater
-END:VEVENT
-BEGIN:VEVENT
-UID:lauchhammer-event-2124466@amtsfeed.de
-DTSTAMP:20261215T231717Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Treffpunkt Bürgertheater
-URL:https://www.lauchhammer.de/veranstaltungen/2124466/2026/12/21/treffpu
- nkt-buergertheater
-END:VEVENT
-BEGIN:VEVENT
 UID:lauchhammer-event-2124475@amtsfeed.de
 DTSTAMP:20261215T231717Z
 DTSTART;VALUE=DATE:20261222
@@ -749,6 +731,24 @@ DTEND;VALUE=DATE:20261226
 SUMMARY:Gruppentreffen Selbsthilfegruppe Multiple Sklerose
 URL:https://www.lauchhammer.de/veranstaltungen/2918359/2026/12/25/gruppen
  treffen-selbsthilfegruppe-multiple-sklerose
+END:VEVENT
+BEGIN:VEVENT
+UID:lauchhammer-event-2124462@amtsfeed.de
+DTSTAMP:20261222T102159Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Treffpunkt Bürgertheater
+URL:https://www.lauchhammer.de/veranstaltungen/2124462/2026/12/28/treffpu
+ nkt-buergertheater
+END:VEVENT
+BEGIN:VEVENT
+UID:lauchhammer-event-2124466@amtsfeed.de
+DTSTAMP:20261222T102159Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Treffpunkt Bürgertheater
+URL:https://www.lauchhammer.de/veranstaltungen/2124466/2026/12/28/treffpu
+ nkt-buergertheater
 END:VEVENT
 BEGIN:VEVENT
 UID:lauchhammer-event-3018400@amtsfeed.de

@@ -1804,15 +1804,6 @@ URL:https://www.scharmuetzelsee.de/event/weihnachtsspecial-dr-nice-im-fis
  chhaus-deli
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
-DTSTAMP:20261221T104604Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
-URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
- ad-saarow
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-seniorenkino-im-cinema-bad-saarow@amtsfeed.de
 DTSTAMP:20261220T093231Z
 DTSTART;VALUE=DATE:20261221
@@ -1820,6 +1811,15 @@ DTEND;VALUE=DATE:20261222
 SUMMARY:Seniorenkino im Cinema Bad Saarow
 URL:https://www.scharmuetzelsee.de/event/seniorenkino-im-cinema-bad-saaro
  w
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
+DTSTAMP:20261222T102219Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
+URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
+ ad-saarow
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-storkower-weihnachtssingen@amtsfeed.de
@@ -1865,10 +1865,18 @@ URL:https://www.scharmuetzelsee.de/event/weihnachtszauber-im-restaurant-s
  eestern
 END:VEVENT
 BEGIN:VEVENT
+UID:scharmuetzelsee-festliches-weihnachtsbuffet@amtsfeed.de
+DTSTAMP:20261222T102219Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Festliches Weihnachtsbuffet
+URL:https://www.scharmuetzelsee.de/event/festliches-weihnachtsbuffet
+END:VEVENT
+BEGIN:VEVENT
 UID:scharmuetzelsee-sternstunden-in-der-saarowtherme@amtsfeed.de
-DTSTAMP:20261128T115756Z
+DTSTAMP:20261222T102219Z
 DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20261227
 SUMMARY:Sternstunden in der SaarowTherme
 URL:https://www.scharmuetzelsee.de/event/sternstunden-in-der-saarowtherme
 END:VEVENT

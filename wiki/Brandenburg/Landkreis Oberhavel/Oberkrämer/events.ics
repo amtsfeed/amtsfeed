@@ -1771,15 +1771,6 @@ URL:https://www.oberkraemer.de/veranstaltungen/2988867/2026/12/20/advents
  brunch
 END:VEVENT
 BEGIN:VEVENT
-UID:oberkraemer-event-2855689@amtsfeed.de
-DTSTAMP:20261215T231657Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Die Montagshelden - Gymnastik & Bewegung
-URL:https://www.oberkraemer.de/veranstaltungen/2855689/2026/12/21/die-mon
- tagshelden-gymnastik-bewegung
-END:VEVENT
-BEGIN:VEVENT
 UID:oberkraemer-event-2962226@amtsfeed.de
 DTSTAMP:20261028T094920Z
 DTSTART;VALUE=DATE:20261221
@@ -1885,6 +1876,15 @@ DTEND;VALUE=DATE:20261227
 SUMMARY:NICE-PRICE ROOOOOCKT P16-EDITION
 URL:https://www.oberkraemer.de/veranstaltungen/3006584/2026/12/26/nice-pr
  ice-rooooockt-p16-edition
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-2855689@amtsfeed.de
+DTSTAMP:20261222T102147Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Die Montagshelden - Gymnastik & Bewegung
+URL:https://www.oberkraemer.de/veranstaltungen/2855689/2026/12/28/die-mon
+ tagshelden-gymnastik-bewegung
 END:VEVENT
 BEGIN:VEVENT
 UID:oberkraemer-event-2972673@amtsfeed.de

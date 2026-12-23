@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T10:22:15.109Z",
+  "updatedAt": "2026-12-23T10:13:54.769Z",
   "items": [
     {
       "id": "lk-osl-event-3005612-20260101",
@@ -11771,6 +11771,15 @@
       "updatedAt": "2026-10-28T09:50:01.013Z"
     },
     {
+      "id": "lk-osl-event-3037640-20270125",
+      "title": "DDR-Kinderbuchklassikern auf der Spur VI",
+      "url": "https://www.osl-online.de/veranstaltungen/3037640/2027/01/25/ddr-kinderbuchklassikern-auf-der-spur-vi",
+      "startDate": "2027-01-25T10:00:00.000Z",
+      "location": "Theater Neue Bühne Senftenberg",
+      "fetchedAt": "2026-12-23T10:13:54.805Z",
+      "updatedAt": "2026-12-23T10:13:54.805Z"
+    },
+    {
       "id": "lk-osl-event-2124462-20270125",
       "title": "Treffpunkt Bürgertheater",
       "url": "https://www.osl-online.de/veranstaltungen/2124462/2027/01/25/treffpunkt-buergertheater",
@@ -11796,6 +11805,15 @@
       "location": "Marktplatz Calau",
       "fetchedAt": "2026-05-31T17:24:18.676Z",
       "updatedAt": "2026-10-28T09:50:01.013Z"
+    },
+    {
+      "id": "lk-osl-event-3037643-20270126",
+      "title": "DDR-Kinderbuchklassikern auf der Spur VI",
+      "url": "https://www.osl-online.de/veranstaltungen/3037643/2027/01/26/ddr-kinderbuchklassikern-auf-der-spur-vi",
+      "startDate": "2027-01-26T10:00:00.000Z",
+      "location": "Theater Neue Bühne Senftenberg",
+      "fetchedAt": "2026-12-23T10:13:54.805Z",
+      "updatedAt": "2026-12-23T10:13:54.805Z"
     },
     {
       "id": "lk-osl-event-2124475-20270126",
@@ -12230,6 +12248,16 @@
       "location": "Lübbenau Blau-Gelb Arena",
       "fetchedAt": "2026-09-11T09:58:58.151Z",
       "updatedAt": "2026-10-28T09:50:01.013Z"
+    },
+    {
+      "id": "lk-osl-event-3037998-20270212",
+      "title": "Schulung zum Thema Abschussplan und Wildursprungsscheine",
+      "url": "https://www.osl-online.de/veranstaltungen/3037998/2027/02/12/schulung-zum-thema-abschussplan-und-wildursprungsscheine",
+      "startDate": "2027-02-12T18:00:00.000Z",
+      "endDate": "2027-02-12T19:00:00.000Z",
+      "location": "Hotel zur Post in Calau",
+      "fetchedAt": "2026-12-23T10:13:54.805Z",
+      "updatedAt": "2026-12-23T10:13:54.805Z"
     },
     {
       "id": "lk-osl-event-2975869-20270213",
@@ -16954,6 +16982,24 @@
       "location": "Haus der Heimatgeschichte",
       "fetchedAt": "2026-12-22T10:22:15.145Z",
       "updatedAt": "2026-12-22T10:22:15.145Z"
+    },
+    {
+      "id": "lk-osl-event-2290342-20271223",
+      "title": "Calauer Wochenmarkt",
+      "url": "https://www.osl-online.de/veranstaltungen/2290342/2027/12/23/calauer-wochenmarkt",
+      "startDate": "2027-12-23T08:00:00.000Z",
+      "location": "Marktplatz Calau",
+      "fetchedAt": "2026-12-23T10:13:54.805Z",
+      "updatedAt": "2026-12-23T10:13:54.805Z"
+    },
+    {
+      "id": "lk-osl-event-2124494-20271223",
+      "title": "Behinderten- und Seniorenberatung",
+      "url": "https://www.osl-online.de/veranstaltungen/2124494/2027/12/23/behinderten-und-seniorenberatung",
+      "startDate": "2027-12-23T10:00:00.000Z",
+      "location": "Mehrgenerationenhaus",
+      "fetchedAt": "2026-12-23T10:13:54.805Z",
+      "updatedAt": "2026-12-23T10:13:54.805Z"
     }
   ]
 }

@@ -904,15 +904,6 @@ URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
  2.856.1&amp\;NavID=3692.15&amp\;sfodddrt=1&amp\;sfort=1&amp\;bn=1
 END:VEVENT
 BEGIN:VEVENT
-UID:kleinmachnow-event-2424@amtsfeed.de
-DTSTAMP:20260920T084719Z
-DTSTART:20261008T100000Z
-SUMMARY:Digitale Sprechstunde
-URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
- Digitale-Sprechstunde.php?object=tx\,3692.4.1&amp\;ModID=11&amp\;FID=3692
- .2424.1&amp\;NavID=3692.15&amp\;sfodddrt=1&amp\;sfort=1&amp\;bn=1
-END:VEVENT
-BEGIN:VEVENT
 UID:kleinmachnow-event-2239@amtsfeed.de
 DTSTAMP:20260920T084719Z
 DTSTART:20261008T150000Z
@@ -2212,5 +2203,24 @@ URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
  Duke-Ellington-South-West-Oldtime-All-Stars-feiern-eine-Jazzlegende.php?o
  bject=tx\,3692.4.1&amp\;ModID=11&amp\;FID=3692.40.1&amp\;NavID=3692.15&am
  p\;sfodddrt=1&amp\;sfort=1&amp\;bn=1
+END:VEVENT
+BEGIN:VEVENT
+UID:kleinmachnow-event-2424@amtsfeed.de
+DTSTAMP:20261223T101506Z
+DTSTART:20270211T110000Z
+SUMMARY:Digitale Sprechstunde
+URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
+ Digitale-Sprechstunde.php?object=tx\,3692.4.1&amp\;ModID=11&amp\;FID=3692
+ .2424.1&amp\;NavID=3692.15&amp\;sfodddrt=1&amp\;sfort=1&amp\;bn=1
+END:VEVENT
+BEGIN:VEVENT
+UID:kleinmachnow-event-2530@amtsfeed.de
+DTSTAMP:20261223T101506Z
+DTSTART:20270212T190000Z
+SUMMARY:Einführungsveranstaltungen für interessierte Eltern
+URL:https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/
+ Einf%C3%BChrungsveranstaltungen-f%C3%BCr-interessierte-Eltern.php?object=
+ tx\,3692.4.1&amp\;ModID=11&amp\;FID=3692.2530.1&amp\;NavID=3692.15&amp\;s
+ fodddrt=1&amp\;sfort=1&amp\;bn=1
 END:VEVENT
 END:VCALENDAR

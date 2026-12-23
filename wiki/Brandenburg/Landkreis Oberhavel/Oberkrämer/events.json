@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T10:21:47.362Z",
+  "updatedAt": "2026-12-23T10:13:18.215Z",
   "items": [
     {
       "id": "oberkraemer-event-2962211",
@@ -1570,14 +1570,6 @@
       "updatedAt": "2026-10-28T09:49:20.506Z"
     },
     {
-      "id": "oberkraemer-event-2855686",
-      "title": "Seniorentanzgruppe \"Spätlese\"",
-      "url": "https://www.oberkraemer.de/veranstaltungen/2855686/2026/12/22/seniorentanzgruppe-spaetlese",
-      "startDate": "2026-12-22T00:00:00.000Z",
-      "fetchedAt": "2026-09-11T11:03:44.376Z",
-      "updatedAt": "2026-12-15T23:16:57.442Z"
-    },
-    {
       "id": "oberkraemer-event-2855781",
       "title": "Skat in Bötzow",
       "url": "https://www.oberkraemer.de/veranstaltungen/2855781/2026/12/22/skat-in-boetzow",
@@ -1664,6 +1656,14 @@
       "startDate": "2026-12-28T00:00:00.000Z",
       "fetchedAt": "2026-09-11T11:03:44.376Z",
       "updatedAt": "2026-12-22T10:21:47.373Z"
+    },
+    {
+      "id": "oberkraemer-event-2855686",
+      "title": "Seniorentanzgruppe \"Spätlese\"",
+      "url": "https://www.oberkraemer.de/veranstaltungen/2855686/2026/12/29/seniorentanzgruppe-spaetlese",
+      "startDate": "2026-12-29T00:00:00.000Z",
+      "fetchedAt": "2026-09-11T11:03:44.376Z",
+      "updatedAt": "2026-12-23T10:13:18.227Z"
     },
     {
       "id": "oberkraemer-event-2972673",
@@ -1834,6 +1834,30 @@
       "updatedAt": "2026-10-28T09:49:20.506Z"
     },
     {
+      "id": "oberkraemer-event-3037291",
+      "title": "Gong-Abend",
+      "url": "https://www.oberkraemer.de/veranstaltungen/3037291/2027/02/17/gong-abend",
+      "startDate": "2027-02-17T00:00:00.000Z",
+      "fetchedAt": "2026-12-23T10:13:18.227Z",
+      "updatedAt": "2026-12-23T10:13:18.227Z"
+    },
+    {
+      "id": "oberkraemer-event-3037296",
+      "title": "Gong-Abend",
+      "url": "https://www.oberkraemer.de/veranstaltungen/3037296/2027/03/03/gong-abend",
+      "startDate": "2027-03-03T00:00:00.000Z",
+      "fetchedAt": "2026-12-23T10:13:18.227Z",
+      "updatedAt": "2026-12-23T10:13:18.227Z"
+    },
+    {
+      "id": "oberkraemer-event-3037850",
+      "title": "Konzert - Gitarren-Duo Schall-Urumov",
+      "url": "https://www.oberkraemer.de/veranstaltungen/3037850/2027/03/05/konzert-gitarren-duo-schall-urumov",
+      "startDate": "2027-03-05T00:00:00.000Z",
+      "fetchedAt": "2026-12-23T10:13:18.227Z",
+      "updatedAt": "2026-12-23T10:13:18.227Z"
+    },
+    {
       "id": "oberkraemer-event-2972665",
       "title": "FRÜHJAHRSPUTZ in OBERKRÄMER",
       "url": "https://www.oberkraemer.de/veranstaltungen/2972665/2027/03/20/fruehjahrsputz-in-oberkraemer",
@@ -1930,6 +1954,14 @@
       "updatedAt": "2026-10-28T09:49:20.506Z"
     },
     {
+      "id": "oberkraemer-event-3037297",
+      "title": "Gong-Abend",
+      "url": "https://www.oberkraemer.de/veranstaltungen/3037297/2027/04/21/gong-abend",
+      "startDate": "2027-04-21T00:00:00.000Z",
+      "fetchedAt": "2026-12-23T10:13:18.227Z",
+      "updatedAt": "2026-12-23T10:13:18.227Z"
+    },
+    {
       "id": "oberkraemer-event-2969852",
       "title": "23. KRÄMERWALDFEST",
       "url": "https://www.oberkraemer.de/veranstaltungen/2969852/2027/04/24/23.-kraemerwaldfest",
@@ -1994,12 +2026,28 @@
       "updatedAt": "2026-10-28T09:49:20.506Z"
     },
     {
+      "id": "oberkraemer-event-3037298",
+      "title": "Gong-Abend",
+      "url": "https://www.oberkraemer.de/veranstaltungen/3037298/2027/05/19/gong-abend",
+      "startDate": "2027-05-19T00:00:00.000Z",
+      "fetchedAt": "2026-12-23T10:13:18.227Z",
+      "updatedAt": "2026-12-23T10:13:18.227Z"
+    },
+    {
       "id": "oberkraemer-event-2962254",
       "title": "Schulinterner Vorlesewettbewerb",
       "url": "https://www.oberkraemer.de/veranstaltungen/2962254/2027/05/26/schulinterner-vorlesewettbewerb",
       "startDate": "2027-05-26T00:00:00.000Z",
       "fetchedAt": "2026-09-22T08:40:22.966Z",
       "updatedAt": "2026-10-28T09:49:20.506Z"
+    },
+    {
+      "id": "oberkraemer-event-3037299",
+      "title": "Gong-Abend",
+      "url": "https://www.oberkraemer.de/veranstaltungen/3037299/2027/06/02/gong-abend",
+      "startDate": "2027-06-02T00:00:00.000Z",
+      "fetchedAt": "2026-12-23T10:13:18.227Z",
+      "updatedAt": "2026-12-23T10:13:18.227Z"
     },
     {
       "id": "oberkraemer-event-2962255",
@@ -2064,6 +2112,14 @@
       "startDate": "2027-06-30T00:00:00.000Z",
       "fetchedAt": "2026-09-22T08:40:22.966Z",
       "updatedAt": "2026-10-28T09:49:20.506Z"
+    },
+    {
+      "id": "oberkraemer-event-3037300",
+      "title": "Gong-Abend",
+      "url": "https://www.oberkraemer.de/veranstaltungen/3037300/2027/06/30/gong-abend",
+      "startDate": "2027-06-30T00:00:00.000Z",
+      "fetchedAt": "2026-12-23T10:13:18.227Z",
+      "updatedAt": "2026-12-23T10:13:18.227Z"
     },
     {
       "id": "oberkraemer-event-3021577",

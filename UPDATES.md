@@ -1,5 +1,71 @@
 # Updates
 
+## 2026-12-23 10:15
+
+Insgesamt **118 neu**, **693 aktualisiert**, **0 entfernt** in 59 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Britz-Chorin-Oderberg | — | +1 | — | — |
+| Amt Brück | +1 | — | — | — |
+| Amt Falkenberg-Höhe | — | — | +1 | — |
+| Amt Friesack | ~2 | — | — | — |
+| Amt Golzow | — | — | +1 | — |
+| Amt Lebus | +1 | ~2 | — | — |
+| Amt Nennhausen | — | +1 | — | — |
+| Amt Niemegk | — | — | — | +1 |
+| Amt Schenkenländchen | — | +2 | — | — |
+| Amt Schlaubetal | +2 | — | +1 | — |
+| Amt Schradenland | — | +5 / ~22 | — | — |
+| Amt Ziesar | — | — | — | ~26 |
+| Bad Belzig | +1 | — | — | — |
+| Bad Freienwalde (Oder) | +1 | — | — | — |
+| Beeskow | +1 | — | — | — |
+| Bernau bei Berlin | +3 | +2 / ~21 | — | — |
+| Brieselang | +1 | — | — | — |
+| Calau | — | ~2 | — | — |
+| Doberlug-Kirchhain | — | ~1 | — | — |
+| Eisenhüttenstadt | — | ~1 | — | — |
+| Falkensee | +1 / ~1 | +1 | — | — |
+| Finsterwalde | +2 | — | — | — |
+| Fürstenberg-Havel | ~1 | — | — | ~2 |
+| Groß Kreutz | — | ~40 | — | — |
+| Großräschen | +1 | +1 | — | — |
+| Grünheide (Mark) | +2 | — | — | — |
+| Hennigsdorf | +1 | — | +1 | — |
+| Herzberg (Elster) | — | +1 / ~1 | — | — |
+| Hohen Neuendorf | +3 | — | +1 | — |
+| Kleinmachnow | — | +1 / ~1 | — | — |
+| Kremmen | +2 | — | — | — |
+| Landkreis Elbe-Elster (LK-Ebene) | +2 | — | — | — |
+| Landkreis Havelland (LK-Ebene) | — | — | +2 | — |
+| Landkreis Oberspreewald-Lausitz (LK-Ebene) | — | +5 | — | — |
+| Lauchhammer | — | ~1 | — | — |
+| Löwenberger Land | +1 | — | — | — |
+| Märkische Heide | +1 | — | — | — |
+| Michendorf | — | ~1 | — | — |
+| Mühlenbecker Land | ~1 | — | — | — |
+| Nuthetal | — | +1 / ~1 | — | — |
+| Oberkrämer | — | +7 / ~1 | — | — |
+| Premnitz | +1 | +6 | — | +3 |
+| Rathenow | +1 | — | — | — |
+| Rietz-Neuendorf | +2 | — | ~2 | — |
+| Schipkau | — | +2 | — | — |
+| Schönefeld | — | ~30 | — | — |
+| Schulzendorf | — | — | +1 | +1 |
+| Schwarzheide | — | — | — | +1 / ~314 |
+| Senftenberg | +1 | +3 | — | — |
+| Storkow (Mark) | +1 | — | — | — |
+| Strausberg | +2 | +18 | — | — |
+| Tauche | +4 | — | — | — |
+| Treuenbrietzen | +1 | — | — | — |
+| Velten | — | ~1 | — | — |
+| Werder (Havel) | — | ~2 | — | — |
+| Werneuchen | — | +2 | — | — |
+| Wiesenburg-Mark | — | +1 / ~6 | — | — |
+| Woltersdorf | — | — | — | +4 / ~204 |
+
 ## 2026-12-22 10:23
 
 Insgesamt **91 neu**, **147 aktualisiert**, **2 entfernt** in 53 Quellen.

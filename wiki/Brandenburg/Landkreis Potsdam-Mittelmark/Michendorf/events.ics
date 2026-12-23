@@ -2084,15 +2084,6 @@ URL:https://www.michendorf.de/veranstaltungen/3009215/2026/12/19/und-es-g
  ibt-ihn-doch
 END:VEVENT
 BEGIN:VEVENT
-UID:michendorf-event-2959538@amtsfeed.de
-DTSTAMP:20261215T231836Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Jugendclub "MICHECK" geöffnet
-URL:https://www.michendorf.de/veranstaltungen/2959538/2026/12/22/jugendcl
- ub-micheck-geoeffnet
-END:VEVENT
-BEGIN:VEVENT
 UID:michendorf-event-2798288@amtsfeed.de
 DTSTAMP:20261209T165652Z
 DTSTART;VALUE=DATE:20261222
@@ -2109,6 +2100,15 @@ DTEND;VALUE=DATE:20261225
 SUMMARY:Benefizkonzert des chorus vicanorum am Heiligen Abend
 URL:https://www.michendorf.de/veranstaltungen/3004541/2026/12/24/benefizk
  onzert-des-chorus-vicanorum-am-heiligen-abend
+END:VEVENT
+BEGIN:VEVENT
+UID:michendorf-event-2959538@amtsfeed.de
+DTSTAMP:20261223T101510Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Jugendclub "MICHECK" geöffnet
+URL:https://www.michendorf.de/veranstaltungen/2959538/2026/12/29/jugendcl
+ ub-micheck-geoeffnet
 END:VEVENT
 BEGIN:VEVENT
 UID:michendorf-event-3001993@amtsfeed.de

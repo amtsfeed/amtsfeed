@@ -1531,15 +1531,6 @@ URL:https://www.wiesenburgmark.de/veranstaltungen/3001851/2026/12/13/weih
  nachtskonzert-quotchor-am-burgwall-quot-goerzke
 END:VEVENT
 BEGIN:VEVENT
-UID:wiesenburg-mark-event-3027168@amtsfeed.de
-DTSTAMP:20261210T182517Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Mantra&Herzenslieder Singen
-URL:https://www.wiesenburgmark.de/veranstaltungen/3027168/2026/12/13/mant
- ra-herzenslieder-singen
-END:VEVENT
-BEGIN:VEVENT
 UID:wiesenburg-mark-event-3018390@amtsfeed.de
 DTSTAMP:20261201T211716Z
 DTSTART;VALUE=DATE:20261214
@@ -1548,15 +1539,6 @@ SUMMARY:Kreativworkshop für Senioren im Rahmen des Projekts „Pflege vo
  r Ort“
 URL:https://www.wiesenburgmark.de/veranstaltungen/3018390/2026/12/14/krea
  tivworkshop-fuer-senioren-im-rahmen-des-projekts-pflege-vor-ort
-END:VEVENT
-BEGIN:VEVENT
-UID:wiesenburg-mark-event-3024556@amtsfeed.de
-DTSTAMP:20261208T143631Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Vokü
-URL:https://www.wiesenburgmark.de/veranstaltungen/3024556/2026/12/17/voku
- e
 END:VEVENT
 BEGIN:VEVENT
 UID:wiesenburg-mark-event-2973376@amtsfeed.de
@@ -1587,39 +1569,12 @@ URL:https://www.wiesenburgmark.de/veranstaltungen/3021954/2026/12/21/weih
 END:VEVENT
 BEGIN:VEVENT
 UID:wiesenburg-mark-event-2424330@amtsfeed.de
-DTSTAMP:20261217T100236Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
+DTSTAMP:20261223T101542Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
 SUMMARY:Offener Jugendraum "WiBu" - begleitet von Franziska Kottwitz
-URL:https://www.wiesenburgmark.de/veranstaltungen/2424330/2026/12/22/offe
+URL:https://www.wiesenburgmark.de/veranstaltungen/2424330/2026/12/23/offe
  ner-jugendraum-wibu-begleitet-von-franziska-kottwitz
-END:VEVENT
-BEGIN:VEVENT
-UID:wiesenburg-mark-event-2384481@amtsfeed.de
-DTSTAMP:20261215T231903Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Krabbelgruppe - für Eltern mit Babys ab 3 Monaten
-URL:https://www.wiesenburgmark.de/veranstaltungen/2384481/2026/12/22/krab
- belgruppe-fuer-eltern-mit-babys-ab-3-monaten
-END:VEVENT
-BEGIN:VEVENT
-UID:wiesenburg-mark-event-2889794@amtsfeed.de
-DTSTAMP:20261215T231903Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Breakdance-Kurs für Kids (7 - 12 J.)
-URL:https://www.wiesenburgmark.de/veranstaltungen/2889794/2026/12/22/brea
- kdance-kurs-fuer-kids-7-12-j
-END:VEVENT
-BEGIN:VEVENT
-UID:wiesenburg-mark-event-2889798@amtsfeed.de
-DTSTAMP:20261215T231903Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Breakdance-Kurs für Jugendliche (ab 13 J.)
-URL:https://www.wiesenburgmark.de/veranstaltungen/2889798/2026/12/22/brea
- kdance-kurs-fuer-jugendliche-ab-13-j
 END:VEVENT
 BEGIN:VEVENT
 UID:wiesenburg-mark-event-2842616@amtsfeed.de
@@ -1705,6 +1660,42 @@ URL:https://www.wiesenburgmark.de/veranstaltungen/2915098/2026/12/28/krea
  eaterpaedagogin-nina-stemberger
 END:VEVENT
 BEGIN:VEVENT
+UID:wiesenburg-mark-event-3038229@amtsfeed.de
+DTSTAMP:20261223T101542Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Welle tanzen
+URL:https://www.wiesenburgmark.de/veranstaltungen/3038229/2026/12/28/well
+ e-tanzen
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-2384481@amtsfeed.de
+DTSTAMP:20261223T101542Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Krabbelgruppe - für Eltern mit Babys ab 3 Monaten
+URL:https://www.wiesenburgmark.de/veranstaltungen/2384481/2026/12/29/krab
+ belgruppe-fuer-eltern-mit-babys-ab-3-monaten
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-2889794@amtsfeed.de
+DTSTAMP:20261223T101542Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Breakdance-Kurs für Kids (7 - 12 J.)
+URL:https://www.wiesenburgmark.de/veranstaltungen/2889794/2026/12/29/brea
+ kdance-kurs-fuer-kids-7-12-j
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-2889798@amtsfeed.de
+DTSTAMP:20261223T101542Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Breakdance-Kurs für Jugendliche (ab 13 J.)
+URL:https://www.wiesenburgmark.de/veranstaltungen/2889798/2026/12/29/brea
+ kdance-kurs-fuer-jugendliche-ab-13-j
+END:VEVENT
+BEGIN:VEVENT
 UID:wiesenburg-mark-event-2907847@amtsfeed.de
 DTSTAMP:20261218T094609Z
 DTSTART;VALUE=DATE:20261231
@@ -1720,6 +1711,24 @@ DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Vokü
 URL:https://www.wiesenburgmark.de/veranstaltungen/3024553/2027/01/07/voku
+ e
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-3027168@amtsfeed.de
+DTSTAMP:20261223T101542Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Mantra&Herzenslieder Singen
+URL:https://www.wiesenburgmark.de/veranstaltungen/3027168/2027/01/10/mant
+ ra-herzenslieder-singen
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-3024556@amtsfeed.de
+DTSTAMP:20261223T101542Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Vokü
+URL:https://www.wiesenburgmark.de/veranstaltungen/3024556/2027/01/21/voku
  e
 END:VEVENT
 BEGIN:VEVENT

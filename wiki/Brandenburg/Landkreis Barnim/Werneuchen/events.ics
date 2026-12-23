@@ -776,4 +776,35 @@ DESCRIPTION:Alle 14 Tage\, am Samstag in den ungeraden Kalenderwochen\, t
  illkommen!
 LOCATION:Am Haussee in Krummensee\, Am Haussee\,
 END:VEVENT
+BEGIN:VEVENT
+UID:werneuchen-event-900001475@amtsfeed.de
+DTSTAMP:20261223T100857Z
+DTSTART:20261223T080000Z
+DTEND:20261223T090000Z
+SUMMARY:Wir laufen gemeinsam – alle sind willkommen!
+URL:https://www.werneuchen-barnim.de/veranstaltungen/veranstaltungen/vera
+ nstaltung/900001475-30690.html
+DESCRIPTION:Gemeinsames Laufen im Amselhain\n\nWir laufen jeden Mittwoch 
+ und Freitag von 9:00–10:00 Uhr gemeinsam.\nTreffpunkt ist der Spielplat
+ z Amselhain.\n\nOb mit oder ohne Stock – alle sind willkommen\, jedes A
+ lter und jedes Fitnesslevel.\nEinfach vorbeikommen und mitmachen!
+LOCATION:Spielplatz Amselhain
+END:VEVENT
+BEGIN:VEVENT
+UID:werneuchen-event-900001584@amtsfeed.de
+DTSTAMP:20261223T100857Z
+DTSTART:20261223T133000Z
+DTEND:20261223T170000Z
+SUMMARY:Blutspende
+URL:https://www.werneuchen-barnim.de/veranstaltungen/veranstaltungen/vera
+ nstaltung/900001584-30690.html
+DESCRIPTION:Blutspende in Werneuchen – Jeder Tropfen zählt!\n\nAuch ku
+ rz vor Weihnachten findet wieder ein Blutspendetermin des Deutschen Roten
+  Kreuzes in Werneuchen statt. Alle gesunden Menschen ab 18 Jahren sind he
+ rzlich zur Blutspende eingeladen.\n\nMittwoch\, 23. Dezember 2026\n14:30 
+ bis 18:00 Uhr\nAdlersaal Werneuchen\nBerliner Allee 18\, 16356 Werneuchen
+ \n\nBitte bringen Sie einen gültigen Personalausweis mit und reservieren
+  Sie vorab einen Termin.\n\nHier geht es zur Terminreservierung.
+LOCATION:Adlersaal\, Berliner Allee 18a\, 16356 Werneuchen
+END:VEVENT
 END:VCALENDAR

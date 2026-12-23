@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T10:47:01.218Z",
+  "updatedAt": "2026-12-23T10:15:06.614Z",
   "items": [
     {
       "id": "kleinmachnow-event-2016",
@@ -726,14 +726,6 @@
       "title": "Maker-Mittwoch | Beebots",
       "url": "https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/Maker-Mittwoch-Beebots.php?object=tx,3692.4.1&amp;ModID=11&amp;FID=3692.856.1&amp;NavID=3692.15&amp;sfodddrt=1&amp;sfort=1&amp;bn=1",
       "startDate": "2026-10-07T16:00:00.000Z",
-      "fetchedAt": "2026-09-20T08:47:19.273Z",
-      "updatedAt": "2026-09-20T08:47:19.273Z"
-    },
-    {
-      "id": "kleinmachnow-event-2424",
-      "title": "Digitale Sprechstunde",
-      "url": "https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/Digitale-Sprechstunde.php?object=tx,3692.4.1&amp;ModID=11&amp;FID=3692.2424.1&amp;NavID=3692.15&amp;sfodddrt=1&amp;sfort=1&amp;bn=1",
-      "startDate": "2026-10-08T10:00:00.000Z",
       "fetchedAt": "2026-09-20T08:47:19.273Z",
       "updatedAt": "2026-09-20T08:47:19.273Z"
     },
@@ -1800,6 +1792,22 @@
       "startDate": "2027-01-29T20:00:00.000Z",
       "fetchedAt": "2026-12-21T10:47:01.216Z",
       "updatedAt": "2026-12-21T10:47:01.216Z"
+    },
+    {
+      "id": "kleinmachnow-event-2424",
+      "title": "Digitale Sprechstunde",
+      "url": "https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/Digitale-Sprechstunde.php?object=tx,3692.4.1&amp;ModID=11&amp;FID=3692.2424.1&amp;NavID=3692.15&amp;sfodddrt=1&amp;sfort=1&amp;bn=1",
+      "startDate": "2027-02-11T11:00:00.000Z",
+      "fetchedAt": "2026-09-20T08:47:19.273Z",
+      "updatedAt": "2026-12-23T10:15:06.612Z"
+    },
+    {
+      "id": "kleinmachnow-event-2530",
+      "title": "Einführungsveranstaltungen für interessierte Eltern",
+      "url": "https://www.kleinmachnow.de/Kultur-Freizeit/Freizeit/Veranstaltungen/Einf%C3%BChrungsveranstaltungen-f%C3%BCr-interessierte-Eltern.php?object=tx,3692.4.1&amp;ModID=11&amp;FID=3692.2530.1&amp;NavID=3692.15&amp;sfodddrt=1&amp;sfort=1&amp;bn=1",
+      "startDate": "2027-02-12T19:00:00.000Z",
+      "fetchedAt": "2026-12-23T10:15:06.612Z",
+      "updatedAt": "2026-12-23T10:15:06.612Z"
     }
   ]
 }

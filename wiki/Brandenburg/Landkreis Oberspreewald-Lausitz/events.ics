@@ -12069,6 +12069,15 @@ URL:https://www.osl-online.de/veranstaltungen/2922158/2027/01/24/jukebox-
 LOCATION:Stadthalle Calau
 END:VEVENT
 BEGIN:VEVENT
+UID:lk-osl-event-3037640-20270125@amtsfeed.de
+DTSTAMP:20261223T101354Z
+DTSTART:20270125T100000Z
+SUMMARY:DDR-Kinderbuchklassikern auf der Spur VI
+URL:https://www.osl-online.de/veranstaltungen/3037640/2027/01/25/ddr-kind
+ erbuchklassikern-auf-der-spur-vi
+LOCATION:Theater Neue Bühne Senftenberg
+END:VEVENT
+BEGIN:VEVENT
 UID:lk-osl-event-2124462-20270125@amtsfeed.de
 DTSTAMP:20261028T095001Z
 DTSTART:20270125T153000Z
@@ -12094,6 +12103,15 @@ SUMMARY:Calauer Wochenmarkt
 URL:https://www.osl-online.de/veranstaltungen/2290342/2027/01/26/calauer-
  wochenmarkt
 LOCATION:Marktplatz Calau
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-3037643-20270126@amtsfeed.de
+DTSTAMP:20261223T101354Z
+DTSTART:20270126T100000Z
+SUMMARY:DDR-Kinderbuchklassikern auf der Spur VI
+URL:https://www.osl-online.de/veranstaltungen/3037643/2027/01/26/ddr-kind
+ erbuchklassikern-auf-der-spur-vi
+LOCATION:Theater Neue Bühne Senftenberg
 END:VEVENT
 BEGIN:VEVENT
 UID:lk-osl-event-2124475-20270126@amtsfeed.de
@@ -12536,6 +12554,16 @@ SUMMARY:Jugend trainiert Hanball U 14 m Regionalfinale incl. Kreisfinale
 URL:https://www.osl-online.de/veranstaltungen/2953779/2027/02/11/jugend-t
  rainiert-hanball-u-14-m-regionalfinale-incl.-kreisfinale
 LOCATION:Lübbenau Blau-Gelb Arena
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-3037998-20270212@amtsfeed.de
+DTSTAMP:20261223T101354Z
+DTSTART:20270212T180000Z
+DTEND:20270212T190000Z
+SUMMARY:Schulung zum Thema Abschussplan und Wildursprungsscheine
+URL:https://www.osl-online.de/veranstaltungen/3037998/2027/02/12/schulung
+ -zum-thema-abschussplan-und-wildursprungsscheine
+LOCATION:Hotel zur Post in Calau
 END:VEVENT
 BEGIN:VEVENT
 UID:lk-osl-event-2975869-20270213@amtsfeed.de
@@ -17348,5 +17376,23 @@ SUMMARY:Calauer Museen öffnen
 URL:https://www.osl-online.de/veranstaltungen/2315266/2027/12/22/calauer-
  museen-oeffnen
 LOCATION:Haus der Heimatgeschichte
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-2290342-20271223@amtsfeed.de
+DTSTAMP:20261223T101354Z
+DTSTART:20271223T080000Z
+SUMMARY:Calauer Wochenmarkt
+URL:https://www.osl-online.de/veranstaltungen/2290342/2027/12/23/calauer-
+ wochenmarkt
+LOCATION:Marktplatz Calau
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-2124494-20271223@amtsfeed.de
+DTSTAMP:20261223T101354Z
+DTSTART:20271223T100000Z
+SUMMARY:Behinderten- und Seniorenberatung
+URL:https://www.osl-online.de/veranstaltungen/2124494/2027/12/23/behinder
+ ten-und-seniorenberatung
+LOCATION:Mehrgenerationenhaus
 END:VEVENT
 END:VCALENDAR

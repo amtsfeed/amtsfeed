@@ -1780,15 +1780,6 @@ URL:https://www.oberkraemer.de/veranstaltungen/2962226/2026/12/21/kinotag
  -in-der-grundschule-boetzow
 END:VEVENT
 BEGIN:VEVENT
-UID:oberkraemer-event-2855686@amtsfeed.de
-DTSTAMP:20261215T231657Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Seniorentanzgruppe "Spätlese"
-URL:https://www.oberkraemer.de/veranstaltungen/2855686/2026/12/22/seniore
- ntanzgruppe-spaetlese
-END:VEVENT
-BEGIN:VEVENT
 UID:oberkraemer-event-2855781@amtsfeed.de
 DTSTAMP:20261125T130450Z
 DTSTART;VALUE=DATE:20261222
@@ -1885,6 +1876,15 @@ DTEND;VALUE=DATE:20261229
 SUMMARY:Die Montagshelden - Gymnastik & Bewegung
 URL:https://www.oberkraemer.de/veranstaltungen/2855689/2026/12/28/die-mon
  tagshelden-gymnastik-bewegung
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-2855686@amtsfeed.de
+DTSTAMP:20261223T101318Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Seniorentanzgruppe "Spätlese"
+URL:https://www.oberkraemer.de/veranstaltungen/2855686/2026/12/29/seniore
+ ntanzgruppe-spaetlese
 END:VEVENT
 BEGIN:VEVENT
 UID:oberkraemer-event-2972673@amtsfeed.de
@@ -2077,6 +2077,33 @@ URL:https://www.oberkraemer.de/veranstaltungen/2962234/2027/02/08/faschin
  g
 END:VEVENT
 BEGIN:VEVENT
+UID:oberkraemer-event-3037291@amtsfeed.de
+DTSTAMP:20261223T101318Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Gong-Abend
+URL:https://www.oberkraemer.de/veranstaltungen/3037291/2027/02/17/gong-ab
+ end
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-3037296@amtsfeed.de
+DTSTAMP:20261223T101318Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Gong-Abend
+URL:https://www.oberkraemer.de/veranstaltungen/3037296/2027/03/03/gong-ab
+ end
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-3037850@amtsfeed.de
+DTSTAMP:20261223T101318Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Konzert - Gitarren-Duo Schall-Urumov
+URL:https://www.oberkraemer.de/veranstaltungen/3037850/2027/03/05/konzert
+ -gitarren-duo-schall-urumov
+END:VEVENT
+BEGIN:VEVENT
 UID:oberkraemer-event-2972665@amtsfeed.de
 DTSTAMP:20261028T094920Z
 DTSTART;VALUE=DATE:20270320
@@ -2184,6 +2211,15 @@ URL:https://www.oberkraemer.de/veranstaltungen/2984138/2027/04/19/schulko
  nferenz
 END:VEVENT
 BEGIN:VEVENT
+UID:oberkraemer-event-3037297@amtsfeed.de
+DTSTAMP:20261223T101318Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Gong-Abend
+URL:https://www.oberkraemer.de/veranstaltungen/3037297/2027/04/21/gong-ab
+ end
+END:VEVENT
+BEGIN:VEVENT
 UID:oberkraemer-event-2969852@amtsfeed.de
 DTSTAMP:20261028T094920Z
 DTSTART;VALUE=DATE:20270424
@@ -2256,6 +2292,15 @@ URL:https://www.oberkraemer.de/veranstaltungen/2962252/2027/05/19/klassen
  fahrt-klasse-3
 END:VEVENT
 BEGIN:VEVENT
+UID:oberkraemer-event-3037298@amtsfeed.de
+DTSTAMP:20261223T101318Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Gong-Abend
+URL:https://www.oberkraemer.de/veranstaltungen/3037298/2027/05/19/gong-ab
+ end
+END:VEVENT
+BEGIN:VEVENT
 UID:oberkraemer-event-2962254@amtsfeed.de
 DTSTAMP:20261028T094920Z
 DTSTART;VALUE=DATE:20270526
@@ -2263,6 +2308,15 @@ DTEND;VALUE=DATE:20270527
 SUMMARY:Schulinterner Vorlesewettbewerb
 URL:https://www.oberkraemer.de/veranstaltungen/2962254/2027/05/26/schulin
  terner-vorlesewettbewerb
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-3037299@amtsfeed.de
+DTSTAMP:20261223T101318Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Gong-Abend
+URL:https://www.oberkraemer.de/veranstaltungen/3037299/2027/06/02/gong-ab
+ end
 END:VEVENT
 BEGIN:VEVENT
 UID:oberkraemer-event-2962255@amtsfeed.de
@@ -2335,6 +2389,15 @@ DTEND;VALUE=DATE:20270701
 SUMMARY:Zeugnisse und Verabschiedung der Sechstklässler
 URL:https://www.oberkraemer.de/veranstaltungen/2962261/2027/06/30/zeugnis
  se-und-verabschiedung-der-sechstklaessler
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-3037300@amtsfeed.de
+DTSTAMP:20261223T101318Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Gong-Abend
+URL:https://www.oberkraemer.de/veranstaltungen/3037300/2027/06/30/gong-ab
+ end
 END:VEVENT
 BEGIN:VEVENT
 UID:oberkraemer-event-3021577@amtsfeed.de

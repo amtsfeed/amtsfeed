@@ -1090,6 +1090,19 @@ DESCRIPTION:Der Klettwitzer 11er lädt ein zum Gemütliches Beisammensein
 LOCATION:Marktplatz Klettwitz
 END:VEVENT
 BEGIN:VEVENT
+UID:schipkau-event-3038310@amtsfeed.de
+DTSTAMP:20261223T101346Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:Business Trackday 2027 &ndash\; Trackday & Networking am DEKRA La
+ usitzring
+URL:https://www.gemeinde-schipkau.de/veranstaltungen/3038310/2027/05/22/b
+ usiness-trackday-2027--trackday-networking-am-dekra-lausitzring
+DESCRIPTION:Freies Fahren mit dem eigenen Auto auf der Grand-Prix-Strecke
+  des DEKRA Lausitzrings – ohne ...
+LOCATION:DEKRA Lausitzring\, Lausitzallee 1\, 01998 Klettwitz
+END:VEVENT
+BEGIN:VEVENT
 UID:schipkau-event-2983063@amtsfeed.de
 DTSTAMP:20261028T094950Z
 DTSTART;VALUE=DATE:20270605
@@ -1100,5 +1113,18 @@ URL:https://www.gemeinde-schipkau.de/veranstaltungen/2983063/2027/06/05/o
 DESCRIPTION:Ausstellung verschiedener Ostfahrzeuge mit Benzingesprächen 
  und Versorgung.
 LOCATION:Klettwitz
+END:VEVENT
+BEGIN:VEVENT
+UID:schipkau-event-3038321@amtsfeed.de
+DTSTAMP:20261223T101346Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:Business Trackday 2027 &ndash\; Trackday & Networking am DEKRA La
+ usitzring
+URL:https://www.gemeinde-schipkau.de/veranstaltungen/3038321/2027/08/14/b
+ usiness-trackday-2027--trackday-networking-am-dekra-lausitzring
+DESCRIPTION:Freies Fahren mit dem eigenen Auto auf der Grand-Prix-Strecke
+  des DEKRA Lausitzrings – ohne ...
+LOCATION:DEKRA Lausitzring\, Lausitzallee 1\, 01998 Klettwitz
 END:VEVENT
 END:VCALENDAR

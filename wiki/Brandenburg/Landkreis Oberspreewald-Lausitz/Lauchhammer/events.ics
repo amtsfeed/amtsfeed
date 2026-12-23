@@ -706,15 +706,6 @@ URL:https://www.lauchhammer.de/veranstaltungen/3029913/2026/12/19/weihnac
  htssingen-an-und-in-der-schlosskirche
 END:VEVENT
 BEGIN:VEVENT
-UID:lauchhammer-event-2124475@amtsfeed.de
-DTSTAMP:20261215T231717Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Chorprobe mit dem Stadtchor Lauchhammer
-URL:https://www.lauchhammer.de/veranstaltungen/2124475/2026/12/22/chorpro
- be-mit-dem-stadtchor-lauchhammer
-END:VEVENT
-BEGIN:VEVENT
 UID:lauchhammer-event-2124494@amtsfeed.de
 DTSTAMP:20261218T094428Z
 DTSTART;VALUE=DATE:20261224
@@ -749,6 +740,15 @@ DTEND;VALUE=DATE:20261229
 SUMMARY:Treffpunkt Bürgertheater
 URL:https://www.lauchhammer.de/veranstaltungen/2124466/2026/12/28/treffpu
  nkt-buergertheater
+END:VEVENT
+BEGIN:VEVENT
+UID:lauchhammer-event-2124475@amtsfeed.de
+DTSTAMP:20261223T101339Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Chorprobe mit dem Stadtchor Lauchhammer
+URL:https://www.lauchhammer.de/veranstaltungen/2124475/2026/12/29/chorpro
+ be-mit-dem-stadtchor-lauchhammer
 END:VEVENT
 BEGIN:VEVENT
 UID:lauchhammer-event-3018400@amtsfeed.de

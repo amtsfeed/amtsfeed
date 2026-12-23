@@ -1933,15 +1933,6 @@ URL:https://www.calau.de/veranstaltungen/2982873/2026/12/20/das-amateurth
  eater-die-calauer-praesentiert-das-tapfere-schneiderlein
 END:VEVENT
 BEGIN:VEVENT
-UID:calau-event-2290342@amtsfeed.de
-DTSTAMP:20261218T094426Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:22.12.2026   Calauer Wochenmarkt
-URL:https://www.calau.de/veranstaltungen/2290342/2026/12/22/calauer-woche
- nmarkt
-END:VEVENT
-BEGIN:VEVENT
 UID:calau-event-3027480@amtsfeed.de
 DTSTAMP:20261218T094426Z
 DTSTART;VALUE=DATE:20261222
@@ -1978,6 +1969,15 @@ URL:https://www.calau.de/veranstaltungen/3014101/2026/12/31/53.-silvester
  lauf-und-20.-winterwanderung-in-werchow
 END:VEVENT
 BEGIN:VEVENT
+UID:calau-event-2290342@amtsfeed.de
+DTSTAMP:20261223T101335Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:05.01.2027   Calauer Wochenmarkt
+URL:https://www.calau.de/veranstaltungen/2290342/2027/01/05/calauer-woche
+ nmarkt
+END:VEVENT
+BEGIN:VEVENT
 UID:calau-event-1906922@amtsfeed.de
 DTSTAMP:20261219T092225Z
 DTSTART;VALUE=DATE:20270105
@@ -1990,10 +1990,10 @@ URL:https://www.calau.de/veranstaltungen/1906922/2027/01/05/grossmarkt-au
 END:VEVENT
 BEGIN:VEVENT
 UID:calau-event-2315266@amtsfeed.de
-DTSTAMP:20261112T112350Z
+DTSTAMP:20261223T101335Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:Calauer Museen öffnen
+SUMMARY:06.01.2027   Calauer Museen öffnen
 URL:https://www.calau.de/veranstaltungen/2315266/2027/01/06/calauer-musee
  n-oeffnen
 END:VEVENT

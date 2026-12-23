@@ -1691,16 +1691,6 @@ URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/17-Sit
  sfreg=1&amp\;sfort=1
 END:VEVENT
 BEGIN:VEVENT
-UID:velten-event-1197@amtsfeed.de
-DTSTAMP:20261201T211535Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-SUMMARY:16. Sitzung des Hauptausschusses
-URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/16-Sit
- zung-des-Hauptausschusses.php?object=tx\,3631.4.1&amp\;ModID=11&amp\;FID=
- 3631.1197.1&amp\;NavID=3631.15&amp\;sfreg=1&amp\;sfort=1
-END:VEVENT
-BEGIN:VEVENT
 UID:velten-event-1270@amtsfeed.de
 DTSTAMP:20261212T182314Z
 DTSTART;VALUE=DATE:20270123
@@ -1771,6 +1761,16 @@ SUMMARY:Winternutzung der Turnhallen: Zwergensport
 URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Winter
  nutzung-der-Turnhallen-Zwergensport.php?object=tx\,3631.4.1&amp\;ModID=11
  &amp\;FID=3631.1280.1&amp\;NavID=3631.15&amp\;sfreg=1&amp\;sfort=1
+END:VEVENT
+BEGIN:VEVENT
+UID:velten-event-1197@amtsfeed.de
+DTSTAMP:20261223T101322Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:16. Sitzung des Hauptausschusses
+URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/16-Sit
+ zung-des-Hauptausschusses.php?object=tx\,3631.4.1&amp\;ModID=11&amp\;FID=
+ 3631.1197.1&amp\;NavID=3631.15&amp\;sfreg=1&amp\;sfort=1
 END:VEVENT
 BEGIN:VEVENT
 UID:velten-event-1043@amtsfeed.de

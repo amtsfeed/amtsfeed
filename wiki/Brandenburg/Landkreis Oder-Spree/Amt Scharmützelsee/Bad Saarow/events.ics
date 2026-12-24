@@ -1813,21 +1813,21 @@ URL:https://www.scharmuetzelsee.de/event/seniorenkino-im-cinema-bad-saaro
  w
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
-DTSTAMP:20261222T102219Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
-URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
- ad-saarow
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-storkower-weihnachtssingen@amtsfeed.de
 DTSTAMP:20261116T113101Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Storkower Weihnachtssingen
 URL:https://www.scharmuetzelsee.de/event/storkower-weihnachtssingen
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
+DTSTAMP:20261224T103147Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
+URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
+ ad-saarow
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-kuechenparty-im-hotel-esplanade@amtsfeed.de
@@ -1856,21 +1856,21 @@ URL:https://www.scharmuetzelsee.de/event/der-weihnachtsmann-kommt-in-den-
  maerchenwald-pieskow
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-weihnachtszauber-im-restaurant-seestern@amtsfeed.de
-DTSTAMP:20261221T104604Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:Weihnachtszauber im Restaurant Seestern
-URL:https://www.scharmuetzelsee.de/event/weihnachtszauber-im-restaurant-s
- eestern
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-festliches-weihnachtsbuffet@amtsfeed.de
 DTSTAMP:20261222T102219Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Festliches Weihnachtsbuffet
 URL:https://www.scharmuetzelsee.de/event/festliches-weihnachtsbuffet
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-weihnachtszauber-im-restaurant-seestern@amtsfeed.de
+DTSTAMP:20261224T103147Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Weihnachtszauber im Restaurant Seestern
+URL:https://www.scharmuetzelsee.de/event/weihnachtszauber-im-restaurant-s
+ eestern
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-sternstunden-in-der-saarowtherme@amtsfeed.de

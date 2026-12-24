@@ -1,5 +1,51 @@
 # Updates
 
+## 2026-12-24 10:33
+
+Insgesamt **52 neu**, **273 aktualisiert**, **0 entfernt** in 39 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Britz-Chorin-Oderberg | — | +1 / ~1 | — | — |
+| Amt Brück | +1 | — | — | — |
+| Amt Lebus | — | ~2 | — | — |
+| Amt Niemegk | +1 | +1 | — | — |
+| Amt Scharmützelsee / Bad Saarow | — | ~2 | — | — |
+| Amt Ziesar | — | — | — | ~26 |
+| Beelitz | — | — | — | +2 |
+| Beeskow | — | +2 | — | — |
+| Bernau bei Berlin | — | +2 / ~10 | — | — |
+| Birkenwerder | +1 | — | — | — |
+| Calau | +1 | — | — | — |
+| Eisenhüttenstadt | — | ~1 | — | — |
+| Erkner | +1 | — | — | — |
+| Falkensee | +1 | — | — | — |
+| Finsterwalde | +1 | — | — | — |
+| Fürstenberg-Havel | — | — | — | ~2 |
+| Großräschen | +1 | — | — | — |
+| Grünheide (Mark) | — | — | — | +1 / ~186 |
+| Heideblick | +1 | — | — | — |
+| Heidesee | +1 | — | — | — |
+| Hohen Neuendorf | +2 | — | — | — |
+| Ketzin Havel | +1 | +1 | — | — |
+| Kleinmachnow | — | +1 | — | — |
+| Landkreis Oberspreewald-Lausitz (LK-Ebene) | +1 | +1 | — | +1 |
+| Mühlenbecker Land | ~1 | — | — | — |
+| Oberkrämer | — | ~1 | — | — |
+| Premnitz | — | +4 | — | — |
+| Rathenow | +1 | — | — | — |
+| Rietz-Neuendorf | — | — | ~1 | — |
+| Schönefeld | +1 | ~30 | — | — |
+| Schulzendorf | — | — | — | +1 |
+| Senftenberg | — | +8 | — | — |
+| Velten | +1 | +2 | — | — |
+| Vetschau Spreewald | +1 | — | — | — |
+| Werder (Havel) | — | +4 / ~1 | — | — |
+| Wiesenburg-Mark | — | ~3 | — | — |
+| Woltersdorf | +1 | — | — | — |
+| Wustermark | +1 | — | — | — |
+
 ## 2026-12-23 10:15
 
 Insgesamt **118 neu**, **693 aktualisiert**, **0 entfernt** in 59 Quellen.

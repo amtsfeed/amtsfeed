@@ -1118,4 +1118,14 @@ URL:https://amt-niemegk.de/events/fair-teilen-kleiderkammer/?occurrence=2
  026-12-30
 LOCATION:Belziger Str. 4\, 14823 Niemegk
 END:VEVENT
+BEGIN:VEVENT
+UID:amt-niemegk-event-2027-01-01-2027-01-01@amtsfeed.de
+DTSTAMP:20261224T103224Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270301
+SUMMARY:Veranstaltungen im Naturpark Hoher Fläming Januar/Februar 2026
+URL:https://amt-niemegk.de/events/veranstaltungen-im-naturpark-hoher-flae
+ ming-september-2026-394-241-210-779/?occurrence=2027-01-01&#038\;time=179
+ 8804800
+END:VEVENT
 END:VCALENDAR

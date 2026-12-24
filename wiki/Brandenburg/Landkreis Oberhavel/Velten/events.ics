@@ -1792,4 +1792,24 @@ URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/21-Sit
  zung-der-Stadtverordnetenversammlung.php?object=tx\,3631.4.1&amp\;ModID=1
  1&amp\;FID=3631.1196.1&amp\;NavID=3631.15&amp\;sfreg=1&amp\;sfort=1
 END:VEVENT
+BEGIN:VEVENT
+UID:velten-event-1281@amtsfeed.de
+DTSTAMP:20261224T103117Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Winternutzung der Turnhallen: Zwergensport
+URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Winter
+ nutzung-der-Turnhallen-Zwergensport.php?object=tx\,3631.4.1&amp\;ModID=11
+ &amp\;FID=3631.1281.1&amp\;NavID=3631.15&amp\;sfreg=1&amp\;sfort=1
+END:VEVENT
+BEGIN:VEVENT
+UID:velten-event-1282@amtsfeed.de
+DTSTAMP:20261224T103117Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Winternutzung der Turnhallen: Zwergensport
+URL:https://velten.de/Verwaltung-Politik/Aktuelles/Veranstaltungen/Winter
+ nutzung-der-Turnhallen-Zwergensport.php?object=tx\,3631.4.1&amp\;ModID=11
+ &amp\;FID=3631.1282.1&amp\;NavID=3631.15&amp\;sfreg=1&amp\;sfort=1
+END:VEVENT
 END:VCALENDAR

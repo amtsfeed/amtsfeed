@@ -7935,8 +7935,8 @@ LOCATION:GaheJuwele
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99240701@amtsfeed.de
-DTSTAMP:20261223T101540Z
-DTSTART:20261223T101540Z
+DTSTAMP:20261224T103302Z
+DTSTART:20261224T103302Z
 SUMMARY:Last-Minute-Weihnachtsshopping - Boutique GaheJuwéle
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99240701
@@ -8132,6 +8132,15 @@ URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
 LOCATION:Restaurant Filterhaus
 END:VEVENT
 BEGIN:VEVENT
+UID:werder-havel-event-99253099@amtsfeed.de
+DTSTAMP:20261224T103302Z
+DTSTART:20270129T190000Z
+SUMMARY:Comedy- und Leseshow Werder
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99253099
+LOCATION:Uferhaus im Uferwerk
+END:VEVENT
+BEGIN:VEVENT
 UID:werder-havel-event-99248125@amtsfeed.de
 DTSTAMP:20261215T231901Z
 DTSTART:20270208T200000Z
@@ -8139,6 +8148,24 @@ SUMMARY:Rosenmontagsball
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99248125
 LOCATION:Festsaal Bismarckhöhe
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-havel-event-99253093@amtsfeed.de
+DTSTAMP:20261224T103302Z
+DTSTART:20270221T170000Z
+SUMMARY:It's a Match! Für immer... oder bis jemand besseres kommt
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99253093
+LOCATION:Theater Comedie Soleil
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-havel-event-99253742@amtsfeed.de
+DTSTAMP:20261224T103302Z
+DTSTART:20270312T190000Z
+SUMMARY:Comedy- und Leseshow Werder
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99253742
+LOCATION:Uferhaus im Uferwerk
 END:VEVENT
 BEGIN:VEVENT
 UID:werder-havel-event-99224123@amtsfeed.de
@@ -8265,5 +8292,14 @@ SUMMARY:XXXV. Töplitzer Insellauf
 URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
  taltungskalender/veranstaltungsinformationen/?eventid=99234777
 LOCATION:Sportplatz der SG Töplitz
+END:VEVENT
+BEGIN:VEVENT
+UID:werder-havel-event-99253744@amtsfeed.de
+DTSTAMP:20261224T103302Z
+DTSTART:20270521T190000Z
+SUMMARY:Comedy- und Leseshow Werder
+URL:https://www.werder-havel.de/freizeit-tourismus/veranstaltungen/verans
+ taltungskalender/veranstaltungsinformationen/?eventid=99253744
+LOCATION:Uferhaus im Uferwerk
 END:VEVENT
 END:VCALENDAR

@@ -1201,19 +1201,6 @@ DESCRIPTION:Führung in der Festung & Altstadt von Küstrin: Die Katte-Tr
 LOCATION:Altstadt & Festung Küstrin
 END:VEVENT
 BEGIN:VEVENT
-UID:2637282@amtsfeed.de
-DTSTAMP:20261127T122958Z
-DTSTART:20271127T113000Z
-DTEND:20271127T130000Z
-SUMMARY:Führung Altstadt & Festung Küstrin: Fontanes Katte-Tragödie
-URL:https://www.amt-golzow.de/veranstaltungen/2637282/2027/11/27/fuehrung
- -altstadt-festung-kuestrin-fontanes-katte-tragoedie
-DESCRIPTION:Führung in der Festung & Altstadt von Küstrin: Die Katte-Tr
- agödie ansprechend und unterhaltsam in Szene gesetzt. Entdecken und erle
- ben Sie den historischen Ort\, wie einst Theodor Fontane. [mehr]
-LOCATION:Altstadt & Festung Küstrin
-END:VEVENT
-BEGIN:VEVENT
 UID:2704723@amtsfeed.de
 DTSTAMP:20261204T042526Z
 DTSTART:20271204T113000Z
@@ -1238,6 +1225,19 @@ DESCRIPTION:Schlachtfeldführung im Oderbruch: Exkursion zu authentischen
   Orten der Schlacht um die Seelower Höhen 1945. Die Durchbruchsschlacht 
  zum Ende des Zweiten Weltkrieges: Von der Festung Küstrin bis Seelow. [m
  ehr]
+LOCATION:Altstadt & Festung Küstrin
+END:VEVENT
+BEGIN:VEVENT
+UID:2637282@amtsfeed.de
+DTSTAMP:20261225T104137Z
+DTSTART:20271225T113000Z
+DTEND:20271225T130000Z
+SUMMARY:Führung Altstadt & Festung Küstrin: Fontanes Katte-Tragödie
+URL:https://www.amt-golzow.de/veranstaltungen/2637282/2027/12/25/fuehrung
+ -altstadt-festung-kuestrin-fontanes-katte-tragoedie
+DESCRIPTION:Führung in der Festung & Altstadt von Küstrin: Die Katte-Tr
+ agödie ansprechend und unterhaltsam in Szene gesetzt. Entdecken und erle
+ ben Sie den historischen Ort\, wie einst Theodor Fontane. [mehr]
 LOCATION:Altstadt & Festung Küstrin
 END:VEVENT
 END:VCALENDAR

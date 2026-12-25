@@ -1,5 +1,36 @@
 # Updates
 
+## 2026-12-25 10:45
+
+Insgesamt **23 neu**, **125 aktualisiert**, **1 entfernt** in 24 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Golzow | — | ~1 | — | — |
+| Amt Lebus | — | ~1 | — | — |
+| Amt Scharmützelsee | — | -1 | — | — |
+| Amt Ziesar | — | — | — | ~26 |
+| Bad Freienwalde (Oder) | +1 | — | — | — |
+| Bernau bei Berlin | — | ~10 | — | — |
+| Eberswalde | — | +2 | — | — |
+| Eisenhüttenstadt | — | ~1 | — | — |
+| Fürstenberg-Havel | — | — | — | ~2 |
+| Groß Kreutz | — | ~40 | — | — |
+| Hennigsdorf | — | +1 | — | — |
+| Herzberg (Elster) | — | ~1 | — | — |
+| Landkreis Elbe-Elster (LK-Ebene) | — | +3 | — | — |
+| Lauchhammer | — | ~1 | — | — |
+| Milower Land | +1 | — | — | — |
+| Oberkrämer | — | ~1 | — | — |
+| Premnitz | — | +2 | — | — |
+| Schönefeld | ~1 | ~30 | — | — |
+| Senftenberg | — | +1 | — | — |
+| Stahnsdorf | +1 | +2 | — | — |
+| Vetschau Spreewald | — | +6 | — | — |
+| Werder (Havel) | +1 | ~2 | — | +2 |
+| Wiesenburg-Mark | — | ~2 | — | — |
+
 ## 2026-12-24 10:33
 
 Insgesamt **52 neu**, **273 aktualisiert**, **0 entfernt** in 39 Quellen.

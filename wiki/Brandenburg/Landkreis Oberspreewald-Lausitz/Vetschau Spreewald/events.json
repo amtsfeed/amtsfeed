@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T10:45:55.809Z",
+  "updatedAt": "2026-12-25T10:43:12.432Z",
   "items": [
     {
       "id": "vetschau-spreewald-event-20260528-1",
@@ -5095,6 +5095,16 @@
       "updatedAt": "2026-12-21T10:45:55.819Z"
     },
     {
+      "id": "vetschau-spreewald-event-20261227-2",
+      "title": "Konzert – Festliche Nordlichter: Skandinavische Weihnachtslieder neu interpretiert",
+      "url": "https://stadt.vetschau.de/startseite/veranstaltungen/",
+      "startDate": "2026-12-27T16:30:00.000Z",
+      "endDate": "2026-12-27T18:00:00.000Z",
+      "location": "Missen",
+      "fetchedAt": "2026-12-25T10:43:12.440Z",
+      "updatedAt": "2026-12-25T10:43:12.440Z"
+    },
+    {
       "id": "vetschau-spreewald-event-20261231-70",
       "title": "Wochenmarkt Vetschau",
       "url": "https://stadt.vetschau.de/startseite/veranstaltungen/",
@@ -5363,6 +5373,16 @@
       "location": "Vetschau/Spreewald",
       "fetchedAt": "2026-12-21T10:45:55.819Z",
       "updatedAt": "2026-12-21T10:45:55.819Z"
+    },
+    {
+      "id": "vetschau-spreewald-event-20261231-3",
+      "title": "Wochenmarkt Vetschau",
+      "url": "https://stadt.vetschau.de/startseite/veranstaltungen/",
+      "startDate": "2026-12-31T08:00:00.000Z",
+      "endDate": "2026-12-31T13:00:00.000Z",
+      "location": "Vetschau/Spreewald",
+      "fetchedAt": "2026-12-25T10:43:12.440Z",
+      "updatedAt": "2026-12-25T10:43:12.440Z"
     },
     {
       "id": "vetschau-spreewald-event-20270107-71",
@@ -5635,6 +5655,16 @@
       "updatedAt": "2026-12-21T10:45:55.819Z"
     },
     {
+      "id": "vetschau-spreewald-event-20270107-4",
+      "title": "Wochenmarkt Vetschau",
+      "url": "https://stadt.vetschau.de/startseite/veranstaltungen/",
+      "startDate": "2027-01-07T08:00:00.000Z",
+      "endDate": "2027-01-07T13:00:00.000Z",
+      "location": "Vetschau/Spreewald",
+      "fetchedAt": "2026-12-25T10:43:12.440Z",
+      "updatedAt": "2026-12-25T10:43:12.440Z"
+    },
+    {
       "id": "vetschau-spreewald-event-20270114-72",
       "title": "Wochenmarkt Vetschau",
       "url": "https://stadt.vetschau.de/startseite/veranstaltungen/",
@@ -5903,6 +5933,16 @@
       "location": "Vetschau/Spreewald",
       "fetchedAt": "2026-12-21T10:45:55.819Z",
       "updatedAt": "2026-12-21T10:45:55.819Z"
+    },
+    {
+      "id": "vetschau-spreewald-event-20270114-5",
+      "title": "Wochenmarkt Vetschau",
+      "url": "https://stadt.vetschau.de/startseite/veranstaltungen/",
+      "startDate": "2027-01-14T08:00:00.000Z",
+      "endDate": "2027-01-14T13:00:00.000Z",
+      "location": "Vetschau/Spreewald",
+      "fetchedAt": "2026-12-25T10:43:12.440Z",
+      "updatedAt": "2026-12-25T10:43:12.440Z"
     },
     {
       "id": "vetschau-spreewald-event-20270121-73",
@@ -6175,6 +6215,16 @@
       "updatedAt": "2026-12-21T10:45:55.819Z"
     },
     {
+      "id": "vetschau-spreewald-event-20270121-6",
+      "title": "Wochenmarkt Vetschau",
+      "url": "https://stadt.vetschau.de/startseite/veranstaltungen/",
+      "startDate": "2027-01-21T08:00:00.000Z",
+      "endDate": "2027-01-21T13:00:00.000Z",
+      "location": "Vetschau/Spreewald",
+      "fetchedAt": "2026-12-25T10:43:12.440Z",
+      "updatedAt": "2026-12-25T10:43:12.440Z"
+    },
+    {
       "id": "vetschau-spreewald-event-20270128-74",
       "title": "Wochenmarkt Vetschau",
       "url": "https://stadt.vetschau.de/startseite/veranstaltungen/",
@@ -6443,6 +6493,16 @@
       "location": "Vetschau/Spreewald",
       "fetchedAt": "2026-12-21T10:45:55.819Z",
       "updatedAt": "2026-12-21T10:45:55.819Z"
+    },
+    {
+      "id": "vetschau-spreewald-event-20270128-7",
+      "title": "Wochenmarkt Vetschau",
+      "url": "https://stadt.vetschau.de/startseite/veranstaltungen/",
+      "startDate": "2027-01-28T08:00:00.000Z",
+      "endDate": "2027-01-28T13:00:00.000Z",
+      "location": "Vetschau/Spreewald",
+      "fetchedAt": "2026-12-25T10:43:12.440Z",
+      "updatedAt": "2026-12-25T10:43:12.440Z"
     }
   ]
 }

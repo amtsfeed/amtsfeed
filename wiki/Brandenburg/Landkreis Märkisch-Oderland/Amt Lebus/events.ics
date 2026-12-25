@@ -1926,17 +1926,6 @@ URL:https://www.amt-lebus.de/veranstaltungen/3027728/2026/12/23/weihnacht
 LOCATION:Podelzig
 END:VEVENT
 BEGIN:VEVENT
-UID:2538590@amtsfeed.de
-DTSTAMP:20261218T094311Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:Tischtennis
-URL:https://www.amt-lebus.de/veranstaltungen/2538590/2026/12/24/tischtenn
- is
-DESCRIPTION:Mehrzweckhalle Podelzig
-LOCATION:Podelzig
-END:VEVENT
-BEGIN:VEVENT
 UID:2464906@amtsfeed.de
 DTSTAMP:20261219T092040Z
 DTSTART;VALUE=DATE:20261225
@@ -2042,6 +2031,17 @@ SUMMARY:Fleischerwagen Fleischerei Höhne
 URL:https://www.amt-lebus.de/veranstaltungen/2464908/2026/12/30/fleischer
  wagen-fleischerei-hoehne
 DESCRIPTION:am Dorfteich Podelzig
+LOCATION:Podelzig
+END:VEVENT
+BEGIN:VEVENT
+UID:2538590@amtsfeed.de
+DTSTAMP:20261225T104138Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Tischtennis
+URL:https://www.amt-lebus.de/veranstaltungen/2538590/2026/12/31/tischtenn
+ is
+DESCRIPTION:Mehrzweckhalle Podelzig
 LOCATION:Podelzig
 END:VEVENT
 BEGIN:VEVENT

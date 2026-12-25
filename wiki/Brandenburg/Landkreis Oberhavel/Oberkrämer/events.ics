@@ -1807,15 +1807,6 @@ URL:https://www.oberkraemer.de/veranstaltungen/2962228/2026/12/23/weihnac
  htsferien
 END:VEVENT
 BEGIN:VEVENT
-UID:oberkraemer-event-2855733@amtsfeed.de
-DTSTAMP:20261218T094415Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:Nordic-Walking in Vehlefanz
-URL:https://www.oberkraemer.de/veranstaltungen/2855733/2026/12/24/nordic-
- walking-in-vehlefanz
-END:VEVENT
-BEGIN:VEVENT
 UID:oberkraemer-event-2825878@amtsfeed.de
 DTSTAMP:20260922T084022Z
 DTSTART;VALUE=DATE:20261224
@@ -1912,6 +1903,15 @@ DTEND;VALUE=DATE:20261231
 SUMMARY:Bewusst leben
 URL:https://www.oberkraemer.de/veranstaltungen/3031901/2026/12/30/bewusst
  -leben
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-2855733@amtsfeed.de
+DTSTAMP:20261225T104245Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Nordic-Walking in Vehlefanz
+URL:https://www.oberkraemer.de/veranstaltungen/2855733/2026/12/31/nordic-
+ walking-in-vehlefanz
 END:VEVENT
 BEGIN:VEVENT
 UID:oberkraemer-event-2825881@amtsfeed.de

@@ -22090,6 +22090,15 @@ URL:https://www.premnitz.de/veranstaltungen/3029101/2027/01/03/neujahrsko
  nzert-mit-thomas-kuebler--premnitzer-musiksonntag-im-kulturhaus
 END:VEVENT
 BEGIN:VEVENT
+UID:premnitz-event-3039050-20270103@amtsfeed.de
+DTSTAMP:20261225T104033Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Schloss Paretz: Pferdegetrappel und Schlittengeläut
+URL:https://www.premnitz.de/veranstaltungen/3039050/2027/01/03/schloss-pa
+ retz-pferdegetrappel-und-schlittengelaeut
+END:VEVENT
+BEGIN:VEVENT
 UID:premnitz-event-3008165-20270104@amtsfeed.de
 DTSTAMP:20261204T042353Z
 DTSTART;VALUE=DATE:20270104
@@ -22884,5 +22893,14 @@ DTEND;VALUE=DATE:20270125
 SUMMARY:&raquo\;Bilderbuch Falkensee&laquo\; - Fotografien und Postkarten
 URL:https://www.premnitz.de/veranstaltungen/3018174/2027/01/24/bilderbuch
  -falkensee-fotografien-und-postkarten
+END:VEVENT
+BEGIN:VEVENT
+UID:premnitz-event-3012913-20270125@amtsfeed.de
+DTSTAMP:20261225T104033Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Pilates im Capuvita - Kraft\, Beweglichkeit und Wohlbefinden
+URL:https://www.premnitz.de/veranstaltungen/3012913/2027/01/25/pilates-im
+ -capuvita-kraft-beweglichkeit-und-wohlbefinden
 END:VEVENT
 END:VCALENDAR

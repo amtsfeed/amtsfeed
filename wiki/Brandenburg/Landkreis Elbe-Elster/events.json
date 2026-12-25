@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T10:41:55.661Z",
+  "updatedAt": "2026-12-25T10:40:18.381Z",
   "items": [
     {
       "id": "lkee-event-4016",
@@ -1062,6 +1062,30 @@
       "startDate": "2026-12-29T00:00:00.000Z",
       "fetchedAt": "2026-12-21T10:41:55.668Z",
       "updatedAt": "2026-12-21T10:41:55.668Z"
+    },
+    {
+      "id": "lkee-event-4695",
+      "title": "Festliche Orgelmusik",
+      "url": "https://www.lkee.de/Soziales-Kultur/Veranstaltungen/Festliche-Orgelmusik-.php?object=tx,2112.2.1&ModID=11&FID=2112.4695.1&NavID=2112.265&kat=2112.71",
+      "startDate": "2026-12-31T00:00:00.000Z",
+      "fetchedAt": "2026-12-25T10:40:18.388Z",
+      "updatedAt": "2026-12-25T10:40:18.388Z"
+    },
+    {
+      "id": "lkee-event-4696",
+      "title": "Neujahrskonzert",
+      "url": "https://www.lkee.de/Soziales-Kultur/Veranstaltungen/Neujahrskonzert.php?object=tx,2112.2.1&ModID=11&FID=2112.4696.1&NavID=2112.265&kat=2112.71",
+      "startDate": "2027-01-01T00:00:00.000Z",
+      "fetchedAt": "2026-12-25T10:40:18.388Z",
+      "updatedAt": "2026-12-25T10:40:18.388Z"
+    },
+    {
+      "id": "lkee-event-4976",
+      "title": "LANOMISA + The Antikaroshi live im Weltspiegel",
+      "url": "https://www.lkee.de/Soziales-Kultur/Veranstaltungen/LANOMISA-The-Antikaroshi-live-im-Weltspiegel.php?object=tx,2112.2.1&ModID=11&FID=2112.4976.1&NavID=2112.265&kat=2112.71",
+      "startDate": "2027-01-16T00:00:00.000Z",
+      "fetchedAt": "2026-12-25T10:40:18.388Z",
+      "updatedAt": "2026-12-25T10:40:18.388Z"
     }
   ]
 }

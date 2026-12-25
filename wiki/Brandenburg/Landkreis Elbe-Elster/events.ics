@@ -1334,4 +1334,34 @@ URL:https://www.lkee.de/Soziales-Kultur/Veranstaltungen/Beobachtungsabend
  -Herzberger-Sternwarte.php?object=tx\,2112.2.1&ModID=11&FID=2112.4963.1&N
  avID=2112.265&kat=2112.71
 END:VEVENT
+BEGIN:VEVENT
+UID:lkee-event-4695@amtsfeed.de
+DTSTAMP:20261225T104018Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Festliche Orgelmusik
+URL:https://www.lkee.de/Soziales-Kultur/Veranstaltungen/Festliche-Orgelmu
+ sik-.php?object=tx\,2112.2.1&ModID=11&FID=2112.4695.1&NavID=2112.265&kat=
+ 2112.71
+END:VEVENT
+BEGIN:VEVENT
+UID:lkee-event-4696@amtsfeed.de
+DTSTAMP:20261225T104018Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Neujahrskonzert
+URL:https://www.lkee.de/Soziales-Kultur/Veranstaltungen/Neujahrskonzert.p
+ hp?object=tx\,2112.2.1&ModID=11&FID=2112.4696.1&NavID=2112.265&kat=2112.7
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:lkee-event-4976@amtsfeed.de
+DTSTAMP:20261225T104018Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:LANOMISA + The Antikaroshi live im Weltspiegel
+URL:https://www.lkee.de/Soziales-Kultur/Veranstaltungen/LANOMISA-The-Anti
+ karoshi-live-im-Weltspiegel.php?object=tx\,2112.2.1&ModID=11&FID=2112.497
+ 6.1&NavID=2112.265&kat=2112.71
+END:VEVENT
 END:VCALENDAR

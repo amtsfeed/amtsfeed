@@ -2,7 +2,7 @@
   {
     "domain": "www.nauen.de",
     "baseUrl": "https://www.nauen.de",
-    "updatedAt": "2026-12-24T10:29:04.726Z",
+    "updatedAt": "2026-12-25T10:40:30.595Z",
     "content": "User-agent: *\r\nDisallow: /cache/\r\nDisallow: /output/\r\nDisallow: /suche.phtml\r\nDisallow: /suchen.phtml\r\nDisallow: /redirect.phtml\r\nDisallow: /showobject.phtml\r\n\r\nSitemap: https://www.nauen.de/sitemap.xml"
   }
 ]

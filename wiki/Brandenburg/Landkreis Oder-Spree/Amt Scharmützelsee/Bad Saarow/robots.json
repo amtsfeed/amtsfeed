@@ -1,14 +1,14 @@
 [
   {
-    "domain": "www.scharmuetzelsee.de",
-    "baseUrl": "https://www.scharmuetzelsee.de",
-    "updatedAt": "2026-12-24T10:31:47.151Z",
-    "content": "User-agent: *\nDisallow: /fileadmin\nDisallow: /uploads\nDisallow: /*tx_form_formframework\nDisallow: */All/*\nDisallow: /*?data-api=calendar\nAllow: /fileadmin/_processed_\nAllow: /uploads/images\nAllow: /fileadmin/Mediendatenbank/\nAllow: /fileadmin/form_definitions/\nAllow: /fileadmin/Mediendatenbank_Vorlagen/\nAllow: /fileadmin/Mediendatenbank_Alt/\nAllow: /fileadmin/form_definitions/\nAllow: /fileadmin/form_definitions_fuerstenwalde/\nAllow: /fileadmin/form_definitions_maerkische_region/\nAllow: /fileadmin/Mediendatenbank_Fuerstenwalde/\nAllow: /fileadmin/Mediendatenbank_Maerkische_Region/\nAllow: /fileadmin/forms_burg_beeskow/\nAllow: /fileadmin/mediendatenbank_burg_beeskow/\nAllow: /fileadmin/mediendatenbank_scharmuetzelsee/\nAllow: /fileadmin/form_definitions_scharmuetzelsee/\n\nSitemap: https://www.scharmuetzelsee.de/sitemap.xml\n"
-  },
-  {
     "domain": "bad-saarow.de",
     "baseUrl": "https://bad-saarow.de",
     "updatedAt": "2026-12-25T10:43:17.891Z",
     "content": ""
+  },
+  {
+    "domain": "www.scharmuetzelsee.de",
+    "baseUrl": "https://www.scharmuetzelsee.de",
+    "updatedAt": "2026-12-26T10:09:40.584Z",
+    "content": "User-agent: *\nDisallow: /fileadmin\nDisallow: /uploads\nDisallow: /*tx_form_formframework\nDisallow: */All/*\nDisallow: /*?data-api=calendar\nAllow: /fileadmin/_processed_\nAllow: /uploads/images\nAllow: /fileadmin/Mediendatenbank/\nAllow: /fileadmin/form_definitions/\nAllow: /fileadmin/Mediendatenbank_Vorlagen/\nAllow: /fileadmin/Mediendatenbank_Alt/\nAllow: /fileadmin/form_definitions/\nAllow: /fileadmin/form_definitions_fuerstenwalde/\nAllow: /fileadmin/form_definitions_maerkische_region/\nAllow: /fileadmin/Mediendatenbank_Fuerstenwalde/\nAllow: /fileadmin/Mediendatenbank_Maerkische_Region/\nAllow: /fileadmin/forms_burg_beeskow/\nAllow: /fileadmin/mediendatenbank_burg_beeskow/\nAllow: /fileadmin/mediendatenbank_scharmuetzelsee/\nAllow: /fileadmin/form_definitions_scharmuetzelsee/\n\nSitemap: https://www.scharmuetzelsee.de/sitemap.xml\n"
   }
 ]

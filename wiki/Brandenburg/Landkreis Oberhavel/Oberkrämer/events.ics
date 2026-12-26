@@ -1825,14 +1825,6 @@ URL:https://www.oberkraemer.de/veranstaltungen/2997507/2026/12/24/weihnac
  htskutsche-an-heiligabend
 END:VEVENT
 BEGIN:VEVENT
-UID:oberkraemer-event-2855745@amtsfeed.de
-DTSTAMP:20261219T092203Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Schach
-URL:https://www.oberkraemer.de/veranstaltungen/2855745/2026/12/25/schach
-END:VEVENT
-BEGIN:VEVENT
 UID:oberkraemer-event-2991606@amtsfeed.de
 DTSTAMP:20261219T092203Z
 DTSTART;VALUE=DATE:20261225
@@ -1930,6 +1922,14 @@ DTEND;VALUE=DATE:20270101
 SUMMARY:Silvester im Forsthaus
 URL:https://www.oberkraemer.de/veranstaltungen/2988870/2026/12/31/silvest
  er-im-forsthaus
+END:VEVENT
+BEGIN:VEVENT
+UID:oberkraemer-event-2855745@amtsfeed.de
+DTSTAMP:20261226T100904Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Schach
+URL:https://www.oberkraemer.de/veranstaltungen/2855745/2027/01/01/schach
 END:VEVENT
 BEGIN:VEVENT
 UID:oberkraemer-event-3031904@amtsfeed.de

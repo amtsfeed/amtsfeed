@@ -706,15 +706,6 @@ URL:https://www.lauchhammer.de/veranstaltungen/3029913/2026/12/19/weihnac
  htssingen-an-und-in-der-schlosskirche
 END:VEVENT
 BEGIN:VEVENT
-UID:lauchhammer-event-2918359@amtsfeed.de
-DTSTAMP:20261128T115734Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Gruppentreffen Selbsthilfegruppe Multiple Sklerose
-URL:https://www.lauchhammer.de/veranstaltungen/2918359/2026/12/25/gruppen
- treffen-selbsthilfegruppe-multiple-sklerose
-END:VEVENT
-BEGIN:VEVENT
 UID:lauchhammer-event-2124462@amtsfeed.de
 DTSTAMP:20261222T102159Z
 DTSTART;VALUE=DATE:20261228
@@ -848,6 +839,15 @@ DTEND;VALUE=DATE:20270126
 SUMMARY:Beratung und Begleitung für von Gewalt betroffene Frauen
 URL:https://www.lauchhammer.de/veranstaltungen/2989081/2027/01/25/beratun
  g-und-begleitung-fuer-von-gewalt-betroffene-frauen
+END:VEVENT
+BEGIN:VEVENT
+UID:lauchhammer-event-2918359@amtsfeed.de
+DTSTAMP:20261226T100921Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Gruppentreffen Selbsthilfegruppe Multiple Sklerose
+URL:https://www.lauchhammer.de/veranstaltungen/2918359/2027/01/29/gruppen
+ treffen-selbsthilfegruppe-multiple-sklerose
 END:VEVENT
 BEGIN:VEVENT
 UID:lauchhammer-event-2989104@amtsfeed.de

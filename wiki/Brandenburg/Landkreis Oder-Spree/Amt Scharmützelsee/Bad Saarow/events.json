@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T10:31:47.550Z",
+  "updatedAt": "2026-12-26T10:09:41.157Z",
   "items": [
     {
       "id": "scharmuetzelsee-unruhestand-kultur-am-nachmittag-bebbo-kuester-mein-leben-ein-kessel-buntes",
@@ -1141,14 +1141,6 @@
       "updatedAt": "2026-11-28T11:57:56.803Z"
     },
     {
-      "id": "scharmuetzelsee-training-der-burgwache-storkow",
-      "title": "Training der Burgwache Storkow",
-      "url": "https://www.scharmuetzelsee.de/event/training-der-burgwache-storkow",
-      "startDate": "2026-11-29T00:00:00.000Z",
-      "fetchedAt": "2026-11-01T10:37:50.801Z",
-      "updatedAt": "2026-11-29T12:05:49.003Z"
-    },
-    {
       "id": "scharmuetzelsee-adventsmarkt-im-forum",
       "title": "Adventsmarkt im Forum",
       "url": "https://www.scharmuetzelsee.de/event/adventsmarkt-im-forum",
@@ -1477,14 +1469,6 @@
       "updatedAt": "2026-12-17T10:00:32.095Z"
     },
     {
-      "id": "scharmuetzelsee-entdecke-bad-saarow-fuehrung-durch-den-kurort-am-sonntag",
-      "title": "Entdecke Bad Saarow - Führung durch den Kurort am Sonntag",
-      "url": "https://www.scharmuetzelsee.de/event/entdecke-bad-saarow-fuehrung-durch-den-kurort-am-sonntag",
-      "startDate": "2026-12-20T00:00:00.000Z",
-      "fetchedAt": "2026-12-11T19:44:31.746Z",
-      "updatedAt": "2026-12-17T10:00:32.095Z"
-    },
-    {
       "id": "scharmuetzelsee-weihnachtskonzert-ronny-heinrich-und-orchester-im-theater-am-see",
       "title": "WEIHNACHTSKONZERT – Ronny Heinrich und Orchester im Theater am See",
       "url": "https://www.scharmuetzelsee.de/event/weihnachtskonzert-ronny-heinrich-und-orchester-im-theater-am-see",
@@ -1581,14 +1565,6 @@
       "updatedAt": "2026-12-22T10:22:19.578Z"
     },
     {
-      "id": "scharmuetzelsee-weihnachtszauber-im-restaurant-seestern",
-      "title": "Weihnachtszauber im Restaurant Seestern",
-      "url": "https://www.scharmuetzelsee.de/event/weihnachtszauber-im-restaurant-seestern",
-      "startDate": "2026-12-25T00:00:00.000Z",
-      "fetchedAt": "2026-12-21T10:46:04.408Z",
-      "updatedAt": "2026-12-24T10:31:47.547Z"
-    },
-    {
       "id": "scharmuetzelsee-sternstunden-in-der-saarowtherme",
       "title": "Sternstunden in der SaarowTherme",
       "url": "https://www.scharmuetzelsee.de/event/sternstunden-in-der-saarowtherme",
@@ -1596,24 +1572,6 @@
       "endDate": "2026-12-26T00:00:00.000Z",
       "fetchedAt": "2026-10-01T10:20:46.149Z",
       "updatedAt": "2026-12-22T10:22:19.578Z"
-    },
-    {
-      "id": "scharmuetzelsee-weihnachtsmarkt-auf-der-seeterrasse-am-hotel-resort-maerkisches-meer",
-      "title": "Weihnachtsmarkt auf der Seeterrasse am HOTEL-RESORT Märkisches Meer",
-      "url": "https://www.scharmuetzelsee.de/event/weihnachtsmarkt-auf-der-seeterrasse-am-hotel-resort-maerkisches-meer",
-      "startDate": "2026-12-25T00:00:00.000Z",
-      "endDate": "2026-12-26T00:00:00.000Z",
-      "fetchedAt": "2026-11-16T11:31:01.430Z",
-      "updatedAt": "2026-11-16T11:31:01.430Z"
-    },
-    {
-      "id": "scharmuetzelsee-weihnachtsfahrt",
-      "title": "Weihnachtsfahrt",
-      "url": "https://www.scharmuetzelsee.de/event/weihnachtsfahrt",
-      "startDate": "2026-12-25T00:00:00.000Z",
-      "endDate": "2026-12-26T00:00:00.000Z",
-      "fetchedAt": "2026-11-16T11:31:01.430Z",
-      "updatedAt": "2026-11-16T11:31:01.430Z"
     },
     {
       "id": "scharmuetzelsee-ortsfuehrung-durch-den-kurort-bad-saarow-am-1-weihnachtsfeiertag",
@@ -1624,22 +1582,45 @@
       "updatedAt": "2026-12-21T10:46:04.408Z"
     },
     {
+      "id": "scharmuetzelsee-weihnachtszauber-im-restaurant-seestern",
+      "title": "Weihnachtszauber im Restaurant Seestern",
+      "url": "https://www.scharmuetzelsee.de/event/weihnachtszauber-im-restaurant-seestern",
+      "startDate": "2026-12-26T00:00:00.000Z",
+      "fetchedAt": "2026-12-21T10:46:04.408Z",
+      "updatedAt": "2026-12-26T10:09:41.154Z"
+    },
+    {
+      "id": "scharmuetzelsee-weihnachtsmarkt-auf-der-seeterrasse-am-hotel-resort-maerkisches-meer",
+      "title": "Weihnachtsmarkt auf der Seeterrasse am HOTEL-RESORT Märkisches Meer",
+      "url": "https://www.scharmuetzelsee.de/event/weihnachtsmarkt-auf-der-seeterrasse-am-hotel-resort-maerkisches-meer",
+      "startDate": "2026-12-26T00:00:00.000Z",
+      "fetchedAt": "2026-11-16T11:31:01.430Z",
+      "updatedAt": "2026-12-26T10:09:41.154Z"
+    },
+    {
+      "id": "scharmuetzelsee-weihnachtsfahrt",
+      "title": "Weihnachtsfahrt",
+      "url": "https://www.scharmuetzelsee.de/event/weihnachtsfahrt",
+      "startDate": "2026-12-26T00:00:00.000Z",
+      "fetchedAt": "2026-11-16T11:31:01.430Z",
+      "updatedAt": "2026-12-26T10:09:41.154Z"
+    },
+    {
       "id": "scharmuetzelsee-weihnachtsspezialitaeten-im-fischhaus-wendisch-rietz",
       "title": "Weihnachtsspezialitäten im Fischhaus Wendisch Rietz",
       "url": "https://www.scharmuetzelsee.de/event/weihnachtsspezialitaeten-im-fischhaus-wendisch-rietz",
-      "startDate": "2026-12-25T00:00:00.000Z",
-      "endDate": "2026-12-26T00:00:00.000Z",
+      "startDate": "2026-12-26T00:00:00.000Z",
       "fetchedAt": "2026-12-21T10:46:04.408Z",
-      "updatedAt": "2026-12-21T10:46:04.408Z"
+      "updatedAt": "2026-12-26T10:09:41.154Z"
     },
     {
       "id": "scharmuetzelsee-weihnachtsbuffet-im-hotel-resort-maerkisches-meer",
       "title": "Weihnachtsbuffet im HOTEL-RESORT Märkisches Meer",
       "url": "https://www.scharmuetzelsee.de/event/weihnachtsbuffet-im-hotel-resort-maerkisches-meer",
-      "startDate": "2026-12-25T00:00:00.000Z",
+      "startDate": "2026-12-26T00:00:00.000Z",
       "endDate": "2026-12-27T00:00:00.000Z",
       "fetchedAt": "2026-12-21T10:46:04.408Z",
-      "updatedAt": "2026-12-21T10:46:04.408Z"
+      "updatedAt": "2026-12-26T10:09:41.154Z"
     },
     {
       "id": "scharmuetzelsee-ortsfuehrung-durch-den-kurort-bad-saarow-am-2-weihnachtsfeiertag",
@@ -1648,6 +1629,22 @@
       "startDate": "2026-12-26T00:00:00.000Z",
       "fetchedAt": "2026-12-21T10:46:04.408Z",
       "updatedAt": "2026-12-21T10:46:04.408Z"
+    },
+    {
+      "id": "scharmuetzelsee-training-der-burgwache-storkow",
+      "title": "Training der Burgwache Storkow",
+      "url": "https://www.scharmuetzelsee.de/event/training-der-burgwache-storkow",
+      "startDate": "2026-12-27T00:00:00.000Z",
+      "fetchedAt": "2026-11-01T10:37:50.801Z",
+      "updatedAt": "2026-12-26T10:09:41.154Z"
+    },
+    {
+      "id": "scharmuetzelsee-entdecke-bad-saarow-fuehrung-durch-den-kurort-am-sonntag",
+      "title": "Entdecke Bad Saarow - Führung durch den Kurort am Sonntag",
+      "url": "https://www.scharmuetzelsee.de/event/entdecke-bad-saarow-fuehrung-durch-den-kurort-am-sonntag",
+      "startDate": "2026-12-27T00:00:00.000Z",
+      "fetchedAt": "2026-12-11T19:44:31.746Z",
+      "updatedAt": "2026-12-26T10:09:41.154Z"
     },
     {
       "id": "scharmuetzelsee-winterfahrt",

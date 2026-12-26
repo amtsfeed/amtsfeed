@@ -1352,14 +1352,6 @@ URL:https://www.scharmuetzelsee.de/event/the-oskar-strock-und-eddie-rosne
  r-orchestra-in-kooperation-mit-der-juedischen-gemeinde-kw
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-training-der-burgwache-storkow@amtsfeed.de
-DTSTAMP:20261129T120549Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Training der Burgwache Storkow
-URL:https://www.scharmuetzelsee.de/event/training-der-burgwache-storkow
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-adventsmarkt-im-forum@amtsfeed.de
 DTSTAMP:20261129T120549Z
 DTSTART;VALUE=DATE:20261129
@@ -1746,16 +1738,6 @@ URL:https://www.scharmuetzelsee.de/event/alpakaspaziergang-zur-adventszei
  t
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-entdecke-bad-saarow-fuehrung-durch-den-kurort-am-sonn
- tag@amtsfeed.de
-DTSTAMP:20261217T100032Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Entdecke Bad Saarow - Führung durch den Kurort am Sonntag
-URL:https://www.scharmuetzelsee.de/event/entdecke-bad-saarow-fuehrung-dur
- ch-den-kurort-am-sonntag
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-weihnachtskonzert-ronny-heinrich-und-orchester-im-the
  ater-am-see@amtsfeed.de
 DTSTAMP:20261209T165548Z
@@ -1864,40 +1846,12 @@ SUMMARY:Festliches Weihnachtsbuffet
 URL:https://www.scharmuetzelsee.de/event/festliches-weihnachtsbuffet
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-weihnachtszauber-im-restaurant-seestern@amtsfeed.de
-DTSTAMP:20261224T103147Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Weihnachtszauber im Restaurant Seestern
-URL:https://www.scharmuetzelsee.de/event/weihnachtszauber-im-restaurant-s
- eestern
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-sternstunden-in-der-saarowtherme@amtsfeed.de
 DTSTAMP:20261222T102219Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261227
 SUMMARY:Sternstunden in der SaarowTherme
 URL:https://www.scharmuetzelsee.de/event/sternstunden-in-der-saarowtherme
-END:VEVENT
-BEGIN:VEVENT
-UID:scharmuetzelsee-weihnachtsmarkt-auf-der-seeterrasse-am-hotel-resort-m
- aerkisches-meer@amtsfeed.de
-DTSTAMP:20261116T113101Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261227
-SUMMARY:Weihnachtsmarkt auf der Seeterrasse am HOTEL-RESORT Märkisches M
- eer
-URL:https://www.scharmuetzelsee.de/event/weihnachtsmarkt-auf-der-seeterra
- sse-am-hotel-resort-maerkisches-meer
-END:VEVENT
-BEGIN:VEVENT
-UID:scharmuetzelsee-weihnachtsfahrt@amtsfeed.de
-DTSTAMP:20261116T113101Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261227
-SUMMARY:Weihnachtsfahrt
-URL:https://www.scharmuetzelsee.de/event/weihnachtsfahrt
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-ortsfuehrung-durch-den-kurort-bad-saarow-am-1-weihnac
@@ -1910,10 +1864,38 @@ URL:https://www.scharmuetzelsee.de/event/ortsfuehrung-durch-den-kurort-ba
  d-saarow-am-1-weihnachtsfeiertag
 END:VEVENT
 BEGIN:VEVENT
+UID:scharmuetzelsee-weihnachtszauber-im-restaurant-seestern@amtsfeed.de
+DTSTAMP:20261226T100941Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Weihnachtszauber im Restaurant Seestern
+URL:https://www.scharmuetzelsee.de/event/weihnachtszauber-im-restaurant-s
+ eestern
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-weihnachtsmarkt-auf-der-seeterrasse-am-hotel-resort-m
+ aerkisches-meer@amtsfeed.de
+DTSTAMP:20261226T100941Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Weihnachtsmarkt auf der Seeterrasse am HOTEL-RESORT Märkisches M
+ eer
+URL:https://www.scharmuetzelsee.de/event/weihnachtsmarkt-auf-der-seeterra
+ sse-am-hotel-resort-maerkisches-meer
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-weihnachtsfahrt@amtsfeed.de
+DTSTAMP:20261226T100941Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Weihnachtsfahrt
+URL:https://www.scharmuetzelsee.de/event/weihnachtsfahrt
+END:VEVENT
+BEGIN:VEVENT
 UID:scharmuetzelsee-weihnachtsspezialitaeten-im-fischhaus-wendisch-rietz@
  amtsfeed.de
-DTSTAMP:20261221T104604Z
-DTSTART;VALUE=DATE:20261225
+DTSTAMP:20261226T100941Z
+DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:Weihnachtsspezialitäten im Fischhaus Wendisch Rietz
 URL:https://www.scharmuetzelsee.de/event/weihnachtsspezialitaeten-im-fisc
@@ -1922,8 +1904,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-weihnachtsbuffet-im-hotel-resort-maerkisches-meer@amt
  sfeed.de
-DTSTAMP:20261221T104604Z
-DTSTART;VALUE=DATE:20261225
+DTSTAMP:20261226T100941Z
+DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261228
 SUMMARY:Weihnachtsbuffet im HOTEL-RESORT Märkisches Meer
 URL:https://www.scharmuetzelsee.de/event/weihnachtsbuffet-im-hotel-resort
@@ -1938,6 +1920,24 @@ DTEND;VALUE=DATE:20261227
 SUMMARY:Ortsführung durch den Kurort Bad Saarow am 2. Weihnachtsfeiertag
 URL:https://www.scharmuetzelsee.de/event/ortsfuehrung-durch-den-kurort-ba
  d-saarow-am-2-weihnachtsfeiertag
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-training-der-burgwache-storkow@amtsfeed.de
+DTSTAMP:20261226T100941Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Training der Burgwache Storkow
+URL:https://www.scharmuetzelsee.de/event/training-der-burgwache-storkow
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-entdecke-bad-saarow-fuehrung-durch-den-kurort-am-sonn
+ tag@amtsfeed.de
+DTSTAMP:20261226T100941Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Entdecke Bad Saarow - Führung durch den Kurort am Sonntag
+URL:https://www.scharmuetzelsee.de/event/entdecke-bad-saarow-fuehrung-dur
+ ch-den-kurort-am-sonntag
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-winterfahrt@amtsfeed.de

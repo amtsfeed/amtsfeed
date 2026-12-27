@@ -908,4 +908,15 @@ URL:https://www.hennigsdorf.de/Stadtleben/Veranstaltungen/Podium-Konzert-
  90.886.1&amp\;NavID=2713.9&amp\;kat%5B0%5D=1%2C2713.5&amp\;startkat=2713.
  5&amp\;max=9&amp\;k_sub=1
 END:VEVENT
+BEGIN:VEVENT
+UID:hennigsdorf-event-839@amtsfeed.de
+DTSTAMP:20261227T102548Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:8. Hennigsdorfer Lachnacht
+URL:https://www.hennigsdorf.de/Stadtleben/Veranstaltungen/8-Hennigsdorfer
+ -Lachnacht.php?object=tx\,3590.4.1&amp\;ModID=11&amp\;FID=3590.839.1&amp\
+ ;NavID=2713.9&amp\;kat%5B0%5D=1%2C2713.5&amp\;startkat=2713.5&amp\;max=9&
+ amp\;k_sub=1
+END:VEVENT
 END:VCALENDAR

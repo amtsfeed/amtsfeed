@@ -1,5 +1,32 @@
 # Updates
 
+## 2026-12-27 10:29
+
+Insgesamt **19 neu**, **120 aktualisiert**, **1 entfernt** in 20 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Lebus | — | ~1 | — | — |
+| Amt Scharmützelsee | — | -1 | — | — |
+| Amt Scharmützelsee / Bad Saarow | — | +1 / ~3 | — | — |
+| Amt Ziesar | — | — | — | ~26 |
+| Beeskow | — | +1 | — | — |
+| Bernau bei Berlin | — | ~7 | — | — |
+| Eisenhüttenstadt | — | ~1 | — | — |
+| Falkensee | — | +1 | — | — |
+| Fürstenberg-Havel | — | — | — | ~2 |
+| Groß Kreutz | — | ~40 | — | — |
+| Hennigsdorf | — | +1 | — | — |
+| Hohen Neuendorf | — | +1 | — | — |
+| Kleinmachnow | +1 | — | — | — |
+| Landkreis Oberspreewald-Lausitz (LK-Ebene) | — | +2 | — | — |
+| Löwenberger Land | — | +1 | — | — |
+| Premnitz | — | +4 | — | — |
+| Schönefeld | ~3 | ~30 | — | — |
+| Senftenberg | — | +6 | — | — |
+| Werder (Havel) | — | ~1 | — | — |
+
 ## 2026-12-26 10:11
 
 Insgesamt **10 neu**, **134 aktualisiert**, **2 entfernt** in 18 Quellen.

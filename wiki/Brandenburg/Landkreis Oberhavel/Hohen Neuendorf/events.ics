@@ -1519,4 +1519,14 @@ SUMMARY:Repair-Café
 URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
  repair-cafe-14
 END:VEVENT
+BEGIN:VEVENT
+UID:hohen-neuendorf-event-offene-sonnabende-des-geschichtskreis@amtsfeed.
+ de
+DTSTAMP:20261227T102553Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Offene Sonnabende des Geschichtskreis
+URL:https://www.hohen-neuendorf.de/de/stadt-leben/veranstaltungskalender/
+ offene-sonnabende-des-geschichtskreis
+END:VEVENT
 END:VCALENDAR

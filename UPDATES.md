@@ -1,5 +1,44 @@
 # Updates
 
+## 2026-12-28 11:44
+
+Insgesamt **51 neu**, **121 aktualisiert**, **1 entfernt** in 32 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Amt Beetzsee | — | +1 | — | — |
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Friesack | ~2 | — | — | — |
+| Amt Scharmützelsee | — | -1 | — | — |
+| Amt Scharmützelsee / Bad Saarow | — | +2 / ~3 | — | — |
+| Amt Ziesar | — | — | — | ~26 |
+| Bad Belzig | — | +1 | — | — |
+| Beeskow | — | +1 | — | — |
+| Bernau bei Berlin | +1 | +1 / ~10 | +1 | — |
+| Brieselang | +2 | — | — | — |
+| Calau | — | +5 | — | — |
+| Eberswalde | +1 | — | — | — |
+| Eisenhüttenstadt | — | ~1 | — | — |
+| Falkensee | — | +1 | — | — |
+| Fürstenberg-Havel | — | — | — | ~2 |
+| Glienicke-Nordbahn | +1 | — | — | — |
+| Groß Kreutz | — | ~40 | — | — |
+| Heideblick | +1 | — | — | — |
+| Hohen Neuendorf | +1 | — | — | — |
+| Ketzin Havel | — | +3 | — | — |
+| Kleinmachnow | — | +1 | — | — |
+| Landkreis Oberspreewald-Lausitz (LK-Ebene) | — | +6 | — | — |
+| Löwenberger Land | — | +1 | — | — |
+| Oberkrämer | — | — | — | ~1 |
+| Oranienburg | — | +1 | — | — |
+| Premnitz | — | +4 | — | — |
+| Schönefeld | — | ~30 | — | — |
+| Schorfheide | — | +2 | — | — |
+| Senftenberg | — | +5 | — | — |
+| Storkow (Mark) | +1 | — | — | — |
+| Verbandsgemeinde Bad Liebenwerda | — | — | — | +2 |
+| Vetschau Spreewald | — | +5 | — | — |
+
 ## 2026-12-27 10:29
 
 Insgesamt **19 neu**, **120 aktualisiert**, **1 entfernt** in 20 Quellen.

@@ -2826,6 +2826,18 @@ URL:https://oranienburg.de/Stadtleben/Kultur-Freizeit/Veranstaltungskalen
  ;NavID=2967.39&amp\;sfreg=1&amp\;bn=1
 END:VEVENT
 BEGIN:VEVENT
+UID:oranienburg-event-8115@amtsfeed.de
+DTSTAMP:20261228T114135Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:DI.Day: Wir gehen aufs Ganze  und helfen bei der Installation von
+  Linux
+URL:https://oranienburg.de/Stadtleben/Kultur-Freizeit/Veranstaltungskalen
+ der/DI-Day-Wir-gehen-aufs-Ganze-und-helfen-bei-der-Installation-von-Linux
+ .php?object=tx\,2967.4&amp\;ModID=11&amp\;FID=2967.8115.1&amp\;NavID=2967
+ .39&amp\;sfreg=1&amp\;bn=1
+END:VEVENT
+BEGIN:VEVENT
 UID:oranienburg-event-8074@amtsfeed.de
 DTSTAMP:20261213T175406Z
 DTSTART;VALUE=DATE:20270117

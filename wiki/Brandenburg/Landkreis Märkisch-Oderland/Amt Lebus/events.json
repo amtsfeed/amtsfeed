@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T10:24:43.208Z",
+  "updatedAt": "2026-12-29T11:06:45.257Z",
   "items": [
     {
       "id": "2846347",
@@ -1631,36 +1631,6 @@
       "updatedAt": "2026-12-11T19:42:49.835Z"
     },
     {
-      "id": "2402834",
-      "title": "Kreativgruppe in Podelzig",
-      "url": "https://www.amt-lebus.de/veranstaltungen/2402834/2026/12/28/kreativgruppe-in-podelzig",
-      "startDate": "2026-12-28T00:00:00.000Z",
-      "location": "Podelzig",
-      "description": "in Gemeindezentrum",
-      "fetchedAt": "2026-05-05T14:58:26.635Z",
-      "updatedAt": "2026-12-22T10:20:45.383Z"
-    },
-    {
-      "id": "2464902",
-      "title": "Tischtennis",
-      "url": "https://www.amt-lebus.de/veranstaltungen/2464902/2026/12/28/tischtennis",
-      "startDate": "2026-12-28T00:00:00.000Z",
-      "location": "Podelzig",
-      "description": "Mehrzweckhalle Podelzig",
-      "fetchedAt": "2026-05-05T14:58:26.635Z",
-      "updatedAt": "2026-12-22T10:20:45.383Z"
-    },
-    {
-      "id": "2464900",
-      "title": "Dart für Jedermann",
-      "url": "https://www.amt-lebus.de/veranstaltungen/2464900/2026/12/28/dart-fuer-jedermann",
-      "startDate": "2026-12-28T00:00:00.000Z",
-      "location": "Podelzig",
-      "description": "Sportlerheim Podelzig",
-      "fetchedAt": "2026-05-05T14:58:26.635Z",
-      "updatedAt": "2026-12-22T10:20:45.383Z"
-    },
-    {
       "id": "2464901",
       "title": "Selbstverteidigung für Frauen",
       "url": "https://www.amt-lebus.de/veranstaltungen/2464901/2026/12/29/selbstverteidigung-fuer-frauen",
@@ -1736,6 +1706,36 @@
       "description": "Bäckerwagen, im Unterdorf, am Neubau, Wuhdener Weg nur am Dorfteich",
       "fetchedAt": "2026-05-05T14:58:26.635Z",
       "updatedAt": "2026-12-27T10:24:43.194Z"
+    },
+    {
+      "id": "2402834",
+      "title": "Kreativgruppe in Podelzig",
+      "url": "https://www.amt-lebus.de/veranstaltungen/2402834/2027/01/04/kreativgruppe-in-podelzig",
+      "startDate": "2027-01-04T00:00:00.000Z",
+      "location": "Podelzig",
+      "description": "in Gemeindezentrum",
+      "fetchedAt": "2026-05-05T14:58:26.635Z",
+      "updatedAt": "2026-12-29T11:06:45.243Z"
+    },
+    {
+      "id": "2464902",
+      "title": "Tischtennis",
+      "url": "https://www.amt-lebus.de/veranstaltungen/2464902/2027/01/04/tischtennis",
+      "startDate": "2027-01-04T00:00:00.000Z",
+      "location": "Podelzig",
+      "description": "Mehrzweckhalle Podelzig",
+      "fetchedAt": "2026-05-05T14:58:26.635Z",
+      "updatedAt": "2026-12-29T11:06:45.243Z"
+    },
+    {
+      "id": "2464900",
+      "title": "Dart für Jedermann",
+      "url": "https://www.amt-lebus.de/veranstaltungen/2464900/2027/01/04/dart-fuer-jedermann",
+      "startDate": "2027-01-04T00:00:00.000Z",
+      "location": "Podelzig",
+      "description": "Sportlerheim Podelzig",
+      "fetchedAt": "2026-05-05T14:58:26.635Z",
+      "updatedAt": "2026-12-29T11:06:45.243Z"
     },
     {
       "id": "2993152",

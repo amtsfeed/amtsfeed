@@ -1,5 +1,42 @@
 # Updates
 
+## 2026-12-29 11:10
+
+Insgesamt **58 neu**, **130 aktualisiert**, **2 entfernt** in 30 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Brück | — | +1 | — | — |
+| Amt Lebus | — | ~3 | — | — |
+| Amt Rhinow | +1 / ~1 | — | — | — |
+| Amt Scharmützelsee | — | -2 | — | — |
+| Amt Scharmützelsee / Bad Saarow | — | +3 / ~1 | — | — |
+| Amt Schenkenländchen | — | +1 | — | — |
+| Amt Ziesar | — | — | — | ~26 |
+| Bernau bei Berlin | +2 | +2 / ~9 | — | — |
+| Brieselang | +2 | — | — | — |
+| Calau | +1 | +10 | — | — |
+| Eberswalde | +1 | — | +1 | — |
+| Eisenhüttenstadt | — | ~1 | — | — |
+| Falkensee | — | +2 | — | — |
+| Fürstenberg-Havel | +1 | — | — | ~2 |
+| Groß Kreutz | — | ~40 | — | — |
+| Grünheide (Mark) | +1 | — | — | — |
+| Herzberg (Elster) | — | ~2 | — | — |
+| Landkreis Oberspreewald-Lausitz (LK-Ebene) | +1 | +12 / ~3 | — | — |
+| Lauchhammer | — | ~2 | — | — |
+| Lübben (Spreewald) | +2 | — | — | — |
+| Oberkrämer | — | — | — | ~1 |
+| Oranienburg | — | +3 | — | — |
+| Premnitz | — | +4 | — | — |
+| Rathenow | — | +1 | — | — |
+| Schönefeld | — | ~30 | — | — |
+| Senftenberg | +1 | +3 | — | — |
+| Werder (Havel) | +1 | — | — | — |
+| Wiesenburg-Mark | — | ~2 | — | ~1 |
+| Wustermark | — | +1 | — | — |
+
 ## 2026-12-28 11:44
 
 Insgesamt **51 neu**, **121 aktualisiert**, **1 entfernt** in 32 Quellen.

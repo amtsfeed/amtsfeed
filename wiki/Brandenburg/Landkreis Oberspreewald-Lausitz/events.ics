@@ -11619,9 +11619,9 @@ LOCATION:Theater Neue Bühne Senftenberg
 END:VEVENT
 BEGIN:VEVENT
 UID:lk-osl-event-3040369-20270108@amtsfeed.de
-DTSTAMP:20261228T114212Z
-DTSTART:20270108T190000Z
-DTEND:20270108T210000Z
+DTSTAMP:20261229T110824Z
+DTSTART:20270108T180000Z
+DTEND:20270108T200000Z
 SUMMARY:SPIELEabend
 URL:https://www.osl-online.de/veranstaltungen/3040369/2027/01/08/spieleab
  end
@@ -12031,6 +12031,15 @@ SUMMARY:SV Seniorenturnier Fußball
 URL:https://www.osl-online.de/veranstaltungen/3031964/2027/01/22/sv-senio
  renturnier-fussball
 LOCATION:Seesporthalle
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-3040645-20270122@amtsfeed.de
+DTSTAMP:20261229T110824Z
+DTSTART:20270122T190000Z
+SUMMARY:Natur des Jahres
+URL:https://www.osl-online.de/veranstaltungen/3040645/2027/01/22/natur-de
+ s-jahres
+LOCATION:Heimatverein Calau e.V.
 END:VEVENT
 BEGIN:VEVENT
 UID:lk-osl-event-2975895-20270122@amtsfeed.de
@@ -12566,6 +12575,15 @@ URL:https://www.osl-online.de/veranstaltungen/2953779/2027/02/11/jugend-t
 LOCATION:Lübbenau Blau-Gelb Arena
 END:VEVENT
 BEGIN:VEVENT
+UID:lk-osl-event-3040469-20270212@amtsfeed.de
+DTSTAMP:20261229T110824Z
+DTSTART:20270212T170000Z
+SUMMARY:Ein Abend voller Humor
+URL:https://www.osl-online.de/veranstaltungen/3040469/2027/02/12/ein-aben
+ d-voller-humor
+LOCATION:Heimatverein Calau e.V.
+END:VEVENT
+BEGIN:VEVENT
 UID:lk-osl-event-3037998-20270212@amtsfeed.de
 DTSTAMP:20261223T101354Z
 DTSTART:20270212T180000Z
@@ -12574,6 +12592,16 @@ SUMMARY:Schulung zum Thema Abschussplan und Wildursprungsscheine
 URL:https://www.osl-online.de/veranstaltungen/3037998/2027/02/12/schulung
  -zum-thema-abschussplan-und-wildursprungsscheine
 LOCATION:Hotel zur Post in Calau
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-3040470-20270212@amtsfeed.de
+DTSTAMP:20261229T110824Z
+DTSTART:20270212T180000Z
+DTEND:20270212T210000Z
+SUMMARY:SPIELEabend
+URL:https://www.osl-online.de/veranstaltungen/3040470/2027/02/12/spieleab
+ end
+LOCATION:Heimatverein Calau e.V.
 END:VEVENT
 BEGIN:VEVENT
 UID:lk-osl-event-3040374-20270212@amtsfeed.de
@@ -13149,9 +13177,9 @@ LOCATION:GutsMuths Großräschen
 END:VEVENT
 BEGIN:VEVENT
 UID:lk-osl-event-3040377-20270312@amtsfeed.de
-DTSTAMP:20261228T114212Z
-DTSTART:20270312T190000Z
-DTEND:20270312T210000Z
+DTSTAMP:20261229T110824Z
+DTSTART:20270312T180000Z
+DTEND:20270312T200000Z
 SUMMARY:SPIELEabend
 URL:https://www.osl-online.de/veranstaltungen/3040377/2027/03/12/spieleab
  end
@@ -13300,6 +13328,16 @@ SUMMARY:Großräschener Frühjahrsputz
 URL:https://www.osl-online.de/veranstaltungen/3019877/2027/03/19/grossrae
  schener-fruehjahrsputz
 LOCATION:im gesamten Stadtgebiet
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-3040756-20270320@amtsfeed.de
+DTSTAMP:20261229T110824Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Springlehrgang
+URL:https://www.osl-online.de/veranstaltungen/3040756/2027/03/20/springle
+ hrgang
+LOCATION:Reitverein Gut Belten e.V.
 END:VEVENT
 BEGIN:VEVENT
 UID:lk-osl-event-2947777-20270322@amtsfeed.de
@@ -13616,9 +13654,9 @@ LOCATION:Mehrgenerationenhaus
 END:VEVENT
 BEGIN:VEVENT
 UID:lk-osl-event-3040381-20270409@amtsfeed.de
-DTSTAMP:20261228T114212Z
-DTSTART:20270409T190000Z
-DTEND:20270409T210000Z
+DTSTAMP:20261229T110824Z
+DTSTART:20270409T180000Z
+DTEND:20270409T200000Z
 SUMMARY:SPIELEabend
 URL:https://www.osl-online.de/veranstaltungen/3040381/2027/04/09/spieleab
  end
@@ -14799,6 +14837,16 @@ URL:https://www.osl-online.de/veranstaltungen/3023091/2027/06/11/kita-bil
 LOCATION:FamilienCampus LAUSITZ
 END:VEVENT
 BEGIN:VEVENT
+UID:lk-osl-event-3040453-20270611@amtsfeed.de
+DTSTAMP:20261229T110824Z
+DTSTART:20270611T190000Z
+DTEND:20270611T210000Z
+SUMMARY:SPIELEabend
+URL:https://www.osl-online.de/veranstaltungen/3040453/2027/06/11/spieleab
+ end
+LOCATION:Heimatverein Calau e.V.
+END:VEVENT
+BEGIN:VEVENT
 UID:lk-osl-event-2124462-20270614@amtsfeed.de
 DTSTAMP:20261028T095001Z
 DTSTART:20270614T153000Z
@@ -15235,6 +15283,16 @@ SUMMARY:Orgelkonzert
 URL:https://www.osl-online.de/veranstaltungen/2975969/2027/07/09/orgelkon
  zert
 LOCATION:Freienhufen
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-3040454-20270709@amtsfeed.de
+DTSTAMP:20261229T110824Z
+DTSTART:20270709T190000Z
+DTEND:20270709T210000Z
+SUMMARY:SPIELEabend
+URL:https://www.osl-online.de/veranstaltungen/3040454/2027/07/09/spieleab
+ end
+LOCATION:Heimatverein Calau e.V.
 END:VEVENT
 BEGIN:VEVENT
 UID:lk-osl-event-2960740-20270710@amtsfeed.de
@@ -15707,6 +15765,16 @@ URL:https://www.osl-online.de/veranstaltungen/2124494/2027/08/12/behinder
 LOCATION:Mehrgenerationenhaus
 END:VEVENT
 BEGIN:VEVENT
+UID:lk-osl-event-3040455-20270813@amtsfeed.de
+DTSTAMP:20261229T110824Z
+DTSTART:20270813T190000Z
+DTEND:20270813T210000Z
+SUMMARY:SPIELEabend
+URL:https://www.osl-online.de/veranstaltungen/3040455/2027/08/13/spieleab
+ end
+LOCATION:Heimatverein Calau e.V.
+END:VEVENT
+BEGIN:VEVENT
 UID:lk-osl-event-2124462-20270816@amtsfeed.de
 DTSTAMP:20261028T095001Z
 DTSTART:20270816T153000Z
@@ -16115,6 +16183,16 @@ URL:https://www.osl-online.de/veranstaltungen/2124494/2027/09/09/behinder
 LOCATION:Mehrgenerationenhaus
 END:VEVENT
 BEGIN:VEVENT
+UID:lk-osl-event-3040456-20270910@amtsfeed.de
+DTSTAMP:20261229T110824Z
+DTSTART:20270910T190000Z
+DTEND:20270910T210000Z
+SUMMARY:SPIELEabend
+URL:https://www.osl-online.de/veranstaltungen/3040456/2027/09/10/spieleab
+ end
+LOCATION:Heimatverein Calau e.V.
+END:VEVENT
+BEGIN:VEVENT
 UID:lk-osl-event-2124462-20270913@amtsfeed.de
 DTSTAMP:20261028T095001Z
 DTSTART:20270913T153000Z
@@ -16520,6 +16598,16 @@ SUMMARY:Senioren Disco
 URL:https://www.osl-online.de/veranstaltungen/3002164/2027/10/07/senioren
  -disco
 LOCATION:KooperationsAnstiftung e.V.
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-3040457-20271008@amtsfeed.de
+DTSTAMP:20261229T110824Z
+DTSTART:20271008T190000Z
+DTEND:20271008T210000Z
+SUMMARY:SPIELEabend
+URL:https://www.osl-online.de/veranstaltungen/3040457/2027/10/08/spieleab
+ end
+LOCATION:Heimatverein Calau e.V.
 END:VEVENT
 BEGIN:VEVENT
 UID:lk-osl-event-2124462-20271011@amtsfeed.de
@@ -16945,6 +17033,16 @@ URL:https://www.osl-online.de/veranstaltungen/2124494/2027/11/11/behinder
 LOCATION:Mehrgenerationenhaus
 END:VEVENT
 BEGIN:VEVENT
+UID:lk-osl-event-3040458-20271112@amtsfeed.de
+DTSTAMP:20261229T110824Z
+DTSTART:20271112T190000Z
+DTEND:20271112T210000Z
+SUMMARY:SPIELEabend
+URL:https://www.osl-online.de/veranstaltungen/3040458/2027/11/12/spieleab
+ end
+LOCATION:Heimatverein Calau e.V.
+END:VEVENT
+BEGIN:VEVENT
 UID:lk-osl-event-2124462-20271115@amtsfeed.de
 DTSTAMP:20261115T110339Z
 DTSTART:20271115T153000Z
@@ -17277,6 +17375,16 @@ URL:https://www.osl-online.de/veranstaltungen/2124494/2027/12/09/behinder
 LOCATION:Mehrgenerationenhaus
 END:VEVENT
 BEGIN:VEVENT
+UID:lk-osl-event-3040459-20271210@amtsfeed.de
+DTSTAMP:20261229T110824Z
+DTSTART:20271210T190000Z
+DTEND:20271210T210000Z
+SUMMARY:SPIELEabend
+URL:https://www.osl-online.de/veranstaltungen/3040459/2027/12/10/spieleab
+ end
+LOCATION:Heimatverein Calau e.V.
+END:VEVENT
+BEGIN:VEVENT
 UID:lk-osl-event-2124462-20271213@amtsfeed.de
 DTSTAMP:20261213T175433Z
 DTSTART:20271213T153000Z
@@ -17480,5 +17588,15 @@ SUMMARY:Calauer Wochenmarkt
 URL:https://www.osl-online.de/veranstaltungen/2290342/2027/12/28/calauer-
  wochenmarkt
 LOCATION:Marktplatz Calau
+END:VEVENT
+BEGIN:VEVENT
+UID:lk-osl-event-2315266-20271229@amtsfeed.de
+DTSTAMP:20261229T110824Z
+DTSTART:20271229T100000Z
+DTEND:20271229T120000Z
+SUMMARY:Calauer Museen öffnen
+URL:https://www.osl-online.de/veranstaltungen/2315266/2027/12/29/calauer-
+ museen-oeffnen
+LOCATION:Haus der Heimatgeschichte
 END:VEVENT
 END:VCALENDAR

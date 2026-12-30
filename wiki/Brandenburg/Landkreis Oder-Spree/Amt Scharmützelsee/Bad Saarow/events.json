@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:08:29.211Z",
+  "updatedAt": "2026-12-30T10:55:12.168Z",
   "items": [
     {
       "id": "scharmuetzelsee-unruhestand-kultur-am-nachmittag-bebbo-kuester-mein-leben-ein-kessel-buntes",
@@ -1517,14 +1517,6 @@
       "updatedAt": "2026-12-21T10:46:04.408Z"
     },
     {
-      "id": "scharmuetzelsee-offener-meditationsabend",
-      "title": "Offener Meditationsabend",
-      "url": "https://www.scharmuetzelsee.de/event/offener-meditationsabend",
-      "startDate": "2026-12-24T00:00:00.000Z",
-      "fetchedAt": "2026-09-17T08:52:30.326Z",
-      "updatedAt": "2026-12-21T10:46:04.408Z"
-    },
-    {
       "id": "scharmuetzelsee-der-weihnachtsmann-kommt-in-den-maerchenwald-pieskow",
       "title": "Der Weihnachtsmann kommt in den Märchenwald Pieskow",
       "url": "https://www.scharmuetzelsee.de/event/der-weihnachtsmann-kommt-in-den-maerchenwald-pieskow",
@@ -1630,14 +1622,6 @@
       "updatedAt": "2026-12-27T10:27:05.013Z"
     },
     {
-      "id": "scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow",
-      "title": "Glühweinsegeln mit Skipper ab Bad Saarow",
-      "url": "https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-bad-saarow",
-      "startDate": "2026-12-28T00:00:00.000Z",
-      "fetchedAt": "2026-11-01T10:37:50.801Z",
-      "updatedAt": "2026-12-28T11:42:19.901Z"
-    },
-    {
       "id": "scharmuetzelsee-daniel-hilpert-band-im-theater-am-see",
       "title": "Daniel Hilpert & Band im Theater am See",
       "url": "https://www.scharmuetzelsee.de/event/daniel-hilpert-band-im-theater-am-see",
@@ -1646,13 +1630,20 @@
       "updatedAt": "2026-11-24T13:54:06.151Z"
     },
     {
+      "id": "scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow",
+      "title": "Glühweinsegeln mit Skipper ab Bad Saarow",
+      "url": "https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-bad-saarow",
+      "startDate": "2026-12-30T00:00:00.000Z",
+      "fetchedAt": "2026-11-01T10:37:50.801Z",
+      "updatedAt": "2026-12-30T10:55:12.165Z"
+    },
+    {
       "id": "scharmuetzelsee-winterfahrt",
       "title": "Winterfahrt",
       "url": "https://www.scharmuetzelsee.de/event/winterfahrt",
-      "startDate": "2026-12-29T00:00:00.000Z",
-      "endDate": "2026-12-30T00:00:00.000Z",
+      "startDate": "2026-12-30T00:00:00.000Z",
       "fetchedAt": "2026-11-24T13:54:06.151Z",
-      "updatedAt": "2026-12-29T11:08:29.209Z"
+      "updatedAt": "2026-12-30T10:55:12.165Z"
     },
     {
       "id": "scharmuetzelsee-konzertabend-mit-den-tulenz-bruedern",
@@ -1669,6 +1660,14 @@
       "startDate": "2026-12-30T00:00:00.000Z",
       "fetchedAt": "2026-09-19T08:14:15.333Z",
       "updatedAt": "2026-12-27T10:27:05.013Z"
+    },
+    {
+      "id": "scharmuetzelsee-offener-meditationsabend",
+      "title": "Offener Meditationsabend",
+      "url": "https://www.scharmuetzelsee.de/event/offener-meditationsabend",
+      "startDate": "2026-12-31T00:00:00.000Z",
+      "fetchedAt": "2026-09-17T08:52:30.326Z",
+      "updatedAt": "2026-12-30T10:55:12.165Z"
     },
     {
       "id": "scharmuetzelsee-ortsfuehrung-durch-den-kurort-bad-saarow-an-silvester",
@@ -1711,6 +1710,14 @@
       "endDate": "2027-01-01T00:00:00.000Z",
       "fetchedAt": "2026-12-29T11:08:29.209Z",
       "updatedAt": "2026-12-29T11:08:29.209Z"
+    },
+    {
+      "id": "scharmuetzelsee-silvester-dinner-menue-im-kin-fusion-kitchen",
+      "title": "Silvester Dinner-Menü im KIN FUSION KITCHEN",
+      "url": "https://www.scharmuetzelsee.de/event/silvester-dinner-menue-im-kin-fusion-kitchen",
+      "startDate": "2026-12-31T00:00:00.000Z",
+      "fetchedAt": "2026-12-30T10:55:12.165Z",
+      "updatedAt": "2026-12-30T10:55:12.165Z"
     },
     {
       "id": "scharmuetzelsee-ortsfuehrung-durch-den-kurort-bad-saarow-an-neujahr",

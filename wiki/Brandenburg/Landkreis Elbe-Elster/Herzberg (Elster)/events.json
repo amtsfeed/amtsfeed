@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:05:14.731Z",
+  "updatedAt": "2026-12-30T10:51:06.513Z",
   "items": [
     {
       "id": "2849506",
@@ -794,14 +794,6 @@
       "updatedAt": "2026-12-09T16:51:44.193Z"
     },
     {
-      "id": "2331049",
-      "title": "Wochenmarkt",
-      "url": "https://www.herzberg-elster.de/veranstaltungen/2331049/2027/12/23/wochenmarkt",
-      "startDate": "2027-12-23T06:00:00.000Z",
-      "fetchedAt": "2026-05-08T18:34:29.680Z",
-      "updatedAt": "2026-12-23T10:09:57.352Z"
-    },
-    {
       "id": "2331050",
       "title": "Wochenmarkt",
       "url": "https://www.herzberg-elster.de/veranstaltungen/2331050/2027/12/25/wochenmarkt",
@@ -824,6 +816,14 @@
       "startDate": "2027-12-29T16:00:00.000Z",
       "fetchedAt": "2026-05-08T18:34:29.680Z",
       "updatedAt": "2026-12-29T11:05:14.720Z"
+    },
+    {
+      "id": "2331049",
+      "title": "Wochenmarkt",
+      "url": "https://www.herzberg-elster.de/veranstaltungen/2331049/2027/12/30/wochenmarkt",
+      "startDate": "2027-12-30T06:00:00.000Z",
+      "fetchedAt": "2026-05-08T18:34:29.680Z",
+      "updatedAt": "2026-12-30T10:51:06.502Z"
     }
   ]
 }

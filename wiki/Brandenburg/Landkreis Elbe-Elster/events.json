@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:06:37.076Z",
+  "updatedAt": "2026-12-30T10:51:16.603Z",
   "items": [
     {
       "id": "lkee-event-4016",
@@ -1095,6 +1095,22 @@
       "endDate": "2027-05-02T00:00:00.000Z",
       "fetchedAt": "2026-12-26T10:06:37.085Z",
       "updatedAt": "2026-12-26T10:06:37.085Z"
+    },
+    {
+      "id": "lkee-event-4968",
+      "title": "Vortrag: Tell me Moor",
+      "url": "https://www.lkee.de/Soziales-Kultur/Veranstaltungen/Vortrag-Tell-me-Moor.php?object=tx,2112.2.1&ModID=11&FID=2112.4968.1&NavID=2112.265&kat=2112.71",
+      "startDate": "2027-03-11T00:00:00.000Z",
+      "fetchedAt": "2026-12-30T10:51:16.612Z",
+      "updatedAt": "2026-12-30T10:51:16.612Z"
+    },
+    {
+      "id": "lkee-event-4969",
+      "title": "Familientag: Wiesenzauber",
+      "url": "https://www.lkee.de/Soziales-Kultur/Veranstaltungen/Familientag-Wiesenzauber.php?object=tx,2112.2.1&ModID=11&FID=2112.4969.1&NavID=2112.265&kat=2112.71",
+      "startDate": "2027-04-01T00:00:00.000Z",
+      "fetchedAt": "2026-12-30T10:51:16.612Z",
+      "updatedAt": "2026-12-30T10:51:16.612Z"
     }
   ]
 }

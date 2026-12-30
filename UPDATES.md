@@ -1,5 +1,47 @@
 # Updates
 
+## 2026-12-30 10:57
+
+Insgesamt **43 neu**, **125 aktualisiert**, **4 entfernt** in 35 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Ahrensfelde | +2 / -2 | — | — | — |
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Lebus | — | ~2 | — | — |
+| Amt Scharmützelsee | — | -1 | — | — |
+| Amt Scharmützelsee / Bad Saarow | — | +1 / ~3 | — | — |
+| Amt Schenkenländchen | — | +2 | — | — |
+| Amt Ziesar | — | — | — | ~26 |
+| Bernau bei Berlin | +1 | ~6 | — | — |
+| Brieselang | +2 | — | — | — |
+| Calau | +1 | — | — | — |
+| Eisenhüttenstadt | — | ~1 | — | — |
+| Falkensee | +3 | — | — | — |
+| Fürstenberg-Havel | — | — | — | ~2 |
+| Groß Kreutz | — | ~40 | — | — |
+| Grünheide (Mark) | +1 | — | — | — |
+| Heideblick | +1 | — | — | — |
+| Herzberg (Elster) | — | ~1 | — | — |
+| Hohen Neuendorf | +1 | — | — | — |
+| Kremmen | +2 | — | — | — |
+| Landkreis Elbe-Elster (LK-Ebene) | — | +2 | — | — |
+| Landkreis Oberspreewald-Lausitz (LK-Ebene) | — | +2 | — | — |
+| Lauchhammer | — | ~1 | — | — |
+| Lübben (Spreewald) | +1 | — | — | — |
+| Luckau | +2 | — | — | — |
+| Michendorf | — | ~1 | — | — |
+| Neuenhagen bei Berlin | +1 / -1 | — | — | — |
+| Nuthetal | — | ~1 | — | — |
+| Premnitz | +1 | +10 | — | — |
+| Schönefeld | — | ~30 | — | — |
+| Schwielowsee | +1 | — | — | — |
+| Senftenberg | — | +4 | — | — |
+| Storkow (Mark) | +1 | — | — | — |
+| Werder (Havel) | — | ~3 | — | — |
+| Werneuchen | — | +1 | — | — |
+| Wiesenburg-Mark | — | ~2 | — | — |
+
 ## 2026-12-29 11:10
 
 Insgesamt **58 neu**, **130 aktualisiert**, **2 entfernt** in 30 Quellen.

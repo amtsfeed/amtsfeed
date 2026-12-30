@@ -604,15 +604,6 @@ URL:https://www.nuthetal.de/veranstaltungen/3023468/2026/12/13/offene-hoe
  fe-zum-3.-advent
 END:VEVENT
 BEGIN:VEVENT
-UID:nuthetal-event-2718105@amtsfeed.de
-DTSTAMP:20261223T101512Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Unterstütztes Einkaufen - Nahkauf Saarmund
-URL:https://www.nuthetal.de/veranstaltungen/2718105/2026/12/29/unterstuet
- ztes-einkaufen-nahkauf-saarmund
-END:VEVENT
-BEGIN:VEVENT
 UID:nuthetal-event-3002608@amtsfeed.de
 DTSTAMP:20261111T111008Z
 DTSTART;VALUE=DATE:20270101
@@ -620,6 +611,15 @@ DTEND;VALUE=DATE:20270102
 SUMMARY:Neujahrslauf / Neujahrswanderung
 URL:https://www.nuthetal.de/veranstaltungen/3002608/2027/01/01/neujahrsla
  uf-neujahrswanderung
+END:VEVENT
+BEGIN:VEVENT
+UID:nuthetal-event-2718105@amtsfeed.de
+DTSTAMP:20261230T105621Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Unterstütztes Einkaufen - Nahkauf Saarmund
+URL:https://www.nuthetal.de/veranstaltungen/2718105/2027/01/05/unterstuet
+ ztes-einkaufen-nahkauf-saarmund
 END:VEVENT
 BEGIN:VEVENT
 UID:nuthetal-event-3035462@amtsfeed.de

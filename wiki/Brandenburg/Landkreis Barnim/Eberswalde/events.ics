@@ -1840,13 +1840,6 @@ URL:https://www.eberswalde.de/termine/lebendiger-adventskalender-vorm-kie
  zeck-gedichte-und-geschichten
 END:VEVENT
 BEGIN:VEVENT
-UID:seniorenbeirat@amtsfeed.de
-DTSTAMP:20261129T115948Z
-DTSTART:20261130T100000Z
-SUMMARY:Seniorenbeirat
-URL:https://www.eberswalde.de/termine/seniorenbeirat
-END:VEVENT
-BEGIN:VEVENT
 UID:eberswalder-weihnachtsmarkt-2026-4@amtsfeed.de
 DTSTAMP:20261129T115948Z
 DTSTART:20261130T120000Z
@@ -2272,5 +2265,12 @@ DTSTART:20270120T180000Z
 SUMMARY:KOPFKINO  mit "SPAZIERGANG NACH SYRAKUS"
 URL:https://www.eberswalde.de/termine/kopfkino-mit-spaziergang-nach-syrak
  us-2
+END:VEVENT
+BEGIN:VEVENT
+UID:seniorenbeirat@amtsfeed.de
+DTSTAMP:20261231T110045Z
+DTSTART:20270125T100000Z
+SUMMARY:Seniorenbeirat
+URL:https://www.eberswalde.de/termine/seniorenbeirat
 END:VEVENT
 END:VCALENDAR

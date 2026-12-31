@@ -1,5 +1,36 @@
 # Updates
 
+## 2026-12-31 11:07
+
+Insgesamt **35 neu**, **128 aktualisiert**, **2 entfernt** in 24 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Ahrensfelde | +1 / -1 | — | — | — |
+| Amt Beetzsee | — | ~1 | — | — |
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Lebus | — | ~2 | — | — |
+| Amt Scharmützelsee | — | -1 | — | — |
+| Amt Scharmützelsee / Bad Saarow | — | +3 / ~1 | — | — |
+| Amt Ziesar | — | — | — | ~26 |
+| Bernau bei Berlin | — | +2 / ~9 | — | — |
+| Calau | — | ~1 | — | — |
+| Eberswalde | — | ~1 | — | +1 |
+| Eisenhüttenstadt | — | ~1 | — | — |
+| Fürstenberg-Havel | — | — | — | ~2 |
+| Groß Kreutz | — | ~40 | — | — |
+| Ketzin Havel | — | +1 | — | — |
+| Landkreis Elbe-Elster (LK-Ebene) | — | +1 | — | — |
+| Landkreis Oberspreewald-Lausitz (LK-Ebene) | +1 | +2 | — | — |
+| Lauchhammer | +2 | — | — | — |
+| Premnitz | — | +13 | — | — |
+| Röderland | — | +1 | — | — |
+| Schönefeld | ~3 | ~30 | — | — |
+| Senftenberg | — | +5 | — | +1 |
+| Velten | — | +1 | — | — |
+| Werder (Havel) | — | ~3 | — | — |
+| Wiesenburg-Mark | — | ~2 | — | — |
+
 ## 2026-12-30 10:57
 
 Insgesamt **43 neu**, **125 aktualisiert**, **4 entfernt** in 35 Quellen.

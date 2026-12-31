@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:55:12.168Z",
+  "updatedAt": "2026-12-31T11:06:03.628Z",
   "items": [
     {
       "id": "scharmuetzelsee-unruhestand-kultur-am-nachmittag-bebbo-kuester-mein-leben-ein-kessel-buntes",
@@ -1630,14 +1630,6 @@
       "updatedAt": "2026-11-24T13:54:06.151Z"
     },
     {
-      "id": "scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow",
-      "title": "Glühweinsegeln mit Skipper ab Bad Saarow",
-      "url": "https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-bad-saarow",
-      "startDate": "2026-12-30T00:00:00.000Z",
-      "fetchedAt": "2026-11-01T10:37:50.801Z",
-      "updatedAt": "2026-12-30T10:55:12.165Z"
-    },
-    {
       "id": "scharmuetzelsee-winterfahrt",
       "title": "Winterfahrt",
       "url": "https://www.scharmuetzelsee.de/event/winterfahrt",
@@ -1660,6 +1652,14 @@
       "startDate": "2026-12-30T00:00:00.000Z",
       "fetchedAt": "2026-09-19T08:14:15.333Z",
       "updatedAt": "2026-12-27T10:27:05.013Z"
+    },
+    {
+      "id": "scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow",
+      "title": "Glühweinsegeln mit Skipper ab Bad Saarow",
+      "url": "https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-bad-saarow",
+      "startDate": "2026-12-31T00:00:00.000Z",
+      "fetchedAt": "2026-11-01T10:37:50.801Z",
+      "updatedAt": "2026-12-31T11:06:03.626Z"
     },
     {
       "id": "scharmuetzelsee-offener-meditationsabend",
@@ -1720,12 +1720,37 @@
       "updatedAt": "2026-12-30T10:55:12.165Z"
     },
     {
+      "id": "scharmuetzelsee-satamas-sauna-silvesterabend-2026",
+      "title": "SATAMAs Sauna-Silvesterabend 2026",
+      "url": "https://www.scharmuetzelsee.de/event/satamas-sauna-silvesterabend-2026",
+      "startDate": "2026-12-31T00:00:00.000Z",
+      "endDate": "2027-01-01T00:00:00.000Z",
+      "fetchedAt": "2026-12-31T11:06:03.626Z",
+      "updatedAt": "2026-12-31T11:06:03.626Z"
+    },
+    {
       "id": "scharmuetzelsee-ortsfuehrung-durch-den-kurort-bad-saarow-an-neujahr",
       "title": "Ortsführung durch den Kurort Bad Saarow an Neujahr",
       "url": "https://www.scharmuetzelsee.de/event/ortsfuehrung-durch-den-kurort-bad-saarow-an-neujahr",
       "startDate": "2027-01-01T00:00:00.000Z",
       "fetchedAt": "2026-12-09T16:55:48.996Z",
       "updatedAt": "2026-12-09T16:55:48.996Z"
+    },
+    {
+      "id": "scharmuetzelsee-theos-neujahrs-braten",
+      "title": "THEO´s Neujahrs-Braten",
+      "url": "https://www.scharmuetzelsee.de/event/theos-neujahrs-braten",
+      "startDate": "2027-01-01T00:00:00.000Z",
+      "fetchedAt": "2026-12-31T11:06:03.626Z",
+      "updatedAt": "2026-12-31T11:06:03.626Z"
+    },
+    {
+      "id": "scharmuetzelsee-neujahrs-lunch-im-freilich-am-see",
+      "title": "Neujahrs-Lunch im Freilich am See",
+      "url": "https://www.scharmuetzelsee.de/event/neujahrs-lunch-im-freilich-am-see",
+      "startDate": "2027-01-01T00:00:00.000Z",
+      "fetchedAt": "2026-12-31T11:06:03.626Z",
+      "updatedAt": "2026-12-31T11:06:03.626Z"
     },
     {
       "id": "scharmuetzelsee-maerchenstunde-in-der-bibliothek-wendisch-rietz",

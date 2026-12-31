@@ -1595,15 +1595,6 @@ URL:https://www.wiesenburgmark.de/veranstaltungen/2889798/2026/12/29/brea
  kdance-kurs-fuer-jugendliche-ab-13-j
 END:VEVENT
 BEGIN:VEVENT
-UID:wiesenburg-mark-event-2424330@amtsfeed.de
-DTSTAMP:20261230T105650Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Offener Jugendraum "WiBu" - begleitet von Franziska Kottwitz
-URL:https://www.wiesenburgmark.de/veranstaltungen/2424330/2026/12/30/offe
- ner-jugendraum-wibu-begleitet-von-franziska-kottwitz
-END:VEVENT
-BEGIN:VEVENT
 UID:wiesenburg-mark-event-2842616@amtsfeed.de
 DTSTAMP:20261224T103304Z
 DTSTART;VALUE=DATE:20261230
@@ -1611,15 +1602,6 @@ DTEND;VALUE=DATE:20261231
 SUMMARY:CODER DOJO - Programmierwerkstatt
 URL:https://www.wiesenburgmark.de/veranstaltungen/2842616/2026/12/30/code
  r-dojo-programmierwerkstatt
-END:VEVENT
-BEGIN:VEVENT
-UID:wiesenburg-mark-event-2907840@amtsfeed.de
-DTSTAMP:20261224T103304Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:DRK-Spielrunde - Kaffee und Kartenspiel für Senior:innen
-URL:https://www.wiesenburgmark.de/veranstaltungen/2907840/2026/12/30/drk-
- spielrunde-kaffee-und-kartenspiel-fuer-senior-innen
 END:VEVENT
 BEGIN:VEVENT
 UID:wiesenburg-mark-event-2424341@amtsfeed.de
@@ -1696,6 +1678,15 @@ URL:https://www.wiesenburgmark.de/veranstaltungen/2915098/2027/01/04/krea
  eaterpaedagogin-nina-stemberger
 END:VEVENT
 BEGIN:VEVENT
+UID:wiesenburg-mark-event-2424330@amtsfeed.de
+DTSTAMP:20261231T110743Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Offener Jugendraum "WiBu" - begleitet von Franziska Kottwitz
+URL:https://www.wiesenburgmark.de/veranstaltungen/2424330/2027/01/05/offe
+ ner-jugendraum-wibu-begleitet-von-franziska-kottwitz
+END:VEVENT
+BEGIN:VEVENT
 UID:wiesenburg-mark-event-2384481@amtsfeed.de
 DTSTAMP:20261230T105650Z
 DTSTART;VALUE=DATE:20270105
@@ -1703,6 +1694,15 @@ DTEND;VALUE=DATE:20270106
 SUMMARY:Krabbelgruppe - für Eltern mit Babys ab 3 Monaten
 URL:https://www.wiesenburgmark.de/veranstaltungen/2384481/2027/01/05/krab
  belgruppe-fuer-eltern-mit-babys-ab-3-monaten
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-2907840@amtsfeed.de
+DTSTAMP:20261231T110743Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:DRK-Spielrunde - Kaffee und Kartenspiel für Senior:innen
+URL:https://www.wiesenburgmark.de/veranstaltungen/2907840/2027/01/06/drk-
+ spielrunde-kaffee-und-kartenspiel-fuer-senior-innen
 END:VEVENT
 BEGIN:VEVENT
 UID:wiesenburg-mark-event-3024553@amtsfeed.de

@@ -763,4 +763,13 @@ SUMMARY:Wainsdorfer Weihnachtsmarkt
 URL:https://www.gemeinde-roederland.de/veranstaltungen/2979443/2027/12/18
  /wainsdorfer-weihnachtsmarkt
 END:VEVENT
+BEGIN:VEVENT
+UID:2979445@amtsfeed.de
+DTSTAMP:20261231T110201Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Silvester-Party
+URL:https://www.gemeinde-roederland.de/veranstaltungen/2979445/2027/12/31
+ /silvester-party
+END:VEVENT
 END:VCALENDAR

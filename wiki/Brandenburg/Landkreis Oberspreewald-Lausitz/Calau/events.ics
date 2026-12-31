@@ -1951,15 +1951,6 @@ URL:https://www.calau.de/veranstaltungen/2851882/2026/12/31/52.-silvester
  lauf
 END:VEVENT
 BEGIN:VEVENT
-UID:calau-event-1608936@amtsfeed.de
-DTSTAMP:20261028T094941Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Quer durch die Calauer Schweiz" - Silvesterlauf
-URL:https://www.calau.de/veranstaltungen/1608936/2026/12/31/quer-durch-di
- e-calauer-schweiz-quot-silvesterlauf
-END:VEVENT
-BEGIN:VEVENT
 UID:calau-event-3014101@amtsfeed.de
 DTSTAMP:20261218T094426Z
 DTSTART;VALUE=DATE:20261231
@@ -2315,5 +2306,14 @@ DTSTART;VALUE=DATE:20271210
 DTEND;VALUE=DATE:20271211
 SUMMARY:SPIELEabend
 URL:https://www.calau.de/veranstaltungen/3040459/2027/12/10/spieleabend
+END:VEVENT
+BEGIN:VEVENT
+UID:calau-event-1608936@amtsfeed.de
+DTSTAMP:20261231T110535Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Quer durch die Calauer Schweiz" - Silvesterlauf
+URL:https://www.calau.de/veranstaltungen/1608936/2027/12/31/quer-durch-di
+ e-calauer-schweiz-quot-silvesterlauf
 END:VEVENT
 END:VCALENDAR

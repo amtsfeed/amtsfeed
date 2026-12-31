@@ -1921,15 +1921,6 @@ URL:https://www.scharmuetzelsee.de/event/daniel-hilpert-band-im-theater-a
  m-see
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
-DTSTAMP:20261230T105512Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
-URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
- ad-saarow
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-winterfahrt@amtsfeed.de
 DTSTAMP:20261230T105512Z
 DTSTART;VALUE=DATE:20261230
@@ -1956,6 +1947,15 @@ SUMMARY:Führungen zur Geschichte der Bunker im technischen Denkmal „Bu
  nkeranlage Fuchsbau“
 URL:https://www.scharmuetzelsee.de/event/fuehrungen-zur-geschichte-der-bu
  nker-im-technischen-denkmal-bunkeranlage-fuchsbau
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-gluehweinsegeln-mit-skipper-ab-bad-saarow@amtsfeed.de
+DTSTAMP:20261231T110603Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Glühweinsegeln mit Skipper ab Bad Saarow
+URL:https://www.scharmuetzelsee.de/event/gluehweinsegeln-mit-skipper-ab-b
+ ad-saarow
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-offener-meditationsabend@amtsfeed.de
@@ -2025,6 +2025,15 @@ URL:https://www.scharmuetzelsee.de/event/silvester-dinner-menue-im-kin-fu
  sion-kitchen
 END:VEVENT
 BEGIN:VEVENT
+UID:scharmuetzelsee-satamas-sauna-silvesterabend-2026@amtsfeed.de
+DTSTAMP:20261231T110603Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:SATAMAs Sauna-Silvesterabend 2026
+URL:https://www.scharmuetzelsee.de/event/satamas-sauna-silvesterabend-202
+ 6
+END:VEVENT
+BEGIN:VEVENT
 UID:scharmuetzelsee-ortsfuehrung-durch-den-kurort-bad-saarow-an-neujahr@a
  mtsfeed.de
 DTSTAMP:20261209T165548Z
@@ -2033,6 +2042,23 @@ DTEND;VALUE=DATE:20270102
 SUMMARY:Ortsführung durch den Kurort Bad Saarow an Neujahr
 URL:https://www.scharmuetzelsee.de/event/ortsfuehrung-durch-den-kurort-ba
  d-saarow-an-neujahr
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-theos-neujahrs-braten@amtsfeed.de
+DTSTAMP:20261231T110603Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:THEO´s Neujahrs-Braten
+URL:https://www.scharmuetzelsee.de/event/theos-neujahrs-braten
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-neujahrs-lunch-im-freilich-am-see@amtsfeed.de
+DTSTAMP:20261231T110603Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Neujahrs-Lunch im Freilich am See
+URL:https://www.scharmuetzelsee.de/event/neujahrs-lunch-im-freilich-am-se
+ e
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-maerchenstunde-in-der-bibliothek-wendisch-rietz@amtsf

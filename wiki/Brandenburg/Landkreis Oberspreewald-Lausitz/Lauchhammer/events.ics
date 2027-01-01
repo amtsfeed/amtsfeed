@@ -706,15 +706,6 @@ URL:https://www.lauchhammer.de/veranstaltungen/3029913/2026/12/19/weihnac
  htssingen-an-und-in-der-schlosskirche
 END:VEVENT
 BEGIN:VEVENT
-UID:lauchhammer-event-2124494@amtsfeed.de
-DTSTAMP:20261225T104302Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Behinderten- und Seniorenberatung
-URL:https://www.lauchhammer.de/veranstaltungen/2124494/2026/12/31/behinde
- rten-und-seniorenberatung
-END:VEVENT
-BEGIN:VEVENT
 UID:lauchhammer-event-3018400@amtsfeed.de
 DTSTAMP:20261201T211551Z
 DTSTART;VALUE=DATE:20270103
@@ -758,6 +749,15 @@ DTEND;VALUE=DATE:20270106
 SUMMARY:Beratung und Begleitung für von Gewalt betroffene Frauen
 URL:https://www.lauchhammer.de/veranstaltungen/2989087/2027/01/05/beratun
  g-und-begleitung-fuer-von-gewalt-betroffene-frauen
+END:VEVENT
+BEGIN:VEVENT
+UID:lauchhammer-event-2124494@amtsfeed.de
+DTSTAMP:20270101T111439Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Behinderten- und Seniorenberatung
+URL:https://www.lauchhammer.de/veranstaltungen/2124494/2027/01/07/behinde
+ rten-und-seniorenberatung
 END:VEVENT
 BEGIN:VEVENT
 UID:lauchhammer-event-2918357@amtsfeed.de

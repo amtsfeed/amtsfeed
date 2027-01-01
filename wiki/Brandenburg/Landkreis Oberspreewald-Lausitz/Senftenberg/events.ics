@@ -6575,4 +6575,76 @@ URL:https://www.senftenberg.de/B%C3%BCrger/Veranstaltungen/AbendHaus.php?
  object=tx\,2779.4&ModID=11&FID=2779.7782.1&NavID=2779.16&sfort=1&sfvort=1
  &sfreg=1&dv0=1
 END:VEVENT
+BEGIN:VEVENT
+UID:senftenberg-event-7719@amtsfeed.de
+DTSTAMP:20270101T111447Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Stretch & Relax
+URL:https://www.senftenberg.de/B%C3%BCrger/Veranstaltungen/Stretch-Relax.
+ php?object=tx\,2779.4&ModID=11&FID=2779.7719.1&NavID=2779.16&sfort=1&sfvo
+ rt=1&sfreg=1&dv0=1
+END:VEVENT
+BEGIN:VEVENT
+UID:senftenberg-event-7783@amtsfeed.de
+DTSTAMP:20270101T111447Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:AbendHaus
+URL:https://www.senftenberg.de/B%C3%BCrger/Veranstaltungen/AbendHaus.php?
+ object=tx\,2779.4&ModID=11&FID=2779.7783.1&NavID=2779.16&sfort=1&sfvort=1
+ &sfreg=1&dv0=1
+END:VEVENT
+BEGIN:VEVENT
+UID:senftenberg-event-7693@amtsfeed.de
+DTSTAMP:20270101T111447Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Der zerbrochne Krug
+URL:https://www.senftenberg.de/B%C3%BCrger/Veranstaltungen/Der-zerbrochne
+ -Krug.php?object=tx\,2779.4&ModID=11&FID=2779.7693.1&NavID=2779.16&sfort=
+ 1&sfvort=1&sfreg=1&dv0=1
+END:VEVENT
+BEGIN:VEVENT
+UID:senftenberg-event-7694@amtsfeed.de
+DTSTAMP:20270101T111447Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Und der Haifisch ...
+URL:https://www.senftenberg.de/B%C3%BCrger/Veranstaltungen/Und-der-Haifis
+ ch-.php?object=tx\,2779.4&ModID=11&FID=2779.7694.1&NavID=2779.16&sfort=1&
+ sfvort=1&sfreg=1&dv0=1
+END:VEVENT
+BEGIN:VEVENT
+UID:senftenberg-event-8378@amtsfeed.de
+DTSTAMP:20270101T111447Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Knut-und Wünschefest
+URL:https://www.senftenberg.de/B%C3%BCrger/Veranstaltungen/Knut-und-W%C3%
+ BCnschefest.php?object=tx\,2779.4&ModID=11&FID=2779.8378.1&NavID=2779.16&
+ sfort=1&sfvort=1&sfreg=1&dv0=1
+END:VEVENT
+BEGIN:VEVENT
+UID:senftenberg-event-7695@amtsfeed.de
+DTSTAMP:20270101T111447Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Neujahrskonzert
+URL:https://www.senftenberg.de/B%C3%BCrger/Veranstaltungen/Neujahrskonzer
+ t.php?object=tx\,2779.4&ModID=11&FID=2779.7695.1&NavID=2779.16&sfort=1&sf
+ vort=1&sfreg=1&dv0=1
+END:VEVENT
+BEGIN:VEVENT
+UID:senftenberg-event-7696@amtsfeed.de
+DTSTAMP:20270101T111447Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Film-Premiere: &raquo\;Der Krimi aus Brandenburg: Die Raaben und 
+ der vergessene Tote&laquo\; (rbb/ARD Degeto Film)
+URL:https://www.senftenberg.de/B%C3%BCrger/Veranstaltungen/Film-Premiere-
+ Der-Krimi-aus-Brandenburg-Die-Raaben-und-der-vergessene-Tote-rbb-ARD-Dege
+ to-Film-.php?object=tx\,2779.4&ModID=11&FID=2779.7696.1&NavID=2779.16&sfo
+ rt=1&sfvort=1&sfreg=1&dv0=1
+END:VEVENT
 END:VCALENDAR

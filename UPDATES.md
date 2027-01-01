@@ -1,5 +1,46 @@
 # Updates
 
+## 2027-01-01 11:17
+
+Insgesamt **75 neu**, **131 aktualisiert**, **0 entfernt** in 34 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Brück | +2 | — | — | — |
+| Amt Friesack | ~2 | — | — | — |
+| Amt Golzow | — | ~1 | — | — |
+| Amt Lebus | — | ~1 | — | — |
+| Amt Rhinow | +1 | — | — | — |
+| Amt Scharmützelsee / Bad Saarow | — | ~3 | — | — |
+| Amt Ziesar | — | — | — | ~26 |
+| Bernau bei Berlin | — | +1 / ~9 | — | — |
+| Calau | +1 | ~1 | — | — |
+| Eberswalde | +1 | — | — | — |
+| Eisenhüttenstadt | — | ~1 | — | — |
+| Falkensee | — | +1 | — | — |
+| Finsterwalde | +1 | — | — | — |
+| Fürstenberg-Havel | +1 | — | — | ~2 |
+| Fürstenwalde-Spree | +1 | — | — | — |
+| Groß Kreutz | — | ~40 | — | — |
+| Großräschen | — | +1 | — | — |
+| Heideblick | +1 | — | — | — |
+| Herzberg (Elster) | — | ~1 | — | — |
+| Kleinmachnow | — | ~1 | — | — |
+| Kloster Lehnin | — | — | — | +1 |
+| Landkreis Elbe-Elster (LK-Ebene) | — | +2 | — | — |
+| Landkreis Oberspreewald-Lausitz (LK-Ebene) | — | +1 | — | — |
+| Lauchhammer | — | ~1 | — | — |
+| Lübbenau Spreewald | +7 | — | — | — |
+| Premnitz | — | +2 | — | — |
+| Schönefeld | ~2 | ~30 | — | — |
+| Schöneiche bei Berlin | — | +1 | — | — |
+| Senftenberg | — | +7 | — | — |
+| Strausberg | — | +41 | — | — |
+| Werder (Havel) | — | ~1 | — | — |
+| Werneuchen | — | +1 | — | — |
+| Wiesenburg-Mark | — | ~3 | — | — |
+
 ## 2026-12-31 11:07
 
 Insgesamt **35 neu**, **128 aktualisiert**, **2 entfernt** in 24 Quellen.

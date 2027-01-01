@@ -1604,33 +1604,6 @@ URL:https://www.wiesenburgmark.de/veranstaltungen/2842616/2026/12/30/code
  r-dojo-programmierwerkstatt
 END:VEVENT
 BEGIN:VEVENT
-UID:wiesenburg-mark-event-2424341@amtsfeed.de
-DTSTAMP:20261225T104452Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Familiensprechzeiten / Elternberatung im Familienzentrum
-URL:https://www.wiesenburgmark.de/veranstaltungen/2424341/2026/12/31/fami
- liensprechzeiten-elternberatung-im-familienzentrum
-END:VEVENT
-BEGIN:VEVENT
-UID:wiesenburg-mark-event-2907844@amtsfeed.de
-DTSTAMP:20261225T104452Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Migrationsberatung im Familienzentrum
-URL:https://www.wiesenburgmark.de/veranstaltungen/2907844/2026/12/31/migr
- ationsberatung-im-familienzentrum
-END:VEVENT
-BEGIN:VEVENT
-UID:wiesenburg-mark-event-2907847@amtsfeed.de
-DTSTAMP:20261218T094609Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Spielrunde & Mittagessen für Senior:innen
-URL:https://www.wiesenburgmark.de/veranstaltungen/2907847/2026/12/31/spie
- lrunde-mittagessen-fuer-senior-innen
-END:VEVENT
-BEGIN:VEVENT
 UID:wiesenburg-mark-event-2384489@amtsfeed.de
 DTSTAMP:20261226T101100Z
 DTSTART;VALUE=DATE:20270101
@@ -1705,6 +1678,24 @@ URL:https://www.wiesenburgmark.de/veranstaltungen/2907840/2027/01/06/drk-
  spielrunde-kaffee-und-kartenspiel-fuer-senior-innen
 END:VEVENT
 BEGIN:VEVENT
+UID:wiesenburg-mark-event-2424341@amtsfeed.de
+DTSTAMP:20270101T111702Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Familiensprechzeiten / Elternberatung im Familienzentrum
+URL:https://www.wiesenburgmark.de/veranstaltungen/2424341/2027/01/07/fami
+ liensprechzeiten-elternberatung-im-familienzentrum
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-2907844@amtsfeed.de
+DTSTAMP:20270101T111702Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Migrationsberatung im Familienzentrum
+URL:https://www.wiesenburgmark.de/veranstaltungen/2907844/2027/01/07/migr
+ ationsberatung-im-familienzentrum
+END:VEVENT
+BEGIN:VEVENT
 UID:wiesenburg-mark-event-3024553@amtsfeed.de
 DTSTAMP:20261208T143631Z
 DTSTART;VALUE=DATE:20270107
@@ -1721,6 +1712,15 @@ DTEND;VALUE=DATE:20270111
 SUMMARY:Mantra&Herzenslieder Singen
 URL:https://www.wiesenburgmark.de/veranstaltungen/3027168/2027/01/10/mant
  ra-herzenslieder-singen
+END:VEVENT
+BEGIN:VEVENT
+UID:wiesenburg-mark-event-2907847@amtsfeed.de
+DTSTAMP:20270101T111702Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Spielrunde & Mittagessen für Senior:innen
+URL:https://www.wiesenburgmark.de/veranstaltungen/2907847/2027/01/14/spie
+ lrunde-mittagessen-fuer-senior-innen
 END:VEVENT
 BEGIN:VEVENT
 UID:wiesenburg-mark-event-3024556@amtsfeed.de

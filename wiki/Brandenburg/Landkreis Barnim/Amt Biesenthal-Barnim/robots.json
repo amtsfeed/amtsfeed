@@ -2,7 +2,7 @@
   {
     "domain": "www.amt-biesenthal-barnim.de",
     "baseUrl": "https://www.amt-biesenthal-barnim.de",
-    "updatedAt": "2026-12-31T11:00:34.822Z",
+    "updatedAt": "2027-01-01T11:10:12.266Z",
     "content": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://www.amt-biesenthal-barnim.de/sitemap_index.xml\n"
   }
 ]

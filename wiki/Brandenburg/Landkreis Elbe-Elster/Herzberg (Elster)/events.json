@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:51:06.513Z",
+  "updatedAt": "2027-01-01T11:11:42.845Z",
   "items": [
     {
       "id": "2849506",
@@ -794,14 +794,6 @@
       "updatedAt": "2026-12-09T16:51:44.193Z"
     },
     {
-      "id": "2331050",
-      "title": "Wochenmarkt",
-      "url": "https://www.herzberg-elster.de/veranstaltungen/2331050/2027/12/25/wochenmarkt",
-      "startDate": "2027-12-25T06:30:00.000Z",
-      "fetchedAt": "2026-05-08T18:34:29.680Z",
-      "updatedAt": "2026-12-25T10:40:11.656Z"
-    },
-    {
       "id": "2477269",
       "title": "Seniorencaf&egrave;",
       "url": "https://www.herzberg-elster.de/veranstaltungen/2477269/2027/12/29/seniorencafè",
@@ -824,6 +816,14 @@
       "startDate": "2027-12-30T06:00:00.000Z",
       "fetchedAt": "2026-05-08T18:34:29.680Z",
       "updatedAt": "2026-12-30T10:51:06.502Z"
+    },
+    {
+      "id": "2331050",
+      "title": "Wochenmarkt",
+      "url": "https://www.herzberg-elster.de/veranstaltungen/2331050/2028/01/01/wochenmarkt",
+      "startDate": "2028-01-01T06:30:00.000Z",
+      "fetchedAt": "2026-05-08T18:34:29.680Z",
+      "updatedAt": "2027-01-01T11:11:42.838Z"
     }
   ]
 }

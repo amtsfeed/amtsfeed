@@ -733,16 +733,6 @@ URL:https://www.scharmuetzelsee.de/event/aktiv-wochenplan-toepfern-schnup
  perkurs
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-escape-game-mission-klimaschutz-die-zeit-laeuft@amtsf
- eed.de
-DTSTAMP:20261021T084729Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-SUMMARY:Escape Game - Mission Klimaschutz - Die Zeit läuft!
-URL:https://www.scharmuetzelsee.de/event/escape-game-mission-klimaschutz-
- die-zeit-laeuft
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-aktiv-wochenplan-mikro-trekking-tour-bad-saarow@amtsf
  eed.de
 DTSTAMP:20261022T084542Z
@@ -1547,16 +1537,6 @@ URL:https://www.scharmuetzelsee.de/event/anna-mateur-feinde-im-theater-am
  -see
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-kaffeeverkostung-von-der-plantage-in-die-tasse@amtsfe
- ed.de
-DTSTAMP:20261207T133758Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Kaffeeverkostung von der Plantage in die Tasse
-URL:https://www.scharmuetzelsee.de/event/kaffeeverkostung-von-der-plantag
- e-in-die-tasse
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-movie-night-im-spa@amtsfeed.de
 DTSTAMP:20261017T075557Z
 DTSTART;VALUE=DATE:20261211
@@ -1893,16 +1873,6 @@ SUMMARY:Training der Burgwache Storkow
 URL:https://www.scharmuetzelsee.de/event/training-der-burgwache-storkow
 END:VEVENT
 BEGIN:VEVENT
-UID:scharmuetzelsee-entdecke-bad-saarow-fuehrung-durch-den-kurort-am-sonn
- tag@amtsfeed.de
-DTSTAMP:20261226T100941Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:Entdecke Bad Saarow - Führung durch den Kurort am Sonntag
-URL:https://www.scharmuetzelsee.de/event/entdecke-bad-saarow-fuehrung-dur
- ch-den-kurort-am-sonntag
-END:VEVENT
-BEGIN:VEVENT
 UID:scharmuetzelsee-leute-bei-lippert-im-theater-am-see@amtsfeed.de
 DTSTAMP:20261227T102705Z
 DTSTART;VALUE=DATE:20261227
@@ -2034,6 +2004,16 @@ URL:https://www.scharmuetzelsee.de/event/satamas-sauna-silvesterabend-202
  6
 END:VEVENT
 BEGIN:VEVENT
+UID:scharmuetzelsee-kaffeeverkostung-von-der-plantage-in-die-tasse@amtsfe
+ ed.de
+DTSTAMP:20270101T111456Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Kaffeeverkostung von der Plantage in die Tasse
+URL:https://www.scharmuetzelsee.de/event/kaffeeverkostung-von-der-plantag
+ e-in-die-tasse
+END:VEVENT
+BEGIN:VEVENT
 UID:scharmuetzelsee-ortsfuehrung-durch-den-kurort-bad-saarow-an-neujahr@a
  mtsfeed.de
 DTSTAMP:20261209T165548Z
@@ -2059,6 +2039,26 @@ DTEND;VALUE=DATE:20270102
 SUMMARY:Neujahrs-Lunch im Freilich am See
 URL:https://www.scharmuetzelsee.de/event/neujahrs-lunch-im-freilich-am-se
  e
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-entdecke-bad-saarow-fuehrung-durch-den-kurort-am-sonn
+ tag@amtsfeed.de
+DTSTAMP:20270101T111456Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Entdecke Bad Saarow - Führung durch den Kurort am Sonntag
+URL:https://www.scharmuetzelsee.de/event/entdecke-bad-saarow-fuehrung-dur
+ ch-den-kurort-am-sonntag
+END:VEVENT
+BEGIN:VEVENT
+UID:scharmuetzelsee-escape-game-mission-klimaschutz-die-zeit-laeuft@amtsf
+ eed.de
+DTSTAMP:20270101T111456Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Escape Game - Mission Klimaschutz - Die Zeit läuft!
+URL:https://www.scharmuetzelsee.de/event/escape-game-mission-klimaschutz-
+ die-zeit-laeuft
 END:VEVENT
 BEGIN:VEVENT
 UID:scharmuetzelsee-maerchenstunde-in-der-bibliothek-wendisch-rietz@amtsf

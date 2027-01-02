@@ -919,4 +919,15 @@ URL:https://www.hennigsdorf.de/Stadtleben/Veranstaltungen/8-Hennigsdorfer
  ;NavID=2713.9&amp\;kat%5B0%5D=1%2C2713.5&amp\;startkat=2713.5&amp\;max=9&
  amp\;k_sub=1
 END:VEVENT
+BEGIN:VEVENT
+UID:hennigsdorf-event-868@amtsfeed.de
+DTSTAMP:20270102T103009Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:KANAREN - in 7 Inseln um die Welt | Multivisionsshow
+URL:https://www.hennigsdorf.de/Stadtleben/Veranstaltungen/KANAREN-in-7-In
+ seln-um-die-Welt-Multivisionsshow.php?object=tx\,3590.4.1&amp\;ModID=11&a
+ mp\;FID=3590.868.1&amp\;NavID=2713.9&amp\;kat%5B0%5D=1%2C2713.5&amp\;star
+ tkat=2713.5&amp\;max=9&amp\;k_sub=1
+END:VEVENT
 END:VCALENDAR

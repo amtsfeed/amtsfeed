@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T11:10:17.335Z",
+  "updatedAt": "2027-01-02T10:27:33.991Z",
   "items": [
     {
       "id": "artikel-elternseminar_trotzende_kleinkinder_sind_wie_kleine_neandertaler",
@@ -4604,33 +4604,6 @@
       "updatedAt": "2026-12-20T09:26:37.706Z"
     },
     {
-      "id": "artikel-frakimas_malereikurs_am_nachmittag_fuer_erwachsene",
-      "title": "FRAKIMAs Malereikurs | am Nachmittag für Erwachsene",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-frakimas_malereikurs_am_nachmittag_fuer_erwachsene-2026-12-21.html",
-      "startDate": "2026-12-21T15:30:00.000Z",
-      "location": "Frakima Werkstatt",
-      "fetchedAt": "2026-09-20T08:38:02.913Z",
-      "updatedAt": "2026-12-20T09:26:37.706Z"
-    },
-    {
-      "id": "artikel-frakimas_pilateskurs_i",
-      "title": "FRAKIMAs Pilateskurs I",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-frakimas_pilateskurs_i-2026-12-21.html",
-      "startDate": "2026-12-21T15:45:00.000Z",
-      "location": "Treff 23",
-      "fetchedAt": "2026-09-20T08:38:02.913Z",
-      "updatedAt": "2026-12-20T09:26:37.706Z"
-    },
-    {
-      "id": "artikel-frakimas_pilateskurs_ii",
-      "title": "FRAKIMAS Pilateskurs II",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-frakimas_pilateskurs_ii-2026-12-21.html",
-      "startDate": "2026-12-21T17:00:00.000Z",
-      "location": "Treff 23",
-      "fetchedAt": "2026-09-21T08:59:51.767Z",
-      "updatedAt": "2026-12-20T09:26:37.706Z"
-    },
-    {
       "id": "artikel-benefityoga_am_nachmittag_in_der_yogaschule_bernau",
       "title": "BenefitYoga® am NACHMITTAG in der Yogaschule Bernau",
       "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-benefityoga_am_nachmittag_in_der_yogaschule_bernau-2026-12-21.html",
@@ -4852,15 +4825,6 @@
       "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-outdoor_sport_im_panke-park-2026-12-28.html",
       "startDate": "2026-12-28T17:00:00.000Z",
       "location": "Panke-Park",
-      "fetchedAt": "2026-05-31T13:13:08.445Z",
-      "updatedAt": "2026-12-25T10:39:04.477Z"
-    },
-    {
-      "id": "artikel-schwangeren_yoga_beckenboden_yoga",
-      "title": "Schwangeren Yoga & Beckenboden Yoga",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-schwangeren_yoga_beckenboden_yoga-2026-12-28.html",
-      "startDate": "2026-12-28T17:30:00.000Z",
-      "location": "Praxis Wohlklang",
       "fetchedAt": "2026-05-31T13:13:08.445Z",
       "updatedAt": "2026-12-25T10:39:04.477Z"
     },
@@ -5144,15 +5108,6 @@
       "updatedAt": "2026-12-30T10:49:24.013Z"
     },
     {
-      "id": "artikel-wolf_kahlen_museum_bernau_-_intermedia_arts_museum",
-      "title": "Wolf Kahlen Museum Bernau - Intermedia Arts Museum",
-      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-wolf_kahlen_museum_bernau_-_intermedia_arts_museum-2027-01-01.html",
-      "startDate": "2027-01-01T15:00:00.000Z",
-      "location": "Wolf Kahlen Museum Bernau - Intermedia Arts Museum",
-      "fetchedAt": "2026-05-05T17:21:19.746Z",
-      "updatedAt": "2027-01-01T11:10:17.332Z"
-    },
-    {
       "id": "artikel-kinderyoga_in_bernau",
       "title": "KinderYoga in Bernau",
       "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-kinderyoga_in_bernau-2027-01-01.html",
@@ -5243,6 +5198,15 @@
       "updatedAt": "2026-12-31T11:00:42.103Z"
     },
     {
+      "id": "artikel-wolf_kahlen_museum_bernau_-_intermedia_arts_museum",
+      "title": "Wolf Kahlen Museum Bernau - Intermedia Arts Museum",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-wolf_kahlen_museum_bernau_-_intermedia_arts_museum-2027-01-02.html",
+      "startDate": "2027-01-02T15:00:00.000Z",
+      "location": "Wolf Kahlen Museum Bernau - Intermedia Arts Museum",
+      "fetchedAt": "2026-05-05T17:21:19.746Z",
+      "updatedAt": "2027-01-02T10:27:33.988Z"
+    },
+    {
       "id": "artikel-iv_winter-exer_2027",
       "title": "IV.Winter-Exer 2027",
       "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-iv_winter-exer_2027-2027-01-02.html",
@@ -5331,6 +5295,42 @@
       "location": "Dorfgemeinschaftshaus Birkholzaue",
       "fetchedAt": "2026-09-20T08:38:02.913Z",
       "updatedAt": "2027-01-01T11:10:17.332Z"
+    },
+    {
+      "id": "artikel-frakimas_malereikurs_am_nachmittag_fuer_erwachsene",
+      "title": "FRAKIMAs Malereikurs | am Nachmittag für Erwachsene",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-frakimas_malereikurs_am_nachmittag_fuer_erwachsene-2027-01-04.html",
+      "startDate": "2027-01-04T15:30:00.000Z",
+      "location": "Frakima Werkstatt",
+      "fetchedAt": "2026-09-20T08:38:02.913Z",
+      "updatedAt": "2027-01-02T10:27:33.988Z"
+    },
+    {
+      "id": "artikel-frakimas_pilateskurs_i",
+      "title": "FRAKIMAs Pilateskurs I",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-frakimas_pilateskurs_i-2027-01-04.html",
+      "startDate": "2027-01-04T15:45:00.000Z",
+      "location": "Treff 23",
+      "fetchedAt": "2026-09-20T08:38:02.913Z",
+      "updatedAt": "2027-01-02T10:27:33.988Z"
+    },
+    {
+      "id": "artikel-frakimas_pilateskurs_ii",
+      "title": "FRAKIMAS Pilateskurs II",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-frakimas_pilateskurs_ii-2027-01-04.html",
+      "startDate": "2027-01-04T17:00:00.000Z",
+      "location": "Treff 23",
+      "fetchedAt": "2026-09-21T08:59:51.767Z",
+      "updatedAt": "2027-01-02T10:27:33.988Z"
+    },
+    {
+      "id": "artikel-schwangeren_yoga_beckenboden_yoga",
+      "title": "Schwangeren Yoga & Beckenboden Yoga",
+      "url": "https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/artikel-schwangeren_yoga_beckenboden_yoga-2027-01-04.html",
+      "startDate": "2027-01-04T17:30:00.000Z",
+      "location": "Praxis Wohlklang",
+      "fetchedAt": "2026-05-31T13:13:08.445Z",
+      "updatedAt": "2027-01-02T10:27:33.988Z"
     }
   ]
 }

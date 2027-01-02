@@ -1,5 +1,30 @@
 # Updates
 
+## 2027-01-02 10:31
+
+Insgesamt **11 neu**, **124 aktualisiert**, **0 entfernt** in 18 Quellen.
+
+| Gemeinde | news | events | amtsblatt | notices |
+|---|---|---|---|---|
+| Amt Brieskow-Finkenheerd | — | — | — | ~6 |
+| Amt Scharmützelsee / Bad Saarow | — | ~2 | — | — |
+| Amt Ziesar | — | — | — | ~26 |
+| Bernau bei Berlin | — | ~5 | — | — |
+| Calau | — | ~1 | — | — |
+| Eberswalde | — | +1 | — | — |
+| Eisenhüttenstadt | — | ~1 | — | — |
+| Fürstenberg-Havel | — | — | — | ~2 |
+| Groß Kreutz | — | ~40 | — | — |
+| Hennigsdorf | — | +1 | — | — |
+| Landkreis Elbe-Elster (LK-Ebene) | — | +1 | — | — |
+| Landkreis Oberspreewald-Lausitz (LK-Ebene) | — | ~5 | — | — |
+| Lauchhammer | +1 | — | — | — |
+| Schönefeld | ~1 | ~30 | — | — |
+| Senftenberg | — | +3 | — | — |
+| Stahnsdorf | — | +4 | — | — |
+| Werder (Havel) | — | ~2 | — | — |
+| Wiesenburg-Mark | — | ~3 | — | — |
+
 ## 2027-01-01 11:17
 
 Insgesamt **75 neu**, **131 aktualisiert**, **0 entfernt** in 34 Quellen.

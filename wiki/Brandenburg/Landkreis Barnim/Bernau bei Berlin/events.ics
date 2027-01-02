@@ -5003,34 +5003,6 @@ URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
 LOCATION:Therapiehaus am Bahnhof Bernau
 END:VEVENT
 BEGIN:VEVENT
-UID:artikel-frakimas_malereikurs_am_nachmittag_fuer_erwachsene@amtsfeed.d
- e
-DTSTAMP:20261220T092637Z
-DTSTART:20261221T153000Z
-SUMMARY:FRAKIMAs Malereikurs | am Nachmittag für Erwachsene
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-frakimas_malereikurs_am_nachmittag_fuer_erwachsene-2026-12-21.html
-LOCATION:Frakima Werkstatt
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-frakimas_pilateskurs_i@amtsfeed.de
-DTSTAMP:20261220T092637Z
-DTSTART:20261221T154500Z
-SUMMARY:FRAKIMAs Pilateskurs I
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-frakimas_pilateskurs_i-2026-12-21.html
-LOCATION:Treff 23
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-frakimas_pilateskurs_ii@amtsfeed.de
-DTSTAMP:20261220T092637Z
-DTSTART:20261221T170000Z
-SUMMARY:FRAKIMAS Pilateskurs II
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-frakimas_pilateskurs_ii-2026-12-21.html
-LOCATION:Treff 23
-END:VEVENT
-BEGIN:VEVENT
 UID:artikel-benefityoga_am_nachmittag_in_der_yogaschule_bernau@amtsfeed.d
  e
 DTSTAMP:20261220T092637Z
@@ -5269,15 +5241,6 @@ SUMMARY:Outdoor Sport im Panke-Park
 URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
  tikel-outdoor_sport_im_panke-park-2026-12-28.html
 LOCATION:Panke-Park
-END:VEVENT
-BEGIN:VEVENT
-UID:artikel-schwangeren_yoga_beckenboden_yoga@amtsfeed.de
-DTSTAMP:20261225T103904Z
-DTSTART:20261228T173000Z
-SUMMARY:Schwangeren Yoga & Beckenboden Yoga
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-schwangeren_yoga_beckenboden_yoga-2026-12-28.html
-LOCATION:Praxis Wohlklang
 END:VEVENT
 BEGIN:VEVENT
 UID:artikel-frauen-selbstverteidigung_und_fitness@amtsfeed.de
@@ -5569,16 +5532,6 @@ URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
 LOCATION:Aufwind - Begegnung und Beratung
 END:VEVENT
 BEGIN:VEVENT
-UID:artikel-wolf_kahlen_museum_bernau_-_intermedia_arts_museum@amtsfeed.d
- e
-DTSTAMP:20270101T111017Z
-DTSTART:20270101T150000Z
-SUMMARY:Wolf Kahlen Museum Bernau - Intermedia Arts Museum
-URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
- tikel-wolf_kahlen_museum_bernau_-_intermedia_arts_museum-2027-01-01.html
-LOCATION:Wolf Kahlen Museum Bernau - Intermedia Arts Museum
-END:VEVENT
-BEGIN:VEVENT
 UID:artikel-kinderyoga_in_bernau@amtsfeed.de
 DTSTAMP:20261230T104924Z
 DTSTART:20270101T160000Z
@@ -5674,6 +5627,16 @@ URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
 LOCATION:UNESCO-Welterbe Bauhaus. Besucherzentrum Bernau
 END:VEVENT
 BEGIN:VEVENT
+UID:artikel-wolf_kahlen_museum_bernau_-_intermedia_arts_museum@amtsfeed.d
+ e
+DTSTAMP:20270102T102733Z
+DTSTART:20270102T150000Z
+SUMMARY:Wolf Kahlen Museum Bernau - Intermedia Arts Museum
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-wolf_kahlen_museum_bernau_-_intermedia_arts_museum-2027-01-02.html
+LOCATION:Wolf Kahlen Museum Bernau - Intermedia Arts Museum
+END:VEVENT
+BEGIN:VEVENT
 UID:artikel-iv_winter-exer_2027@amtsfeed.de
 DTSTAMP:20261231T110042Z
 DTSTART:20270102T170000Z
@@ -5762,5 +5725,42 @@ SUMMARY:Yoga für alle
 URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
  tikel-yoga_fuer_alle-2027-01-04.html
 LOCATION:Dorfgemeinschaftshaus Birkholzaue
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-frakimas_malereikurs_am_nachmittag_fuer_erwachsene@amtsfeed.d
+ e
+DTSTAMP:20270102T102733Z
+DTSTART:20270104T153000Z
+SUMMARY:FRAKIMAs Malereikurs | am Nachmittag für Erwachsene
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-frakimas_malereikurs_am_nachmittag_fuer_erwachsene-2027-01-04.html
+LOCATION:Frakima Werkstatt
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-frakimas_pilateskurs_i@amtsfeed.de
+DTSTAMP:20270102T102733Z
+DTSTART:20270104T154500Z
+SUMMARY:FRAKIMAs Pilateskurs I
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-frakimas_pilateskurs_i-2027-01-04.html
+LOCATION:Treff 23
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-frakimas_pilateskurs_ii@amtsfeed.de
+DTSTAMP:20270102T102733Z
+DTSTART:20270104T170000Z
+SUMMARY:FRAKIMAS Pilateskurs II
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-frakimas_pilateskurs_ii-2027-01-04.html
+LOCATION:Treff 23
+END:VEVENT
+BEGIN:VEVENT
+UID:artikel-schwangeren_yoga_beckenboden_yoga@amtsfeed.de
+DTSTAMP:20270102T102733Z
+DTSTART:20270104T173000Z
+SUMMARY:Schwangeren Yoga & Beckenboden Yoga
+URL:https://www.bernau.de/de/rathaus-service/aktuelles/veranstaltungen/ar
+ tikel-schwangeren_yoga_beckenboden_yoga-2027-01-04.html
+LOCATION:Praxis Wohlklang
 END:VEVENT
 END:VCALENDAR
